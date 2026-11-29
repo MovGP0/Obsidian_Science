@@ -1,0 +1,16 @@
+=== 02 Physics/02 Thermodynamics and Statistical Mechanics/10 Phase Transitions/10.06.04 Specific Heat near the Lambda Transition.md
+graph: yes
+manim: no
+summary: The text is correct, but the figure shows the wrong asymmetry for helium-4, is close to unreadable for $\alpha=-0.013$, and its 1001-point curves inflate the note to 85 kB.
+- [Graph] With exponent 0.013, the linear-$T$ plot shows a nearly vertical drop within $10^{-14}$ of $T_\lambda$. Replace it with (or add) a plot of $C$ against $\log_{10}|t|$ for $10^{-9}\le|t|\le10^{-2}$, where the two branches appear as gently curving lines approaching the finite value $C_c$. This is how the orbital data are usually shown.
+- [Structure] Replace the two embedded 1001-point `curve` elements with `functiongraph` expressions (for example `f:3-1.2*abs(x-1)^0.013`). This cuts the note from about 85 kB to a few kB.
+- [Simplify] The note uses both $T_c$ (in $t$) and $T_\lambda$ (in the figure) for the same temperature; use $T_\lambda$ throughout, or state $T_c\equiv T_\lambda$ once.
+
+=== 02 Physics/02 Thermodynamics and Statistical Mechanics/11 Ising Model/Ising mean field and transfer-matrix calculations.md
+graph: yes
+manim: no
+summary: Transcribed lecture notes with an off-topic ensembles opening, a factor-of-two mean-field convention that conflicts with the stated Hamiltonian, and a cluttered quantity table.
+- [Structure] The "Ising model" subsection is actually about microcanonical vs canonical entropy of the ideal gas (Sackur–Tetrode, verified correct) and is unrelated to the title; move it to an ensembles note or retitle the subsection.
+- [Simplify] Remove meta-commentary about the handwritten source ("The handwritten radical differs...", the "Ising 1920" label, "The notebook labels the logarithm...") or collect it in one source remark; it distracts from the physics.
+- [Graph] Complement Fig. 17/18 with native plots: numerical mean-field $\bar\sigma(\thermal{T}/\thermal{T}_{\mathrm c})$ and $\thermal{C}_V/(N\thermal{k}_{\mathrm B})$ on $[0,1.5]$ showing the $3/2$ jump, and the 1D chain $\bar\sigma(\energy{h})$ for $\thermal{\beta}\energy{J}=0.5,1,2$ showing no spontaneous magnetization.
+

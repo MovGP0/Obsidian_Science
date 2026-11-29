@@ -314,7 +314,7 @@ $$
 Q' R = H
 $$
 
-On the [[Pointcaré Sphere|Poincaré sphere]], $Q$ turns the states about the H–V axis, and $Q'$ turns them about the D–A axis.
+On the [[Poincaré Sphere|Poincaré sphere]], $Q$ turns the states about the H–V axis, and $Q'$ turns them about the D–A axis.
 
 ## Arbitrary rotations of the Waveplate
 

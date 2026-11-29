@@ -326,7 +326,7 @@ If you change both choices, the original result is correct again. Always check t
 
 Turn a linear polarization in physical space step by step through $V \rightarrow D \rightarrow H \rightarrow A \rightarrow V$. Each step turns the field by 45°. After four steps, the field has turned by only 180°, but the polarization has returned to $V$ (with $J \to -J$, a phase shift of half a cycle).
 
-On the [[Pointcaré Sphere|Poincaré sphere]], each of these steps is a quarter turn, so the same path is a full 360° turn. Thus a full turn in polarization space is only half a turn in physical space. This is the same angle doubling as for [[Spinors]].
+On the [[Poincaré Sphere|Poincaré sphere]], each of these steps is a quarter turn, so the same path is a full 360° turn. Thus a full turn in polarization space is only half a turn in physical space. This is the same angle doubling as for [[Spinors]].
 
 ### Jones Matrices
 

@@ -27,7 +27,7 @@ $$
 \vecθ = θ\,\hat{e}
 $$
 
-Its direction is the axis and its length is the angle. With $0\leθ\le\pi$, all rotations fill a solid ball of radius $\pi$; refer to [[Homotopology classes in the Axis-Angle Space]].
+Its direction is the axis and its length is the angle. With $0\leθ\le\pi$, all rotations fill a solid ball of radius $\pi$; refer to [[Homotopy classes in the Axis-Angle Space]].
 
 > [!Note]
 > By convention, the angle is right-handed: point the right thumb along $\hat e$; the fingers curl in the direction of positive $θ$.

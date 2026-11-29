@@ -1,0 +1,41 @@
+=== 02 Physics/04 Quantum Field Theory and Particle Physics/01 Quantum Field Theory/02 Classical Field Theory/02.05.04 Rotations and Angular Momentum.md
+applied: restructured into symmetry / current / conservation / charges sections; defined the spin variation through the generators S^{νρ} of 02.08.04 (replaces the undefined "spin matrix Σ"); gave S^{μνρ} = i ∂L/∂(∂_μφ^a)(S^{νρ})^a_b φ^b, derived from Noether with the sign of (2.37) and checked against the Maxwell Belinfante term and the Dirac spin density; derived ∂_μS^{μνρ} = T^{νρ} − T^{ρν} with its meaning; stated that rotations and boosts are both covered (TLDR, text, charges incl. centre-of-energy meaning of boost charges); stated J^k = −½ε^{kij}M^{ij} for this sign convention; updated quantities table
+skipped: title rename to include boosts (kept title; boosts now named in TLDR and text, as the suggestion allows)
+graphs: 0
+manim: 0
+
+=== 02 Physics/04 Quantum Field Theory and Particle Physics/01 Quantum Field Theory/02 Classical Field Theory/02.06.02 The Belinfante–Rosenfeld Tensor.md
+applied: linked the spin current to 02.05.04 with one shared convention and showed in two lines that (2.38) removes exactly the antisymmetric part (B^{ρμν}−B^{ρνμ}=S^{ρμν}); explicit scalar metric variation with δ√−g and the positive-energy sign check; Example 2.10: explicit improvement term B=F^{ρμ}A^ν, two-line evaluation of Θ^{00}=½(E²+B²) and of the Poynting vector
+skipped: none
+graphs: 0
+manim: 0
+
+=== 02 Physics/04 Quantum Field Theory and Particle Physics/01 Quantum Field Theory/04 The Dirac Field/04.09.02 Fierz Identities.md
+applied: rewrote around the completeness relation δ_ab δ_cd = ¼Σ(Γ_A)_ad(Γ^A)_cb with the dual basis (axial dual −γ_μγ⁵), so the weights 1,1,½,−1,1 of (4.61) follow directly (the printed (4.61) was already correct and was verified numerically); replaced the three caveat paragraphs with a short statistics-sign paragraph (odd permutation); added the (V−A)×(V−A) Fierz-invariance example (verified numerically: −1 for commuting spinors, +1 for fields) and the muon-decay charge-retention application; motivation section; updated TLDR and table
+skipped: none
+graphs: 0
+manim: 0
+
+=== 02 Physics/04 Quantum Field Theory and Particle Physics/01 Quantum Field Theory/04 The Dirac Field/04.15.01 Constrained Structure of the Hamiltonian Operator.md
+applied: wrote both momenta and the full primary set φ_α = π_ψ − i(ψ̄γ⁰)_α ≈ 0, χ_α = π̄_α ≈ 0 as (4.103); computed the mixed graded bracket ±i(γ⁰)_{βα}δ³ and the constraint matrix, showing invertibility (second class); explained multiplier fixing and no secondary constraints; added the Dirac bracket {ψ,ψ†}_D = −iδ and the resulting anticommutator; stated the Lagrangian used and that the symmetric Lagrangian gives π̄ ≠ 0 with the same classification; removed the duplicated "missing companion momentum relation" paragraph and the callout; updated TLDR and table
+skipped: none
+graphs: 0
+manim: 0
+
+=== 02 Physics/04 Quantum Field Theory and Particle Physics/01 Quantum Field Theory/05 The Electromagnetic Field/05.13.03 Vacuum Energy (Cosmological Constant).md
+applied: now starts with the correct statement (two physical modes, ρ₀ = 2·½∫ω d³k/(2π)³); renamed E₀ to the energy density ρ₀ and dropped the unit-mismatch callout; cutoff estimate ρ₀ = Λ⁴/(8π²) with a table comparing TeV and Planck cutoffs with the observed (2.3 meV)⁴ (about 10^57 and 10^121); separate section on normal ordering versus gravity; reduced the source's signed 3+1 count and its correction to one short historical callout (kept the 05.14.10 link and the Tong reference); updated TLDR and table
+skipped: none
+graphs: 0
+manim: 0
+
+=== 02 Physics/04 Quantum Field Theory and Particle Physics/01 Quantum Field Theory/06 Interacting Fields and Perturbation Theory/06.06.03 Formula for Scalar Fields.md
+applied: one-line per-leg derivation of the √Z factor; worked example of tree-level φ⁴ (Z=1, G_amp=−iλ, giving iM=−iλ) linked to 06.05.04; added λ and L_int to the quantities table
+skipped: none
+graphs: 0
+manim: 0
+
+=== 02 Physics/04 Quantum Field Theory and Particle Physics/01 Quantum Field Theory/09 Renormalization/09.03.02 Vacuum Polarization Πμν(q).md
+applied: replaced (9.53)–(9.55) with the correct forms (I₁ = −i/(4π)^{d/2}(d/2)Γ(1−d/2)Δ^{d/2−1} = d/(d−2) ΔI₂, (2/d−1)I₁ = −ΔI₂), with a sign check, and deleted the three "as printed" notes; d^dℓ in (9.50)–(9.51) and dropped that note; (4π)^ε now in the first line of the Π expansion and dropped that note; relabeled (9.48)/(9.49) and replaced their callout with one sentence; replaced the "photon charge" callout with a dielectric-screening intuition; called (9.59) the photon-exchange factor in Coulomb/Møller scattering and removed the Compton callout; added the Π_R formula with the Uehling limit −αq²/(15πm²) and the large-momentum limit (α/3π)[ln(−q²/m²)−5/3], connected to (9.61); added Fig. 9.2a; clarified that 134.5 is the leading-log value and the full one-loop electron curve gives 134.6 at M_Z; updated TLDR and table
+skipped: editing the SVG arrows (the brief allows edits only to batch notes and says to keep existing images); the momentum-routing note was instead shortened and corrected (loop labels follow the fermion flow; only the external q guides point the wrong way; Π^{μν} is even in q). Proposed asset fix: reverse the two external gray q arrows in Attachements/QFT-09-02-Vacuum-Polarization-Momenta.svg, then delete the note
+graphs: 1 (Fig. 9.2a, running α⁻¹ versus Q on a log axis, exact one-loop vs leading log; values checked in python; rendered with JSXGraph 1.10.1 in headless Edge from a scratchpad copy of graphcheck, not in Obsidian reading mode, because the shared Browser pane had no free tab)
+manim: 0

@@ -55,14 +55,14 @@
 01 Mathematics/13 Topology, Differential Geometry, and Symmetry/04 Differential Forms and Moving Frames/Exterior Product.md
 01 Mathematics/13 Topology, Differential Geometry, and Symmetry/04 Differential Forms and Moving Frames/Frames and Cartan equations - Overview.md
 01 Mathematics/13 Topology, Differential Geometry, and Symmetry/05 Lie Groups, Quaternions, and Spinors/03 Spinors/01 Rotation/Algebra of Rotation.md
-01 Mathematics/13 Topology, Differential Geometry, and Symmetry/05 Lie Groups, Quaternions, and Spinors/03 Spinors/01 Rotation/Homotopology classes in the Axis-Angle Space.md
-01 Mathematics/13 Topology, Differential Geometry, and Symmetry/05 Lie Groups, Quaternions, and Spinors/03 Spinors/01 Rotation/Homotopology.md
+01 Mathematics/13 Topology, Differential Geometry, and Symmetry/05 Lie Groups, Quaternions, and Spinors/03 Spinors/01 Rotation/Homotopy classes in the Axis-Angle Space.md
+01 Mathematics/13 Topology, Differential Geometry, and Symmetry/05 Lie Groups, Quaternions, and Spinors/03 Spinors/01 Rotation/Homotopy.md
 01 Mathematics/13 Topology, Differential Geometry, and Symmetry/05 Lie Groups, Quaternions, and Spinors/03 Spinors/01 Rotation/Rotation using Axis-Angle Vector.md
 01 Mathematics/13 Topology, Differential Geometry, and Symmetry/05 Lie Groups, Quaternions, and Spinors/03 Spinors/01 Rotation/Rotation using Complex Numbers.md
 01 Mathematics/13 Topology, Differential Geometry, and Symmetry/05 Lie Groups, Quaternions, and Spinors/03 Spinors/01 Rotation/Rotation using Matrices.md
 01 Mathematics/13 Topology, Differential Geometry, and Symmetry/05 Lie Groups, Quaternions, and Spinors/03 Spinors/01 Rotation/Rotation using Quaternions.md
 01 Mathematics/13 Topology, Differential Geometry, and Symmetry/05 Lie Groups, Quaternions, and Spinors/03 Spinors/02 Examples from Physics/01 Polarization/Jones Vectors.md
-01 Mathematics/13 Topology, Differential Geometry, and Symmetry/05 Lie Groups, Quaternions, and Spinors/03 Spinors/02 Examples from Physics/01 Polarization/Pointcaré Sphere.md
+01 Mathematics/13 Topology, Differential Geometry, and Symmetry/05 Lie Groups, Quaternions, and Spinors/03 Spinors/02 Examples from Physics/01 Polarization/Poincaré Sphere.md
 01 Mathematics/13 Topology, Differential Geometry, and Symmetry/05 Lie Groups, Quaternions, and Spinors/03 Spinors/02 Examples from Physics/01 Polarization/Waveplates.md
 01 Mathematics/13 Topology, Differential Geometry, and Symmetry/05 Lie Groups, Quaternions, and Spinors/03 Spinors/02 Examples from Physics/Dirac Equation.md
 01 Mathematics/13 Topology, Differential Geometry, and Symmetry/05 Lie Groups, Quaternions, and Spinors/03 Spinors/02 Examples from Physics/Pauli Exclusion Principle.md

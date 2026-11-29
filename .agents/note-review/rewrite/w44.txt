@@ -1,0 +1,41 @@
+=== 02 Physics/07 Astrophysics and Cosmology/Advanced stellar burning, polytropes, and compact stars.md
+applied: added a roadmap (burning stages -> neutrino losses -> degeneracy -> polytropes -> Chandrasekhar mass); new TLDR; removed personal asides (year/Tajima, "Joke", "Worst time of year"); fixed the corrupted "\approx" in the iron-56 row of the composition table; added a note that the "bremsstrahlung" line is not neutrino bremsstrahlung (e- + nucleus -> e- + nucleus + nu nubar) and explained why neutrino losses shorten late stages; intuition for degeneracy from the uncertainty relation; numerical Lane-Emden solutions (z_3/2 = 3.654, z_3 = 6.897, mass integrals 2.714 / 2.018 checked); explanation of M ~ R^-3 and the transition to the n = 3 limiting mass; white dwarf mass-radius relation (Nauenberg 1972 approximation); compactness interpretation; table rows for R_sun and M_Ch
+skipped: none
+graphs: 2 (Fig. 25 Lane-Emden solutions for n = 0, 1, 3/2, 3, 5; Fig. 26 white dwarf mass-radius relation approaching the Chandrasekhar mass)
+manim: 0
+
+=== 02 Physics/07 Astrophysics and Cosmology/Cosmic Background Microwave Radiation.md
+applied: turned the stub into a short hub note: quoted frontmatter title "Cosmic microwave background (CMB)", TLDR, origin at decoupling (z ~ 1100, ~380 000 yr), T0 = 2.72548 +- 0.00057 K with \thermal/\unit macros, Planck law and peak 160.2 GHz (checked numerically), T = T0(1+z) with a worked example (~3000 K at decoupling), dipole and 1e-5 anisotropies, links to the three related notes, physical quantities table
+skipped: renaming the file to "Cosmic microwave background" and updating the incoming links in "00 Acronyms.md" and the tracker - both linking notes are outside this batch; the display title was changed through the frontmatter instead
+graphs: 1 (Fig. 1 CMB blackbody spectrum B_nu, 1-1000 GHz, peak at 160.2 GHz marked)
+manim: 0
+
+=== 02 Physics/07 Astrophysics and Cosmology/Metric Tensor of the Universe.md
+applied: added quoted frontmatter title, TLDR, motivation (homogeneity and isotropy -> one scale factor), explicit assumptions (flat, x0 = t, comoving coordinates, (-,+,+,+)), line element and its interpretation (comoving distances scale with a; t is the proper time of comoving observers), consistent time convention with a note on the c = 1 / x0 = ct form and a link to [[General relativity and the expanding-universe metric#Metric of the expanding universe]], validity of the Taylor expansion, worked 1/H0 = 13.97 Gyr calculation, remark that 1/H0 ~ age is not a general identity, physical quantities table
+skipped: Source section - the source of this note is not identified anywhere in the vault; merging into the GR note - that note is outside this batch and "Spacetime Interval.md" links to this note, so it stays a linked stand-alone note
+graphs: 0
+manim: 0
+
+=== 02 Physics/07 Astrophysics and Cosmology/Post-main-sequence evolution, mass loss, and shell burning.md
+applied: rewrote as a narrative (leaving the MS -> core contraction and virial heating -> shell burning and mirror principle -> Hertzsprung gap -> tracks, ages, mass loss -> RGB and degeneracy -> helium flash as thermal runaway -> triple-alpha -> double shell burning -> summary); removed the MACHO anecdote, "BS!" (now an explanation of blue stragglers) and repeated paragraphs; added a note that the fast KH-time crossing applies above ~1.5-2 Msun (Schonberg-Chandrasekhar limit), not below; stated the assumed luminosity ratio of 10 in the Earth example and added the RGB-tip estimate (2000 Lsun -> ~1900 K); added later HD 140283 ages (~12-13.7 Gyr) that remove the tension; corrected the uncertainty relation to >= hbar/2; explained the 8Be bottleneck and why 16O(alpha,gamma)20Ne is slow; kept figures in sequence 8-13; made table units consistent (CGS)
+skipped: none
+graphs: 0
+manim: 1 (Fig. 13 schematic 1 Msun HR track with an inset cross-section: main sequence, subgiant shell burning, RGB envelope expansion, helium flash, horizontal branch)
+
+=== 02 Physics/07 Astrophysics and Cosmology/Star formation and main-sequence lifetimes.md
+applied: removed the leftover fragments (the delta_X scalings and the helium-abundance bound moved into the homology note of this batch; axion diagram and DSNB inset dropped); new TLDR; new section "Main-sequence lifetime" that derives t_MS ~ M/L and t_MS = 10 Gyr (M/Msun)^-2.5 with worked examples and its limits (0.9 Msun at 13.8 Gyr, massive-star and fully convective deviations); new section "The young Sun" that states "20 K lower" is the Earth's equilibrium temperature (0.75^1/4 = 0.93, 255 K -> 237 K) and the faint young Sun problem; removed margin jokes and the "better books" aside; explained the particle-number decrease in hydrogen burning, the selection effect between the two HR samples, the Kraft-break rotation point and the IAU deuterium criterion; trimmed the quantities table to the quantities still used
+skipped: none
+graphs: 1 (Fig. 8 log-log main-sequence lifetime for 0.08-60 Msun with the 13.8 Gyr line and the 0.08 Msun hydrogen-burning limit)
+manim: 0
+
+=== 02 Physics/07 Astrophysics and Cosmology/Stellar remnants and neutron-capture nucleosynthesis.md
+applied: new TLDR and opening overview; removed personal asides ("Fight for Votes", "Outreach! Prevent Google!", Fermilab and no-class remarks); explained forbidden lines, white dwarf cooling ages, the Coulomb bottleneck and the alpha ladder; corrected "emission" to absorption for DA/DB white dwarf lines; corrected the "parity" remark for 12C+12C -> 24Mg+gamma; explained the 5-6 Msun neutron-degeneracy value (M_Ch ~ 1/mu^2, mu = 1 -> ~5.7 Msun) and the GR maximum of ~2-2.3 Msun; checked 0.1 Msun c^2 ~ 2e53 erg; fixed the mislabelled heading by splitting the old "Rapid neutron capture" section into "Supernova types", "Rapid neutron capture" (s versus r time scales, drip line, waiting points, freeze-out), "Origin of the elements" and "Slow neutron capture" (AGB site, B2FH spelled out); renumbered figures 16-19; added table rows
+skipped: none
+graphs: 1 (Fig. 16 binding energy per nucleon from the semi-empirical mass formula, A = 8-240, with measured points and the Fe/Ni peak and 238U marked)
+manim: 1 (Fig. 19 r-process path on an N-Z chart: rapid captures toward the drip line, waiting points at N = 50 and 82, beta decays back to stability that form the A ~ 80 and 130 peaks)
+
+=== 02 Physics/07 Astrophysics and Cosmology/Stellar structure equations, homology, and energy transport.md
+applied: new TLDR; replaced the mixed-gamma "Dynamical times" display with a clean free-fall derivation of tau_dyn ~ (G rho)^-1/2 (0.5-1 h for the Sun, values checked) and kept the original lines in a note; clarified the sound-speed scalings and the link to the virial theorem; added a constant-density profile figure; named Kramers' law; explained each row of the homology matrix and stated the inputs for the example exponents (Thomson + CNO -> (7/9, -4/3, 3, 2/9); Kramers + pp -> alpha_L = 71/13 ~ 5.5), verified with sympy together with the determinant; rewrote the delta_X material as "Effect of an additional energy loss" with the Kramers assumption for L' ~ y^-1/2 stated, the scaling steps shown, the corrected fixed-enclosed-mass rescaling (M'_r = M_r instead of M_r y^3), the delta T and delta tau results, interpretation, worked example and the helium-abundance bound moved here from the star-formation note; moved the sterile-neutrino, sigma_8/power-spectrum and warm-dark-matter material into an "Aside" section at the end; renumbered figures 1-7; added table rows (t_ff, K, tau, Y_initial)
+skipped: physically moving the axion/sigma_8/WDM material into a cosmology note - the target notes are outside this batch, so it is kept in a clearly separated aside section; the sound-crossing and sigma_8 coefficients were already corrected in the earlier pass
+graphs: 2 (Fig. 2 constant-density profiles M_r/M, P/P_c, T/T_c; Fig. 5 log-log homology lines L ~ M^3, L ~ M^5.5, R ~ M^0.78 over 0.1-50 Msun)
+manim: 0

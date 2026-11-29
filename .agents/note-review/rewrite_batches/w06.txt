@@ -1,0 +1,60 @@
+=== 01 Mathematics/06 Probability and Statistics/02 Random Variables and Distributions/Moments and transformations of random variables.md
+graph: yes
+manim: yes
+summary: Broad and mostly correct transcription of expectation, MGFs, and transformations, but it contains a wrong CDF branch for the Cauchy reciprocal and several confusing transcription remarks.
+- [Links] In "Jensen's inequality", the sentence linking to [[#Jensen's inequality|the section on Jensen's inequality]] points to the section it is in; remove the self-link.
+- [Simplify] The Pareto balance-point remark ("The $\alpha$ small label appears beside the near-end balance point") conflicts with the formula $\alpha/(\alpha-1)$; state plainly that smaller $\alpha$ moves the mean farther out, and say the handwritten label is reversed or drop it.
+- [Graph] Add a 2D plot of the maximum and minimum densities $nx^{n-1}$ and $n(1-x)^{n-1}$ for $n=1,2,5$ on $[0,1]$ (supplementing Figs. 44–45), and a plot of the Bernoulli entropy $-p\ln p-(1-p)\ln(1-p)$ on $[0,1]$.
+- [Manim] Animate $Y=-\ln X$: uniform samples on $(0,1)$ travel along the curve $y=-\ln x$ and pile up into an $\operatorname{Exp}(1)$ histogram, illustrating the CDF method in "Logarithm of a uniform variable".
+
+=== 01 Mathematics/06 Probability and Statistics/03 Sampling, Estimation, and Inference/Bootstrap intervals and likelihood examples.md
+graph: yes
+manim: yes
+summary: Calculations are correct and several handwriting errors are already fixed, but the note is a loosely ordered lecture dump with broken headings, duplicated problems, and unexplained estimates.
+- [Structure] Broken transcription headings "##### )" (first heading) and bare "**)**" lines before the menstrual-cycle table, the exponential MLE, and the known-variance interval; replace them with real headings (e.g. "Confidence intervals and the bootstrap", "Pregnancy data", "Exponential maximum likelihood") and rename "##### A/B/C" to descriptive subheadings.
+- [Simplify] In "Pregnancy data", the estimates $0.224$ and $0.33$ appear without derivation and differ from the first-cycle estimates $0.29$ and $0.41$; explain that they are the censored geometric MLE $\hat p=(\text{uncensored count})/(\text{total observed cycles}+12\cdot\text{censored})$, which reproduces $0.2241$ and $0.3317$ from the table.
+- [Example] In both chip problems ("Practice midterm 1" Q4 and "Practice midterm 2" Q2, which duplicate each other), $P(S<15)=P(S\le14)$ for an integer count; add the continuity-corrected value $P(Z<-1.375)\approx0.085$ and the exact binomial $0.0804$ to show that the uncorrected $0.1056$ is noticeably off, and keep only one copy of the problem.
+- [Structure] "Introduction to hypothesis testing" sets up the fair-coin test $H_0:p=1/2$ but never completes it, and "3a" leaves its integrals unevaluated; either finish them (for 3a: $E[XY]=1/3$, $E[X]=1/2$, $E[Y]=2/3$, so $\operatorname{Cov}=0$, consistent with the factorized density) or remove the fragments.
+- [Graph] Add a 2D plot of the uniform-endpoint likelihood $L(\theta)=\theta^{-3}$ for $\theta\ge1.57$ and $0$ below, on $0\le\theta\le4$, replacing the Fig. 74 sketch and showing the boundary maximum.
+- [Manim] Animate bootstrap resampling for a small dataset: draw $n$ values with replacement, compute the mean, drop it into a growing histogram, and finally mark the 2.5th and 97.5th percentiles as the percentile interval.
+
+=== 01 Mathematics/06 Probability and Statistics/03 Sampling, Estimation, and Inference/Joint distributions, covariance, and sampling.md
+graph: yes
+manim: no
+summary: Correct individual calculations, but the note jumps between unrelated topics, repeats definitions, leaves examples unfinished, and contains broken headings and a self-link.
+- [Structure] Remove the broken heading "##### )" before the polar-normalization example and the bare "**)**" before the transformation exercises; give them descriptive headings, and note that the exercise numbering skips from 2 to 4.
+- [Structure] "Joint continuous distributions" is defined twice (once under its own heading and again under the bold "Joint continuous distributions" paragraph); merge them, and remove the stray bold line "Joint distributions and independence ·" with its self-link to [[#Joint distributions and independence]].
+- [Example] The $f(x,y)=x+y$ covariance calculation stops at $\int_0^1(y/3+y^2/2)\,dy$; finish it: $E[XY]=1/3$, $E[X]=E[Y]=7/12$, so $\operatorname{Cov}(X,Y)=1/3-49/144=-1/144$, a useful small negative example.
+- [Example] In the transformation exercise 2, name the result: $W=X^{1/\alpha}/\lambda$ is Weibull with shape $\alpha$ and scale $1/\lambda$, linking to [[Continuous probability models#Weibull distribution]].
+- [Graph] Add a 3D surface plot of the joint density $f(x,y)=x+y$ on $[0,1]^2$, and a 2D plot of its marginal $x+1/2$, so the "Linear marginal density" figure has a computed counterpart.
+- [Structure] Units $\unit{min}$ appear in the call-center and phone-booth examples; add a physical-quantities table entry for $T$ and $X$ (waiting time, min) and $\lambda$ (rate, min$^{-1}$) per the vault convention.
+
+=== 01 Mathematics/06 Probability and Statistics/03 Sampling, Estimation, and Inference/Large numbers and normal approximation problems.md
+graph: yes
+manim: yes
+summary: Mostly correct worked problems on Chebyshev, the LLN, and the CLT, but the note duplicates material from the bootstrap note, has broken headings, and likely mislabels a temperature unit.
+- [Example] In "Roulette example", note that for $n=34$ the exact probability of being ahead is $P(\text{at least one win})=1-(37/38)^{34}\approx0.596$, far from the normal value $0.48$; this shows that the CLT is unreliable for a skewed payoff with few trials.
+- [Structure] Remove the broken "##### )" and bare "**)**" headings (five occurrences) and the duplicated sentence "The preceding bound $\sigma^2/(n\varepsilon^2)$ tends to zero" after the WLLN paragraph.
+- [Structure] The practice-midterm items 1a–1c, 2, and 3 duplicate "Practice midterm 2" in [[Bootstrap intervals and likelihood examples]], and item 2 here has no solution; keep one copy and link to it.
+- [Graph] Add a 2D plot comparing the $\operatorname{Bin}(41,0.55)$ PMF with the $N(22.55,10.1475)$ density on $10\le x\le35$, shading the region $x\ge20.5$, to illustrate the continuity correction in "Approximating binomial probabilities".
+- [Manim] Animate the CLT with the uniform-population example: histograms of means of $n=1,2,5,30$ uniform draws morph into a bell centred at $0.5$ with width shrinking as $1/\sqrt{12n}$.
+
+=== 01 Mathematics/06 Probability and Statistics/04 Regression, Simulation, and Stochastic Models/Likelihood estimation and Monte Carlo modeling problems.md
+graph: yes
+manim: yes
+summary: The likelihood and Monte Carlo derivations are correct, but the physical-quantities table belongs to other notes, a section link points to the wrong place, and several fragments are unfinished.
+- [Simplify] In the variance derivative, "$d\log((2\pi k)^{1/2})/dk=\pi/(2\pi k)$" is an odd intermediate; write $\tfrac12\cdot\tfrac{2\pi}{2\pi k}=\tfrac1{2k}$.
+- [Structure] Remove or collapse transcription fragments that carry no content: the plotting code fragment, the crossed-out traffic list, the dangling distribution table (outcomes 1, 2, 3, 100), the margin Bayes rule, and "$N\ge m$ ... $N(n-1)/2$".
+- [Example] "Pairwise team ratings" and "Lagrange multipliers" stop at the setup; finish the two-team case ($\hat p_1=w_1/(w_1+w_2)$ via a Lagrange multiplier on $p_1+p_2=1$) so the sections deliver a result.
+- [Graph] Add a 2D log-log-style plot of error versus $N$ for Monte Carlo ($N^{-1/2}$) and trapezoidal rule in $d=1,2,4,8$ ($N^{-2/d}$), on $10\le N\le10^6$, illustrating the crossover at $d=4$.
+- [Manim] Animate Monte Carlo estimation of $\pi$: random points fill the square of side 2, points inside the unit disk are coloured, and the running estimate $4m/N$ settles with fluctuations of order $N^{-1/2}$.
+
+=== 01 Mathematics/06 Probability and Statistics/04 Regression, Simulation, and Stochastic Models/Markov models and population dynamics.md
+graph: yes
+manim: yes
+summary: The Markov, logistic, competition, and predator-prey calculations are correct, but the physical-quantities table includes many symbols from other notes and conflicts with the note's own symbols.
+- [Example] In "A six-state illness model", add the conclusion: state 6 (Dead) is absorbing and reachable from every state, so the unique stationary distribution is $(0,0,0,0,0,1)$; otherwise the section ends with only the equation.
+- [Structure] Remove the stray "probability calculation at the top of the page" ($E(p_1)$ with uniform $p_1,p_2$) in the logistic section, and reduce the many "the handwritten line..." remarks to a single source callout.
+- [Graph] Add a 2D plot of the logistic solution $M/(1+e^{-\alpha(t-t_0)})$ with $M=1,\alpha=1,t_0=0$ on $-6\le t\le6$, marking the inflection point $(t_0,M/2)$, and a vector-field phase-plane plot of the predator-prey system with $\alpha=\delta=1$, $\beta=\gamma=1$ on $0\le R,W\le3$ showing closed orbits around $(1,1)$.
+- [Manim] Animate the predator-prey phase plane: a point traces a closed orbit around $(1/\gamma,1/\beta)$ while a linked time plot shows $R(t)$ and $W(t)$ oscillating with a phase lag.
+

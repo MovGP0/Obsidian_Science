@@ -28,6 +28,6 @@
 === 01 Mathematics/04 Single-Variable Calculus/04 Sequences, Series, and Taylor Expansions/Arithmetic series.md
 - [Correctness] "Common mistakes": "Negative terms can cancel positive terms, so its total need not lie between the first and last term" implies totals otherwise lie between the first and last term, which is false (e.g. $1+\cdots+5=15$); what holds is that the mean $(a+\ell)/2$ lies between them and the total is $n$ times that mean.
 
-=== 01 Mathematics/04 Single-Variable Calculus/04 Sequences, Series, and Taylor Expansions/Taylor and Maclaurin series problems.md
+=== 01 Mathematics/04 Single-Variable Calculus/04 Sequences, Series, and Taylor Expansions/Convergence tests and Taylor series problems.md
 - [Correctness] The "Physical quantities" table lists cable weight per length ($\unit{lbf/ft}$), coal weight ($\unit{lbf}$), and water loss per lift ($\unit{kg/m}$). None of these appear in this note, which is pure mathematics; it seems to be copied from a work-integral note. Delete the table.
 

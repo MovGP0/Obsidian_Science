@@ -1,0 +1,65 @@
+=== 02 Physics/01 Classical Mechanics/04 Oscillations/Small oscillations and complex amplitudes.md
+graph: yes
+manim: no
+summary: Correct calculations buried among unrelated electromagnetism and coordinate-curl scratch work, with several broken internal links and a stability example that never states its conclusion.
+- [Example] Finish the cube-on-cylinder example. $U''(0)=mg(r-b)$, so the upright cube is stable only if $r>b$, that is, if the cylinder radius exceeds half the cube side. This is the physical result, and the note never says it.
+- [Structure] Move "Curl in cylindrical coordinates", "Electric circulation and induced emf", "Circular loop and changing flux", "Expanding the cylindrical basis", "Differentiating a vector field in cylindrical coordinates" and "Virtual work and the shortest path" to electromagnetism, vector-calculus or variational notes. Clean the Physical quantities table, which lists $\mechanical{k}$, $\mechanical{b}$, $\mechanical{R}$ and $T$ several times with different meanings and includes projectile and brachistochrone entries.
+- [Graph] Plot $U(\theta)/(mg)=(r+b)\cos\theta+r\theta\sin\theta$ for $\theta\in[-1,1]$, with $b=0.5$ and $r=1$ (minimum) against $r=0.3$ (maximum), to show the stability criterion.
+
+=== 02 Physics/01 Classical Mechanics/05 Particle Systems, Collisions, and Momentum/05.05 Collisions in Two Dimensions and the Center-of-Mass Frame.md
+graph: yes
+manim: yes
+summary: Too terse. It states the CM-frame results and the equal-mass right-angle result without derivation or a diagram, so the most visual topic in the chapter has no picture.
+- [Simplify] Derive the CM momenta: $\vec v_1^{\mathrm{CM}}=\vec v_1-\vec V=(m_2/M)\vec v_{\mathrm{rel}}$, so $\vec p_1^{\mathrm{CM}}=\mu\vec v_{\mathrm{rel}}$. Then show the equal-mass right-angle result from $v_1^2=v_1'^2+v_2'^2+2\vec v_1'\cdot\vec v_2'$.
+- [Graph] Draw the velocity-space construction: the vector $\vec V$, a circle of radius $|\vec u_1|=(m_2/M)v_1$ centred at the tip of $\vec V$, and outgoing lab velocities for a chosen $\theta^*$. Repeat for $m_1<m_2$ and $m_1>m_2$ to show the maximum lab angle.
+- [Manim] Animate the same elastic collision twice side by side. In the lab frame, the target is at rest and the balls leave at different angles. In the CM frame, the balls approach head-on and leave back-to-back rotated by $\theta^*$. A final overlay shows that adding $\vec V$ maps one picture onto the other.
+- [Example] Work one numerical case, for example $m_1=m_2$, $v_1=\quantity{2}{m/s}$, $\theta^*=60^\circ$, giving lab angles of $30^\circ$ and $-60^\circ$ and speeds of $\sqrt3$ and $1\unit{m/s}$.
+
+=== 02 Physics/01 Classical Mechanics/05 Particle Systems, Collisions, and Momentum/Momentum, impulse, and collision calculations.md
+graph: yes
+manim: no
+summary: Correct numerical work, but the title says momentum while the note opens with circular-motion energy problems and ends with rotational kinematics and moment of inertia, and it has broken headings.
+- [Structure] Move "Chapter 10" (peg pendulum, hill crest), "Sled at constant speed", "Energy" (spring and loop), "Rotational kinematics", "Rotational kinematics examples" and "Moment of inertia" to the energy and rotation notes. Fix the "##### )" heading, and merge the duplicated inelastic-collision example, which appears twice.
+- [Graph] Under "Impulse–momentum theorem", add a native plot of a realistic impact force $F(t)$ (for example a half-sine pulse of $0.2\unit{s}$ for the airbag case), with a rectangle of height $F_{\mathrm{avg}}=4000\unit{N}$ of equal area. This shows what "average force" means.
+- [Intuition] For the airbag example, say why a longer stopping time helps: the same $\Delta p=\quantity{800}{kg\,m/s}$ spread over more time gives a smaller force. Compare with a $0.01\unit{s}$ stop on concrete, which gives $80{,}000\unit{N}$. Also note that the force from the bag is $F_{\mathrm{avg}}+mg$.
+- [Example] Finish the homework recoil sketch, or remove it. As written it gives no numbers and no result.
+- [Simplify] Apply \mechanical{} macros consistently. Most symbols in this note ($m$, $v$, $p$, $J$, $x_{\mathrm{CM}}$) are uncoloured, while a few are wrapped.
+
+=== 02 Physics/01 Classical Mechanics/05 Particle Systems, Collisions, and Momentum/Rocket momentum, centers of mass, and internal torque.md
+graph: no
+manim: no
+summary: The derivations are correct, but the note interleaves rocket, centre-of-mass, angular-momentum and projectile-drag scratch work, and many internal links point to the wrong sections.
+- [Structure] Move the two weak-drag range sections and "Comparing the range formula with scratch work" to the projectile-drag note. Order the rest as: rocket balance → rocket in gravity → CM definition → rod, wire and cone → angular momentum → internal torques → moment of inertia.
+- [Simplify] In the semicircular-wire section, drop the misleading "$\simeq2R/3$". Instead give $2R/\pi\approx0.64R$, and contrast it with the semicircular lamina, $4R/(3\pi)\approx0.42R$, which the sketch actually introduces with $\sigma$.
+- [Intuition] Under "Cancellation of internal torques", add one sentence noting that the cancellation requires the strong form of the third law (forces along the line joining the particles). Magnetic forces between moving charges are a counterexample.
+
+=== 02 Physics/01 Classical Mechanics/06 Gravitation and Motion Under Central Forces/06.05 Two-Body Problem.md
+graph: yes
+manim: yes
+summary: The key results are correct, but the note asserts the separation into CM and relative coordinates and the meaning of the centrifugal term instead of showing them.
+- [Simplify] Show the coordinate change explicitly: define $\mechanical{\vec R}=(\mechanical{m}_1\mechanical{\vec r}_1+\mechanical{m}_2\mechanical{\vec r}_2)/\mechanical{M}$, add and subtract the two Newton equations using $\mechanical{\vec F}_{12}=-\mechanical{\vec F}_{21}$, and give the inverse map $\mechanical{\vec r}_1=\mechanical{\vec R}+(\mechanical{m}_2/\mechanical{M})\mechanical{\vec r}$, $\mechanical{\vec r}_2=\mechanical{\vec R}-(\mechanical{m}_1/\mechanical{M})\mechanical{\vec r}$.
+- [Intuition] Interpret $\mechanical{L}^2/(2\mechanical{\mu}\mechanical{r}^2)$ as the angular part of the kinetic energy, rewritten through the conserved $\mechanical{L}$ (a "centrifugal barrier"), and state the limiting case $\mechanical{m}_2\gg\mechanical{m}_1\Rightarrow\mechanical{\mu}\to\mechanical{m}_1$.
+- [Simplify] Derive the energy form $\energy{E}=\tfrac12\mechanical{\mu}\mechanical{\dot r}^2+\energy{U}_{\mathrm{eff}}(\mechanical{r})$ here (it first appears in 06.06) and explain turning points as solutions of $\energy{E}=\energy{U}_{\mathrm{eff}}$.
+- [Graph] For $\energy{U}=-1/\mechanical{r}$ and $\mechanical{L}^2/\mechanical{\mu}=1$, plot the three curves $\energy{U}$, the barrier $1/(2\mechanical{r}^2)$ and their sum $\energy{U}_{\mathrm{eff}}$ for $\mechanical{r}\in[0.2,6]$ and values in $[-1.5,1.5]$, with horizontal lines at $\energy{E}=-0.3$ and $\energy{E}=+0.2$ marking the turning points.
+- [Manim] Animate two unequal masses (e.g. 3:1) orbiting their common CM on similar ellipses, then fade to the equivalent relative orbit of one body of mass $\mechanical{\mu}$ about a fixed centre, showing that the relative vector traces the same shape scaled by $\mechanical{M}/\mechanical{m}_2$.
+
+=== 02 Physics/01 Classical Mechanics/06 Gravitation and Motion Under Central Forces/06.06 Keplerian Orbits.md
+graph: yes
+manim: yes
+summary: The note is mathematically correct and complete, but it skips the Binet substitution and the eccentricity step, and the energy classification has no visual.
+- [Simplify] Write out the Binet step: $\mechanical{\dot r}=-(\mechanical{L}/\mechanical{\mu})\,du/d\mechanical{\phi}$ and $\mechanical{\ddot r}=-(\mechanical{L}^2u^2/\mechanical{\mu}^2)\,d^2u/d\mechanical{\phi}^2$, substitute into the radial equation, and show how energy at periapsis fixes $C$ and gives $e=\sqrt{1+2\energy{E}\mechanical{L}^2/(\mechanical{\mu}\alpha^2)}$.
+- [Intuition] Connect the orbit types to the effective-potential picture: $\energy{E}=\energy{U}_{\mathrm{eff}}(\mechanical{r}_0)$ gives $e=0$ (circle), $\energy{U}_{\mathrm{eff}}(\mechanical{r}_0)<\energy{E}<0$ gives two turning points, and $\energy{E}\ge0$ gives only one.
+- [Graph] Plot $\mechanical{r}(\mechanical{\phi})=\mechanical{p}/(1+e\cos\mechanical{\phi})$ as Cartesian curves with $\mechanical{p}=1$ for $e=0,0.5,1,1.5$ (focus at the origin, window $x\in[-4,2]$, $y\in[-3,3]$), each labelled by $e$ and the sign of $\energy{E}$.
+- [Manim] Animate a continuous sweep of $e$ from 0 to 1.5 at fixed $\mechanical{p}$, morphing a circle into an ellipse, parabola and hyperbola, with a side panel showing the energy level rising through the $\energy{U}_{\mathrm{eff}}$ curve.
+- [Example] Add a numerical check of the mass correction: for the Earth–Moon system, $\mechanical{G}(\mechanical{M}+\mechanical{m})$ versus $\mechanical{G}\mechanical{M}$ differs by about 1.2%, which shows when the approximation in the boxed law matters.
+
+=== 02 Physics/01 Classical Mechanics/06 Gravitation and Motion Under Central Forces/06.10 Virial Theorem.md
+graph: yes
+manim: no
+summary: The statements are correct, but the note gives the theorem without derivation or assumptions and does not check it on a noncircular orbit.
+- [Simplify] Add the short derivation: define $G_v=\mechanical{\vec p}\cdot\mechanical{\vec r}$, note $dG_v/dt=2\energy{K}+\mechanical{\vec F}\cdot\mechanical{\vec r}$, time-average over bounded motion so the left side vanishes, and use $\mechanical{\vec F}\cdot\mechanical{\vec r}=-n\energy{U}$ for $\energy{U}\propto\mechanical{r}^n$.
+- [Intuition] State the assumptions explicitly (bounded positions and momenta, long-time average, power-law potential) and explain why averages are needed: on an ellipse $2\energy{K}\ne-\energy{U}$ at most instants.
+- [Graph] Plot $\energy{K}(t)$, $\energy{U}(t)$ and $\energy{E}$ over one period of an $e=0.5$ Kepler orbit in normalized units, with horizontal lines at $\langle\energy{K}\rangle$ and $\langle\energy{U}\rangle$ showing $\langle\energy{U}\rangle=-2\langle\energy{K}\rangle$.
+- [Example] Add a worked estimate: the circular-orbit check linked to [[06.09 Escape Velocity and Binding Energy]], or an order-of-magnitude galaxy-cluster mass $\mechanical{M}\sim\langle\mechanical{v}^2\rangle\mechanical{R}/\mechanical{G}$ with its caveats.
+- [Structure] Rename the callout "Analytical Mechanics" to something that matches its content (e.g. "Applications"), since it lists applications rather than an analytical-mechanics viewpoint.
+

@@ -1,0 +1,36 @@
+=== 02 Physics/06 Electromagnetism and Waves/Acoustic Doppler shift and wave optics practice.md
+applied: new TLDR and short roadmap; moved Quiz 1 (polar form), Quiz 2 (mass between springs), Quiz 4 (midpoint mass) and Exercise 78 (wire elongation) into a new final section "Practice items on oscillators and wires" with a link to the oscillation note; renumbered the image figures 60-95 in document order (count unchanged, family sequence kept); stated the question for the equal-shift paragraph (u_o = v u_s/(v-u_s), numeric example) and removed the handwriting remark; added limits and asymmetry discussion for f_o(θ); removed handwriting/box commentary (car-truck, Exercise 8-8 now uses 26.8 m/s -> 1851 Hz, Exercise 36, slab offset now derived 0.51 cm); added Ma and Mach-cone half-angle to the quantity table
+skipped: [Structure] moving the quiz items to other notes - target notes are outside the batch, so they were grouped in a separate section of this note instead
+graphs: 1 (Fig. 62a, f_o/f_s versus θ for Ma = 0.2, 0.5, 0.8)
+manim: 1 (Fig. 61a, expanding fronts for Ma = 0.5, 1, 1.5 with Mach cone)
+
+=== 02 Physics/06 Electromagnetism and Waves/Electric potential, capacitors, and Kirchhoff calculations.md
+applied: new TLDR; removed transcription remarks (STEM lettering, 2013 date, "will result in", "tuck & roll", "It's so beautiful", faint bounds, handwriting/sketch commentary in several sections); renamed oscillation constant C to ω² and added the solution; linked the disk subsection to [[Electric potential on the axis of a charged disk]] and added far-field/center limits; renamed "Current and conductivity. Example problem" to "Energy in two parallel capacitors" and used K_E = 2.50 in a labelled extension (5 µF, 60 µC, 504 µJ); explained dielectric energy U_now = U_0/K with C_0; added parallel-resistor equation, loop sign rule, exact Kirchhoff currents with junction check; breakdown field stated as 3e6 V/m; new "Time constant" subsection; table rows for ω and C_0
+skipped: none
+graphs: 1 (Fig. 4a, normalized charge for discharging and charging with 37 %/63 % markers)
+manim: 0
+
+=== 02 Physics/06 Electromagnetism and Waves/Magnetic materials, bound currents, and interface problems.md
+applied: new TLDR; fixed link to [[#Bound currents in a hard magnet]]; removed Jackson reading list, "around the average" remark and handwriting remarks; merged the duplicated "Magnetostatics review" into a short recap with links; added magnetic-charge interpretation of the surface term; finished transversely magnetized cylinder (φ_in = M0 x/2, H_in = -M0 x̂/2, B_in = µ0 M0 x̂/2, interface check, demagnetizing factors 0, 1/2, 1/3); added B_out of the uniform sphere as dipole field; finished the r²-magnetized sphere (surface term, totals M0 r³cosθ/5 and M0 R⁵cosθ/(5r²), moment 4πM0R⁵/5 check, H_in and B_in, B_perp continuity check); completed sphere in uniform field (second condition, a_in, b_out, B_in = 3µB0/(µ+2µ0), limits, dielectric analogy); clarified shell result; extended quantity table (A, H0, M0 two meanings, m, B0, µ1, µ2, I, R, positions, d, y2, ρ, φ, V0, ε0, εr, E, D, q_lm, G, W_int)
+skipped: none
+graphs: 1 (Fig. 96a, B_z and H_z on the axis of the uniformly magnetized sphere)
+manim: 0
+
+=== 02 Physics/06 Electromagnetism and Waves/Mechanical oscillation and traveling-wave problems.md
+applied: full rewrite with semantic macros throughout; fixed the three broken headings; moved exam-review items 2 (pulley) and 3 (rod CM) to a final section "Exam-review items from the same lecture" and renumbered image figures 185-201 in document order; renamed rod density coefficient b -> c and torsion amplitude A -> θ0 to remove clashes; added A = v_i/ω, d = mg/k with gravity-cancellation argument, ω_d definition, damping-regime list and damping ratio ζ; removed handwriting remarks (ω vs ω², hearing-range labels); added intuition sentences (stiffness/mass, sphere period, pulses passing through each other, inverse-square intensity, Doppler wavelength picture with v_s = 0.5v example); quantity table updated (signal k, ω0, ζ, c, θ0, r)
+skipped: optional second manim scene (pulses passing through each other) - described in prose instead to keep one animation
+graphs: 2 (Fig. 188, x/v/a over two periods; Fig. 194a, damping regimes ζ = 0.1, 1, 2 with envelope and 1/e time)
+manim: 1 (Fig. 199a, wavefronts of a source at rest and of a source at v_s = 0.5v with wavelength marks)
+note: Fig. 188 replaces the sketch "Kyle Kabasares - Newtonian Mechanics - Position Velocity and Acceleration of Oscillator.png" (old Fig. 190); the image file is kept on disk in Attachements.
+
+=== 02 Physics/06 Electromagnetism and Waves/Spherical harmonics and magnetic dipole boundary problems.md
+applied: new TLDR and intro (replaced exam logistics); Problem 1 interpretation; split Problem 6-2 into (a) radially magnetized sphere (B = 0, H = -M0 r̂ inside, Gauss check) and (b) polarization profile, finished with φ_in = (P0 cosθ/ε0)(2r³/5 - R²r/3), φ_out = P0R⁵cosθ/(15ε0r²) and three checks; removed broken self-link and handwriting remarks; Problem 6-3 completed: interior is the permeable region, D = (µ0/µ)(m0/4π)√(4π/3), C = 2(µ-µ0)/(µ+2µ0) D/R³, B = 3µD/(µ+2µ0), interpretation, limits, axis B_r formulas; added a physical-quantities table
+skipped: none; correction to the review: with the physically consistent screened D the exterior dipole is reduced, m_eff = 3µ0 m0/(µ+2µ0), not enhanced (it is enhanced only if D is held fixed); the graph shows the consistent case
+graphs: 1 (Fig. 119a, axial B_r versus r/R for µ/µ0 = 1, 10, 100)
+manim: 0
+
+=== 02 Physics/06 Electromagnetism and Waves/Superposition, electric flux, and Gauss’s law problems.md
+applied: new TLDR and intro (removed schedule line); removed handwriting/transcription notes throughout and replaced them with physics statements; hollow sphere finished (Q_outer = 12.57 nC, E_A = 0, E_B inward with 4.52 nC, E_C outward with 8.04 nC, common-mistake note); rectangle field finished (-8.50 î - 2.84 ĵ) × 10⁴ N/C, 8.96 × 10⁴ N/C, 18°; added limits of the finite-line field, arc result in terms of Q, dipole torque, 1/r³ intuition, axis-vs-bisector comparison, separation 0.04 m force value; table rows for Q_outer, E_A-E_C, superposed fields, torque
+skipped: optional log-log overlay of finite line versus infinite line and point charge - the limits are stated in prose; log axes are not set up in the vault graph examples
+graphs: 1 (Fig. 2a, E(r) of a uniformly charged sphere, replacing the schematic description)
+manim: 0

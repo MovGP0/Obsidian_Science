@@ -30,11 +30,11 @@
 === 01 Mathematics/13 Topology, Differential Geometry, and Symmetry/05 Lie Groups, Quaternions, and Spinors/03 Spinors/01 Rotation/Algebra of Rotation.md
 - [Correctness] The heading "Algebraic Spaces of Rotation $SO(n)$" lists complex numbers, quaternions and spinors, which represent $U(1)\cong SO(2)$ and $SU(2)=\mathrm{Spin}(3)$ (a double cover), not $SO(n)$ itself; retitle e.g. "Representations of rotations" and state which group each item realizes.
 
-=== 01 Mathematics/13 Topology, Differential Geometry, and Symmetry/05 Lie Groups, Quaternions, and Spinors/03 Spinors/01 Rotation/Homotopology classes in the Axis-Angle Space.md
+=== 01 Mathematics/13 Topology, Differential Geometry, and Symmetry/05 Lie Groups, Quaternions, and Spinors/03 Spinors/01 Rotation/Homotopy classes in the Axis-Angle Space.md
 - [Correctness] "Those loops may have a winding number greater than 0" suggests an integer invariant; the fundamental group of $SO(3)$ is $\mathbb Z_2$, so there are exactly two classes and no integer winding number. Say this explicitly.
 - [Correctness] The space is described only as "a loop around a spherical space ... represented as a circle"; state precisely that the axis-angle space is the solid ball of radius $\pi$ with antipodal boundary points identified ($\mathbb{RP}^3$), and that a "teleport" is passing through the boundary to the antipodal point.
 
-=== 01 Mathematics/13 Topology, Differential Geometry, and Symmetry/05 Lie Groups, Quaternions, and Spinors/03 Spinors/01 Rotation/Homotopology.md
+=== 01 Mathematics/13 Topology, Differential Geometry, and Symmetry/05 Lie Groups, Quaternions, and Spinors/03 Spinors/01 Rotation/Homotopy.md
 - [Correctness] "Two curves are called homotopic when they have the same Topology" is wrong: all curves have the topology of an interval or circle; homotopy is a continuous deformation inside a given space (with fixed endpoints, or freely for loops). Replace with the definition $H:[0,1]\times[0,1]\to X$, $H(\cdot,0)=\gamma_0$, $H(\cdot,1)=\gamma_1$.
 - [Correctness] "A homotopic class is defined by the winding number" is only true for spaces with fundamental group $\mathbb Z$ (circle, annulus, cylinder); for $SO(3)$, used in the companion note, the classes form $\mathbb Z_2$. State the general notion (fundamental group $\pi_1(X)$) and give winding number as the $\mathbb Z$ example.
 

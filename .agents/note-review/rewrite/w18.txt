@@ -1,0 +1,41 @@
+=== 01 Mathematics/13 Topology, Differential Geometry, and Symmetry/05 Lie Groups, Quaternions, and Spinors/03 Spinors/02 Examples from Physics/Vector Representation of Spinors in Physics.md
+applied: added quoted title and TLDR; explained the basis (orthonormal up/down along z) and the basis vectors; added bra as conjugate-transpose row vector with the explicit <phi|phi> computation and Born-rule link; worked example |up_x> = (1,1)/sqrt2 giving 50 % / 50 % along z, plus |down_x> to show the relative sign; note on global versus relative phase; converted the variable table to the standard Physical quantities table (unit 1)
+skipped: none
+graphs: 0
+manim: 0
+
+=== 01 Mathematics/13 Topology, Differential Geometry, and Symmetry/05 Lie Groups, Quaternions, and Spinors/Quaternions.md
+applied: quoted title, added TLDR; turned the note into a short hub: definition q=a+bi+cj+dk, Hamilton's rule with two short derivations, one compact line of the cyclic products instead of the 12 separate equations, memory aid, links to Quaternion algebra, Rotation conventions and quaternions, Quaternion interpolation and applications, Dual quaternions and rigid transformations; kept the Pauli-matrix section (compacted matrices, added the check (-i sigma1)(-i sigma2) = -i sigma3 and a link to Spinors)
+skipped: none
+graphs: 0
+manim: 0
+
+=== 01 Mathematics/13 Topology, Differential Geometry, and Symmetry/07 Category Theory/Category Theory.md
+applied: added quoted title and TLDR; replaced the vague opening with a precise description (objects studied through structure-preserving maps, functors transport problems); listed the four example areas with their maps; worked example: pi_1 turns the no-retraction question D^2 -> S^1 into the impossible factorization Z -> 0 -> Z of the identity (link to 27.04 Loops and homotopies); hub list of Category, Functor, Isomorphism, Equivalence, Category of Categories; converted CRLF to LF
+skipped: none
+graphs: 0
+manim: 0
+
+=== 01 Mathematics/13 Topology, Differential Geometry, and Symmetry/07 Category Theory/Category.md
+applied: added quoted title and TLDR; first example (Set) before the parts; domain/codomain; replaced "might be one-way" with a precise statement and poset example; defined "commutes"; composition only when codomain = domain, "first f, then g", transitivity in a poset; identity per object, reflexivity in a poset; associativity quantified over composable morphisms; fixed spelling ("A identity", "than"); links to Functor and Category Theory; kept the external links
+skipped: none
+graphs: 1 (Fig. 1, commutative triangle A -> B -> C with g∘f, native graph block instead of an image; render-checked)
+manim: 0
+
+=== 01 Mathematics/13 Topology, Differential Geometry, and Symmetry/07 Category Theory/Equivalence.md
+applied: added quoted title and TLDR; motivation why isomorphism of categories is too strict; explained the naturality square; added the fully-faithful plus essentially-surjective test; standard example FinVect_R ≃ Mat_R (objects n, m×n matrices) with proof sketch and the argument why the categories are not isomorphic; added See also link to Category Theory
+skipped: none
+graphs: 0
+manim: 0
+
+=== 01 Mathematics/13 Topology, Differential Geometry, and Symmetry/07 Category Theory/Functor.md
+applied: added quoted title and TLDR; precise functor rules (F(f): F(X) -> F(Y), F(id_X) = id_F(X), composition); commutative diagrams are preserved; forgetful functor U: Grp -> Set described exactly, "Ie." replaced by "For example"; free group as reduced words in S ∪ S^-1 under concatenation plus reduction, action on maps, examples F(∅), F({a}) ≅ Z, F({a,b}) noncommutative; left adjointness Hom(F(S),G) ≅ Hom(S,U(G)) with interpretation; bold Grp/Set used consistently; See also links
+skipped: none
+graphs: 0
+manim: 0
+
+=== 01 Mathematics/13 Topology, Differential Geometry, and Symmetry/07 Category Theory/Isomorphism.md
+applied: (no suggestions listed; definition already correct) added a one-line proof that the inverse is unique; note with the counterexample [0,2π) -> S^1 (continuous bijection that is not an isomorphism in Top); See also links
+skipped: none
+graphs: 0
+manim: 0

@@ -583,7 +583,7 @@ summary: Correct and carefully convention-aware (the Bernoulli and Euler values,
 - [Example] The worked example warns that the value "alone is not an error guarantee" but stops there. Add the actual error, $1/\cosh(0.2)-2941/3000\approx-5.3\times10^{-6}$, and compare it with the next term $E_6(0.2)^6/720\approx-5.4\times10^{-6}$ to show what the truncation order means.
 - [Intuition] Explain in one sentence why the radii are $2\pi$ and $\pi/2$: they are the distances to the nearest complex zeros of $e^z-1$ ($z=\pm2\pi i$) and of $\cosh z$ ($z=\pm i\pi/2$).
 - [Structure] The file starts with a UTF-8 BOM; remove it to meet the vault's encoding rule.
-=== 01 Mathematics/04 Single-Variable Calculus/04 Sequences, Series, and Taylor Expansions/Taylor and Maclaurin series problems.md
+=== 01 Mathematics/04 Single-Variable Calculus/04 Sequences, Series, and Taylor Expansions/Convergence tests and Taylor series problems.md
 priority: high
 graph: yes
 manim: yes

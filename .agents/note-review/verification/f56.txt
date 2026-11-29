@@ -19,5 +19,5 @@
 - FIXED | (0.1)^5/5! is about 8.33e-8, not 8.34e-8 | Changed 8.34 to 8.33 (python: 8.3333e-08)
 === 01 Mathematics/04 Single-Variable Calculus/04 Sequences, Series, and Taylor Expansions/Arithmetic series.md
 - FIXED | Total does not generally lie between first and last term | Replaced the sentence: the mean lies between the first and last term, the total is n times the mean so it need not; also converted CRLF to LF
-=== 01 Mathematics/04 Single-Variable Calculus/04 Sequences, Series, and Taylor Expansions/Taylor and Maclaurin series problems.md
+=== 01 Mathematics/04 Single-Variable Calculus/04 Sequences, Series, and Taylor Expansions/Convergence tests and Taylor series problems.md
 - FIXED | Physical quantities table copied from a work-integral note | Confirmed no cable, coal, or water content in the note; deleted the three-row Physical quantities section

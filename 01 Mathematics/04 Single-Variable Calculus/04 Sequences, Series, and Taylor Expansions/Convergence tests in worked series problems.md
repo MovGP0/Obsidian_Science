@@ -9,7 +9,7 @@ title: "Convergence tests in worked series problems"
 
 ### 11.1 Sequences
 
-**Monotonic sequence theorem.** A sequence that is monotonic (always increasing or always decreasing) and bounded converges. For example, an increasing sequence that never exceeds some number $M$ has a limit $L\le M$. See [[09.01 Sequences]] for the proof. The Maclaurin series of $\cos x$, $\sin x$, and $e^x$ are in [[Taylor and Maclaurin series problems]] and [[09.06 Taylor and Maclaurin expansions]].
+**Monotonic sequence theorem.** A sequence that is monotonic (always increasing or always decreasing) and bounded converges. For example, an increasing sequence that never exceeds some number $M$ has a limit $L\le M$. See [[09.01 Sequences]] for the proof. The Maclaurin series of $\cos x$, $\sin x$, and $e^x$ are in [[Convergence tests and Taylor series problems]] and [[09.06 Taylor and Maclaurin expansions]].
 
 **Example.** The sequence $1/3,1/9,1/27,\ldots$ has general term $a_n=1/3^n$, where $n$ is the index.
 

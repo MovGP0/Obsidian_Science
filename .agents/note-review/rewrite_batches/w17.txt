@@ -1,0 +1,52 @@
+=== 01 Mathematics/13 Topology, Differential Geometry, and Symmetry/05 Lie Groups, Quaternions, and Spinors/03 Spinors/02 Examples from Physics/01 Polarization/Jones Vectors.md
+graph: no
+manim: yes
+summary: Valuable step-by-step build-up of Jones vectors, but it contains several physics and matrix errors, a wrong explanation of handedness conventions, and inconsistent notation.
+- [Manim] Animate the real field vector $(\cos t,\cos(t+φ_y))$ tracing a line, ellipse, and circle as $φ_y$ goes from $0$ to $\pi/2$ to $\pi$, together with the propagating helix along $z$; the "check" callout already computes these snapshots.
+
+=== 01 Mathematics/13 Topology, Differential Geometry, and Symmetry/05 Lie Groups, Quaternions, and Spinors/03 Spinors/02 Examples from Physics/01 Polarization/Poincaré Sphere.md
+graph: yes
+manim: yes
+summary: Good idea to connect Jones matrices to rotations of a sphere, but the name is misspelled, one normalization is wrong, and the sphere is never defined (no Stokes parameters).
+- [Simplify] Define the sphere via the Stokes parameters $S_1=|J_x|^2-|J_y|^2$, $S_2=2\,\mathrm{Re}(J_x^*J_y)$, $S_3=2\,\mathrm{Im}(J_x^*J_y)$, so that H/V, D/A, L/R are the three axes and the claimed rotations can be checked.
+- [Intuition] Explain the angle doubling (a physical rotation of linear polarization by $θ$ moves the point by $2θ$ on the sphere), and say in the final callout that $U(2)$ acts on the sphere through $SO(3)$ after dropping the global phase, rather than invoking $O(3)$ with reflections.
+- [Graph] Supplement the static SVG with a 3D graph of the unit sphere showing the six labeled points and the three great circles traced by $Q$, $Q'$, $Q''$.
+- [Manim] Animate a Jones vector under a waveplate with continuously increasing retardance while its Stokes point moves along a great circle.
+
+=== 01 Mathematics/13 Topology, Differential Geometry, and Symmetry/05 Lie Groups, Quaternions, and Spinors/03 Spinors/02 Examples from Physics/01 Polarization/Waveplates.md
+graph: yes
+manim: yes
+summary: Concrete matrix calculations that mostly check out, but with a wrong angle conversion, a wrong description of the second quarter-wave pass, and formatting typos.
+- [Simplify] State the rotation convention: with $G=R(+45°)$, $G^{-1}QG=R(-45°)\,Q\,R(45°)$ describes a plate whose fast axis is at $-45°$ in the usual active convention; say which sign is meant so the arbitrary-$θ$ formula is unambiguous.
+- [Graph] Add a 2D graph of the real field ellipse $(\cos t,\cos(t+φ))$ for $φ=0,\pi/4,\pi/2,3\pi/4,\pi$ to illustrate "Elliptical Polarization".
+- [Manim] Animate the polarization ellipse as light passes through a birefringent plate with retardance growing from $0$ to $2\pi$, showing $D\to L\to A\to R\to D$.
+
+=== 01 Mathematics/13 Topology, Differential Geometry, and Symmetry/05 Lie Groups, Quaternions, and Spinors/03 Spinors/02 Examples from Physics/Dirac Equation.md
+graph: no
+manim: no
+summary: A fragmentary note with a wrong momentum-operator sign, a wrong electron/positron split of the bispinor, and a confused remark about Klein–Gordon.
+- [Simplify] Add the derivation sketch $p^μp_μ-m^2c^2=(\gamma^μp_μ+mc)(\gamma^νp_ν-mc)$, which forces the Clifford relation, and complete or remove the dangling line "First order in Space-Time".
+- [Structure] Add frontmatter with a quoted title, a TLDR, and a symbol table ($\gamma^μ$, $\psi$, $m$, $c$, $\hbar$).
+
+=== 01 Mathematics/13 Topology, Differential Geometry, and Symmetry/05 Lie Groups, Quaternions, and Spinors/03 Spinors/02 Examples from Physics/Spin-Statistics-Theorem.md
+graph: no
+manim: no
+summary: A one-sentence stub that states Fermi–Dirac antisymmetry rather than the spin-statistics theorem itself.
+- [Structure] Add frontmatter, a TLDR, the exchange rule $\psi(\ldots,x_j,\ldots,x_i,\ldots)=\pm\psi(\ldots,x_i,\ldots,x_j,\ldots)$, and a link to the $2\pi$ sign of spinors in [[Spinors]].
+
+=== 01 Mathematics/13 Topology, Differential Geometry, and Symmetry/05 Lie Groups, Quaternions, and Spinors/03 Spinors/02 Examples from Physics/Spinors in Physics.md
+graph: no
+manim: no
+summary: A Standard Model classification list with an incomplete fermion list and an imprecise definition of half-integer spin.
+- [Simplify] Replace the nested "Bosons (Forces)/Fermions (Matter)" list by a small table (particle, spin, representation: scalar, vector, Weyl/Dirac spinor), noting that the Higgs is not a force carrier in the same sense as gauge bosons.
+- [Structure] Add a quoted title and TLDR; "Representation by an bispinor field" applies to Dirac fermions, so mention Weyl/Majorana descriptions for neutrinos.
+
+=== 01 Mathematics/13 Topology, Differential Geometry, and Symmetry/05 Lie Groups, Quaternions, and Spinors/03 Spinors/02 Examples from Physics/Stern-Gerlach-Experiment.md
+graph: yes
+manim: yes
+summary: A few bullet points that never describe the experiment and misname the orthogonality statement as the Born rule.
+- [Simplify] Describe the experiment: silver atoms in an inhomogeneous field feel $F_z=\mu_z\,\partial B_z/\partial z$ and split into two beams, not a continuum; then explain why $180°$ in space becomes $90°$ in state space via the half angle, e.g. $\ket{\uparrow_x}=(\ket{\uparrow}+\ket{\downarrow})/\sqrt2$.
+- [Example] Add the sequential Stern–Gerlach example (z, then x, then z) with probabilities $1/2$, showing how the spinor description predicts the reappearance of $\ket{\downarrow}$.
+- [Graph] Add a 2D graph mapping physical spin directions at angle $θ$ to state vectors $(\cos(θ/2),\sin(θ/2))$, showing $\uparrow$ and $\downarrow$ at $90°$ in state space.
+- [Manim] Animate a beam splitting into two spots in an inhomogeneous magnet, then a second magnet rotated by $90°$ splitting each selected beam again.
+

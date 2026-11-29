@@ -1,0 +1,57 @@
+=== 01 Mathematics/04 Single-Variable Calculus/03 Integral Calculus/Integral of a Derivative.md
+graph: no
+manim: yes
+summary: An informal fragment without frontmatter or TLDR that contains several mathematical errors and duplicates the FTC and integration-by-parts notes.
+- [Structure] Add a quoted frontmatter title and TLDR, replace the ad hoc `\color{brown}`/`\color{blue}` with uncolored math, and merge this note into [[08.03 The fundamental theorem]] and [[08.05 Integration by parts]] or at least link them.
+- [Manim] Animate the telescoping idea: on a graph of $F$ over $[0,n]$, the rises $F(t_i)-F(t_{i-1})$ stack vertically into $F(n)-F(0)$ while $\Delta t$ shrinks.
+
+=== 01 Mathematics/04 Single-Variable Calculus/04 Sequences, Series, and Taylor Expansions/Convergence tests in worked series problems.md
+graph: yes
+manim: no
+summary: Correct worked calculations transcribed from lecture notes, but it reads as a loose transcript with stray fragments and repeated editorial "the transcription..." remarks rather than an explanation.
+- [Structure] Under "11.1 Sequences", the line "Monotonic sequence theorem." is a bare fragment followed by unrelated Maclaurin series of $\cos$, $\sin$, $e^x$; state the theorem (or link [[09.01 Sequences]]) and move the Taylor series to a Taylor note.
+- [Simplify] Remove editor-facing sentences ("The transcription gives the partial sum a finite upper index...", "The denominator in this example is written with a plus sign", "The handwritten example continues on the next page", "Both bounds can be attained, so the transcription uses non-strict inequalities", "The transcription takes the limit of the magnitude...") and keep only the mathematical reason where needed.
+- [Example] The limit-comparison example with $n^3/(n^4+1)$ never states the tested series or $b_n=1/n$ before the computation; open it with "Test $\sum n^3/(n^4+1)$ against $\sum1/n$".
+- [Links] For $\sum ne^{-n^2}$ ("leave the remaining steps blank"), link to the completed solution in [[Power-series intervals and convergence practice#Integral test for series]].
+- [Graph] Supplement the scanned Fig. 47 with a native plot of $f(x)=6/x^2$ on $n\le x\le n+6$ with right-endpoint rectangles, matching the $\pi^2$ error-estimate example.
+- [Structure] Turn the "11.7 Testing series" checklist into a decision table (term test; $p$/geometric comparison; alternating; factorials or exponentials to ratio; $(b_n)^n$ to root; easy integral to integral test).
+
+=== 01 Mathematics/04 Single-Variable Calculus/04 Sequences, Series, and Taylor Expansions/Convergence tests and Taylor series problems.md
+graph: yes
+manim: yes
+summary: The mathematics that is present is correct, but the note has a wrong physical-quantities table, unfinished exercises, many transcription meta-comments, and a title that does not match its mixed content of convergence tests and Taylor series.
+- [Structure] More than half the note covers comparison, limit comparison, alternating, absolute-convergence, and root tests ("Example 2", "Example 3", the $(-10)^n/n!$ and $n^n/3^{1+3n}$ examples) and has nothing to do with Taylor series. Either move these examples to [[Sequences, series tests, and power-series review]] or retitle the note. Also number the examples consistently (currently "Example", "Example 2", "Example 3", "Example").
+- [Example] Several items are posed but never finished: the exercise $\sum_{n\ge2}9^n/[(-2)^{n+1}n]$ (diverges because $|a_n|=(9/2)^n/(2n)\to\infty$), the "Challenge problem" $\ln3=-\ln(1/3)$ (give the series $\ln3=\sum_{n\ge1}(2/3)^n/n$ and note that it converges slowly), the $\cos^2x$ series (finish $\cos^2x=1+\sum_{n\ge1}(-1)^n2^{2n-1}x^{2n}/(2n)!$), and the bullet tasks for $\cos x$ and $\ln(1-x)$. Add brief worked answers.
+- [Simplify] Remove the meta-comments about the transcription versus the handwritten source ("The transcription retains the factorials…", "The handwritten calculation uses $12000$…", "The transcription uses the plus sign…", "The transcription retains the fifth power…", "The notes first consider $\sin(0.5)$…"). They distract from the mathematics.
+- [Graph] For "How good is the partial sum?", add a native plot of $\sin x$ with $T_1$, $T_3$, $T_5$ on $[-2\pi,2\pi]$ (y clipped to $[-3,3]$), and a second plot of $|e^x-T_4(x)|$ on $[-0.5,0.5]$ against the Taylor-inequality bound $e^{0.5}|x|^5/120$.
+- [Manim] Animate successive Maclaurin polynomials $T_1,T_3,\ldots,T_{15}$ of $\sin x$ wrapping onto the sine curve, so the reader sees the region of good agreement grow with the degree.
+
+=== 01 Mathematics/05 Multivariable and Vector Calculus/02 Constrained Extrema and Multiple Integrals/Multiple integrals and changes of variables.md
+graph: yes
+manim: yes
+summary: Transcribed lecture notes with correct computations but a fragmentary structure, administrative noise, unfinished examples, and a symbol clash between density and the spherical radius.
+- [Structure] The note opens with "Checking the boundary of the study-time region", which continues the problem from [[Partial derivatives and constrained extrema]] without defining $f$ or the triangle $0\le x\le y\le24$. Move it to the end of that note, together with the interior candidate $f(1,2)=101.8\overline3$.
+- [Structure] Remove the administrative lines ("Midterm 2 review material includes...", "Review problems 5 and 6...", "Using the four pieces from the previous page"). Also replace the skipped heading levels (`#####` directly under `##`) with `###`.
+- [Example] Finish the open computations: the parallelogram integral $\frac23\int_{-1}^2\int_3^4\frac{4v-u}3\,dv\,du=9$; the Jacobian of $x=\sqrt{uv}$, $y=\sqrt{v/u}$, which is $J=1/(2u)$, giving area $\tfrac12\ln(8/3)$; the incomplete 1D example $\int x^2e^{x^2}dx$, which should be completed or deleted.
+- [Graph] Add a polar plot of the petal $r=\cos2\theta$ for $-\pi/4\le\theta\le\pi/4$ with area $\pi/8$, and a graph3d of the cone $z=2r$ capped at $z=H$.
+- [Manim] Animate a double Riemann sum over $[0,2]\times[1,3]$ for $f=x+2y+3$, with columns refining from $2\times2$ to $16\times16$ and the sum converging to 32.
+
+=== 01 Mathematics/05 Multivariable and Vector Calculus/02 Constrained Extrema and Multiple Integrals/Partial derivatives and constrained extrema.md
+graph: yes
+manim: yes
+summary: Transcribed lecture notes whose math checks out, but the order is jumbled, the physical-quantities table is wrong, and there is a symbol clash with $\pi$.
+- [Structure] The two projectile examples are scattered: one opens the note, and the second interrupts "Path tests and polar coordinates". Group them in one section (or move them to a kinematics note), and remove the administrative lines ("The midterm covers Chapters 12–14", "Math 122").
+- [Structure] Many sentences comment on the handwritten source ("The handwritten expression repeats a term...", "appears to use $x-b$"). Keep only the corrected statement, and append the boundary check that currently opens [[Multiple integrals and changes of variables]] so the study-time problem is complete in one place.
+- [Graph] Add a contour plot of the study-time function $f=x^3/3-5x^2/2+4x+100+(y-2)^2$ on the triangle $0\le x\le y\le24$ (or a zoom to $0\le x\le5$), marking the saddle $(1,2)$, the minimum $(3,3)$ and the corners.
+- [Manim] Animate a unit vector $\mathbf u$ rotating around $(2,\pi/4)$ for $f=x\cos y$, with $D_{\mathbf u}f=\|\nabla f\|\cos\theta$ displayed. The value peaks along $\nabla f$ and is zero along the level curve.
+
+=== 01 Mathematics/05 Multivariable and Vector Calculus/04 Line Integrals, Surface Integrals, and Integral Theorems/Green’s theorem, surface integrals, and flux.md
+graph: yes
+manim: no
+summary: Transcribed lecture notes with correct calculations, but with duplicated examples, administrative noise, several unfinished problems, and no headings for the divergence-theorem part.
+- [Structure] The $(-y,x)$ circle and the semicircle $\langle-yx^2,y^2x\rangle$ examples each appear twice (Green's theorem first, then direct parametrization). Merge each into one example that shows both methods side by side.
+- [Structure] Remove the administrative lines ("Review chapters 12–16...", "The final exam is listed for Friday, May 16..."). Add headings for "Divergence theorem", "Midterm review" and "Change of variables", and replace the `#####` levels under `##` with `###`.
+- [Example] Finish the open problems. $\iint_S x^2\,dS$ on the radius-3 sphere is $\tfrac13\cdot9\cdot36\pi=108\pi$; $\iint_S z^2\,dS=4\pi R^4/3$; the worksheet integral has $x=(u-v)/5$, $y=(3u+2v)/5$, $|J|=1/5$, giving $\tfrac15\int_0^5\int_0^5vu^2\,dv\,du=625/6$.
+- [Intuition] For the ellipsoid and sphere parametrizations, say explicitly that $\mathbf r_u\times\mathbf r_v$ (and $\mathbf r_\theta\times\mathbf r_\phi$) points inward. This explains why the solar-wind example switches to $\mathbf r_\phi\times\mathbf r_\theta$.
+- [Graph] Add a graph3d of the hemisphere $x^2+y^2+z^2=9$, $y\le0$, closed by the disk in $y=0$, with outward normals drawn on both pieces.
+

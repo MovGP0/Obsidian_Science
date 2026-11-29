@@ -1,0 +1,49 @@
+=== 02 Physics/05 Relativity and Gravitation/05 Cosmic Relativity/08 Our Universe/08.04 The Reason Behind the Expansion of the Universe.md
+graph: no
+manim: no
+summary: The author's scalar-potential model of expansion is presented clearly, but the de Sitter limit has the wrong sign and factor, the scale factor is identified with the potential without justification, and printed formulas are left wrong with callouts.
+- [Intuition] Present the standard Newtonian explanation next to the author's view: for any comoving sphere of radius $r$, Birkhoff's theorem makes exterior matter irrelevant and gives $\ddot r=-GM(r)/r^2=-(4\pi G/3)\rho r$, which reproduces (8.16) for $p=0$; then state where the author disagrees, so readers can judge the claim "this is incorrect".
+
+=== 02 Physics/05 Relativity and Gravitation/05 Cosmic Relativity/09 Time Dilation and the Twin-Paradox/09.06 The Predictions for Motional Time Dilation.md
+graph: yes
+manim: no
+summary: The numerical examples recompute correctly (0.43 ps/s, 10.8 ns, 3.2 ns, 1.8 ns/s, 200 ns, 62 ns), but the "STR prediction" treats the rotating Earth-surface laboratory as an inertial frame, which makes the claimed contrast with an absolute-frame theory invalid.
+- [Graph] Plot the accumulated time offset of an equatorial circumnavigating clock against ground speed $v\in[0,300]\,\mathrm{m/s}$ for eastward and westward trips, $\Delta T=-L(v\pm2u_r)/(2c^2)$ with $u_r=465\,\mathrm{m/s}$ and $L=40{,}000\,\mathrm{km}$, showing that the westward clock gains in standard relativity (gravitational term omitted).
+
+=== 02 Physics/05 Relativity and Gravitation/05 Cosmic Relativity/10 Cosmic Relativity - The Theory and Its Primary Fundamental Results/10.05 The Gravitational Foundation of Cosmic Relativity.md
+graph: no
+manim: no
+summary: The key metric derivation is short and easy to follow, but it transforms in the wrong direction, mislabels the result as the moving-frame metric, and contains a Poisson-equation error and a symbol clash.
+- [Simplify] In (10.6) combine $-\mechanical{v}\,d\mechanical{x}\,dt-\mechanical{v}\,dt\,d\mechanical{x}$ into $-2\mechanical{v}\,d\mechanical{x}\,dt$ and state how the off-diagonal component is read off ($2\mechanical{g}_{0x}\mechanical{c}\,dt\,d\mechanical{x}$), so the reader can verify $\mechanical{g}_{0x}=\mp\mechanical{v}/\mechanical{c}$.
+
+=== 02 Physics/05 Relativity and Gravitation/05 Cosmic Relativity/10 Cosmic Relativity - The Theory and Its Primary Fundamental Results/10.07.01 Laws of Dynamics - Newton's Law of Motion.md
+graph: yes
+manim: no
+summary: Central derivation of the chapter, but (10.16)–(10.18) contain sign errors and an extra $\mechanical{\gamma}$, so the reader cannot follow how $\mechanical{F}=\mechanical{\gamma}^3\mechanical{m}\mechanical{a}$ arises.
+- [Simplify] Show the longitudinal step explicitly: $\mechanical{\gamma}\mechanical{m}\mechanical{a}+\mechanical{\gamma}^3\mechanical{m}\mechanical{v}^2\mechanical{a}/\mechanical{c}^2=\mechanical{\gamma}^3\mechanical{m}\mechanical{a}[(1-\mechanical{v}^2/\mechanical{c}^2)+\mechanical{v}^2/\mechanical{c}^2]=\mechanical{\gamma}^3\mechanical{m}\mechanical{a}$, and drop the unexplained sign flip at the end of (10.18) (the existing note box can then shrink to one line on $|\mechanical{\Phi}_u|$).
+- [Graph] Plot longitudinal and transverse effective masses $\mechanical{\gamma}^3\mechanical{m}$ and $\mechanical{\gamma}\mechanical{m}$ versus $\mechanical{v}/\mechanical{c}\in[0,0.95]$ to make the direction-dependent inertial response concrete.
+
+=== 02 Physics/05 Relativity and Gravitation/05 Cosmic Relativity/10 Cosmic Relativity - The Theory and Its Primary Fundamental Results/10.08.03 The Coriolis Force.md
+graph: no
+manim: yes
+summary: Engaging current–current narrative, but the Coriolis force is given with the wrong sign throughout, and (10.22) mixes $1/\mechanical{c}$ and $1/\mechanical{c}^2$.
+- [Intuition] Add a one-line check that the corrected sign deflects motion to the right of the velocity for counterclockwise rotation (northern hemisphere), matching 10.09.
+- [Manim] Animate a puck moving straight in the inertial frame while the turntable rotates beneath it, then switch to the rotating view showing the curved path, with the Coriolis arrow $2\mechanical{m}\mechanical{\mathbf u}\times\mechanical{\boldsymbol\Omega}$ attached.
+
+=== 02 Physics/05 Relativity and Gravitation/05 Cosmic Relativity/10 Cosmic Relativity - The Theory and Its Primary Fundamental Results/10.14 The Unipolar Induction.md
+graph: no
+manim: yes
+summary: Rich historical material with well-chosen quotations, but very long, with many dimensionally inconsistent source formulas retained only as note boxes and no standard-physics benchmark for comparison.
+- [Structure] Split into (a) history and experiments (Faraday, Barnett, Kennard) and (b) the author's two-mechanism model; the 23 kB note mixes both and the reader loses the experimental facts.
+- [Simplify] The contraction factors $(\mechanical{v}\pm\mechanical{v}_i)^2/(2\mechanical{c}^2)$ give the stated differential $\pm\electric{\lambda}\mechanical{v}\mechanical{v}_i/\mechanical{c}^2$ only after subtracting the common $(\mechanical{v}^2+\mechanical{v}_i^2)/(2\mechanical{c}^2)$; show this step.
+- [Intuition] Add the standard account for comparison: the rotating-disc EMF is $\tfrac12\magnetic{B}\signal{\omega}R^2$ from $\int(\mechanical{\mathbf v}\times\magnetic{\mathbf B})\cdot d\mechanical{\mathbf l}$ along the moving conductor in the lab frame, and rotating an axisymmetric magnet does not change its field; this lets the reader judge the author's alternative.
+- [Example] Give a number for Faraday's disc: $\magnetic{B}=0.1\,\unit{T}$, $R=0.1\,\unit{m}$, $3000\,\unit{rpm}$ gives about $0.16\,\unit{V}$.
+- [Manim] Animate the three Faraday configurations (disc rotates, magnet rotates, both rotate) with the galvanometer reading, highlighting that only conductor rotation matters.
+
+=== 02 Physics/05 Relativity and Gravitation/05 Cosmic Relativity/11 The Crucial Experimental Tests of Cosmic Relativity/11.03.01 The Propagation of Light in a Moving Frame.md
+graph: no
+manim: yes
+summary: The straight-path GT/LT comparison (11.3)–(11.7) is correct, but the loop analysis applies the straight-path travel time to a closed loop, so (11.8)–(11.10) are wrong at first order and the claimed LT contradiction does not follow.
+- [Structure] Instead of four note boxes on retained source errors (missing $\signal{\gamma}$, row a times, $2\mechanical{l}+2\mechanical{h}$, $\mechanical{c}$ vs $\mechanical{c}_w$), give the corrected table once and mention the source discrepancies in a single note.
+- [Manim] Animate the tabulated rectangular loop (points A, b, c, d, a, B) moving at $\mechanical{v}$ in frame O with the light front, labelling the O-frame times of each corner, to show segment-by-segment cancellation.
+

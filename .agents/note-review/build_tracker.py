@@ -5,6 +5,7 @@ Usage (from the vault root): python -I .agents/note-review/build_tracker.py
 Inputs in .agents/note-review/:
 - results/*.txt       review blocks: "=== <path>", priority/graph/manim/summary lines, "- [Tag] suggestion" lines
 - verification/*.txt  verification blocks: "=== <path>", then "- STATUS | claim | detail" per [Correctness] claim, in claim order
+- rewrite/*.txt       rewrite blocks: "=== <path>", then applied/skipped/graphs/manim lines
 
 Outputs:
 - 04 Reference/Note Improvement Tracker.md               index with status per folder
@@ -68,6 +69,20 @@ def ver_handler(cur, line):
 parse_blocks(os.path.join(REVIEW, "results"), res_handler)
 parse_blocks(os.path.join(REVIEW, "verification"), ver_handler)
 
+rewrite = {}
+
+
+def rw_handler(cur, line):
+    if cur is None:
+        return rewrite.setdefault(line, {})
+    m = re.match(r"^(applied|skipped|graphs|manim):\s*(.*)$", line)
+    if m:
+        cur[m.group(1)] = m.group(2)
+    return cur
+
+
+parse_blocks(os.path.join(REVIEW, "rewrite"), rw_handler)
+
 base_count = Counter(os.path.basename(f)[:-3] for f in files)
 
 
@@ -129,8 +144,9 @@ for key, fl in groups.items():
     corr = [(f, c, v) for f in fl for c, v in corr_items(f)]
     st = Counter(v[0] for _, _, v in corr if v)
     nver = sum(st.values())
-    summary_rows.append((key, name, len(fl), len(an), high, len(corr), nver, st.get("FIXED", 0) + st.get("PARTLY", 0)))
-    tot.update(notes=len(fl), an=len(an), high=high, corr=len(corr), ver=nver, fixed=st.get("FIXED", 0) + st.get("PARTLY", 0))
+    nrw = sum(1 for f in fl if f in rewrite)
+    summary_rows.append((key, name, len(fl), len(an), high, nrw, len(corr), nver, st.get("FIXED", 0) + st.get("PARTLY", 0)))
+    tot.update(notes=len(fl), an=len(an), high=high, rw=nrw, corr=len(corr), ver=nver, fixed=st.get("FIXED", 0) + st.get("PARTLY", 0))
 
     out = [f'---\ntitle: "Note Improvement Tracker – {key}"\n---\n']
     out.append(f"> [!TLDR]\n> This note tracks the review of the {len(fl)} notes in `{key}`. "
@@ -151,14 +167,15 @@ for key, fl in groups.items():
         out.append("The review found no possible errors in this folder.")
     out.append("")
     out.append("## Tracking table\n")
-    out.append("Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.\n")
+    out.append("Legend: **Status** is Rewritten when the suggestions were applied to the note. **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.\n")
     out.append("| ID | Note | Status | Priority | Graph | Manim | Suggestions |\n| --- | --- | --- | --- | --- | --- | --- |")
     for f in fl:
         rel = f[len(key) + 1:] if f.startswith(key + "/") else f
         r = results.get(f)
         lk = f"[[{target(f)}\\|{cell(rel[:-3])}]]"
         if r:
-            out.append(f"| {ids[f]} | {lk} | Analyzed | {r['priority']} | {r['graph']} | {r['manim']} | [[#{ids[f]}\\|View]] |")
+            stat = "Rewritten" if f in rewrite else "Analyzed"
+            out.append(f"| {ids[f]} | {lk} | {stat} | {r['priority']} | {r['graph']} | {r['manim']} | [[#{ids[f]}\\|View]] |")
         else:
             out.append(f"| {ids[f]} | {lk} | Pending |  |  |  |  |")
     out.append("")
@@ -173,6 +190,11 @@ for key, fl in groups.items():
         for s in r["sugg"]:
             out.append(f"- {nolink(s)}")
         out.append("")
+        w = rewrite.get(f)
+        if w:
+            out.append(f"**Rewrite applied:** {nolink(w.get('applied', ''))}  ")
+            out.append(f"**Skipped:** {nolink(w.get('skipped', 'none'))}  ")
+            out.append(f"**New graphs:** {nolink(w.get('graphs', '0'))} · **New animations:** {nolink(w.get('manim', '0'))}\n")
     with open(os.path.join(SUBDIR, name + ".md"), "w", encoding="utf-8", newline="\n") as fh:
         fh.write("\n".join(out).rstrip("\n") + "\n")
 
@@ -187,13 +209,13 @@ out.append("## Goal\n")
 out.append("Explain complex topics more simply without loss of correctness. Add native graphs and Manim animations where they help understanding. "
            "The suggestions are proposals. Verified correctness errors are fixed in the notes.\n")
 out.append("## Status\n")
-out.append("| Folder | Notes | Analyzed | High priority | Possible errors | Verified | Fixed |\n| --- | ---: | ---: | ---: | ---: | ---: | ---: |")
-for key, name, n, a, h, c, v, fx in summary_rows:
-    out.append(f"| [[{name}\\|{cell(key)}]] | {n} | {a} | {h} | {c} | {v} | {fx} |")
-out.append(f"| **Total** | **{tot['notes']}** | **{tot['an']}** | **{tot['high']}** | **{tot['corr']}** | **{tot['ver']}** | **{tot['fixed']}** |\n")
-out.append("**Verified** counts findings that a second agent re-derived. **Fixed** counts verified findings that were fully or partly fixed in the note.\n")
+out.append("| Folder | Notes | Analyzed | High priority | Rewritten | Possible errors | Verified | Fixed |\n| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |")
+for key, name, n, a, h, rw, c, v, fx in summary_rows:
+    out.append(f"| [[{name}\\|{cell(key)}]] | {n} | {a} | {h} | {rw} | {c} | {v} | {fx} |")
+out.append(f"| **Total** | **{tot['notes']}** | **{tot['an']}** | **{tot['high']}** | **{tot['rw']}** | **{tot['corr']}** | **{tot['ver']}** | **{tot['fixed']}** |\n")
+out.append("**Rewritten** counts notes whose review suggestions were applied: simpler explanations, new graphs, and new animations. **Verified** counts findings that a second agent re-derived. **Fixed** counts verified findings that were fully or partly fixed in the note.\n")
 out.append("## Process\n")
-out.append("- Review data, the review brief, and the fix brief are in `.agents/note-review/`.")
+out.append("- Review data, the review, fix, and rewrite briefs, and the per-note rewrite reports are in `.agents/note-review/`.")
 out.append("- Rebuild the tracker notes from the vault root with `python -I .agents/note-review/build_tracker.py`.")
 with open(INDEX, "w", encoding="utf-8", newline="\n") as fh:
     fh.write("\n".join(out).rstrip("\n") + "\n")

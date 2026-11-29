@@ -58,7 +58,7 @@ Accurate definitions, but entries are not in alphabetical order (apparently the 
 
 ### N2251
 
-Note: [[Quantum rotations, unitarity, and course review calculations|Quantum rotations, unitarity, and course review calculations]]  
+Note: [[WKB connection formulas, unitarity, and expectation values|Quantum rotations, unitarity, and course review calculations]]  
 Priority: high · Graph: yes · Manim: yes
 
 The WKB connection and unitarity derivations are correct, but the title promises rotations that never appear, the text keeps referring to the handwriting, and the physical-quantities table belongs to a different note.

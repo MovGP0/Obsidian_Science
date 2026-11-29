@@ -26,7 +26,7 @@ The surface of a cylinder is *not* simply connected. The cylinder surface can be
 
 A **homotopy class** is a set of loops that are homotopic to each other. The classes of loops in a space $X$ form the fundamental group $\pi_1(X)$.
 
-For spaces with $\pi_1(X)=\mathbb Z$ (circle, annulus, cylinder surface), the class is given by the **winding number**: the signed number of times the loop goes around the hole. Counterclockwise turns count as positive and clockwise turns as negative. The winding number applies only to spaces of this type. Other spaces have other fundamental groups. For example, $\pi_1(SO(3))=\mathbb Z_2$ has only two classes, and a loop has only a parity, not an integer count; refer to [[Homotopology classes in the Axis-Angle Space]].
+For spaces with $\pi_1(X)=\mathbb Z$ (circle, annulus, cylinder surface), the class is given by the **winding number**: the signed number of times the loop goes around the hole. Counterclockwise turns count as positive and clockwise turns as negative. The winding number applies only to spaces of this type. Other spaces have other fundamental groups. For example, $\pi_1(SO(3))=\mathbb Z_2$ has only two classes, and a loop has only a parity, not an integer count; refer to [[Homotopy classes in the Axis-Angle Space]].
 
 | Winding number | Loop in an annulus |
 | --- | --- |

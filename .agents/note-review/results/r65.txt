@@ -557,7 +557,7 @@ manim: no
 summary: Short closing note with a useful self-check exercise.
 - [Structure] No change needed.
 
-=== 02 Physics/05 Relativity and Gravitation/05 Cosmic Relativity/Universal Clock of Cosmic Relativity.md
+=== 02 Physics/05 Relativity and Gravitation/05 Cosmic Relativity/FLRW Metric and Cosmic Time.md
 priority: high
 graph: yes
 manim: yes

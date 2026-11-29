@@ -48,7 +48,7 @@ A useful hub with study routes and a sound reading method.
 
 ### N3748
 
-Note: [[Universal Clock of Cosmic Relativity|Universal Clock of Cosmic Relativity]]  
+Note: [[FLRW Metric and Cosmic Time|Universal Clock of Cosmic Relativity]]  
 Priority: high · Graph: yes · Manim: yes
 
 Loose bullet-list explanation of the FLRW metric that lacks the vault's frontmatter and TLDR conventions, contains a typo in the main formula, and never connects to Cosmic Relativity.

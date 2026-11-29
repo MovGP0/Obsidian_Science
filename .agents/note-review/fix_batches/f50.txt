@@ -15,7 +15,7 @@
 === 02 Physics/03 Quantum Mechanics/02 Quantum Mechanics Course/14 Many-Particle Systems and Identical Particles/14.08 Many-Particle Systems and Identical Particles Exercises.md
 - [Correctness] $\Psi_\pm$ denotes the symmetric/antisymmetric well states in Exercises 4, 6, 7 and 8, while $\lvert\Psi^\pm\rangle$ denotes Bell states in Exercises 1 and 8; Exercise 8 uses both in one line. Rename the well states (e.g. $\Phi_S,\Phi_A$).
 
-=== 02 Physics/03 Quantum Mechanics/02 Quantum Mechanics Course/16 Perturbation Theory/Degenerate perturbation theory and oscillator transitions.md
+=== 02 Physics/03 Quantum Mechanics/02 Quantum Mechanics Course/16 Perturbation Theory/Degenerate perturbation theory and the time-evolution operator.md
 - [Correctness] The physical-quantity table lists symbols absent from the note with unrelated meanings: $E$ in $\mathrm N$ (linear perturbation coefficient), $\Delta E,\delta E$ (continuum widths), $c$ (speed of light), $V_0,V$ (well depth), and $A,B$ (emission coefficients); remove them and add the used but missing $C_{ii'}$, $\alpha$, $\epsilon$, $U$, $H$, $\Theta$, $a_x,a_y$.
 - [Correctness] Symbol clash: $C_{ii'}$ denotes the state expansion coefficients in the review section and $C_{ij}$ the quadratic-form matrix of the 2D oscillator perturbation; rename one (e.g. $K_{ij}$), and likewise $\lambda$ is used for the quartic coupling, the mode-frequency shifts $\lambda_j$, and the power-law coupling $\lambda_n$.
 
@@ -55,7 +55,7 @@
 === 02 Physics/03 Quantum Mechanics/02 Quantum Mechanics Course/21 Complete Solutions to the Exercises/21.20 Solutions for Variational Methods, WKB, and Scattering.md
 - [Correctness] $V_0$ is an energy in Exercise 6 ($V_0e^{-r^2/b^2}$, with the energy macro) but an energy times length in Exercise 9 ($V_0e^{-\mu r}/r$, uncolored); rename the Yukawa strength, for example $g$ in $\unit{J\,m}$, and add it to the table.
 
-=== 02 Physics/03 Quantum Mechanics/02 Quantum Mechanics Course/Quantum rotations, unitarity, and course review calculations.md
+=== 02 Physics/03 Quantum Mechanics/02 Quantum Mechanics Course/WKB connection formulas, unitarity, and expectation values.md
 - [Correctness] The physical-quantities table is copied from another note: it describes $x$, $p$ as "along the oscillator axis" and lists $t_0$, $\Delta t$, $E_0$, $F_0$, $x_0$ (shifted equilibrium), $E$ (field times charge, in N) and $A$, $B$ (Einstein coefficients), none of which match their use here ($A$, $B$ are states in Example 4.1, $x_0$ is a WKB integration limit, and $F=-U'(a)$ is the force itself, not its negative); rebuild it with $\psi$, $U$, $p(x)$, $C$, $F$, $a$, $b$, $U(t)$, $H$, $L$, $\lambda_i$, $\alpha_i$.
 - [Correctness] Semantic macros: the complex-plane helper variables $\rho$, $\varphi$, $y$ and the short time step $\epsilon$ are wrapped in the mechanical macro, while $\hbar$ is left uncolored throughout; use $\mechanical{\hbar}$ as in the rest of the course and keep contour coordinates uncolored.
 

@@ -1,0 +1,55 @@
+=== 03 Engineering/01 Robotics/Configuration Space.md
+graph: yes
+manim: no
+summary: A terse list and topology table whose definition and set notation contain several errors that a reader would learn as fact.
+- [Intuition] In the explicit/implicit example, the pole singularity of $(θ,φ)$ is a coordinate singularity of the sphere chart; gimbal lock is the analogous effect for Euler angles on $SO(3)$, so say "analogous to gimbal lock" and add one sentence on why the poles are bad (longitude is undefined there).
+- [Graph] Add a 3D plot of a torus parametrized by $(φ_1,φ_2)\in[0,2\pi)^2$ (radii $R=2$, $r=0.7$) with a sample 2R-arm path drawn on it next to the same path on the flat square with opposite edges identified.
+
+=== 03 Engineering/01 Robotics/Degrees of Freedom.md
+graph: no
+manim: yes
+summary: The joint table and Grübler formula are right, but the definition and the dependent-constraint discussion state the opposite of the truth and the examples do not show what the heading claims.
+- [Manim] Animate the parallelogram linkage of the second image: show it moving with 1 DoF while a counter displays the Grübler prediction 0, then remove the middle link and show that the count becomes 1.
+
+=== 03 Engineering/01 Robotics/Holonomic and Pfaffian constraints.md
+graph: no
+manim: no
+summary: The intuitive car example is good, but the matrix form contradicts its own claim of non-integrability and the classification of Pfaffian vs nonholonomic is muddled.
+- [Example] Give one integrable and one non-integrable Pfaffian example side by side: a wheel rolling on a line, $\dot x - r\dot\theta=0$ (integrates to $x-r\theta=c$), versus the [[Unicycle Model]] constraint $\dot x\sin\phi-\dot y\cos\phi=0$.
+- [Structure] The note starts at H3 with no definition of configuration $\theta$ or TLDR; add a short intro that defines $\theta\in\mathbb{R}^n$ and $k$ constraints, and fix the misaligned callout markers (" >-" lines 24–28) so the example renders as one callout.
+
+=== 03 Engineering/01 Robotics/Unicycle Model.md
+graph: yes
+manim: yes
+summary: A clear verbal explanation, but the key matrix equations are broken, the model is confused with a steered car, and it references a slide figure that is not in the note.
+- [Simplify] In "Eliminating the Speed" the division by $\cos\phi$ and $\sin\phi$ fails at $\phi=0,\pi/2$; derive the constraint directly as $\dot x\sin\phi-\dot y\cos\phi = v\cos\phi\sin\phi - v\sin\phi\cos\phi = 0$.
+- [Intuition] "You can reach the same position with different orientations" is also true for a holonomic planar body; the real point is that only 2 velocity directions are allowed at each instant, yet every configuration in the 3-D space $(x,y,\phi)$ can be reached (Lie bracket of drive and turn gives sideways motion).
+- [Manim] Animate a parallel-parking sequence (forward-left arc, backward-right arc, repeat) showing the heading arrow and forbidden lateral direction $\mathbf n$, ending with a net sideways displacement; add a static graph of trajectories for $v=1$ and $\omega\in\{0,\pm0.5,\pm1\}$ over $t\in[0,6]$.
+
+=== 03 Engineering/02 Signal Processing/01 Fourier Transformation/Fourier Transformation.md
+graph: yes
+manim: yes
+summary: Two formula tables with no prose, intuition, or worked example, and with some row and notation problems.
+- [Structure] Add a TLDR and a short prose section explaining the transform as "correlate the signal with $e^{i2\pi ft}$ for each $f$", and explain that "Quantized DFT/DWT" are not standard transform names but DFT/DWT applied to quantized samples.
+- [Graph] Plot a rectangular pulse of width $T=1$ and its spectrum $|X(f)|=|T\,\mathrm{sinc}(fT)|$ for $f\in[-5,5]$, and a second panel with a Gaussian ↔ Gaussian pair, to show the time–bandwidth trade-off.
+- [Manim] Animate the "winding" picture: $x(t)e^{-i2\pi ft}$ traced in the complex plane while $f$ sweeps, with the center of mass jumping when $f$ matches a signal frequency.
+
+=== 03 Engineering/02 Signal Processing/02 Wavelet Transformation/01 Wavelets/Shannon (Sinc‑based) Wavelet.md
+graph: yes
+manim: no
+summary: The note gives the frequency-domain wavelet twice under two symbols, calls it time-domain, and its stated time-domain result does not match the phase factor.
+- [Intuition] Explain the bands directly: $\hat\varphi$ is the indicator of $|\omega|\le\pi$, $\hat\psi$ the indicator of $\pi\le|\omega|\le2\pi$, so $\psi$ = (low-pass with cutoff $2\pi$) − (low-pass with cutoff $\pi$), which is exactly $2\,\mathrm{sinc}(2t)-\mathrm{sinc}(t)$.
+- [Graph] Plot $\psi(t)=2\,\mathrm{sinc}(2t)-\mathrm{sinc}(t)$ on $t\in[-8,8]$ beside $|\hat\psi(\omega)|$ (two boxes on $\pi\le|\omega|\le2\pi$) to show the ideal frequency localization versus slow $1/t$ decay in time.
+
+=== 03 Engineering/02 Signal Processing/02 Wavelet Transformation/Father and Mother Wavelets.md
+graph: yes
+manim: no
+summary: A useful intuition callout, but the transfer-function relations contain sign and conjugation errors and a mislabelled heading.
+- [Graph] Plot $|H(\omega)|$ and $|G(\omega)|$ for Haar and Db4 on $\omega\in[0,\pi]$ to show the mirror symmetry about $\pi/2$ and $|H|^2+|G|^2=2$.
+
+=== 04 Reference/02 Units and Constants/SI Base Units.md
+graph: no
+manim: no
+summary: A short table in which almost every "Derivation" entry and one constant are wrong by a large numerical factor or in dimension.
+
+

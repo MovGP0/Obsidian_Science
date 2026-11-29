@@ -269,7 +269,7 @@ elements: [
 
 The evolution operator satisfies $i\hbar\,\partial U/\partial\mechanical{t}=HU$. For the constant $H_0$, it is the power-series exponential $e^{-iH_0(\mechanical{t}-\mechanical{t}_0)/\hbar}$. For a time-dependent $H$ that does not commute with itself at different times, neither the constant-Hamiltonian expression nor the exponential of the integral alone gives the propagator. Over an infinitesimal interval $\Delta\mechanical{t}$, $e^{-iH(\mechanical{t})\Delta\mechanical{t}/\hbar}$ is a good approximation.
 
-The short-step expansion of $e^{-iH\Delta\mechanical{t}/\hbar}$ is $I-iH\Delta\mechanical{t}/\hbar-H^2(\Delta\mechanical{t})^2/(2\hbar^2)+\cdots$. For a continuous $H$, the commutator of Hamiltonians at two nearby times goes to zero as the time separation goes to zero. Finite steps must still be composed in order. See also [[Degenerate perturbation theory and oscillator transitions#Time-dependent Hamiltonian and time ordering|the time-ordered evolution operator]].
+The short-step expansion of $e^{-iH\Delta\mechanical{t}/\hbar}$ is $I-iH\Delta\mechanical{t}/\hbar-H^2(\Delta\mechanical{t})^2/(2\hbar^2)+\cdots$. For a continuous $H$, the commutator of Hamiltonians at two nearby times goes to zero as the time separation goes to zero. Finite steps must still be composed in order. See also [[Degenerate perturbation theory and the time-evolution operator#Time-dependent Hamiltonian and time ordering|the time-ordered evolution operator]].
 
 ### Interaction-picture propagator
 

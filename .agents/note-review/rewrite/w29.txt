@@ -1,0 +1,10 @@
+=== 02 Physics/02 Thermodynamics and Statistical Mechanics/10 Phase Transitions/10.06.04 Specific Heat near the Lambda Transition.md
+applied: replaced the two embedded 1001-point curves with functiongraph expressions (note 85.7 kB -> about 14 kB, same parameters Cc=3, A-=1.2, A+=1.5); added Fig. 10.5 (C against log10|t| for 1e-9..1e-2); t now defined with T_lambda and T_c == T_lambda stated once; added intuition (|t|^|alpha| ~ 1+|alpha| ln|t|, so the cusp looks like a log divergence; slope ~ |t|^(|alpha|-1) unbounded) and a short numerical example; clarified Fig. 10.4 caption (branches stop below the dashed limit); TLDR extended; quantity table: added C_sing, C_c, t, alpha, T_c described as equal to T_lambda
+skipped: "wrong asymmetry" part of the summary - already fixed in the earlier pass (A+>A-, C larger below T_lambda); kept the linear figure next to the new log figure instead of removing it
+graphs: 1 new (Fig. 10.5); Fig. 10.4 rewritten with functiongraph
+manim: 0
+=== 02 Physics/02 Thermodynamics and Statistical Mechanics/11 Ising Model/Ising mean field and transfer-matrix calculations.md
+applied: retitled the off-topic opening subsection "Lecture opening: ensembles and ideal-gas entropy" with a note callout linking [[03.06 Sackur–Tetrode Formula]] (content kept, not moved, because only batch notes may be edited); collected handwritten-source meta-commentary (Jq/2 convention, "Ising 1920", radical discrepancy, Onsager label) in one "Source remarks" callout; displayed the self-consistency equation with graphical-solution intuition and the tanh expansion; short derivation of the 3/2 jump and alpha=0 remark; Curie-Weiss form above T_c; transfer-matrix motivation; energy-entropy domain-wall argument for no order in 1D; Onsager value k_B T_c ~ 2.269 J compared with mean-field 4J; new TLDR; alpha row in quantity table
+skipped: none
+graphs: 2 (Fig. 17a mean-field sigma-bar and C_V/(N k_B) on [0,1.5] with the 3/2 jump; Fig. 19a chain sigma-bar(beta h) for beta J = 0.5, 1, 2)
+manim: 0

@@ -1,0 +1,61 @@
+=== 02 Physics/01 Classical Mechanics/14 Small Oscillations and Normal Modes/14.09 Oscillator Chains and Waves.md
+graph: yes
+manim: yes
+summary: A compact, correct derivation that omits the allowed wavenumbers, gives no picture of the dispersion curve, and asserts the continuum limit without showing it.
+- [Structure] With periodic boundary conditions the allowed wavenumbers are $\signal{q}=2\pi j/(N\mechanical{a})$, $j=0,\dots,N-1$ (as 16.12 states); add this so the count of $N$ modes and the link to exercise 2 in 14.16 are explicit.
+- [Graph] Plot $\signal{\omega}(\signal{q})/\sqrt{\mechanical{k}/\mechanical{m}}=2\lvert\sin(\signal{q}\mechanical{a}/2)\rvert$ for $\signal{q}\mechanical{a}\in[-\pi,\pi]$ with the dashed tangent $\lvert\signal{q}\rvert\mechanical{a}$ near the origin and the discrete points for $N=8$, marking the zone edges.
+- [Intuition] Explain the zone-edge mode physically: at $\signal{q}=\pi/\mechanical{a}$ neighbors move in exact antiphase, every spring is maximally stretched, so the frequency is maximal and the group velocity $d\signal{\omega}/d\signal{q}$ vanishes (a standing wave).
+- [Simplify] In "Continuum limit", show the Taylor step $\eta_{n\pm1}\simeq\eta\pm\mechanical{a}\,\partial_x\eta+\tfrac12\mechanical{a}^2\partial_x^2\eta$ so the reader sees where $\mechanical{a}^2\mechanical{k}/\mechanical{m}$ comes from, and note that $\mechanical{k}\mechanical{a}$ and $\mechanical{m}/\mechanical{a}$ (linear density) stay finite.
+- [Manim] Animate a chain of about 16 masses carrying a long-wavelength travelling mode, then a mode near $\signal{q}=\pi/\mechanical{a}$, with a phase marker that slows to zero as the pattern becomes a standing antiphase wave.
+
+=== 02 Physics/01 Classical Mechanics/14 Small Oscillations and Normal Modes/14.15 Resonance in Multimode Systems.md
+graph: yes
+manim: no
+summary: Qualitatively correct but formula-free, so modal participation and per-mode resonance width are asserted rather than shown.
+- [Simplify] Add the modal equations of the driven, damped system: $\ddot Q_\alpha+2\signal{\gamma}_\alpha\dot Q_\alpha+\signal{\omega}_\alpha^2Q_\alpha=\vec u_\alpha^T\vec F_0\cos(\signal{\Omega}t)$, so each mode responds like one driven oscillator weighted by the overlap $\vec u_\alpha^T\vec F_0$; this turns "mode selection" into a formula.
+- [Example] Work the two-mass, three-spring chain: drive mass 1 and both peaks appear; drive both masses equally and the antisymmetric peak disappears because $\vec u_2^T\vec F_0=0$.
+- [Graph] Plot $\lvert\eta_1(\signal{\Omega})\rvert$ for that chain over $\signal{\Omega}\in[0,2.5]\sqrt{\mechanical{k}/\mechanical{m}}$ for two damping values, showing peaks at $1$ and $\sqrt3$ with widths of about $2\signal{\gamma}$.
+- [Structure] Once formulas are added, extend the physical-quantities table, which lists only $\signal{\omega}_\alpha$, with $\signal{\gamma}_\alpha$, $\signal{\Omega}$, $\vec F_0$, and $Q_\alpha$.
+
+=== 02 Physics/01 Classical Mechanics/19 Supplementary Notes/01 Basic Concepts/Brachistochrone vs Geodesic.md
+graph: yes
+manim: yes
+summary: A two-sentence stub that names the curves but does not explain or show either one, although the brachistochrone is one of the clearest variational examples there is.
+- [Example] Give the brachistochrone solution, the cycloid $x=a(\varphi-\sin\varphi)$, $y=-a(1-\cos\varphi)$, from the time functional $T=\int ds/\sqrt{2gy}$. Point out that the cycloid is also the tautochrone.
+- [Graph] Plot the straight line, a circular arc and the cycloid between the same two endpoints (e.g. $(0,0)$ to $(\pi,-2)$ with $a=1$), and label each curve with its descent time.
+- [Manim] Animate three beads released together on the line, the arc and the cycloid, moving at the frictionless speed $v=\sqrt{2g\lvert y\rvert}$, so the reader sees the cycloid bead arrive first even though its path is longer.
+- [Links] Link to Principle of Least Action and Euler-Lagrange equation, since both problems are solved with the same variational method.
+
+=== 02 Physics/01 Classical Mechanics/19 Supplementary Notes/01 Basic Concepts/Inertial reference frame.md
+graph: no
+manim: yes
+summary: A one-line, nearly circular stub ("one in which Newtonian physics is valid") that gives the reader no test or example.
+- [Simplify] Give an operational definition: a frame in which a free body (zero net force) moves with constant velocity. Add that any frame moving at constant velocity relative to an inertial frame is also inertial (Galilean transformation $\vec r'=\vec r-\vec Vt$).
+- [Example] Contrast an inertial frame with an accelerating car or a rotating carousel, where a free ball appears to accelerate, and name the fictitious forces $-m\vec A$ and the Coriolis/centrifugal terms.
+- [Manim] Show a free puck sliding straight across a turntable as seen from the ground frame, then the same motion re-drawn in the rotating frame, where its path curves, illustrating why the rotating frame is non-inertial.
+- [Links] Link to Newton’s 1st Law, which this note should complement, and to the glossary's Galilean transformation and Coriolis entries.
+
+=== 02 Physics/01 Classical Mechanics/19 Supplementary Notes/01 Basic Concepts/Material Properties.md
+graph: yes
+manim: no
+summary: A German-language bullet list with no frontmatter or macros that mislabels a strain definition as Poisson's ratio and uses an inconsistent anisotropic Hooke's law.
+- [Structure] Translate to English to match the vault, add frontmatter title, TLDR and a physical-quantities table ($\sigma$ in Pa, $\epsilon$ dimensionless, $E$ in Pa, $\nu$ dimensionless).
+- [Graph] Add a schematic stress–strain curve $\sigma(\epsilon)$ showing the linear elastic region with slope $E$, the yield point and the plastic region, for two materials (e.g. steel vs rubber-like).
+
+=== 02 Physics/01 Classical Mechanics/19 Supplementary Notes/01 Basic Concepts/Phase Space.md
+graph: yes
+manim: yes
+summary: A wordy explanation that confuses a state (a point) with a region, has a typo in a variable name, and has a missing image and a link to the wrong note.
+- [Links] The embedded "Pasted image 20260413201827.png" does not exist in the vault. "[[Configuration Space]]" resolves to "03 Engineering/01 Robotics/Configuration Space.md" instead of "Coordinate Systems and Configuration Space"; use an explicit path link.
+- [Graph] Replace the vague patch description with a concrete phase portrait for the harmonic oscillator: ellipses $p^2/(2m)+\tfrac12kx^2=E$ for 3–4 energies, with $x$ on the horizontal axis and $p$ on the vertical axis. Optionally add the pendulum separatrix $p=\pm2m\ell\sqrt{g\ell}\cos(\theta/2)$.
+- [Manim] Animate a cloud of initial points in a small square moving under oscillator (or pendulum) flow. The points rotate around the ellipses and the square shears, but its area stays constant, which shows Liouville's theorem and the point-vs-region distinction.
+
+=== 02 Physics/01 Classical Mechanics/19 Supplementary Notes/02 Newtonian Mechanics/01 Newton's Laws/Verlet Integration.md
+graph: yes
+manim: yes
+summary: The note derives constant-force kinematics, $x=x_0+v_0t+\tfrac12at^2$, and wrongly calls it the Verlet integration algorithm; it never shows the discrete Verlet scheme.
+- [Simplify] Drop the integration constant $c$ in the definite integrals; it cancels immediately. Fix "between the limits of $t$ and $0$" to "from $0$ to $t$", and use one symbol ($x$) instead of mixing $v_x$ and $r_x$.
+- [Links] "[Newton’s second law](Newton’s Second Law)" is a broken Markdown link (no such file); use [[Newton’s 2nd Law]].
+- [Graph] Plot the exact SHO solution $x=\cos t$ against explicit Euler and Verlet steps with $\Delta t=0.3$ for $t\in[0,30]$, plus the energy error of both. Euler's energy grows while Verlet's stays bounded.
+- [Manim] Animate a mass on a spring updated step by step with Euler and Verlet side by side, with phase-space traces; the Euler orbit spirals outward while the Verlet orbit stays closed.
+

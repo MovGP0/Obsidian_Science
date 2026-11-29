@@ -1,0 +1,41 @@
+=== 02 Physics/01 Classical Mechanics/19 Supplementary Notes/02 Newtonian Mechanics/N-body Problem.md
+applied: added quoted title "N-body problem" (kept tags) and TLDR; replaced the three-term equation with the extra index k by the compact form m_i r̈_i = -Σ_{j≠i} κ_ij (r_i - r_j)/r_ij^n and explained the sign convention (κ>0 attraction, gravity κ=Gm_i m_j, n=3); fixed links to [[Conservation of Linear Momentum]] and [[Conservation of Angular Momentum]]; explained what first integrals do and where the 10 classical integrals come from (center-of-mass motion R0, third law, central forces, potential); clarified N=1 (free) and N=2 (Kepler problem); stated that Cauchy-Lipschitz uniqueness holds until a collision; added Sundman's 1912 series as a note; rewrote the Liouville note (theorem governs the phase-space density, not a distribution function) with links to [[Phase Space]] and [[12.07 Liouville's Theorem]]; added [[Verlet Integration]] link; added a "Special and chaotic solutions" section; semantic macros; physical-quantities table
+skipped: none
+graphs: 1 (Fig. 1, figure-eight choreography computed with DOP853, curve closes to 4e-8 after one period; bodies and velocity arrows at t=0)
+manim: 1 (Fig. 2, two planar three-body runs with Δx₁ = 1e-6 side by side, adaptive RK4 in JS checked against a high-accuracy reference; trajectories separate at t≈8.8-9.6; ~17 s)
+
+=== 02 Physics/01 Classical Mechanics/19 Supplementary Notes/03 Conservation Laws/Conservation of Angular Momentum.md
+applied: added quoted title and TLDR; kept the existing "distinct conserved quantities" note; added a motivating intro, the full derivation L = Σ r_i × p_i, dL/dt = Σ r_i × F_i^(e) with the internal torques cancelling under the strong (central) third law, a theorem callout, component form, comparison with linear momentum and the Noether link; added the spinning-skater example with numbers (ω 2 → 5 rad/s, kinetic energy 8 → 20 J supplied by the muscles) and Kepler's second law derived from dA = ½|r × dr| = |L|/(2m) dt with link to [[06.08 Kepler's Three Laws]]; physical-quantities table
+skipped: none
+graphs: 1 (Fig. 1, ellipse e=0.6 with two sectors swept in equal times at perihelion and aphelion, areas checked equal 0.279/0.280 vs exact 0.280)
+manim: 1 (Fig. 2, planet sweeping eight sectors in equal time steps via Kepler's equation, live shoelace areas all 2.83; ~14 s)
+
+=== 02 Physics/01 Classical Mechanics/19 Supplementary Notes/03 Conservation Laws/Conservation of Linear Momentum.md
+applied: added frontmatter title and TLDR; removed the stray "----"; fixed "excert" and "on by particle i"; defined F_ij and external forces; explained the matrix notation F^α (α-component matrix) and why F_ii = 0; added the step Σ dp_i/dt = Σ F_i^(e) and the conservation statement (componentwise); expanded the Lagrangian argument (cyclic coordinate → p_x = ∂L/∂ẋ constant = P_x) with links to [[Euler-Lagrange equation]], [[Lagrange Equation]], [[Noethers Theorem]], [[05.03 Total Momentum]]; added a 1D collision example (perfectly inelastic 2 kg at 3 m/s on 1 kg → 2 m/s, energy loss 3 J; elastic result 1 and 4 m/s) with link to [[05.04 Elastic and Inelastic Collisions in One Dimension]]; clarified the relativity note (energy-momentum four-vector); physical-quantities table
+skipped: none
+graphs: 0
+manim: 1 (Fig. 1, elastic cart collision with live p₁, p₂, p₁+p₂ readouts and bars; ~11 s)
+
+=== 02 Physics/01 Classical Mechanics/19 Supplementary Notes/04 Angular Momentum/Hamiltonian formulation of Angular Momentum.md
+applied: changed the title to the quoted, specific "Hamiltonian formulation of angular momentum" and added TLDR; renamed the rotational variable to the spin S consistently (H uses S), introduced J = R × P + S, put the mixed bracket on J (with a short derivation for R × P) and stated {S_i, P_j} = 0; noted that θ is only a name for the orientation; added Ṗ = F and Ṡ = τ, the condition for conserved J and the exchange d(R×P)/dt = -dS/dt; added the gravity-gradient dumbbell example (expanded potential, torque -(3GM/2R³) I sin2α, stable radial orientation, tidal-locking remark) and an off-center impulse example (P = Δp, S = r × Δp); added links and semantic macros; physical-quantities table
+skipped: none
+graphs: 0
+manim: 1 (Fig. 1, off-center impulse on a free rod: CM moves on a straight line with P arrow while the rod spins clockwise; ~14 s)
+
+=== 02 Physics/01 Classical Mechanics/19 Supplementary Notes/05 Lagrangian Mechanics/Atwood machine.md
+applied: added title and TLDR; added intro, assumptions and the coordinate convention (heights measured upward, x1 + x2 = l) — the sign is correct in the current version; formatted all equations as display blocks with macros and tags (1), (2); added interpretation and a Newton's-law check without tension; explained I/r² as extra inertial mass (uniform disk: half the pulley mass); added limiting cases (equal masses, m2 ≫ m1 → g, m1 ≫ m2 → -g, heavy pulley → 0); physical-quantities table
+skipped: none
+graphs: 1 (Fig. 1, ẍ₁/g against m₂/m₁ ∈ [0,5] for I = 0 and I/r² = m₁)
+manim: 1 (Fig. 2, two Atwood machines side by side, massless vs heavy pulley I/r² = 3m₁, rotating spokes and acceleration labels g/3 and g/6; ~13 s)
+
+=== 02 Physics/01 Classical Mechanics/19 Supplementary Notes/05 Lagrangian Mechanics/D'Alembert's principle.md
+applied: added title "D’Alembert’s principle" and TLDR; kept the original statement and equation (now tagged (1)); added a section that derives the principle from Newton's law and the ideal-constraint condition Σ F^(c)·δr = 0 (friction as applied force; single terms are not zero); worked the Atwood machine with d'Alembert's principle, showing that the tension does no virtual work; added the step-by-step reduction to generalized coordinates, generalized forces and the Euler–Lagrange equations; links to [[Atwood machine]], [[Euler-Lagrange equation]], [[09.04 Virtual Displacements]], [[09.06 d’Alembert’s Equation in Symbolic Form]], [[10.03 Derivation of Lagrange's Equations]]; physical-quantities table
+skipped: bead on a rotating wire (the Atwood example covers the suggestion; a second example would bloat the note)
+graphs: 0
+manim: 0
+
+=== 02 Physics/01 Classical Mechanics/19 Supplementary Notes/05 Lagrangian Mechanics/Double pendulum.md
+applied: added title and TLDR; added intro, assumptions and coordinate convention; expanded T fully in θ coordinates and gave the full Lagrangian (kept the mixed form); verified the partial-derivative table (all entries are correct now) and removed the TODO markers; stated the two coupled equations of motion (1), (2) with checks (m2 → 0 gives the simple pendulum, energy conservation); added the small-angle limit with the normal modes ω² = (2 ∓ √2) g/l, mode shapes A2 = ±√2 A1 and the quasi-periodicity remark, linked [[14.06 Small Oscillations of a Double Pendulum]]; added a chaos section; semantic macros throughout; physical-quantities table
+skipped: none
+graphs: 2 (Fig. 1, linearized small-angle θ₁(t), θ₂(t) for θ₁(0)=0.1 rad; Fig. 2, numerical θ₁(t) for two large-angle runs differing by 0.001 rad, which agree within 0.05 rad until t≈12 s)
+manim: 1 (Fig. 3, two double pendulums released from 2.000 and 2.001 rad side by side with 1.5 s tails of the lower bob and a live |Δθ₁| readout; RK4 dt=1 ms; ~15 s)

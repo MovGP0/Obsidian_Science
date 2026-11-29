@@ -250,7 +250,7 @@ await scene.wait(2);
 **Fig. 1** A box turns about a tilted axis (green) while $θ$ increases from $0$ to $4\pi$, with $R=I+\sinθ\,K+(1-\cosθ)K^2$. The plot shows $\cosθ=(\operatorname{tr}R-1)/2$ (blue) and $\cos(θ/2)=\tfrac12\operatorname{tr}U$ (yellow). At $θ=2\pi$ the box is back in its original orientation and $R=I$, but $U=-I$. Only at $θ=4\pi$ is $U=I$ again.
 
 > [!Note]
-> $SU(2)$ is necessary where the path of rotations matters, not only the final orientation: it distinguishes a $360°$ turn ($U=-I$) from a $720°$ turn ($U=I$); refer to [[Homotopology classes in the Axis-Angle Space]].
+> $SU(2)$ is necessary where the path of rotations matters, not only the final orientation: it distinguishes a $360°$ turn ($U=-I$) from a $720°$ turn ($U=I$); refer to [[Homotopy classes in the Axis-Angle Space]].
 > This applies also to physical problems, like the wave function of an electron.
 
 > [!info]

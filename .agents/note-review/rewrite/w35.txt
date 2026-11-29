@@ -1,0 +1,41 @@
+=== 02 Physics/04 Quantum Field Theory and Particle Physics/01 Quantum Field Theory/09 Renormalization/09.03.03 Vertex Correction Γμ(p′, p) and Anomalous Moment.md
+applied: new motivation section (g-2 problem, physical picture, 3-step plan); (9.62) replaced by the correct fermion-line order gamma^alpha (p'-k+m) gamma^mu (p-k+m) gamma^beta without the extra (-i), with the factor count; (9.63) now has -i e^2; (9.67) corrected to Delta = m^2(x+y)^2 - x y q^2 with 2p.p' = 2m^2 - q^2; (9.68)/(9.71) factor order corrected (p'-k factor left of gamma^mu); correct d-dimensional contraction identities (all four); redundant arrow in (9.70) removed; the six corrective callouts deleted (q-arrow figure note, S_F notation note, d-dim charge note kept); new subsection "Extraction of the Pauli form factor" with the 7-step d=4 derivation (contraction, shift, Dirac equation, sorting with sigma identities, Gordon identity, x<->y antisymmetry of the q^mu term, loop integral and prefactor alpha/2pi) giving F2(q^2); new "Comparison with experiment" with the 2023 value a_e = 0.001 159 652 180 59(13), alpha/2pi = 0.001 161 41, difference -1.76e-6 explained by the -0.32848 (alpha/pi)^2 term (-1.77e-6) and the three-loop term (+1.5e-8); new "Dependence on momentum transfer" with theta/sinh theta (checked numerically against the parameter integral at -q^2/m^2 = 0,1,4,10,20), half value near 7 m^2, large-transfer asymptotics; TLDR updated; theta added to the quantities table.
+skipped: none
+graphs: 1 (Fig. 9.3a, F2(q^2)/F2(0) = theta/sinh theta for 0 <= -q^2/m^2 <= 20 with two red numerical check points; checked in the JSXGraph harness)
+manim: 0
+
+=== 02 Physics/04 Quantum Field Theory and Particle Physics/01 Quantum Field Theory/09 Renormalization/09.06.03 Self-Energy Estimate - The Bethe Method.md
+applied: rewritten as a linear derivation; "equivalence principle" wording replaced by "the high-frequency part is identical for bound and free electrons" and its note dropped; derivation sketch with the subtracted self-energy (2 alpha / 3 pi m^2) sum |p_nm|^2 (E_m-E_n) ln(m/|E_m-E_n|), definition of the average excitation energy, sum rule = (1/2)<nabla^2 V> = 2 pi Z alpha |psi_n(0)|^2, |psi_n(0)|^2 = (Z alpha m)^3/(pi n^3); (9.89) replaced by Bethe's 4 alpha (Z alpha)^4 m /(3 pi n^3) ln(m/<E_n>); checks list (dimensions, sign, 1/n^3, P states, large log); numerical 2S evaluation (prefactor 135.6 MHz, 17.8 Ry -> 1040 MHz, naive ln(1/alpha^2) -> 1335 MHz, modern 16.6 Ry -> 1047 MHz); (9.90) replaced by (alpha^5 m / 6 pi)[ln(1/alpha^2) + C']; source formulas and the three corrective notes removed; historical value (about 1000 MHz in 1947, modern 1058 MHz) added; units/higher-order note and Remark 9.4 kept; TLDR and quantities table updated (E_n, <E_n>, p_nm, V, Z, Ry, h).
+skipped: none
+graphs: 0
+manim: 0
+
+=== 02 Physics/04 Quantum Field Theory and Particle Physics/01 Quantum Field Theory/11 Functional Integrals/11.02.02 The Free Scalar Field and Gaussian Functional Integrals.md
+applied: finite-dimensional Gaussian integral added as motivation; -i epsilon kept in the source-term display and stated once as implicit afterwards (replaces the "source writes" line); Example 11.4 rewritten as one clean computation (first derivative, second derivative, 1/i^2, result i Delta_F), "source calls"/"next line of the source" passages and the reconciling callout removed; new subsection "Shape of the propagator" (spacelike i Delta_F = m K1(mr)/(4 pi^2 r), short- and long-distance limits); explicit Wick four-point result with three pairings and (2n-1)!! count; TLDR updated; r and Delta_E added to the table. The boxed (11.9) was checked and is already correct (-i/2 exponent).
+skipped: none
+graphs: 1 (Fig. 11.0, log10 of the massive Euclidean propagator K1(x)/x from scipy and the massless 1/x^2 for mr in [0.1, 5]; numbered 11.0 because Fig. 11.1 is the next note's figure; checked in the JSXGraph harness)
+manim: 0
+
+=== 02 Physics/04 Quantum Field Theory and Particle Physics/01 Quantum Field Theory/12 Non-Abelian Gauge Theories/12.06.01 Structure of the One-Loop Calculation.md
+applied: restructured as a linear derivation with a goal section and two routes; Feynman-gauge pole structures of the gluon loop (19/12, -11/6) and ghost loop (1/12, +1/6) showing transversality of the sum (5/3); quark-loop pole -4/3 T_F N_f; Route 1 background-field gauge with Pi_BF = (g^2/16 pi^2)(11/3 C_A - 4/3 T_F N_f) ln(mu^2/(-k^2)), Z_g Z_A^(1/2) = 1, and the screening/antiscreening sign interpretation; Route 2 covariant gauge with Z_3, Z_1 (three-gluon vertex) and Z_g = Z_1 Z_3^(-3/2) where the xi terms visibly cancel, plus the beta-function derivation giving beta_0; all source-convention remarks (factor-two normalization = Z_g coefficients, tadpole vanishing in dim reg, external-momentum arrows) grouped into one callout at the end; TLDR and table updated.
+skipped: none
+graphs: 0
+manim: 0
+
+=== 02 Physics/04 Quantum Field Theory and Particle Physics/02 Elementary Particles/01 Historical Introduction to the Elementary Particles/1.5 Neutrinos (1930-1962).md
+applied: editorial example callout evaluating (1.7) for neutron decay (E = 1.293 MeV, T_max = 0.782 MeV, proton recoil about 0.75 keV) and the tritium endpoint 18.6 keV; explanatory paragraph for the new figure; BOM check (none) and CRLF -> LF; TLDR updated; quantities table: m_n, m_p, T/T_0/T_max, p, N added, the symbol-less keV row replaced. Existing modern-status footnotes kept unchanged.
+skipped: none
+graphs: 1 (Fig. 1.6a, allowed tritium spectrum p E (T0-T)^2 normalized to its maximum near 3.8 keV versus the two-body line at 18.6 keV; Fermi function ignored; label moved after the harness check)
+manim: 0
+
+=== 02 Physics/04 Quantum Field Theory and Particle Physics/02 Elementary Particles/01 Historical Introduction to the Elementary Particles/1.7 The Eightfold Way (1961-1964).md
+applied: editorial example callout with the equal-spacing rule (PDG table, steps 152.6 and 148.8 MeV, predictions 1682/1684/1685 MeV versus measured 1672.45 +- 0.29 MeV, lifetime 0.821e-10 s and why the decay is weak); c unit changed to cm s^-1 to match 1.2, 1.4, 1.5 and 1.P; lifetime row added; TLDR updated; CRLF -> LF (no BOM present). Decuplet labels checked: all correct now (fixed in the earlier pass).
+skipped: [Structure] Fig. 1.11 caption reformatting: it is already a "**Fig. 1.11** ..." paragraph directly below the graph fence, which is the skill's caption format for Graphs blocks.
+graphs: 1 (Fig. 1.11a, decuplet mass versus strangeness with PDG points, least-squares line through S = 0, -1, -2 extrapolated (dashed) to 1685 MeV and the measured Omega- point; labels moved after the harness check)
+manim: 0
+
+=== 02 Physics/04 Quantum Field Theory and Particle Physics/02 Elementary Particles/01 Historical Introduction to the Elementary Particles/1.8 The Quark Model (1964).md
+applied: paragraph on the flux-tube picture (string tension about 1 GeV/fm, breaking near 1 fm) after the confinement update note; manim animation of string breaking; sigma added to the table; TLDR updated; CRLF -> LF (no BOM present).
+skipped: none
+graphs: 0
+manim: 1 (Fig. 1.12a, q-qbar pair with flux tube is pulled apart, the tube breaks into a new qbar-q pair, two mesons relax; about 12 s; ran to completion without errors in the manim-web 0.3.24 harness, final frame shows the two mesons)

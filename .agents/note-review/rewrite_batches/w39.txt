@@ -1,0 +1,54 @@
+=== 02 Physics/05 Relativity and Gravitation/05 Cosmic Relativity/01 The paradigm of Cosmic Relativity and its evidence/01.07 Summary of the Primary Results of Cosmic Relativity.md
+graph: no
+manim: no
+summary: A long catalogue of source claims with several sign and arithmetic errors that the callouts do not cover; it is hard to study in its current form.
+- [Structure] Split the fourteen numbered results into callouts or separate subsections, each with a one-line "shared with standard physics / distinctive claim" tag, and shorten the 47-row quantity table to the symbols that are actually used.
+
+=== 02 Physics/05 Relativity and Gravitation/05 Cosmic Relativity/03 Electrodynamics, light and relativity/03.01.01 Roemer's Method.md
+graph: yes
+manim: yes
+summary: The geometric idea is explained well, but the numerical estimate mixes the one-sided delay with the approach–recession difference and so gets half the intended speed.
+- [Example] Add Roemer's actual observable: the shifts accumulate to about 16–22 minutes over half a year, which is the light-travel time across Earth's orbit ($2\,\unit{AU}/\mechanical{c}\approx1000\,\unit{s}$). This gives a more robust estimate than a single 30 s interval.
+- [Graph] Plot the predicted eclipse-time residual $\delta t(\tau)=[d(\tau)-d_0]/\mechanical{c}$ over one synodic year, with $d(\tau)=|\mathbf r_J-\mathbf r_E|$ for circular orbits (1 AU and 5.2 AU). Overlay the per-interval shift $\mathrm{d}\delta t/\mathrm{d}\tau\cdot T$, so the reader sees the maximum near quadrature.
+- [Manim] Animate Earth and Jupiter orbiting, with Io eclipses as flashes whose light fronts travel to Earth. A running clock shows the intervals getting shorter while Earth approaches and longer while it recedes.
+
+=== 02 Physics/05 Relativity and Gravitation/05 Cosmic Relativity/03 Electrodynamics, light and relativity/03.04 The Speed of Light in Moving Media - Fresnel Drag.md
+graph: yes
+manim: yes
+summary: The drag formula (3.3) and its relativistic check are correct, but the figure caption's fringe-shift scaling and size estimate are wrong.
+- [Example] Add the worked derivation: $\Delta t=\mechanical{L}[1/(\mechanical{c}/\signal{n}-f\mechanical{v})-1/(\mechanical{c}/\signal{n}+f\mechanical{v})]\approx2\mechanical{L}\signal{n}^2f\mechanical{v}/\mechanical{c}^2$ per tube. Here $f=0$, $1-1/\signal{n}^2$ or $1$ gives the three hypotheses (a)–(c) of the lecture.
+- [Graph] Plot the predicted fringe shift against flow speed (0–8 m/s) for no drag, Fresnel drag and complete drag, with Fizeau's 1851 point and the Michelson–Morley 1886 water result.
+- [Manim] Animate the Sagnac-type loop: two counter-propagating wave trains pass through flowing water and come back out of step. A slider switches the drag coefficient between 0, 0.44 and 1.
+
+=== 02 Physics/05 Relativity and Gravitation/05 Cosmic Relativity/03 Electrodynamics, light and relativity/03.05 The Doppler Effect.md
+graph: yes
+manim: yes
+summary: A rich derivation, but it is dense and many formulas carry printed errors that are only listed in a callout; the claim about untested observer motion is outdated.
+- [Structure] Instead of keeping six erroneous printed forms with a separate callout, give corrected forms next to them: Eq. (3.9) should be $\signal{\nu}'\approx\signal{\nu}(1-\mechanical{u}_s/\mechanical{c}+\mechanical{u}_s^2/2\mechanical{c}^2)$, Eq. (3.8) should keep $\mechanical{u}_s$, and Hubble's law should be $cz=H\mechanical{d}$ with 1 Mpc $=3.26\times10^6$ ly. Also state that the standard redshift is $z=(\signal{\nu}-\signal{\nu}')/\signal{\nu}'$.
+- [Graph] Plot $\signal{\nu}'/\signal{\nu}$ against $\beta=u/c$ in $[-0.9,0.9]$ for the classical moving source $1/(1+\beta)$, the classical moving observer $1-\beta$, and the relativistic $\sqrt{(1-\beta)/(1+\beta)}$. Add the transverse curves $\sqrt{1-\beta^2}$ and $1/\sqrt{1-\beta^2}$.
+- [Manim] Animate circular wavefronts from a moving source (bunched in front, stretched behind), then the same for a moving observer in a medium. Finish with the relativistic case, where the time-dilation factor scales the emission period.
+
+=== 02 Physics/05 Relativity and Gravitation/05 Cosmic Relativity/03 Electrodynamics, light and relativity/03.06 Experiments Designed to Detect the Stationary Ether.md
+graph: yes
+manim: yes
+summary: A long but careful Michelson–Morley analysis whose numbers check out; it lacks a fringe-count example, and the frame labels change mid-note.
+- [Example] Add the 1887 numbers: effective arm $\mechanical{L}\approx11\,\unit{m}$, $\signal{\lambda}\approx550\,\unit{nm}$, $\mechanical{v}/\mechanical{c}=10^{-4}$, so the expected shift on a 90° rotation is $2\mechanical{L}\mechanical{v}^2/(\mechanical{c}^2\signal{\lambda})\approx0.4$ fringe. The observed shift was below about 0.01–0.02 fringe. This makes "sufficient sensitivity" concrete.
+- [Simplify] Put the corrected leading term $(\mechanical{L}/\mechanical{c})(\mechanical{v}^2/\mechanical{c}^2)$ directly as the result of Eq. (3.19), and keep the source form only in the callout. As it stands, the reader meets the wrong factor 2 first.
+- [Graph] Plot the predicted fringe shift $N(\alpha)=(\mechanical{L}\mechanical{v}^2/\signal{\lambda}\mechanical{c}^2)\cos2\alpha$ against the apparatus angle α (0–360°) for $\mechanical{v}=30\,\unit{km/s}$. Overlay the observed band of about ±0.01 fringe.
+- [Manim] Animate the interferometer moving through the ether frame: the longitudinal beam lags then catches up, and the transverse beam follows a zig-zag. Then rotate the apparatus 90° and show the predicted fringe motion, followed by the contracted arm that cancels it.
+
+=== 02 Physics/05 Relativity and Gravitation/05 Cosmic Relativity/03 Electrodynamics, light and relativity/03.07 The Trouton-Noble Experiment.md
+graph: no
+manim: yes
+summary: A useful historical account, but the energy and torque argument contains several inconsistencies beyond those listed in the callout.
+- [Example] Give one order-of-magnitude torque estimate with explicit geometry, for example $\mechanical{T}\sim\tfrac12\electric{\epsilon}_0\electric{E}^2\mechanical{A}\mechanical{d}(\mechanical{v}^2/\mechanical{c}^2)$ for plausible plate values. Then compare it with the torsion-fibre sensitivity of the original experiment.
+- [Manim] Animate the suspended capacitor rotating with Earth: the predicted torque $\propto\sin2\mechanical{\theta}$ would make it oscillate at twice the rotation frequency, while the observed orientation stays fixed.
+
+=== 02 Physics/05 Relativity and Gravitation/05 Cosmic Relativity/04 The special theory of relativity and its empirical foundations/04.03.01 The Doppler Effect in the STR.md
+graph: yes
+manim: yes
+summary: The note argues that Einstein's Doppler formula is contradicted by experiment, but this depends on frame-dependent angles and on factual claims that are not correct.
+- [Simplify] Unify the angle symbol: θ in Eqs. (4.17) and (4.19), φ in the text. Say in which frame each angle is measured.
+- [Graph] Plot $\signal{\nu}'/\signal{\nu}$ against the observer-frame angle (0–180°) from Eq. (4.17), and against the source-frame angle from Eq. (4.19), for β = 0.3. The two curves cross 1 at different angles, which shows why "transverse" is frame-dependent.
+- [Manim] Animate a source moving past a detector. Show the photon emitted at 90° in the source frame arriving tilted in the lab, and mark the received frequency in both descriptions.
+

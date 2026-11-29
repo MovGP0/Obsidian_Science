@@ -1,0 +1,58 @@
+=== 02 Physics/01 Classical Mechanics/19 Supplementary Notes/02 Newtonian Mechanics/N-body Problem.md
+graph: yes
+manim: yes
+summary: An informative history, but the force law's index convention contradicts the vault's, the equation of motion is split confusingly, and several links point to the wrong page or nowhere.
+- [Simplify] Replace the three-term equation with an arbitrary extra index $k$ by the standard compact form $m_i\ddot{\vec r}_i=-\sum_{j\ne i}\kappa_{ij}(\vec r_i-\vec r_j)/r_{ij}^n$.
+- [Links] [[Linear momentum]] and [[Angular momentum]] do not resolve to any note; point them to Conservation of Linear Momentum and Conservation of Angular Momentum (or to the chapter notes 05.03 and 05.07). The "Liouville theorem $\rho(r,p,t)$" note should say that Liouville's theorem governs the phase-space density, rather than call it a distribution function.
+- [Graph] Plot a few periods of the figure-eight three-body choreography (Chenciner–Montgomery) or a chaotic three-body run in the $xy$ plane, to show that bounded but non-closed orbits are possible.
+- [Manim] Animate two runs of a planar three-body system from initial conditions that differ by $10^{-6}$, side by side; the orbits track each other at first and then diverge, showing sensitivity and why first integrals are not enough.
+
+=== 02 Physics/01 Classical Mechanics/19 Supplementary Notes/03 Conservation Laws/Conservation of Angular Momentum.md
+graph: yes
+manim: yes
+summary: A one-line stub whose only claim ("no fundamental distinction between linear and angular momentum") is misleading and is not explained.
+- [Simplify] Derive the law: $\vec L=\sum\vec r_i\times\vec p_i$ and $d\vec L/dt=\sum\vec r_i\times\vec F_i^{(e)}$, using internal forces that are central (strong third law). So $\vec L$ is constant when the external torque vanishes.
+- [Example] Add the spinning skater ($I_1\omega_1=I_2\omega_2$) and Kepler's second law (equal areas from $\lvert\vec L\rvert=2m\,dA/dt$) as worked examples.
+- [Graph] Plot an elliptic Kepler orbit with two shaded sectors swept in equal times, to show equal areas.
+- [Manim] Animate a planet on an elliptical orbit sweeping out shaded sectors at equal time intervals, so the sectors are visibly equal in area while the planet speeds up near perihelion.
+
+=== 02 Physics/01 Classical Mechanics/19 Supplementary Notes/03 Conservation Laws/Conservation of Linear Momentum.md
+graph: no
+manim: yes
+summary: Fragmentary notes with a sign or index typo that makes the third law trivial, partial instead of total time derivatives, and an unexplained Lagrangian argument.
+- [Simplify] Expand the Lagrangian part: if $\partial L/\partial x=0$ (x is a cyclic coordinate), the Euler–Lagrange equation gives $\frac{d}{dt}(\partial L/\partial\dot x)=0$, so $p_x$ is conserved. Link to Noethers Theorem and Euler-Lagrange equation.
+- [Example] Add a 1D collision example (e.g. a perfectly inelastic collision $m_1v_1=(m_1+m_2)v_f$) to show the law in use.
+- [Manim] Animate two carts colliding on a track, with a live readout of $p_1$, $p_2$ and $p_1+p_2$; the individual momenta jump while the total stays constant.
+- [Structure] Add frontmatter title and TLDR, remove the stray "----" before the section, and fix "excert" and "on by particle $i$".
+
+=== 02 Physics/01 Classical Mechanics/19 Supplementary Notes/04 Angular Momentum/Hamiltonian formulation of Angular Momentum.md
+graph: no
+manim: yes
+summary: An accessible narrative, but it calls $(\boldsymbol\theta,\mathbf L)$ canonical pairs and uses an orbital Poisson bracket for what its Hamiltonian treats as spin about the center of mass.
+- [Example] Add a concrete coupling example: a dumbbell in a non-uniform gravitational field (gravity-gradient torque), with $\dot{\mathbf S}=-\partial V/\partial\boldsymbol\theta$-type torque, to show the "conversion" in a real case.
+- [Manim] Animate an off-center impulse on a free rod: the center of mass moves off in a straight line while the rod starts spinning. Show the arrows for $\mathbf P$ and $\mathbf L$ appearing from the single impulse $\mathbf J$ and $\mathbf r\times\mathbf J$.
+- [Structure] Use a quoted, more specific title (the current title "Hamiltonian formulation" collides with other notes), and add a TLDR and semantic macros.
+
+=== 02 Physics/01 Classical Mechanics/19 Supplementary Notes/05 Lagrangian Mechanics/Atwood machine.md
+graph: yes
+manim: yes
+summary: A clear step-by-step derivation, but a sign error in the potential term flips the final acceleration, and the constraint is first written with the wrong sign.
+- [Intuition] Add limiting cases: $m_1=m_2$ gives $\ddot x=0$; $m_2\gg m_1$ gives $\ddot x_1\to g$ (free fall); $I/r^2\gg m$ gives $\ddot x\to0$. Note that $I/r^2$ acts as extra inertial mass.
+- [Graph] Plot $\ddot x_1/g=(m_2-m_1)/(m_1+m_2)$ against the mass ratio $m_2/m_1\in[0,5]$, with and without $I/r^2=m_1$.
+- [Manim] Animate the two masses on a pulley, with the pulley rotating and a live acceleration readout; then repeat with a heavy pulley to show the slower motion.
+
+=== 02 Physics/01 Classical Mechanics/19 Supplementary Notes/05 Lagrangian Mechanics/D'Alembert's principle.md
+graph: no
+manim: no
+summary: A short, imprecise description that misses the defining feature of d'Alembert's principle: the virtual work done by constraint forces vanishes.
+- [Example] Work the Atwood machine or a bead on a rotating wire with d'Alembert's principle, showing that the tension or normal force never appears.
+- [Links] Show the step from d'Alembert's principle to the Euler–Lagrange equations, linking Euler-Lagrange equation and Atwood machine. Add frontmatter title and TLDR.
+
+=== 02 Physics/01 Classical Mechanics/19 Supplementary Notes/05 Lagrangian Mechanics/Double pendulum.md
+graph: yes
+manim: yes
+summary: An unfinished derivation marked TODO; several partial derivatives in the table are wrong, and the equations of motion are never stated.
+- [Simplify] Expand $T$ fully to $\tfrac12(m_1+m_2)l_1^2\dot\theta_1^2+\tfrac12m_2l_2^2\dot\theta_2^2+m_2l_1l_2\dot\theta_1\dot\theta_2\cos(\theta_1-\theta_2)$ instead of leaving it in mixed $\dot x,\dot\theta$ form. Then state the two coupled equations of motion and their small-angle normal-mode limit.
+- [Graph] Plot $\theta_1(t)$ and $\theta_2(t)$ for small initial angles (regular, near-periodic) and for large angles (chaotic) with $l_1=l_2=1$ m, $m_1=m_2=1$ kg and $t\in[0,20]$ s, or plot the trajectory on the $(\theta_1,\theta_2)$ torus.
+- [Manim] Animate two double pendulums released from angles that differ by 0.001 rad, side by side with fading traces of the lower bob; they move together at first and then diverge completely, which shows deterministic chaos.
+

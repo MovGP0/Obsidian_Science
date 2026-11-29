@@ -23,7 +23,7 @@ When a path of rotations reaches the boundary, it continues from the antipodal b
 
 ## Loops and their classes
 
-Every sequence of rotations that brings the object back to its original orientation is a loop in this space. The fundamental group of $SO(3)$ is $\mathbb Z_2$, so the loops form exactly two different [[Homotopology#Homotopic classes|homotopy classes]]. Unlike loops around a hole in the plane, these loops have no integer winding number. Only the parity of the number of jumps is invariant.
+Every sequence of rotations that brings the object back to its original orientation is a loop in this space. The fundamental group of $SO(3)$ is $\mathbb Z_2$, so the loops form exactly two different [[Homotopy#Homotopic classes|homotopy classes]]. Unlike loops around a hole in the plane, these loops have no integer winding number. Only the parity of the number of jumps is invariant.
 
 **Two jumps cancel.** Take a loop with two jumps at the boundary points $P$ and $Q$. Slide $Q$ along the boundary toward $-P$. Its partner $-Q$ then slides toward $P$. When $Q$ reaches $-P$, the part of the loop between $-P$ and $Q$ has length zero, and the two jumps cancel. The remaining loop has no jump and can be contracted to the center.
 

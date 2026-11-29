@@ -1,0 +1,41 @@
+=== 02 Physics/03 Quantum Mechanics/01 Mathematical Foundations/03 The Language of Operators/10 Commutators and Operator Algebra/05 Creation and Annihilation Operators.md
+applied: added Strategy and Assumptions sections; inverse relations for x and p; full derivation of a†a = H/(ħω) − 1/2 showing where the −1/2 comes from; number operator; [N,a] = −a and [N,a†] = a†; ladder action, norm ||a|n>||² = n ≥ 0, termination at a|0> = 0, integer n; normalized ladder action a|n> = √n|n−1>, a†|n> = √(n+1)|n+1>; replaced both "The source..." notes with direct statements; updated TLDR and quantity table (V)
+skipped: none
+graphs: 1 (Fig. 10.2, potential with levels n = 0..4 and a/a† arrows)
+manim: 1 (Fig. 10.3, marker going up and down the ladder, stopping at a|0> = 0, with zero-point energy)
+
+=== 02 Physics/03 Quantum Mechanics/01 Mathematical Foundations/Functions of operators, continuous bases, and Gaussian packets.md
+applied: reordered to §1.8 -> §1.9 -> §1.10 -> Gaussian packet with H2/H3 headings and an order overview; replaced "using Mathematica" with hand row reduction for the ω = 2 and ω = 4 eigenvectors; added non-orthogonality of the eigenvectors (<V1|V3> = 1/√10 etc.) and how this differs from the Hermitian theorem; Pauli traces now from Tr(σjσk) = 2δjk; removed handwriting and "the notes" remarks; added momentum amplitude ψ(p), <P> = 0, ΔP = ħ/(√2Δ), ΔXΔP = ħ/2; updated TLDR and quantity table (p, ΔP, ψ(p), ħ)
+skipped: moving the Sakurai Pauli expansion to the Pauli notes (outside the batch; kept here as an H3 example under §1.8)
+graphs: 1 (Fig. 65, |ψ(x)|² and |ψ(p)|² for a = 2, Δ = 0.5, 1, 2 with ±ΔX and ±ΔP marks; kept scanned Fig. 64)
+manim: 0
+
+=== 02 Physics/03 Quantum Mechanics/02 Quantum Mechanics Course/01 The Crisis of Classical Physics/Matter waves, diffraction, and early quantum problems.md
+applied: finished the interval probability (0.125 for 0.50–0.95 nm compared with 0.027 for the strip near x = 0) with interpretation; removed transcription commentary (date, crib sheet, midterm list, handwritten unit and line remarks, "the notes" phrasing); renamed "Blackbody radiation problems" to "Radiation momentum: light absorbed by a mass" and stated the problem; stated temperatures for Tipler 3.12 (3 K, 300 K, 3×10⁴ K) with spectral ranges; added phase and group velocity explanation; updated TLDR and quantity table (k, ω, P(x), L)
+skipped: none
+graphs: 1 (Fig. 14a, P(x) with the shaded strip and wide interval)
+manim: 1 (Fig. 6a, dispersive two-wave sum with a carrier-phase marker at v_ph and an envelope-peak marker at v_gr)
+
+=== 02 Physics/03 Quantum Mechanics/02 Quantum Mechanics Course/01 The Crisis of Classical Physics/Quantization, light, and early atomic models.md
+applied: removed off-topic marginalia (Predator, Spinal Tap, Ohm's-law slope, lab report filename, Igor/MATLAB policy, 2018 date, Big Bang, handwriting remarks) and "the notes" phrasing; moved the Rutherford example 1 substitution directly after example 1 and stated the result (f ≈ 4.0×10⁻⁵); added a sentence on the angular dependence; updated TLDR and quantity table (f, N(θ), n, t, K)
+skipped: none
+graphs: 1 (Fig. 4a, log-scale f(θ) = f(90°)cot²(θ/2) and N(θ)/N(90°) for 7.7 MeV alphas on 1 µm gold, 10°–180°)
+manim: 0
+
+=== 02 Physics/03 Quantum Mechanics/02 Quantum Mechanics Course/03 Measurement, Observables, and Uncertainty/Dirac notation, representations, and quantum uncertainty.md
+applied: reordered to complex numbers -> kets/bras -> inner products -> matrices/transpose/adjoint/inverse -> matrix exercise -> eigenvalue problems -> discrete expansion -> continuous spectrum -> momentum space -> expectation values -> standard deviation -> uncertainty principle; merged the three uncertainty headings into one proof in five steps; removed all handwritten-line remarks and stated correct results; finished the exercise with A^T, the full cofactor matrix, B⁻¹ = C^T/3 and a BB⁻¹ = I check (verified with sympy); removed the I ψ = H⁻¹Eψ sentence; applied mechanical macros to x, x̂, p̂_x, σ_x, σ_px; renumbered Figs. 41/42 to match the new order
+skipped: none
+graphs: 0
+manim: 0
+
+=== 02 Physics/03 Quantum Mechanics/02 Quantum Mechanics Course/06 One-Dimensional Systems/Free particles, finite barriers, and point interactions.md
+applied: removed transcript artifacts (") —" heading, margin note, "OH means office hours", homework problem numbers, handwriting remarks); added one general five-step recipe and merged the twice-stated finite-barrier setup into one pass that follows it; explained tunneling and the thick-barrier limit; restated the problem 2/3 material as a worked example and an identity; finished the centered infinite well (P cos = 0, Q sin = 0, k_n = nπ/a, E_n = n²π²ħ²/(2ma²)) with a link to [[06.03 Infinite Potential Well]]; fixed the quantity table (Ψ in m^-1/2; added m, x, p, v, φ(k), k', L, a, z, z0, σ0); applied mechanical macros to m, x, p̂_x
+skipped: none
+graphs: 2 (Fig. 18a, log T(E/V) for z = 3; Fig. 24, tan z and √(z0²/z² − 1) for z0 = 8 with intersections, which replaces the hand-sketched Fig. 24)
+manim: 1 (Fig. 13a, free Gaussian |Ψ(x,t)|² moving and spreading)
+
+=== 02 Physics/03 Quantum Mechanics/02 Quantum Mechanics Course/06 One-Dimensional Systems/Square-well, oscillator, and tunneling problems.md
+applied: deleted the duplicated cat-norm sentence and the handwriting, red-note, "the notes" and "the source" remarks; replaced the Δx Δp_y / orthogonality paragraph with [x̂, p̂_y] = 0 and no lower bound; completed Expectation values (<x> = L/2, <x²>, Δx, <p> = 0, Δp, ΔxΔp = (ħ/2)√(n²π²/3 − 2)); explained why both barrier exponentials and the B term are kept; updated TLDR and quantity table (p, Δp, Δx, ħ)
+skipped: none
+graphs: 1 (Fig. 20a, ψ_n and |ψ_n|² for n = 1, 2, 3 offset at E_n ∝ n²)
+manim: 0

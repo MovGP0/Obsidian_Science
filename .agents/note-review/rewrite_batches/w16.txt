@@ -1,0 +1,58 @@
+=== 01 Mathematics/13 Topology, Differential Geometry, and Symmetry/01 Elementary Topology/Box counting and random-walk distributions.md
+graph: yes
+manim: yes
+summary: A transcription of lecture pages on box counting, random walks, and maximum likelihood that is mathematically sound in the derivations but misfiled under Topology, interrupted by handwriting commentary, and carrying a wrong physical-quantities table.
+- [Structure] The note is a Mathematical Modeling lecture transcription (fractal dimension, random walks, Lévy flights, MLE) and does not belong in "01 Elementary Topology"; move it near "Model error, random walks, and continuum limits" or a modeling/probability folder and link it from there.
+- [Simplify] Remove or move to a collapsed callout the handwriting remarks ("The handwritten integral limits appear to use...", "A separate line records a theoretical dimension near $1.65$...", "The page marks a time step... The right-hand side is blank"); they interrupt the explanation and the unlabelled $1.65$ value and blank traffic update carry no content.
+- [Graph] Plot $\log N$ against $\log(1/L)$ for the Sierpiński table ($m=0,\ldots,6$) with the fitted line of slope $\log3/\log2\approx1.585$, plus reference lines of slope $1$ and $2$.
+- [Graph] Plot the standard normal density $p(x)$ and its CDF on $x\in[-4,4]$ with the shaded area $P(X\le x)$ at $x=1$, and on a second graph the Cauchy density $1/(\pi(1+x^2))$ against the normal density to show the heavy tails behind the infinite $E[X^2]$.
+- [Manim] Animate the convolution update starting from $C(x,0)=\delta(x)$: bars at $\pm\Delta x$ after one step, $\tfrac14,\tfrac12,\tfrac14$ after two, and the binomial histogram approaching a Gaussian after many steps, to connect the delta calculation with the heat-equation limit.
+
+=== 01 Mathematics/13 Topology, Differential Geometry, and Symmetry/04 Differential Forms and Moving Frames/Exterior Product.md
+graph: yes
+manim: no
+summary: A short legacy stub with incorrect index formulas, no TLDR, and an unquoted title, inconsistent with the careful 23.02 note on the same subject.
+- [Structure] Add a quoted frontmatter title, a TLDR, and write the example with explicit basis bivectors $e_y\wedge e_z$ etc. instead of "$yz$"; link [[23.02 Wedge products]] and consider merging, since the alias "wedge product" duplicates that note.
+- [Graph] Add a 2D graph of two vectors $a,b$ with the shaded oriented parallelogram whose signed area is $a_xb_y-a_yb_x$, with an arrow showing the circulation sense.
+
+=== 01 Mathematics/13 Topology, Differential Geometry, and Symmetry/05 Lie Groups, Quaternions, and Spinors/03 Spinors/01 Rotation/Homotopy classes in the Axis-Angle Space.md
+graph: yes
+manim: yes
+summary: Captures the right idea (two loop classes in $SO(3)$) but the description of the space is vague, the winding-number language is inappropriate, and the class labelling is reversed from convention.
+- [Structure] Label the trivial (even, contractible) class first and the odd class second, and rename the note "Homotopy classes ..." since "Homotopology" is not a standard term.
+- [Links] "[[Vector|Vectors]]" has no target note or alias in the vault; link an existing vector note (e.g. in "03 Linear Algebra/01 Vectors and Bases").
+- [Graph] Add a 2D graph of a disk of radius $\pi$ (a slice of the ball) showing a loop with one antipodal jump and a loop with two jumps, and the two-jump loop being deformed so its jump points meet and cancel.
+- [Manim] Animate the two antipodal jump points of a class-two loop sliding along the boundary until they coincide and the loop contracts to a point, while a class-one loop cannot do so; this is the core argument and is inherently a continuous deformation.
+
+=== 01 Mathematics/13 Topology, Differential Geometry, and Symmetry/05 Lie Groups, Quaternions, and Spinors/03 Spinors/01 Rotation/Homotopy.md
+graph: yes
+manim: no
+summary: Informal definition note that contains a wrong statement about homotopy and generalizes winding numbers beyond where they apply.
+- [Structure] Fix "cluing" (gluing), rename the note to "Homotopy", and add a quoted title and TLDR.
+- [Simplify] Replace "can shrink down to a point whenever they want" and the "CD-shape" explanation with: a cylinder surface deformation-retracts to a circle, so a loop around it cannot be contracted.
+- [Graph] Add a 2D graph of an annulus $1\le r\le2$ with three loops of winding numbers 0, 1, 2 around the hole, matching the table.
+
+=== 01 Mathematics/13 Topology, Differential Geometry, and Symmetry/05 Lie Groups, Quaternions, and Spinors/03 Spinors/01 Rotation/Rotation using Axis-Angle Vector.md
+graph: yes
+manim: yes
+summary: Short informal note with a misleading claim about representing 3D rotations, inconsistent angle symbols, and an imprecise statement of Euler's theorem.
+- [Example] Add the explicit relation to the rotation matrix via [[Rotation using Matrices]] (Rodrigues) and a numeric case, e.g. $\vec Θ=(\pi/2)\hat z$ maps $\hat x\to\hat y$.
+- [Graph] Add a 3D graph of a unit axis $\hat e$, a vector $v$, and its rotated image $Rv$ with the cone traced by the rotation.
+- [Manim] Animate $90°$ about $\hat x$ then $90°$ about $\hat y$ versus the reverse order applied to a box, to show non-commutativity and why axis-angle vectors cannot simply be added.
+
+=== 01 Mathematics/13 Topology, Differential Geometry, and Symmetry/05 Lie Groups, Quaternions, and Spinors/03 Spinors/01 Rotation/Rotation using Matrices.md
+graph: no
+manim: yes
+summary: Long, loosely organized note with several group-theory and computational errors that would mislead readers.
+- [Manim] Animate a 3D box rotated by $R=I+\sinθ\,K+(1-\cosθ)K^2$ as $θ$ goes from $0$ to $4\pi$ about a tilted axis, with the corresponding $SU(2)$ matrix shown reaching $-I$ at $2\pi$ and $I$ only at $4\pi$.
+
+=== 01 Mathematics/13 Topology, Differential Geometry, and Symmetry/05 Lie Groups, Quaternions, and Spinors/03 Spinors/01 Rotation/Rotation using Quaternions.md
+graph: no
+manim: yes
+summary: A stub that gives the $SU(2)$–quaternion correspondence but never shows how a quaternion rotates a vector.
+- [Example] Add the rotation formula $v'=q\,v\,q^{*}$ with $q=\cos(θ/2)+\sin(θ/2)(n_xi+n_yj+n_zk)$ and a worked case ($90°$ about $z$ mapping $i\to j$), which also shows the half-angle behind the double cover.
+- [Links] "[[Quaternion]]" has no target note or alias; the vault note is [[Quaternions]].
+- [Simplify] State that the displayed correspondence $q\mapsto U$ is a group isomorphism from unit quaternions to $SU(2)$, and that $q$ and $-q$ give the same rotation.
+- [Manim] Animate an object rotating about a fixed axis while $q(θ)$ travels a great circle on a stereographically projected $S^3$, reaching $-1$ at $θ=2\pi$ and $+1$ at $4\pi$.
+- [Structure] Add frontmatter with a quoted title and a TLDR.
+

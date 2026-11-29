@@ -1,0 +1,62 @@
+=== 02 Physics/01 Classical Mechanics/09 Constraints, Virtual Work, and d’Alembert’s Principle/09.04 Virtual Displacements.md
+graph: yes
+manim: yes
+summary: The definition is correct, but the key distinction between virtual and actual displacement (frozen time) is stated without intuition and illustrated only for a scleronomic case, where the two coincide.
+- [Example] Add a rheonomic example where virtual and actual displacements differ. For a bead on a rotating rod or a pendulum with a moving pivot, $d\vec r$ contains $(\partial\vec r/\partial t)dt$, while $\delta\vec r$ stays tangent to the frozen constraint.
+- [Intuition] Explain the freezing of time: "imagine stopping the clock, then nudging the system along the constraint as it is at that instant". This explains why ideal reactions are perpendicular to $\delta\vec r$ but not necessarily to $d\vec r$.
+- [Graph] Add a 2D figure of the pendulum circle $x^2+y^2=\ell^2$ with the bob at $\theta=30^\circ$, the tangent vector $\partial\vec r/\partial\theta=(\ell\cos\theta,\ell\sin\theta)$, and the radial cord, showing $\delta\vec r\perp$ cord.
+- [Manim] Animate an expanding ring $|\vec r|=a(t)$ with a bead on it. Show the actual displacement over $dt$ (an outward-tilted arrow) next to the virtual displacement at frozen $t$ (tangent arrow). The ring radius then advances, and the comparison repeats.
+
+=== 02 Physics/01 Classical Mechanics/10 Euler–Lagrange Equations/10.03 Derivation of Lagrange's Equations.md
+graph: no
+manim: no
+summary: The derivation structure is correct, but the central identity is only asserted ("The proof uses …"), and that identity is the conceptual core of the note.
+- [Simplify] Write out the identity proof in 3–4 lines: $m\vec a\cdot\partial_k\vec r=\tfrac{d}{dt}(m\vec v\cdot\partial_k\vec r)-m\vec v\cdot\tfrac{d}{dt}\partial_k\vec r$. Then substitute the two lemmas to obtain $\tfrac{d}{dt}\partial_{\dot q_k}T-\partial_{q_k}T$. The lecture note "Generalized coordinates and the Hamiltonian" already contains this; reuse it.
+- [Simplify] Show the one-line proof of each lemma: $\vec v=\sum_j\partial_j\vec r\,\dot q_j+\partial_t\vec r$, so $\partial\vec v/\partial\dot q_k=\partial\vec r/\partial q_k$ ("cancellation of dots").
+- [Example] End with a one-coordinate check (e.g. the pendulum with $T=\tfrac12m\ell^2\dot\theta^2$ and $Q_\theta=-mg\ell\sin\theta$) to show that the result reproduces the known equation.
+
+=== 02 Physics/01 Classical Mechanics/10 Euler–Lagrange Equations/10.14 Lagrangian and the Galilean Principle of Relativity.md
+graph: no
+manim: no
+summary: Landau's argument is compressed into a few sentences that skip the key assumptions (homogeneity, isotropy, so that $L=L(v^2)$) and the logical step that forces $\partial L/\partial v^2$ to be constant.
+- [Simplify] Restructure in steps. (1) Homogeneity of space and time means $L$ cannot depend on $\vec r$ or $t$. (2) Isotropy then means $L=L(v^2)$. (3) A boost by $\vec V$ gives $\delta L=2(\partial L/\partial v^2)\vec v\cdot\vec V$. (4) This is a total derivative of a function of $(\vec r,t)$ only if $\partial L/\partial v^2$ is constant, so $L=\tfrac12mv^2$.
+- [Intuition] Explain "positive for stability" more precisely: $m>0$ is needed for the action to have a minimum (Landau), equivalently for kinetic energy to be bounded below.
+- [Example] Close the loop with a check: for $L=\tfrac12mv^2$, the boost gives $\delta L=m\vec v\cdot\vec V+\tfrac12mV^2=\tfrac{d}{dt}(m\vec r\cdot\vec V+\tfrac12mV^2t)$. Link 11.09.
+
+=== 02 Physics/01 Classical Mechanics/10 Euler–Lagrange Equations/Generalized coordinates and the Hamiltonian.md
+graph: yes
+manim: yes
+summary: The mathematics is correct, but the note is a raw lecture transcription: personal margin notes, handwriting commentary, duplicated Hamiltonian derivations, uncolored θ, and $\mathcal L$/$\mathcal H$ notation inconsistent with the rest of the chapter.
+- [Structure] Delete transcription artifacts: "A margin reminder says to ask Fana for Friday’s notes", "The margin shows a rotating object with a rate of 22.0 rev/min…", "The handwritten one-dimensional line omits this minus sign…", "The handwriting repeats the $z$ denominator…", and "The notes call the second identity…".
+- [Structure] The sections "Hamiltonian and conservation of energy", "Time derivative of the Lagrangian" and "Hamilton’s equations" each re-derive $dH/dt=-\partial L/\partial t$. Merge them into one derivation followed by the canonical equations.
+- [Example] Extend the free-particle Hamiltonian example to the harmonic oscillator, $H=p^2/2m+\tfrac12kx^2$. Show Hamilton's equations reproducing $m\ddot x=-kx$.
+- [Graph] Add a phase-space plot of harmonic-oscillator trajectories $H(x,p)=E$ for $E=0.5,1,2$ (ellipses, $m=k=1$) as level curves, with flow arrows from $\dot x=p/m$, $\dot p=-kx$.
+- [Manim] Animate the elastic pendulum swinging and stretching, linked to a moving point on its $(x,\theta)$ trajectory. This shows the energy exchange between the radial and angular modes.
+
+=== 02 Physics/01 Classical Mechanics/11 Hamilton's Principle and Symmetries/11.03 Detailed Example of the Brachistochrone.md
+graph: yes
+manim: yes
+summary: The cycloid result and slope parametrization are correct, but the key step from Beltrami to the cycloid is skipped, and the brachistochrone is the classic case where a visual comparison of paths teaches the most.
+- [Simplify] Show the Beltrami step explicitly. With depth $h=y_A-y$, $F=\sqrt{1+h'^2}/\sqrt{2gh}$ gives $h(1+h'^2)=2R$ (constant). Then substitute $h=R(1-\cos\theta)$ to recover the parametric cycloid.
+- [Graph] Plot the straight line, a circular arc and the cycloid from $A=(0,0)$ to $B=(\pi R,-2R)$ with $R=1$. Annotate each with its numerically computed descent time.
+- [Manim] Animate three beads released together on a straight ramp, a circular arc and a cycloid between the same endpoints. The cycloid bead arrives first. Then show the tautochrone: beads released at different heights on the cycloid arrive at the bottom simultaneously.
+- [Structure] The section "Fixed endpoints and the choice of coordinate" is abstract. Either give the depth-as-independent-variable calculation explicitly or shorten it to one sentence with the link.
+
+=== 02 Physics/01 Classical Mechanics/11 Hamilton's Principle and Symmetries/11.07 Noether's Theorem.md
+graph: no
+manim: no
+summary: The statement is correct, but the proof sketch is hard to follow without equations, and the note has no example of computing a charge.
+- [Simplify] Write the proof in equations: $\delta L=\sum_k(\partial_{q_k}L\,\eta_k+\partial_{\dot q_k}L\,\dot\eta_k)\varepsilon$. Use the Euler–Lagrange equations to rewrite this as $\varepsilon\tfrac{d}{dt}\sum_kp_k\eta_k$, then set it equal to $\varepsilon\dot f$ to get $\dot Q=0$.
+- [Example] Add one short example inline, such as a free particle under translation $\eta=\hat n$ with $f=0$, giving $Q=\vec p\cdot\hat n$. Point to 11.08 for the others.
+- [Intuition] Add a one-sentence takeaway: "If shifting the system along a direction costs nothing, the momentum along that direction never changes". Note also that the theorem needs a continuous symmetry; a discrete one like parity gives no conserved charge of this kind.
+
+=== 02 Physics/01 Classical Mechanics/11 Hamilton's Principle and Symmetries/Variational paths and the brachistochrone.md
+graph: yes
+manim: yes
+summary: A careful transcription of lecture notes with correct derivations, but it reads as commentary on handwritten sketches, and its quantity table contains conflicting and irrelevant entries.
+- [Simplify] Remove the "sketch shows", "handwritten" and "birthday lecture" remarks from the main text, or move them into a single source-note callout, so the derivations read as standalone exposition.
+- [Intuition] Before the brachistochrone setup, explain why the straight line is not fastest: a steeper initial drop gains speed early, which pays off over the longer path. A comparison table of descent times (line, circle arc, cycloid) would help.
+- [Graph] 2D plot comparing a straight line, a quarter circle and the cycloid $\mechanical{x}=\mechanical{a}(1-\cos\theta)$, $\mechanical{y}=\mechanical{a}(\theta-\sin\theta)$ for $\theta\in[0,\pi]$ between the same endpoints ($\mechanical{a}=1$, downward $\mechanical{x}$ axis), with the computed travel times in the legend.
+- [Manim] Release three beads at once on the line, circle and cycloid tracks and animate them under gravity, showing that the cycloid bead arrives first. Then trace the cycloid as a point on a rolling circle.
+- [Example] For the polar shortest-path section, finish the integral: $\theta-\theta_0=\arccos(\mechanical{k}/\mechanical{r})$, so $\mechanical{r}\cos(\theta-\theta_0)=\mechanical{k}$ is a straight line. Without this step the section never confirms the expected answer.
+

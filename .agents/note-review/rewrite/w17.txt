@@ -1,0 +1,45 @@
+=== 01 Mathematics/13 Topology, Differential Geometry, and Symmetry/05 Lie Groups, Quaternions, and Spinors/03 Spinors/02 Examples from Physics/01 Polarization/Jones Vectors.md
+applied: added frontmatter title, TLDR, and physical-quantities table; semantic macros on all physical quantities; fixed typos and the broken e^{i(π)/(2)} notation; antidiagonal state now uses A_y = 1, φ_y = π instead of a negative amplitude; added intuition (only amplitude ratio and phase difference matter, why a quarter-cycle offset gives a circle); rewrote the handedness explanation (clockwise as seen by the receiver, left thumb rule = helicity) and the Conventions section (time convention and naming convention are two independent sign choices; optics texts name it from the receiver view); clarified the SU(2) remark (180° in space = 360° on the Poincaré sphere) and the Jones-matrix list; manim animation of the field vector and its path as φ_y goes 0 -> π/2 -> π
+skipped: the propagating helix along z in the animation (a projected 3D helix would clutter the 2D scene and push the run time past 20 s; the field-vector path carries the main idea)
+graphs: 0
+manim: 1 (Fig. 1)
+
+=== 01 Mathematics/13 Topology, Differential Geometry, and Symmetry/05 Lie Groups, Quaternions, and Spinors/03 Spinors/02 Examples from Physics/01 Polarization/Poincaré Sphere.md
+applied: frontmatter title corrected to "Poincaré Sphere", TLDR, physical-quantities table; new sections on why the state space is a sphere and on the Stokes parameters S0..S3, with a table of the six states and the proof S1²+S2²+S3² = S0²; angle doubling and the half-angle parametrization (Bloch-sphere link); derivation and check of Q'' (H->A->V->D) and Stokes-based checks of the rotation axes of Q, Q', Q''; existing SVG kept and now has a caption (Fig. 1); final callout rewritten: U(2) acts through SU(2) -> SO(3) after the global phase is dropped (two-to-one, proper rotations only, no reflections), with J J† written in Pauli matrices; fixed broken √{2} LaTeX
+skipped: none
+graphs: 1 (Fig. 2, graph3d unit sphere with six labeled states and the three great circles of Q, Q', Q'')
+manim: 1 (Fig. 3, field ellipse and Stokes point on the great circle while the retardance grows 0 -> 2π)
+rename: 01 Mathematics/13 Topology, Differential Geometry, and Symmetry/05 Lie Groups, Quaternions, and Spinors/03 Spinors/02 Examples from Physics/01 Polarization/Poincaré Sphere.md -> 01 Mathematics/13 Topology, Differential Geometry, and Symmetry/05 Lie Groups, Quaternions, and Spinors/03 Spinors/02 Examples from Physics/01 Polarization/Poincaré Sphere.md
+
+=== 01 Mathematics/13 Topology, Differential Geometry, and Symmetry/05 Lie Groups, Quaternions, and Spinors/03 Spinors/02 Examples from Physics/01 Polarization/Waveplates.md
+applied: frontmatter title, TLDR, physical-quantities table; fast/slow axes and the retardance formula φ = 2πΔn d/λ0; sign-convention callout (diag(1,i) makes y the fast axis in the e^{i(ωt−kz)} convention); stated the rotation convention: G^{-1}QG = R(−45°)QR(45°) is the plate turned by −45° (checked with the eigenvectors Q'A = A, Q'D = iD), and R(θ)QR(−θ) for a plate turned by +θ (gives H -> R); physical reason for H -> L; limiting cases θ = 0, 45°, 90° for the arbitrary-angle formula; fixed typos ("ant", "G^T" vs G^{-1})
+skipped: none
+graphs: 1 (Fig. 1, real field paths for φ = 0, π/4, π/2, 3π/4, π with direction arrows)
+manim: 1 (Fig. 2, plate with growing retardance 0 -> 2π, output ellipse and state marker D -> L -> A -> R -> D)
+
+=== 01 Mathematics/13 Topology, Differential Geometry, and Symmetry/05 Lie Groups, Quaternions, and Spinors/03 Spinors/02 Examples from Physics/Dirac Equation.md
+applied: frontmatter title, TLDR, physical-quantities table; derivation sketch in five steps (mass shell, operators with sign check of p_j = −p^j, Klein–Gordon equation, factorization (γp+mc)(γp−mc) that forces the Clifford relation, why 4x4 matrices, final equation); replaced the dangling "First order in Space-Time" with an explanation; renamed ψ_e/ψ_p to φ/χ and stated precisely when upper/lower components relate to electron/positron (rest frame, order v/c for slow electrons, no split for fast ones); the Spin-Statistics embed now embeds only its Statement section plus a link (the full embed would duplicate that note's TLDR and quantity table)
+skipped: none
+graphs: 0
+manim: 0
+
+=== 01 Mathematics/13 Topology, Differential Geometry, and Symmetry/05 Lie Groups, Quaternions, and Spinors/03 Spinors/02 Examples from Physics/Spin-Statistics-Theorem.md
+applied: frontmatter title "Spin–Statistics Theorem", TLDR, physical-quantities table; the theorem itself (integer spin -> bosons, half-integer -> fermions; assumptions and Pauli 1940); the exchange rule ψ(..,x_j,..,x_i,..) = ±ψ(..,x_i,..,x_j,..); Pauli exclusion as a consequence; link to the 2π sign of spinors in [[Spinors]], marked as an intuitive picture, not a proof
+skipped: none
+graphs: 0
+manim: 0
+
+=== 01 Mathematics/13 Topology, Differential Geometry, and Symmetry/05 Lie Groups, Quaternions, and Spinors/03 Spinors/02 Examples from Physics/Spinors in Physics.md
+applied: frontmatter title, TLDR, physical-quantities table; replaced the nested list with a table (particles, spin, type, field: Dirac spinor, Weyl/Majorana for neutrinos, vector, scalar); notes that the Higgs is not a gauge boson/force carrier in the same sense, that Dirac = two Weyl spinors, and that the graviton is not in the Standard Model; "bispinor field" now restricted to Dirac fermions with Weyl/Majorana for neutrinos; added 2π sign and link to Pauli Exclusion Principle
+skipped: none
+graphs: 0
+manim: 0
+
+=== 01 Mathematics/13 Topology, Differential Geometry, and Symmetry/05 Lie Groups, Quaternions, and Spinors/03 Spinors/02 Examples from Physics/Stern-Gerlach-Experiment.md
+applied: frontmatter title "Stern–Gerlach Experiment", TLDR, physical-quantities table; description of the experiment (inhomogeneous field, F_z = μ_z ∂B_z/∂z, classical continuum prediction vs. two spots, silver 5s electron, μ_z ≈ ∓μ_B); separated the Born rule from the orthogonality conclusion; half-angle state |θ> = cos(θ/2)|↑> + sin(θ/2)|↓> with |↑_x> = (|↑>+|↓>)/√2 and the 360° sign change; sequential z-x-z example with probabilities 1/2 and the return of |↓> (1/8 of the atoms per final spot), plus a prediction check without the middle magnet
+skipped: none
+graphs: 1 (Fig. 1, physical spin direction θ vs. state vector (cos θ/2, sin θ/2), ↑ and ↓ 90° apart in state space)
+manim: 1 (Fig. 2, z -> x -> z magnet sequence as a block diagram with end-view screens showing vertical and horizontal spot pairs and the return of spin-down)
+
+render check: the 3 graph blocks were rendered with a scratchpad copy of graphcheck/index.html, and the 4 manim blocks were run to completion in headless Chrome with manim.html (manim-web 0.3.24). All rendered without errors, and the final frames were inspected. They were not checked in Obsidian reading mode: the shared browser pane was in use by another agent, and Obsidian could not be driven from here.
+note: .agents/skills/obsidian/scripts/Set-ObsidianNoteFormat.ps1 is missing from the repository, so UTF-8 without BOM, LF line endings, and balanced fences and math delimiters were checked with a Python script. All 7 notes pass.

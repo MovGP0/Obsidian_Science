@@ -63,6 +63,6 @@
 02 Physics/03 Quantum Mechanics/02 Quantum Mechanics Course/16 Perturbation Theory/16.06 Radiation Absorption by an Atom.md
 02 Physics/03 Quantum Mechanics/02 Quantum Mechanics Course/16 Perturbation Theory/16.07 Two-Level Dynamics and Rabi Oscillations.md
 02 Physics/03 Quantum Mechanics/02 Quantum Mechanics Course/16 Perturbation Theory/16.08 Perturbation Theory Exercises.md
-02 Physics/03 Quantum Mechanics/02 Quantum Mechanics Course/16 Perturbation Theory/Degenerate perturbation theory and oscillator transitions.md
+02 Physics/03 Quantum Mechanics/02 Quantum Mechanics Course/16 Perturbation Theory/Degenerate perturbation theory and the time-evolution operator.md
 02 Physics/03 Quantum Mechanics/02 Quantum Mechanics Course/16 Perturbation Theory/Einstein coefficients and electric dipole transition rates.md
 02 Physics/03 Quantum Mechanics/02 Quantum Mechanics Course/16 Perturbation Theory/Heisenberg and interaction pictures in perturbation calculations.md

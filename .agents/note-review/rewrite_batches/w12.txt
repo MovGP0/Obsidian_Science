@@ -1,0 +1,18 @@
+=== 01 Mathematics/09 Differential Equations and Dynamical Systems/05 Calculus of Variations/Variational modeling of paths and surfaces.md
+graph: yes
+manim: no
+summary: The Euler–Lagrange, straight-line, and catenary derivations are correct, but the note interleaves an unrelated Lyapunov-exponent project discussion, handwriting remarks, and a quantity table copied from population and diet models.
+- [Structure] Move "Project meeting notes" (rover arm, finite-time Lyapunov estimate, MATLAB averaging) to the chaos material, e.g. [[Entropy and Lyapunov exponents]]; it does not belong under paths and surfaces, and remove grading and presentation remarks.
+- [Example] Finish the symmetric catenoid: $2=C\cosh(1/C)$ has two roots, $C\approx1.697$ and $C\approx0.470$; the areas $2\pi C(1+\tfrac C2\sinh(2/C))$ are $\approx23.97$ and $\approx27.38$, versus $8\pi\approx25.13$ for two flat discs, so the shallow catenoid is the minimizer and the deep one is only stationary.
+- [Intuition] Explain the $(0,0)$–$(1,1)$ failure and the existence threshold: $C\cosh(1/C)$ has minimum $\approx1.509$ (at $C\approx0.834$), so for half-separation 1 no catenoid exists if the end radius is below about $1.51$; the film then breaks into the Goldschmidt solution (two discs joined by an axis segment).
+- [Graph] Plot the two catenary profiles $C\cosh(t/C)$ for $C=1.697$ and $C=0.470$ on $-1\le t\le1$ with end radius 2, and the function $C\cosh(1/C)$ against $C$ on $0.3\le C\le3$ with the horizontal line at 2 showing the two intersections.
+
+=== 01 Mathematics/09 Differential Equations and Dynamical Systems/06 Bifurcations and Chaos/Logistic-map bifurcations and numerical dynamics.md
+graph: yes
+manim: yes
+summary: The logistic fixed-point and stability analysis is correct, but the note mixes it with course logistics, a birthday remark, an age-structured population model, Newton's method, Fibonacci, the Lorenz system, and gradient ascent, and its quantity table is copied from other models.
+- [Structure] Remove the schedule, birthday, and handwriting remarks, and move the age-structured model, Newton's method, Fibonacci, and gradient ascent to their own notes; keep logistic fixed points, cobwebs, the two-cycle, and the Lyapunov sampling idea.
+- [Example] Under "Example with $\beta=3.2$", give the explicit two-cycle $x_\pm=(\beta+1\pm\sqrt{(\beta-3)(\beta+1)})/(2\beta)\approx0.5130,0.7995$, its multiplier $-\beta^2+2\beta+4=0.16$, and the next doubling at $1+\sqrt6\approx3.449$, linking [[Routes to chaos]] where these are derived; quote the accumulation point as $3.5699$.
+- [Graph] Plot the logistic bifurcation diagram ($2.5\le\beta\le4$, 1000 parameter values, last 200 of 1000 iterates) and cobwebs for $\beta=0.5,2,3.2,3.9$ from $x_0=0.1$.
+- [Manim] Animate the cobweb for $\beta$ sweeping from 2.8 to 3.6, showing the fixed point losing stability, the 2-cycle and then the 4-cycle appearing, synchronized with a marker moving along the bifurcation diagram.
+

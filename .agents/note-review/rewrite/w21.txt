@@ -1,0 +1,41 @@
+=== 02 Physics/01 Classical Mechanics/04 Oscillations/Small oscillations and complex amplitudes.md
+applied: intro paragraph and new TLDR; regrouped into "Small oscillations near equilibrium" (pendulum, Hooke, quadratic approximation, cube, radial potential) and "Harmonic oscillator and complex amplitudes"; stability test from the sign of U''(x0) (stable / unstable / undecided); finished the cube example: U''(0)=mg(r-b), upright cube stable only if r>b (cylinder radius larger than half the cube side), physical explanation (rolling raises the center by r theta^2, rotation lowers it by (r+b) theta^2/2), validity limit r|theta|<=b, rocking frequency omega^2=3g(r-b)/(5b^2) from I about the contact point = 5mb^2/3; radial potential: stability and omega=sqrt(2U0/(m lambda R^2)); physical-quantities table cleaned (removed drag, projectile range, flight time, brachistochrone, polar-integral and duplicate k/b/R/T rows; added cylinder radius, r0, velocity, F_tan, I)
+skipped: moving the curl, emf, flux, cylindrical-basis and virtual-work sections to other notes (editing other notes is outside this batch; they are collected in a final section "Related material from the same lecture pages" with a pointer to the vector-calculus, electromagnetism and variational notes); the review's "broken internal links" (the three remaining section links resolve; no other links found)
+graphs: 1 (Fig. 6, U(theta)/(mg) for b=0.5 with r=1 minimum and r=0.3 maximum; Fig. 5 image kept; checked in the JSXGraph harness)
+manim: 0
+
+=== 02 Physics/01 Classical Mechanics/05 Particle Systems, Collisions, and Momentum/05.05 Collisions in Two Dimensions and the Center-of-Mass Frame.md
+applied: intro and assumptions; derivation of V, v_i^CM=(m2/M)v_rel and -(m1/M)v_rel, p^CM=+-mu v_rel; proof that an elastic collision only rotates v_rel (K^CM=p^2/(2mu)); velocity-space construction with the three mass-ratio cases and sin(theta_max)=m2/m1; equal-mass right-angle proof from v1^2=v1'^2+v2'^2+2v1'.v2' and Thales interpretation; numerical case m1=m2, v1=2 m/s, theta*=60 deg (lab +30/-60 deg, speeds sqrt3 and 1 m/s, energy and orthogonality checks); link to 05.11; TLDR and table updated (M, u, p^CM, K^CM, theta_lab, theta_max)
+skipped: none
+graphs: 2 (Fig. 5.1 velocity-space construction m1<m2; Fig. 5.2 m1>m2 with tangent at theta_max; checked in the JSXGraph harness)
+manim: 1 (Fig. 5.3 lab frame and CM frame side by side for the numerical case, final overlay v' = V + u'; ran to completion in the manim-web 0.3.24 harness, about 13 s)
+
+=== 02 Physics/01 Classical Mechanics/05 Particle Systems, Collisions, and Momentum/Momentum, impulse, and collision calculations.md
+applied: intro and new TLDR; peg-pendulum/hill-crest ("Chapter 10"), sled, spring-loop ("Energy", renamed "Spring launch into a vertical loop"), rotational kinematics, rotational examples and moment of inertia collected in a final "Related material from the same lecture pages" section with links to 03.05, 07.02 and the course's energy and rigid-body problem notes; fixed the "##### )" heading; removed the duplicated inelastic-collision example (the first instance, with its figure, is kept and now says "perfectly inelastic collision in one dimension"); airbag intuition (same Delta p over longer time, 0.01 s on concrete gives 80000 N, bag force F_avg+mg ~ 4800 N, average force = equal-area constant force); finished the recoil sketch symbolically (p_N = -(p_e+p_gamma), magnitude, direction, small recoil speed); \mechanical{}/\energy{} macros applied to all quantity symbols (m, v, p, J, F, x_CM, lambda, sigma, mu_k, T, N, omega, alpha, K, ...); image figures renumbered 128-149 in the new reading order; table expanded
+skipped: moving the energy and rotation sections to other notes (outside this batch; collected at the end instead)
+graphs: 1 (Fig. 128a, half-sine impact force for the airbag case with the equal-area 4 kN rectangle; letter suffix keeps the global Kabasares sequence, because the next note starts at Fig. 150; checked in the JSXGraph harness)
+manim: 0
+
+=== 02 Physics/01 Classical Mechanics/05 Particle Systems, Collisions, and Momentum/Rocket momentum, centers of mass, and internal torque.md
+applied: intro paragraph; reordered to collisions -> rocket balance -> rocket equation -> rocket in gravity -> exhaust momentum -> particle system and CM -> rod, wire, cone -> angular momentum -> equal areas -> internal torques -> rotation and moment of inertia; added the rocket-in-gravity solution v(t)=v0+vex ln(m0/(m0-alpha t))-g t and the lift-off condition; semicircular wire: removed the misleading ~2R/3, kept 2R/pi ~ 0.64R, added the semicircular lamina 4R/(3pi) ~ 0.42R with derivation and comparison; strong form of the third law for internal-torque cancellation, magnetic forces as counterexample; table cleaned (removed spring constant, particle diameter, complex coefficients, radial potential, travel time, cycloid and polar-integral rows; added P, m0, ms, mp, tau_z, L_z, a_tan, v0x, v0y)
+skipped: moving the two weak-drag range sections and "Comparing the range formula with scratch work" to the projectile-drag note (outside this batch; collected in a final related-material section with a link to Projectile motion with linear and quadratic drag)
+graphs: 0
+manim: 0
+
+=== 02 Physics/01 Classical Mechanics/06 Gravitation and Motion Under Central Forces/06.05 Two-Body Problem.md
+applied: assumptions; explicit derivation (add and subtract the Newton equations with F21=-F12) and the inverse map r1=R+(m2/M)r, r2=R-(m1/M)r; limiting case m2>>m1 (mu -> m1, Sun-Earth 3e-6); energy form E=1/2 mu rdot^2+U_eff derived here, turning points from E=U_eff, allowed region; centrifugal-barrier interpretation; hydrogen reduced-mass size (0.05 %); TLDR and table updated
+skipped: none
+graphs: 1 (Fig. 6.1, U=-1/r, barrier 1/(2r^2) and U_eff with E=-0.3 (turning points 0.61, 2.72) and E=+0.2 (0.46); checked in the JSXGraph harness)
+manim: 1 (Fig. 6.2, 3:1 masses on similar ellipses about the CM with Kepler timing, then the equivalent relative orbit of mass mu scaled by M/m2=4; ran to completion in the manim-web 0.3.24 harness, about 16 s)
+
+=== 02 Physics/01 Classical Mechanics/06 Gravitation and Motion Under Central Forces/06.06 Keplerian Orbits.md
+applied: link to 06.05; effective-potential reading of the orbit types (circle at the minimum, two turning points for U_eff(r0)<E<0, one for E>=0); written-out Binet step (rdot, rddot, substitution, division); derivation of e from the periapsis energy, E=(alpha/2p)(e^2-1), with the circular check; section headings; Earth-Moon mass-correction example (m/M=0.012, G(M+m) 1.2 % larger, T 27.45 d vs 27.28 d vs measured 27.32 d); table updated (u, C, r_p, rddot)
+skipped: none
+graphs: 1 (Fig. 6.3, conics p=1 for e=0, 0.5, 1, 1.5 with focus at the origin, labelled with the sign of E; checked in the JSXGraph harness)
+manim: 1 (Fig. 6.4, e swept 0 -> 1.5 morphing circle -> ellipse -> parabola -> hyperbola with the energy level rising through U_eff and stage labels; ran to completion in the manim-web 0.3.24 harness, about 17 s; Text.become and VGroup.become did not update in the harness, so the block uses a fixed pool of Line segments and stage texts)
+
+=== 02 Physics/01 Classical Mechanics/06 Gravitation and Motion Under Central Forces/06.10 Virial Theorem.md
+applied: assumptions section (bounded motion, long-time average, power-law potential) and why averages are needed (2K=-U only where r=a on an ellipse); derivation with G_v=p.r; numerical check on an e=0.5 Kepler orbit (<K>=0.5, <U>=-1, verified numerically); worked estimates: circular orbit via 06.09 and an order-of-magnitude galaxy-cluster mass M ~ <v^2>R/G (~1.4e45 kg for illustrative values) with caveats; callout renamed "Applications"; table updated
+skipped: none
+graphs: 1 (Fig. 6.5, K(t), U(t), E over one period of an e=0.5 orbit with <K> and <U> lines; checked in the JSXGraph harness)
+manim: 0

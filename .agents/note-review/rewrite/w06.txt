@@ -1,0 +1,35 @@
+=== 01 Mathematics/06 Probability and Statistics/02 Random Variables and Distributions/Moments and transformations of random variables.md
+applied: removed the Jensen self-link; Pareto remark now says plainly that smaller alpha moves the mean out (worked values) and that the handwritten "alpha small" label is reversed; added Bernoulli entropy endpoint/maximum values; added max/min symmetry and means n/(n+1), 1/(n+1); added chip-example check of Jensen (1/x convex, 4 <= 13/3) with intuition; added intuition paragraph for Y=-ln X; Cauchy CDF branches verified correct (already fixed)
+skipped: none
+graphs: 2 (Fig. 32a Bernoulli entropy; Fig. 45a max/min densities for n=1,2,5)
+manim: 1 (Fig. 53a uniform samples mapped by -ln x into an Exp(1) histogram)
+
+=== 01 Mathematics/06 Probability and Statistics/03 Sampling, Estimation, and Inference/Bootstrap intervals and likelihood examples.md
+applied: replaced broken "##### )" and "**)**" headings (Confidence intervals and the bootstrap; Smoking and the number of cycles to pregnancy; Exponential maximum likelihood; Normal mean with known variance); renamed A/B/C subheadings; added bootstrap intuition; derived the censored geometric MLE (93/415=0.2241, 474/1429=0.3317) and checked the CIs (nonsmoker upper limit 0.356 rounded down in notes); added continuity correction (0.085) and exact binomial (0.0804) to the chip problem and replaced the duplicate in Practice midterm 2 by a short pointer; finished 3a (E[XY]=1/3, E[X]=1/2, E[Y]=2/3, Cov=0, independence); completed the fair-coin test with a z-test and an illustrative example; explained the boundary maximum; updated TLDR
+skipped: none
+graphs: 1 (Fig. 74 computed likelihood theta^-3, replaces the Fig. 74 sketch image embed)
+manim: 1 (Fig. 69a bootstrap resampling with percentile interval)
+
+=== 01 Mathematics/06 Probability and Statistics/03 Sampling, Estimation, and Inference/Joint distributions, covariance, and sampling.md
+applied: removed "##### )" (now "Normalizing a radially symmetric density") and "**)**" (now "Transformation exercises", with a note that numbering skips 2 to 4); merged the duplicate "Joint continuous distributions" definitions and removed the stray bold line with its self-link (survey means moved to the discrete section); finished the f=x+y covariance (E[XY]=1/3, E[X]=E[Y]=7/12, Cov=-1/144) with an interpretation; named the Weibull result (shape alpha, scale 1/lambda) with link to [[Continuous probability models#Weibull distribution]]; descriptive phone-booth subheadings; added Physical quantities table (T, X, mu in min; lambda in min^-1)
+skipped: none
+graphs: 2 (Fig. 55a graph3d surface of f=x+y; Fig. 56a marginal x+1/2)
+manim: 0
+
+=== 01 Mathematics/06 Probability and Statistics/03 Sampling, Estimation, and Inference/Large numbers and normal approximation problems.md
+applied: roulette exact P(S_34>0)=1-(37/38)^34=0.596 vs normal 0.48 with explanation of skew; replaced the five broken headings (Weak law of large numbers; Description and inference; Empirical cumulative distribution function; Practice midterm problems; Review of Chebyshev's inequality and the law of large numbers); removed the duplicated WLLN sentence; replaced the duplicated practice-midterm items 1a-1c, 2, 3 by a summary and link to [[Bootstrap intervals and likelihood examples#Practice midterm 2]] (kept the handwriting correction for item 3); explained the continuity correction with the figure; added uniform-population CLT explanation
+skipped: temperature-unit relabel (41-58 hourly readings are plausible in degrees Fahrenheit; kept as is)
+graphs: 1 (Fig. 62a Bin(41,0.55) bars vs N(22.55,10.1475), shaded X>=21 at 20.5)
+manim: 1 (Fig. 68a exact distribution of the mean of n=1,2,5,30 uniforms morphing to the normal)
+
+=== 01 Mathematics/06 Probability and Statistics/04 Regression, Simulation, and Stochastic Models/Likelihood estimation and Monte Carlo modeling problems.md
+applied: rewrote the variance-derivative step as (1/2)(2pi/(2pi k))=1/(2k); replaced content-free fragments (plot command, crossed-out list, outcome 1/2/3/100 table, margin Bayes rule, N>=m / N(n-1)/2 note) by one source callout and a short bias explanation; removed the remaining self-link; explained the downward bias of the ML variance and the n/(n-1) correction; added RMSE scaling remarks and pi-estimate error size; added Lagrange-condition intuition, a unit-circle example, and the two-team solution p1=w1/(w1+w2) with a numeric example; linked the pairwise-ratings section to it
+skipped: none
+graphs: 1 (Fig. 50a log-log error vs N for Monte Carlo and trapezoid d=1,2,4,8)
+manim: 1 (Fig. 49a Monte Carlo estimate of pi with running estimate and 2-sigma band)
+
+=== 01 Mathematics/06 Probability and Statistics/04 Regression, Simulation, and Stochastic Models/Markov models and population dynamics.md
+applied: six-state model conclusion (state 6 absorbing and reachable, unique stationary distribution (0,0,0,0,0,1), with check); removed the stray E(p1) calculation; collected the handwriting remarks into one source callout; explained why the column product is wrong (entries sum to 1.2); interpretation of hitting times; logistic fastest growth at M/2 with slope alpha M/4; conserved quantity H for predator-prey (general and alpha=delta=1), closed orbits, cycle narrative, period 2 pi/sqrt(alpha delta); physical-quantities table already matched the note's symbols (no change)
+skipped: none
+graphs: 2 (Fig. 55a logistic solution with inflection point; Fig. 58a phase plane with normalized vector field and level-curve orbits)
+manim: 1 (Fig. 58b phase-plane orbit with linked R(t), W(t) time plot)

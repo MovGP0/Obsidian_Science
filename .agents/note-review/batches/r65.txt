@@ -66,4 +66,4 @@
 02 Physics/05 Relativity and Gravitation/05 Cosmic Relativity/16 Paradigms Lost and Found/16.03 Physical Absolute Space and Absolute Time.md
 02 Physics/05 Relativity and Gravitation/05 Cosmic Relativity/16 Paradigms Lost and Found/16.04 Is the Cosmic Gravitational Paradigm the Ultimate Foundation.md
 02 Physics/05 Relativity and Gravitation/05 Cosmic Relativity/16 Paradigms Lost and Found/16.05 Concluding Notes.md
-02 Physics/05 Relativity and Gravitation/05 Cosmic Relativity/Universal Clock of Cosmic Relativity.md
+02 Physics/05 Relativity and Gravitation/05 Cosmic Relativity/FLRW Metric and Cosmic Time.md

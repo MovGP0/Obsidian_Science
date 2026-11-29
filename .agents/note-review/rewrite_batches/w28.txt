@@ -1,0 +1,54 @@
+=== 02 Physics/02 Thermodynamics and Statistical Mechanics/01 Review of Thermodynamics/Thermodynamic equilibrium, work, and the fundamental postulates.md
+graph: yes
+manim: yes
+summary: The isothermal and adiabatic derivations are correct and well checked, but the note reads as a page-by-page notebook transcription with sketch narration and trivia, a wrong Gibbs margin formula, and a physical-quantities table full of symbols from other notes.
+- [Links] The Postulate II link "[[#Statistical thermodynamics with C. Martens|the section on · Statistical thermodynamics ...]]" has a stray "·" and should point to [[#Second law of thermodynamics]]; the link at the end of "Isothermal and adiabatic compression" points to its own section and can be replaced by "above".
+- [Structure] Cut transcription narration and trivia ("The sketch shows ...", room NS2-2208, GitHub reference, the missed January 12 lecture, the Cuba Libre sketch, $\exists/\forall$ reminder) and merge the duplicate isothermal compression (worked twice) and repeated steady-state Earth paragraphs; in "Enthalpy and a Maxwell relation" actually state the resulting relation $(\partial T/\partial V)_S=-(\partial P/\partial S)_V$ instead of only the equal mixed derivatives, and say explicitly in "State functions" that there is no $\Delta Q$ or $\Delta W$.
+- [Graph] Add a $P/P_0$ versus $V/V_0$ plot on $[0.5,1]$ with the isotherm $1/x$ and the adiabat $x^{-5/3}$, shading the areas under each so the reader sees $W_{\mathrm{iso}}=\ln 2\,P_0V_0\approx0.693\,P_0V_0$ versus $W_{\mathrm{ad}}=\tfrac32(2^{2/3}-1)P_0V_0\approx0.881\,P_0V_0$; optional Manim of a piston compressing slowly while a state point traces the isotherm and then the adiabat on the same $PV$ diagram.
+
+=== 02 Physics/02 Thermodynamics and Statistical Mechanics/03 Microcanonical Ensemble/Phase-space counting, ideal gases, and Liouville’s theorem.md
+graph: no
+manim: yes
+summary: The derivations I checked are correct (virial $PV=\tfrac23E_{\mathrm{kin}}$, ball volume, $\Sigma$, the energy representation with $N^{5/3}$, $\mu$, and the 3D-oscillator count), but the note is a notebook transcription with a badly mismatched physical-quantities table, several symbol clashes, and an unfinished Liouville section.
+- [Structure] The Liouville section stops mid-derivation. Finish it by showing $\nabla_\Gamma\cdot\vec v_\Gamma=\sum_i(\partial^2H/\partial q_i\partial p_i-\partial^2H/\partial p_i\partial q_i)=0$, so $dP/dt=\partial_tP+\{P,H\}=0$. Also split this 36 KB note into topical notes (history and thermodynamics review, ideal-gas counting, fluctuations, ergodicity and Liouville), each linked to its chapter counterpart, for example [[03.06.01 Complete Derivation]] and [[03.09.02 Fluctuations in the Microcanonical Ensemble]].
+- [Manim] Animate Liouville's theorem: a small rectangular patch of pendulum initial conditions flows in $(q,p)$ under Hamilton's equations, stretching and shearing while a numerical readout shows its area staying constant. Contrast it with a damped pendulum, whose patch shrinks.
+
+=== 02 Physics/02 Thermodynamics and Statistical Mechanics/04 Canonical Ensemble/Canonical density matrices and imaginary-time kernels.md
+graph: yes
+manim: no
+summary: Lecture transcription with correct kernels and partition functions, but with wrong internal section links, a triple use of the letter A, a padded quantity table, and an off-topic Liouville opening.
+- [Structure] Move the Liouville/continuity paragraph (Poisson bracket and von Neumann equation) to the microcanonical or ensemble-foundations note, or add one sentence explaining why stationarity $[\hat\rho,\hat H]=0$ motivates $\hat\rho=f(\hat H)$.
+- [Graph] Plot the diagonal oscillator density $\rho(x,x)/Z=\sqrt{B/\pi}\,e^{-Bx^2}$ with $B=(m\omega/\hbar)\tanh(\beta\hbar\omega/2)$ for $k_{\mathrm B}T/\hbar\omega=0.1,1,3$, in units of $\sqrt{\hbar/m\omega}$, showing the crossover from the ground-state Gaussian to the classical Boltzmann width.
+
+=== 02 Physics/02 Thermodynamics and Statistical Mechanics/05 Grand Canonical Ensemble/Grand potentials, exchange symmetry, and occupation numbers.md
+graph: yes
+manim: no
+summary: Lecture transcription with correct grand-canonical derivations and a correct dilute-gas estimate ($\lambda^3\sim10^{-24}\,\mathrm{cm^3}$, $z\sim10^{-7}$), but with wrong historical dates, symbol clashes, an inaccurate quantity table, and a loose mixture of topics.
+- [Structure] Split or reorder: the rotor exercise and the repeated spin-½ material belong with [[Classical canonical gases and spin magnetization]]; keep this note focused on grand potential, ideal gas, Bose/Fermi occupations, and exchange symmetry.
+- [Links] Link the Bose and Fermi derivations to [[06.06.01 Derivation]] and [[06.07.01 Derivation]], and the exchange-symmetry section to [[06.01.02 Consequences for the Wavefunction]].
+- [Graph] Replace or supplement the two occupation images with a native plot of $[e^{x}+1]^{-1}$, $[e^{x}-1]^{-1}$ and $e^{-x}$ against $x=\beta(E-\mu)\in[-3,5]$ (BE only for $x>0$).
+
+=== 02 Physics/02 Thermodynamics and Statistical Mechanics/06 Ideal Quantum Gas/Internal molecular modes and the ideal quantum gas.md
+graph: yes
+manim: no
+summary: The derivations are correct (the rotational limits, the small-fugacity virial correction $1\pm n\lambda^3/(2^{5/2}g)$ and $PV=\tfrac23E$ check), but the note mixes transcription commentary into the physics and has several symbol clashes and a wrong quantity table.
+- [Simplify] Move the transcription remarks ("The margin cites Pathria page 142", "The handwritten derivative drops a superscript", "The handwritten prefactor is incomplete", "written $z$ in the notebook") into one source-notes callout so that the physics reads continuously.
+- [Simplify] The "Internal modes of diatomic molecules" section repeats the rotational partition function and limits from "Diatomic molecule". Merge the two, and say clearly that the heat-capacity sketch marked "vibr." with $T_0\approx85\,\mathrm K$ refers to the rotational scale of H₂ ($\theta_{\mathrm{rot}}\approx85\,\mathrm K$, while $\theta_{\mathrm{vib}}\approx6300\,\mathrm K$). Also note that Dulong–Petit is a solid-state law and is only an analogy here.
+- [Graph] Add a native plot of $C/(Nk_B)$ against $T/\theta$ for the rotor (exact sum, showing the overshoot near $T\approx0.8\,\theta_{\mathrm{rot}}$) and for the oscillator, $(x/2)^2/\sinh^2(x/2)$ with $x=\theta_{\mathrm{vib}}/T$. This would complement the hand-drawn Figs. 10–11 quantitatively.
+- [Links] Link the relativistic exercise prompts to [[06.07 Ultrarelativistic Density of States]] and the $PV=\tfrac23E$ result to [[06.01 Pressure and Energy of a Quantum Gas]]. Also use ${\signal{c}}$ for the speed of light as the chapter does, instead of ${\mechanical{c}}$.
+
+=== 02 Physics/02 Thermodynamics and Statistical Mechanics/07 Fermi Gas/Degenerate Fermi gases and the Sommerfeld expansion.md
+graph: no
+manim: no
+summary: The derivations are correct (the Sommerfeld cancellation of even terms, the $\pi^2/8$ and $5\pi^2/8$ coefficients, $A$ and $S$ at low $T$, and the ultrarelativistic $3/4$ factor check), but the note has a symbol clash, a wrong quantity table, and heavy transcription commentary.
+- [Simplify] Collect the transcription remarks ("handwritten volume has an apparent square", "short handwritten box omits", "gold symbol is overwritten", "handwritten power ... differs", "written $z$ in the notebook") in one source-notes callout so that the physics reads continuously.
+- [Links] Link the material to the chapter notes that treat it fully: [[07.03.03 Sommerfeld Expansion]], [[07.03.04 Chemical Potential at Low Temperature]], [[07.09 Further Study - Relativistic Fermi Gas]], and [[07.01 Sirius B - Degenerate Electrons]] for the white-dwarf estimate. Also use ${\signal{c}}$ for the speed of light instead of ${\mechanical{c}}$.
+
+=== 02 Physics/02 Thermodynamics and Statistical Mechanics/08 Bose Gas and Condensation/Bose condensation, photon gases, and phonons.md
+graph: yes
+manim: no
+summary: Transcribed lecture notes whose derivations are correct, but with a badly wrong physical-quantities table, a few historical slips, unmotivated fragments, and no phonon content despite the title.
+- [Simplify] The opening line about an ultrarelativistic Fermi gas, the sentence "The grand canonical factor associated with particle number is $e^{+\beta\mu N}$", and the finite-volume $|\mu|$ estimate at $T_c$ appear without derivation or connection; either derive them in one or two lines or remove them.
+- [Structure] The title promises phonons but the note contains only the heading "Photons and phonons" and no phonon material; either rename the note or add a short Debye section linking to [[08.05.02 Debye Model]] and the Einstein comparison.
+- [Graph] Replace or complement the scanned Fig. 12 with a native plot of $N_0/N=1-(T/T_c)^{3/2}$ and $N_{\mathrm{ex}}/N=(T/T_c)^{3/2}$ for $0\le T/T_c\le1.3$, and the chemical-potential sketch with $\beta\mu(T/T_c)$ computed from $g_{3/2}(z)=\zeta(3/2)(T_c/T)^{3/2}$ for $1\le T/T_c\le3$, showing the quadratic departure from zero.
+

@@ -1,0 +1,43 @@
+=== 01 Mathematics/13 Topology, Differential Geometry, and Symmetry/01 Elementary Topology/Box counting and random-walk distributions.md
+applied: overview list and link to [[Model error, random walks, and continuum limits]] at the top; "Box counting" subsection with the idea (curve/area/volume scaling) and why the log slope gives d; walker algorithm as numbered steps; interpretation of d≈1.58; plain explanation of why the two-point step is a sum of deltas and why the update is a convolution; limiting case Δx²/Δt=D fixed gives C_t=½D C_xx; binomial pattern after n steps; divergence reasons for the x^-2 mean and the Cauchy second moment; all handwriting remarks (uniform step, ditto marks, unlabelled 1.65, σ² in denominator, integral limits, δ(0) shorthand, blank traffic update) moved to one collapsed "Transcription remarks" callout; physical-quantities table corrected (Δx is step length and grid spacing, D description, added C, d, ℓ, X/Y, μ/σ in inches).
+skipped: [Structure] move to a modeling/probability folder not done (brief forbids renames/moves); proposed move: "01 Elementary Topology/" -> "09 Differential Equations and Dynamical Systems/04 Partial Differential Equations/" next to "Model error, random walks, and continuum limits" (filename unchanged), and add a backlink from that note (not in this batch). New figures use letter suffixes (28a, 30a, 36a, 36b) because the Fig. numbers continue across the Kabasares series notes (next note starts at Fig. 40).
+graphs: 3 (Fig. 28a Sierpiński log N vs log(1/L) with slopes 1, 1.585, 2; Fig. 30a normal density, shaded area, and CDF; Fig. 36b normal vs Cauchy densities with x²p(x) integrands)
+manim: 1 (Fig. 36a convolution from δ(x) to binomial bars approaching a Gaussian)
+
+=== 01 Mathematics/13 Topology, Differential Geometry, and Symmetry/04 Differential Forms and Moving Frames/Exterior Product.md
+applied: quoted title "Exterior product a∧b"; TLDR; definition of a bivector in plain words; antisymmetry properties; component formula with explicit sums (j<k form and ½ double-sum form) and explanation of the ½; 3D example with explicit basis bivectors e_y∧e_z, e_z∧e_x, e_x∧e_y; Hodge-dual mapping and ε_ijk with explicit sum; why the cross product exists only in 3D; numerical check; signed-area interpretation in 2D; links to [[23.02 Wedge products]] and [[Cross product]], normalization consistent with 23.02.
+skipped: merge with 23.02 Wedge products not done (structural decision for the owner; this note now links to it and matches its convention).
+graphs: 1 (Fig. 1 oriented parallelogram of a=(3,1), b=(1,2), signed area 5, circulation arrow)
+manim: 0
+
+=== 01 Mathematics/13 Topology, Differential Geometry, and Symmetry/05 Lie Groups, Quaternions, and Spinors/03 Spinors/01 Rotation/Homotopy classes in the Axis-Angle Space.md
+applied: frontmatter title "Homotopy classes in the axis–angle space" and TLDR; precise construction of the axis–angle ball (center = identity, θ≤π, antipodal identification, RP³); removed winding-number language (only jump parity is invariant, π1 = Z2); argument why two jumps cancel and one jump cannot be removed; classes relabelled: Class I = even/trivial/contractible, Class II = odd; worked example 360° (one jump, Class II) vs 720° (two jumps, Class I, belt trick); spinor sign and SU(2) path from I to −I; broken [[Vector|Vectors]] link replaced by [[Vectors - Overview|Vectors]]; links to axis-angle, matrices, quaternions notes.
+skipped: none
+graphs: 1 (Fig. 1 disk slice of radius π with a one-jump loop and a two-jump loop with the deformation arrows)
+manim: 1 (Fig. 2 jump points of the two-jump loop slide together, cancel, loop contracts; one-jump loop rotated, ends stay antipodal)
+rename: Homotopology classes in the Axis-Angle Space.md -> Homotopy classes in the Axis-Angle Space.md
+
+=== 01 Mathematics/13 Topology, Differential Geometry, and Symmetry/05 Lie Groups, Quaternions, and Spinors/03 Spinors/01 Rotation/Homotopy.md
+applied: frontmatter title "Homotopy" and TLDR (alias kept); "cluing" -> "gluing" and the condition "without leaving the space"; free vs based homotopy clarified and film reading of H; simple-connectedness redefined (connected, every loop contractible) with examples; "shrink whenever they want" and CD-shape replaced by the deformation retraction of the cylinder surface onto a circle; winding number restricted to π1=Z spaces, signed (counterclockwise positive), SO(3) parity cross-link; table rewritten for an annulus. Heading "Homotopic classes" kept so the existing anchor link still works.
+skipped: none
+graphs: 1 (Fig. 1 three annuli 1≤r≤2 with loops of winding number 0, 1, 2)
+manim: 0
+rename: Homotopology.md -> Homotopy.md
+
+=== 01 Mathematics/13 Topology, Differential Geometry, and Symmetry/05 Lie Groups, Quaternions, and Spinors/03 Spinors/01 Rotation/Rotation using Axis-Angle Vector.md
+applied: frontmatter title and TLDR; precise Euler theorem (fixed axis); corrected the uniqueness claim (−θ about −ê, 2π periodicity, identity and half-turn exceptions); consistent angle symbol θ throughout; right-hand rule stated; Rodrigues vector formula with explanation and matrix form linked to [[Rotation using Matrices]]; worked example θ⃗=(π/2)ẑ with K, K², R and R x̂ = ŷ; section on non-additivity; angular velocity with semantic macro, linear velocity ω×r; physical-quantities table added.
+skipped: none
+graphs: 1 (Fig. 1 3D axis ê, vector v, rotated Rv, swept cone and arc)
+manim: 1 (Fig. 2 box turned 90° about x then y vs y then x, final R_yR_x ≠ R_xR_y)
+
+=== 01 Mathematics/13 Topology, Differential Geometry, and Symmetry/05 Lie Groups, Quaternions, and Spinors/03 Spinors/01 Rotation/Rotation using Matrices.md
+applied: title and TLDR; column interpretation of R_θ; broken [[Determinant]] links -> [[Determinant of a Matrix|determinant]]; K is the cross-product matrix of the unit axis (was called the axis-angle vector); shear factor condition corrected to k≠0 with reason; explicit SU(2) form U=cos(θ/2)I − i sin(θ/2) ê·σ with U(v·σ)U†=(Rv)·σ (checked numerically) and the 2π/4π behavior; SU(2) note reworded (path of rotations, not orientation); quaternion efficiency claim made concrete; closure written correctly with proof; associativity and length preservation justified; typos fixed; order of factors in the product rule explained.
+skipped: none
+graphs: 0
+manim: 1 (Fig. 1 box turning about a tilted axis for θ 0..4π with cosθ=(trR−1)/2 and cos(θ/2)=½trU, R=I but U=−I at 2π)
+
+=== 01 Mathematics/13 Topology, Differential Geometry, and Symmetry/05 Lie Groups, Quaternions, and Spinors/03 Spinors/01 Rotation/Rotation using Quaternions.md
+applied: frontmatter title and TLDR; [[Quaternion]] -> [[Quaternions|quaternion]]; corrected the q->U matrix (the old matrix [[a+bi, −c+di],[c+di, a−bi]] is an anti-homomorphism, verified numerically) to U = aI − i(bσx+cσy+dσz), consistent with the SU(2) convention of Rotation using Matrices; stated it is a group isomorphism and how to check on i, j, k; rotation formula v'=q v q* with half-angle explanation; worked example 90° about z mapping i to j; double cover (q and −q, −1 at 2π, +1 at 4π).
+skipped: [Manim] stereographic projection of S³ simplified: the animation shows the great circle of q(θ) in the (1,k) plane instead, which carries the same −1/+1 content with robust 2D primitives.
+graphs: 0
+manim: 1 (Fig. 1 object turning about z while q(θ) moves at half speed on a great circle, q=−1 at 2π, +1 at 4π)

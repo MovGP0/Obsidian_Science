@@ -1,0 +1,55 @@
+=== 02 Physics/04 Quantum Field Theory and Particle Physics/01 Quantum Field Theory/02 Classical Field Theory/02.05.04 Rotations and Angular Momentum.md
+graph: no
+manim: no
+summary: The note states a vector transformation sign and then contradicts it in a callout, and cross-references a sign mismatch with (2.38) instead of resolving it, so it is hard to use.
+- [Structure] Fix one spin-current convention for (2.37) and (2.38) across this note and 02.06.02 instead of warning that they differ; state $\partial_\mu\mechanical{S}^{\mu\nu\rho}=\energy{T}^{\nu\rho}-\energy{T}^{\rho\nu}$ here, which follows from (2.37).
+- [Simplify] Give the spin current explicitly in terms of the representation generators of 02.08.04, $\mechanical{S}^{\mu\nu\rho}\propto\partial\energy{\mathcal L}/\partial(\partial_\mu\signal{\phi}^a)\,(S^{\nu\rho})^a{}_b\signal{\phi}^b$ with the coefficient fixed by the chosen convention, so "a spin matrix $\Sigma$" is not left undefined and is not a second name for $S^{\mu\nu}$.
+- [Structure] The title says "Rotations" but the content covers all six Lorentz generators including boosts; mention boosts in the title or TLDR.
+
+=== 02 Physics/04 Quantum Field Theory and Particle Physics/01 Quantum Field Theory/02 Classical Field Theory/02.06.02 The Belinfante–Rosenfeld Tensor.md
+graph: no
+manim: no
+summary: Examples 2.9–2.10 are correct, but two displayed equations are kept in a wrong or inconsistent form with long correction callouts, which makes the note confusing.
+- [Example] Show the scalar metric variation explicitly (using $\delta\sqrt{-g}=-\tfrac12\sqrt{-g}g_{\mu\nu}\delta g^{\mu\nu}$), which is the "direct sign check" the text only describes.
+- [Example] In Example 2.10, show the two-line evaluation of $\energy{\Theta}^{00}$ with $\electric{F}^{0i}=-\electric{E}^i$ and $\electric{F}_{\rho\sigma}\electric{F}^{\rho\sigma}=2(\magnetic{\mathbf B}^2-\electric{\mathbf E}^2)$.
+
+=== 02 Physics/04 Quantum Field Theory and Particle Physics/01 Quantum Field Theory/04 The Dirac Field/04.09.02 Fierz Identities.md
+graph: no
+manim: no
+summary: The displayed identity (4.61) is incorrect as printed (missing tensor weight $\tfrac12$ and wrong axial and pseudoscalar signs), and the note offers only caveats instead of a usable formula.
+- [Simplify] Derive it from the completeness relation $\delta_{ab}\delta_{cd}=\tfrac14\sum_A(\Gamma_A)_{ad}(\Gamma^A)_{cb}$ with $\mathrm{tr}(\Gamma_A\Gamma^B)=4\delta_A^B$; this makes the weights and signs (dual of $\gamma^\mu\gamma^5$ is $-\gamma_\mu\gamma^5$) follow in two lines and replaces the three caveat paragraphs.
+- [Example] Add the classic application: $(V-A)\times(V-A)$ is Fierz invariant, $(\bar\psi_1\gamma^\mu P_L\psi_2)(\bar\psi_3\gamma_\mu P_L\psi_4)=+(\bar\psi_1\gamma^\mu P_L\psi_4)(\bar\psi_3\gamma_\mu P_L\psi_2)$ for anticommuting fields, used to rewrite muon decay in charge-retention form.
+
+=== 02 Physics/04 Quantum Field Theory and Particle Physics/01 Quantum Field Theory/04 The Dirac Field/04.15.01 Constrained Structure of the Hamiltonian Operator.md
+graph: no
+manim: no
+summary: The note repeatedly refers to a "missing companion momentum relation" and a second-class classification without ever writing the complete constraint set or computing anything, so it is hard to follow.
+- [Simplify] Write the full primary set explicitly: $\phi_\alpha=\pi_{\psi,\alpha}-i(\bar\psi\gamma^0)_\alpha\approx0$ and $\chi_\alpha=\bar\pi_\alpha\approx0$ (for $\mathcal L=\bar\psi(i\not\partial-m)\psi$), instead of the two paragraphs that describe this relation only in words.
+- [Example] Compute the mixed constraint bracket $\{\phi_\alpha(\mathbf x),\chi_\beta(\mathbf y)\}_{\mathrm{PB}}\propto i(\gamma^0)_{\beta\alpha}\delta^{(3)}(\mathbf x-\mathbf y)$ (graded bracket, sign per convention) and show the constraint matrix is invertible; this is the actual reason the constraints are second class.
+- [Structure] Remove the paragraph beginning "The missing companion momentum relation in the note above matters operationally" once the constraint is written out; it duplicates the callout.
+- [Simplify] Note that the symmetric Lagrangian $\frac i2(\bar\psi\gamma^\mu\partial_\mu\psi-\partial_\mu\bar\psi\gamma^\mu\psi)$ gives $\bar\pi\neq0$; state which form of $\mathcal L$ is used, since the statement $\bar\pi=0$ depends on it.
+
+=== 02 Physics/04 Quantum Field Theory and Particle Physics/01 Quantum Field Theory/05 The Electromagnetic Field/05.13.03 Vacuum Energy (Cosmological Constant).md
+graph: no
+manim: no
+summary: The note presents a source argument and then refutes it in two callouts, so the reader must reconstruct the correct statement from corrections.
+- [Structure] Lead with the correct statement (two physical modes, $\rho_0=2\cdot\frac12\int\frac{d^3k}{(2\pi)^3}\omega_k\sim\Lambda^4/(8\pi^2)$, removed by normal ordering) and reduce the source's signed $3+1$ count to one short historical callout.
+- [Simplify] Rename $\energy{E}_0$ to an energy-density symbol (e.g. $\rho_0$) since the integral has units $\mathrm{MeV}^4$; the callout explaining the unit mismatch then becomes unnecessary.
+- [Example] Give the cutoff estimate $\rho_0=\Lambda^4/(8\pi^2)$ and compare with the observed dark-energy density $\sim(2.3\,\mathrm{meV})^4$ to show the size of the problem.
+
+=== 02 Physics/04 Quantum Field Theory and Particle Physics/01 Quantum Field Theory/06 Interacting Fields and Perturbation Theory/06.06.03 Formula for Scalar Fields.md
+graph: no
+manim: no
+summary: The main coordinate-space formula is displayed with phases that the note itself says are wrong for its convention, and several callouts correct the source, which makes the theorem hard to use.
+- [Example] Apply the practical formula once to tree-level $\phi^4$ ($Z=1$, $\tilde G_{\mathrm{amp}}=-i\lambda$) to recover $i\mathcal M=-i\lambda$ from 06.05.04.
+
+=== 02 Physics/04 Quantum Field Theory and Particle Physics/01 Quantum Field Theory/09 Renormalization/09.03.02 Vacuum Polarization Πμν(q).md
+graph: yes
+manim: no
+summary: The final result (9.57), the $-\alpha/(3\pi\bar\epsilon)$ pole, the running formula and the electron-only value $\alpha^{-1}(M_Z)\approx134.5$ all check, but the main line reproduces three wrong source equations ((9.53)–(9.55)) followed by corrective notes, which makes the central transversality cancellation hard to follow.
+- [Structure] Replace (9.53)–(9.55) by the correct forms, $I_1=-\frac{i}{(4\pi)^{d/2}}\frac d2\Gamma(1-d/2)\Delta_\Pi^{d/2-1}=\frac{d}{d-2}\Delta_\Pi I_2$ and $(2/d-1)I_1=-\Delta_\Pi I_2$, and delete the three "as printed" notes; the cancellation of the $g^{\mu\nu}$ terms is the key check and should read cleanly.
+- [Simplify] Write (9.50)–(9.51) with $d^d\ell$, include the $(4\pi)^\epsilon$ factor in the first line of the $\Pi(q^2)$ expansion, and fix the arrows in the SVG instead of keeping the momentum-routing note; this removes three more source callouts.
+- [Example] Add the limits of $\Pi_R(q^2)=-\frac{2\alpha}{\pi}\int_0^1x(1-x)\ln\frac{m^2}{m^2-x(1-x)q^2}dx$: $\Pi_R\approx-\frac{\alpha}{15\pi}\frac{q^2}{m^2}$ for $|q^2|\ll m^2$ (Uehling term) and $\Pi_R\approx\frac{\alpha}{3\pi}[\ln(-q^2/m^2)-5/3]$ for $-q^2\gg m^2$, which connects (9.57) to (9.61).
+- [Graph] Plot $\alpha^{-1}_{\rm eff}(Q)=\alpha^{-1}[1-\Pi_R(-Q^2)]$ for the electron loop with $Q$ from $10^{-2}m_e$ to $M_Z$ on a log axis, overlay the leading-log line $\alpha^{-1}-\frac{2}{3\pi}\ln(Q/m_e)$, and mark the value $\approx134.5$ at $M_Z$.
+- [Intuition] Instead of "the source calls the following expression a Compton-scattering amplitude" plus a corrective note, call (9.59) the photon-exchange factor in Coulomb or Møller scattering.
+

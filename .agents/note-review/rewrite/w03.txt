@@ -1,0 +1,41 @@
+=== 01 Mathematics/03 Linear Algebra/01 Vectors and Bases/Basis change.md
+applied: frontmatter title and TLDR; removed leading blank line; index-convention section (lower e_j = basis vectors, upper e^j = dual covectors, v^j/alpha_j); defined B (e'_j = B^i_j e_i, columns = new basis in old basis); regrouped the unchanged equations under "covariant: basis vectors and covector components" and "contravariant: dual basis and vector components"; short derivation of why the rules are opposite and why alpha(v) is invariant; 2D worked example e'_1=2e_1, e'_2=e_1+e_2 (B, B^-1, v=(3,2)->(1/2,2), alpha=(1,1)->(2,2), alpha(v)=5 in both, dual basis check); links to 05.03, 11.06, 18.01
+skipped: none
+graphs: 0
+manim: 0
+
+=== 01 Mathematics/03 Linear Algebra/01 Vectors and Bases/Cross product.md
+applied: quoted title and TLDR; geometric properties (magnitude |a||b|sin(theta) = parallelogram area, orthogonality, right-hand rule, anticommutativity, parallel case, pseudovector under point reflection); explicit formal determinant; one x,y,z convention in the skew matrix [a]_x (was a_1,a_2,a_3); defined Levi-Civita symbol; worked example a=(2,0,0), b=(1,2,0) -> (0,0,4); link to Vector calculations and geometric products; kept Exterior Product note
+skipped: none
+graphs: 1 (Fig. 1, graph3d: a, b, hatched parallelogram of area 4, a×b; checked in the JSXGraph harness, bounds3d made cubic because the plugin scales each 3D axis to the box)
+manim: 0
+
+=== 01 Mathematics/03 Linear Algebra/01 Vectors and Bases/Scalar Product.md
+applied: quoted title (a·b), TLDR, intro with link to 05.05 Dot products; stated that the component formula needs an orthonormal basis and differs from the Hadamard product; sign of a·b vs angle type; a·a=|a|^2; worked example with projection length
+skipped: none
+graphs: 0
+manim: 0
+
+=== 01 Mathematics/03 Linear Algebra/01 Vectors and Bases/Vector product.md
+applied: title changed to "Geometric product ab" (alias "Geometric product"), TLDR, note that "vector product" usually means the cross product with links to Cross product and Vector calculations and geometric products; explained scalar and bivector parts and the rule aa=|a|^2; fixed "orthorgonal", "an quaternion", "Qaternion", "2d", bivector subscript; quaternion mapping reordered to (1, xy, zx, yz) to match i=e_xe_y, j=e_ze_x, k=e_ye_z; checked i^2=-1 and ij=k; new section on why the 2D product is a complex number ((e_xe_y)^2=-1, rotor cos+sin e_xe_y rotates v counterclockwise by right multiplication); explained VGA
+skipped: file rename to "Geometric product ab" (a file-system rename does not update incoming links and the review/tracker tooling uses the path; title and alias changed instead)
+graphs: 0
+manim: 1 (Fig. 1, rotor rotating v=(2,1) through 90 and 180 degrees with labels v e_xe_y and v(e_xe_y)^2=-v; ran to completion in the manim-web 0.3.24 harness, about 15 s)
+
+=== 01 Mathematics/03 Linear Algebra/02 Matrices, Linear Maps, and Systems/Scaling Matrices.md
+applied: frontmatter title and TLDR; meaning of s_i>1, 0<s_i<1, s_i<0 (reflection), s_i=0; negative determinant = odd number of negative factors, diag(-1,-1) is a 180 degree rotation; 2D worked example; explained why homogeneous coordinates are used; replaced the relativity claim with a general n-dimensional statement; related-transformations section linking Skewing Matrices
+skipped: "it's" to "its" (no such text left in the note)
+graphs: 1 (Fig. 1, unit square and its images under diag(2, 0.5) and diag(-1, 1); bounds narrowed to [-1.6, 2.6] x [-0.5, 1.6] because the lower half of [-2, 2.5]^2 would be empty; checked in the JSXGraph harness)
+manim: 0
+
+=== 01 Mathematics/03 Linear Algebra/03 Determinants and Eigenvalues/Determinant of a Matrix.md
+applied: frontmatter title and TLDR; removed leading blank line; links to 10.06 Determinants and trace and Determinants and oriented area; clearer first paragraph (signed area/volume factor); bullet formatting of the first callout and sign remark; fixed orthogonal-matrix callout (orthogonal matrices always have det ±1, det -1 is O(n)\SO(n), det not ±1 means not orthogonal); geometric meaning and worked example for 2x2; Sarrus explanation; M_ij defined as submatrix and minor, expansion along any row/column, Gaussian elimination hint; renamed "Volume of a Vector Space" to "Volume spanned by vectors" and rewrote the garbled bullets (nonzero det <=> linearly independent)
+skipped: none
+graphs: 0
+manim: 0
+
+=== 01 Mathematics/03 Linear Algebra/04 Inner Products, Quadratic Forms, and Factorizations/Hermitian Conjungate.md
+applied: frontmatter title "Hermitian conjugate" with aliases (Hermitian Conjugate, Conjugate transpose), TLDR; fixed spelling "Conjungate" in all text; motivation (z*z=|z|^2); explicit sum form of J†J; properties section ((AB)†=B†A†, (cA)†=c*A†, Hermitian, unitary); row vectors in examples as bmatrix, cos^2/sin^2 in LaTeX, J_2 transpose counterexample; rewrote the garbled final note as norm preservation under unitary (rotation) matrices; links to 10.09 and 11.09
+skipped: file rename to "Hermitian Conjugate" (a file-system rename does not update incoming links, such as the tracker, and the review tooling uses the path; title and alias changed instead)
+graphs: 0
+manim: 0

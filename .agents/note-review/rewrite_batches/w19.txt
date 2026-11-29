@@ -1,0 +1,66 @@
+=== 02 Physics/01 Classical Mechanics/01 Point Particle Kinematics/01.05 Motion in Two and Three Dimensions.md
+graph: yes
+manim: yes
+summary: Correct results, but the parabola is asserted rather than derived and there is no trajectory figure or discussion of the 45° optimum.
+- [Simplify] Derive the trajectory equation explicitly by eliminating $t$: $\mechanical{y}=\mechanical{x}\tan\mechanical{\alpha}-\dfrac{\mechanical{g}\mechanical{x}^2}{2\mechanical{v}_0^2\cos^2\mechanical{\alpha}}$, which justifies "the path is a parabola".
+- [Graph] Plot trajectories $\mechanical{y}(\mechanical{x})$ for $\mechanical{v}_0=\quantity{20}{m\,s^{-1}}$, $\mechanical{g}=\quantity{9.81}{m\,s^{-2}}$ and $\mechanical{\alpha}=15^\circ,30^\circ,45^\circ,60^\circ,75^\circ$ on $x\in[0,42]$ m, showing that complementary angles share the same range and $45^\circ$ is maximal.
+- [Intuition] Explain why $\sin(2\mechanical{\alpha})$ peaks at $45^\circ$ (trade-off between flight time $\propto\sin\mechanical{\alpha}$ and horizontal speed $\propto\cos\mechanical{\alpha}$), and add the limiting cases $\mechanical{\alpha}\to0$ and $\mechanical{\alpha}\to90^\circ$.
+- [Manim] Animate a projectile tracing its parabola while its velocity vector and the separate $\mechanical{v}_x$ (constant) and $\mechanical{v}_y$ (linearly decreasing) component arrows update, showing independence of horizontal and vertical motion.
+
+=== 02 Physics/01 Classical Mechanics/01 Point Particle Kinematics/01.08 Motion in Polar Coordinates.md
+graph: yes
+manim: yes
+summary: Correct but dense; the basis-vector derivatives and the second differentiation are stated without the intermediate algebra or geometric picture.
+- [Simplify] Show the derivation of $\dot{\hat e}_r=\mechanical{\dot\theta}\hat e_\theta$ from $\hat e_r=(\cos\mechanical{\theta},\sin\mechanical{\theta})$, and write out the product-rule step for $\mechanical{\vec a}$ (four terms before collecting), as the companion note "Vector kinematics and moving polar bases" already does.
+- [Intuition] Explain the $2\mechanical{\dot r}\mechanical{\dot\theta}$ term physically: half comes from the radial velocity being rotated, half from $\mechanical{r}\mechanical{\dot\theta}$ increasing as $\mechanical{r}$ grows (e.g. walking outward on a merry-go-round). Calling it "kinematic Coriolis term" without this explanation is confusing before rotating frames are introduced.
+- [Manim] Animate a point moving on the Archimedean spiral with the local $\hat e_r,\hat e_\theta$ arrows rotating with it, and show the acceleration vector split into its radial and transverse components.
+- [Graph] Plot the spiral $\mechanical{r}=\mechanical{c}\mechanical{\theta}$ for $\mechanical{\theta}\in[0,4\pi]$ (curve type polar/parametric $x=c\theta\cos\theta$, $y=c\theta\sin\theta$) with velocity vectors at a few points.
+- [Example] Add a limiting-case check: $\mechanical{r}=\mathrm{const}$ recovers the circular-motion result of 1.6 ($-\mechanical{R}\mechanical{\omega}^2\hat e_r+\mechanical{R}\mechanical{\alpha}\hat e_\theta$).
+
+=== 02 Physics/01 Classical Mechanics/01 Point Particle Kinematics/01.10 Kinematics in Rotating Reference Frames.md
+graph: no
+manim: yes
+summary: Correct formulas, but the transport theorem is stated without derivation and the Coriolis term lacks intuition.
+- [Simplify] Derive the transport theorem in two lines: write $\vec A=\sum A_i'\hat e_i'$, differentiate, and use $\dot{\hat e}_i'=\mechanical{\vec\omega}\times\hat e_i'$; also show where the factor 2 in the Coriolis term comes from (one $\mechanical{\vec\omega}\times\mechanical{\vec v}\,'$ from each application of the theorem).
+- [Manim] Animate a ball rolling straight outward on a rotating turntable: in the inertial view its path is straight, in the co-rotating view it curves; show both side by side with the Coriolis acceleration arrow in the rotating view.
+- [Intuition] Give a number for the Coriolis acceleration at Earth's surface (e.g. $2\mechanical{\omega}_T\mechanical{v}\approx\quantity{1.5\times10^{-3}}{m\,s^{-2}}$ for $\mechanical{v}=\quantity{10}{m\,s^{-1}}$) to complement the centrifugal estimate.
+- [Simplify] Fold the "Source wording" callout into the example: say directly that rotation accounts for about $\quantity{0.034}{m\,s^{-2}}$ of the $\approx\quantity{0.05}{m\,s^{-2}}$ equator–pole difference and Earth's oblateness for the rest.
+
+=== 02 Physics/01 Classical Mechanics/01 Point Particle Kinematics/Kinematics, projectiles, and circular motion problems.md
+graph: yes
+manim: no
+summary: A faithful transcription of handwritten course notes; arithmetic is mostly correct, but it is disorganised, contains course-admin and personal details, and its quantities table belongs to a different note.
+- [Structure] Remove the opening course-admin paragraph (instructor name and email, grading weights); it is personal data and not physics. Also remove fragments such as the scientific-notation arithmetic and the unit-conversion homework (1.23–1.54) or move them to a separate "units" note.
+- [Structure] Regroup into topic sections (1D kinematics, free fall, vectors, projectiles, circular motion) with each homework problem stated before its solution; problem 4.44 stops at the setup and its solution parts (a)–(c) appear at the top of "Newton’s laws, friction, and drag problems", so move them back here.
+- [Graph] Replace or supplement the scanned figures for the window problem with a native plot of $y(x)=\sqrt3x-0.049x^2$ for $x\in[0,36]$ m and the horizontal line $y=5$ m, marking the two intersections.
+- [Simplify] Use consistent units notation ($\unit{m\,s^{-1}}$ as in the numbered chapters instead of $\unit{m/s}$) and apply semantic macros to symbols that are currently plain ($v_0$, $a$, $t$ in the derivation of $v^2=v_0^2+2a\Delta x$ and in 4.40, 4.44).
+
+=== 02 Physics/01 Classical Mechanics/01 Point Particle Kinematics/Vector kinematics and moving polar bases.md
+graph: yes
+manim: yes
+summary: Correct mathematics (cross-product example and polar acceleration verified), but it is a loosely ordered transcription that mixes vector algebra, work-energy, momentum and polar kinematics, with many references to sketches that are not shown.
+- [Structure] Reorder to match the title: vector algebra (components, dot, cross, $\epsilon_{ijk}$, triple products) → vector derivatives → planar polar basis and acceleration; move the work-energy, incline, and momentum fragments to the Chapter 2/3 problem notes. The "Dot and cross products", "Vector products" and "Expanding vector products" sections repeat each other and can be merged.
+- [Simplify] Delete sentences that describe unseen handwriting or sketches ("The lower sketches contrast another spherical-coordinate labeling...", "The handwriting mixes these two expressions...") or replace them with the actual figure.
+- [Manim] Animate the polar basis: a point moves on a curve, $\hat r$ and $\hat\phi$ rotate with it, and the small change $\Delta\hat r\approx\Delta\phi\,\hat\phi$ is drawn as the angle advances, illustrating $d\hat r/dt=\dot\phi\,\hat\phi$ and $d\hat\phi/dt=-\dot\phi\,\hat r$.
+- [Graph] Add a graph3d figure for the cross-product example $\vec A=(1,2,3)$, $\vec B=(4,5,6)$, $\vec A\times\vec B=(-3,6,-3)$ showing that the result is perpendicular to both.
+- [Structure] Angles $\theta,\phi,\psi$ and $\dot\phi$ are left uncolored here while the numbered notes write $\mechanical{\theta}$ and $\mechanical{\dot\theta}$; apply the macros consistently.
+
+=== 02 Physics/01 Classical Mechanics/02 Newton's Three Laws/02.07 Noninertial Reference Frames.md
+graph: no
+manim: yes
+summary: Correct but brief; centrifugal and Coriolis forces are listed without a simple worked example or intuition, and the Foucault example jumps to the result.
+- [Example] Add a translating-frame example (pendulum hanging in an accelerating car tilts at $\tan\varphi=\mechanical{A}/\mechanical{g}$; apparent weight in an elevator) before the rotating case.
+- [Intuition] Explain the direction of the Coriolis force with a concrete case (northern hemisphere: moving objects deflect to the right; magnitude estimate for a projectile) and why the centrifugal force points away from the axis.
+- [Manim] Animate the Foucault pendulum seen from above: the swing plane fixed in the inertial frame while the floor rotates at $\mechanical{\omega}_T\sin\mechanical{\lambda}$, then switch to the floor's frame where the plane precesses.
+- [Simplify] State the general equation including the frame-origin acceleration and the Euler term, $-\mechanical{m}\mechanical{\vec A}-\mechanical{m}\mechanical{\dot{\vec\omega}}\times\mechanical{\vec r}\,'$, then specialise, so it matches 1.10.
+
+=== 02 Physics/01 Classical Mechanics/02 Newton's Three Laws/02.10 Viscous Drag and Terminal Velocity.md
+graph: yes
+manim: no
+summary: Correct and physically honest (it flags that Stokes drag fails for raindrops), but the $\mechanical{v}(t)$ solution is underived and the regime criterion (Reynolds number) is missing.
+- [Simplify] Show the separation-of-variables derivation of $\mechanical{v}(t)=\mechanical{v}_\infty(1-e^{-t/\tau})$ and verify the limits $t\ll\tau$ ($\mechanical{v}\approx\mechanical{g}t$, free fall) and $t\gg\tau$.
+- [Graph] Plot $\mechanical{v}(t)/\mechanical{v}_\infty$ versus $t/\tau$ on $[0,5]$ for linear drag $1-e^{-t/\tau}$ and for quadratic drag $\tanh(t/\tau_q)$, plus the drag-free line $\mechanical{v}=\mechanical{g}t$, to show the approach to terminal velocity.
+- [Intuition] Introduce the Reynolds number $Re=\mechanical{\rho}_f\mechanical{v}\,2\mechanical{R}/\mechanical{\eta}$ as the criterion for choosing between the two drag laws; for the raindrop $Re\approx10^3$ at $\quantity{6.5}{m\,s^{-1}}$, explaining why the Stokes estimate of $\quantity{121}{m\,s^{-1}}$ fails.
+- [Example] Complete the raindrop example with the quadratic law: $\mechanical{v}_\infty=\sqrt{2\mechanical{m}\mechanical{g}/(\mechanical{\rho}_{\mathrm{air}}\mechanical{C}_d\mechanical{A})}$ with $\mechanical{C}_d\approx0.5$ gives $\approx\quantity{6.6}{m\,s^{-1}}$, close to the measured value.
+- [Structure] The water density is written $\mechanical{\rho}_a$, which reads as "air"; use $\mechanical{\rho}_w$, and give the fluid density in the quadratic law its own subscript.
+

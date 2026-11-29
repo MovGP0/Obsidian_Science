@@ -1,0 +1,41 @@
+=== 02 Physics/01 Classical Mechanics/09 Constraints, Virtual Work, and d’Alembert’s Principle/09.04 Virtual Displacements.md
+applied: TLDR updated; "stop the clock" intuition section (delta r = where the system can go now with frozen constraints, dr = where it actually goes); explained why ideal reactions are perpendicular to delta r but not to dr, link to 09.05; positions written as r_i(q,t); scleronomic vs rheonomic comparison (dr is one of the virtual displacements only when dr/dt partial = 0); pendulum example kept and extended with the check delta r . r = 0; new rheonomic example bead on an expanding ring a(t) with delta r = a delta phi e_phi, dr = a_dot dt e_r + a phi_dot dt e_phi, N . delta r = 0 but N . dr = N a_dot dt, link to 09.11; summary section; quantity table extended (theta_dot, a, phi, N)
+skipped: none
+graphs: 1 (Fig. 1, pendulum circle x²+y²=ℓ² at θ=30°, cord, cord force, tangent δr, right-angle mark; checked in the JSXGraph harness)
+manim: 1 (Fig. 2, expanding ring with bead, two frozen-clock snapshots comparing actual dr (tilted outward) and virtual δr (tangent); ran to completion in the manim-web 0.3.24 harness, about 14 s)
+
+=== 02 Physics/01 Classical Mechanics/10 Euler–Lagrange Equations/10.03 Derivation of Lagrange's Equations.md
+applied: three-step plan; explicit Q_k definition with link to 09.07; velocity expansion including the explicit time term; one-line proofs of Lemma 1 (cancellation of dots) and Lemma 2 (d/dt and d/dq_k commute, via mixed partials); full proof of the kinetic-energy identity by the product rule plus the two lemmas; result with the potential case and link to 10.04; pendulum check (T=½mℓ²θ̇², Q_θ=-mgℓ sinθ gives θ̈=-(g/ℓ) sinθ); link to the lecture note section "Generalized force and Lagrange’s equation"; quantity table extended
+skipped: none
+graphs: 0
+manim: 0
+
+=== 02 Physics/01 Classical Mechanics/10 Euler–Lagrange Equations/10.14 Lagrangian and the Galilean Principle of Relativity.md
+applied: restructured into question + four steps (homogeneity -> L(v), isotropy -> L(v²), first-order boost delta L = 2 dL/d(v²) v.V, why dL/d(v²) must be constant because df/dt is linear in v with (r,t)-dependent coefficients); mass positivity explained as existence of an action minimum / kinetic energy bounded below; finite-boost check delta L = d/dt(m r.V + ½mV²t) with link to 11.09 and 10.08; TLDR and quantity table updated (S, L', V)
+skipped: none
+graphs: 0
+manim: 0
+
+=== 02 Physics/01 Classical Mechanics/10 Euler–Lagrange Equations/Generalized coordinates and the Hamiltonian.md
+applied: removed all transcription artifacts (missing-minus-sign remark, margin rotating object, Fana reminder, repeated z denominator remark, "the notes call", "the sketch"); notation changed from \mathcal L / \mathcal H to \energy{L} / \energy{H} as in the chapter; θ colored as \mechanical{\theta}; quadratic-form indices renamed from ℓ,m to l,j to avoid clashing with pendulum length and mass; merged the three dH/dt derivations ("Hamiltonian and conservation of energy", "Time derivative of the Lagrangian", "Hamilton’s equations") into one energy theorem followed by the canonical equations; moved the quadratic-form section before the Hamiltonian and added Euler's theorem sum q̇_k dT/dq̇_k = 2T; short physical reading of the elastic-pendulum equations; harmonic-oscillator Hamiltonian example with Hamilton's equations reproducing m ẍ = -kx and level-curve discussion; quantity table cleaned (removed drag rate, flight time, rod length, polar constant, unused angles, Δt, K, ω, F_net; added E, p_x, L_z); kept headings that other notes link to
+skipped: none
+graphs: 1 (Fig. 2, phase-plane level curves H=E for E=0.5,1,2 with m=k=1 (circles in this case; text gives general ellipse semi-axes) and clockwise flow arrows; checked in the JSXGraph harness)
+manim: 1 (Fig. 1, elastic pendulum at 2:1 internal resonance (k/m=3g/ℓ) integrated with RK4 in the block, linked to a traced point in the (θ, Δx) plane showing radial-to-angular energy exchange; ran to completion in the manim-web 0.3.24 harness, about 18 s; spring drawn as per-segment Line updaters after a VGroup.become version detached from the bob)
+
+=== 02 Physics/01 Classical Mechanics/11 Hamilton's Principle and Symmetries/11.03 Detailed Example of the Brachistochrone.md
+applied: TLDR updated; intuition why the straight line is not fastest; explicit Beltrami step with depth h=y_A-y giving h(1+h'²)=2R, then substitution h=R(1-cosθ) in three steps to the parametric cycloid; comparison section with analytic cycloid and line times and numerical arc time (line 3.724, arc 3.221, cycloid π in units of sqrt(R/g); verified with scipy); tautochrone explained (s̈ = -(g/4R)s, quarter period π sqrt(R/g); verified numerically for three release heights); shortened "Fixed endpoints and the choice of coordinate" (heading kept because two notes link to it) and linked it to the lecture-note calculation; quantity table extended (h, s0, L, t, ω)
+skipped: none
+graphs: 1 (Fig. 1, line, vertical-start circular arc and cycloid from A=(0,0) to B=(π,-2) m with descent times in the legend; checked in the JSXGraph harness)
+manim: 1 (Fig. 2, three-bead race (cycloid first) then tautochrone with beads released from three heights arriving together; slowed 5x; ran to completion in the manim-web 0.3.24 harness, about 19 s)
+
+=== 02 Physics/01 Classical Mechanics/11 Hamilton's Principle and Symmetries/11.07 Noether's Theorem.md
+applied: TLDR extended with the takeaway; takeaway paragraph incl. continuous vs discrete symmetry with link to 11.11; proof written in three equation steps (direct delta L, Euler–Lagrange to get ε d/dt Σ p_k η_k, compare with ε df/dt); free-particle translation example Q = p.n; short boost example with f ≠ 0 (Q = (p t - m r).n) linking 10.14; pointer to 11.08; quantity table extended
+skipped: none
+graphs: 0
+manim: 0
+
+=== 02 Physics/01 Classical Mechanics/11 Hamilton's Principle and Symmetries/Variational paths and the brachistochrone.md
+applied: removed "sketch shows", "handwritten", "birthday lecture" and sign-slip remarks from the text and collected them in one source-note callout at the top; new section "Why the straight line is not the fastest descent" with prediction and a descent-time table (line, vertical-start circular arc, cycloid); rolling-circle interpretation of the cycloid; finished the polar shortest-path integral (substitution r=b/cos u, θ-θ0=arccos(b/r), r cos(θ-θ0)=b is a straight line; kept the note's constant b instead of k); spring result of Hamilton's principle stated; \mathcal L changed to \energy{L}; quantity table cleaned (removed r vector duplicates, z, r_i, φ, ψ, Δt, K; added θ0, t1, t2) and descriptions made specific; kept the linked headings "Variational problems" and "Integrating the brachistochrone equation"
+skipped: "quarter circle" in the graph suggestion: a quarter circle cannot join endpoints 2a down and πa across, so the circular arc that starts vertically (same as in 11.03) is used
+graphs: 1 (Fig. 1, line, circular arc and cycloid with a=1 and the downward x axis shown as -x, times in the legend; checked in the JSXGraph harness)
+manim: 1 (Fig. 2, three-bead race on line, arc and cycloid, then a circle rolling under the line x=0 tracing the cycloid; ran to completion in the manim-web 0.3.24 harness, about 19 s)

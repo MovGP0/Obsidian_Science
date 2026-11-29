@@ -1,0 +1,43 @@
+=== 02 Physics/03 Quantum Mechanics/02 Quantum Mechanics Course/16 Perturbation Theory/Degenerate perturbation theory and the time-evolution operator.md
+applied: deleted course-logistics paragraphs and page references ("previous page", "bottom of the page"); new title "Degenerate perturbation theory and the time-evolution operator" with intro link to [[Heisenberg and interaction pictures in perturbation calculations]] for oscillator transitions; split into H2 "Degenerate perturbation theory" / "Time-dependent perturbations and the evolution operator" with H3 subsections (was H2 + H5); explained why the nondegenerate ratio fails; added closed-form mixing angle tan2α = 2V12/(V11−V22) and eigenvalues; added avoided-crossing worked example (exact vs second-order levels); added intuition on time ordering and the link to the Dyson series; TLDR and quantity table updated (Δ, v, E±).
+skipped: none
+graphs: 1 (Fig. 0a, avoided crossing: exact ±√(Δ²/4+v²), second-order ±(Δ/2+v²/Δ) and unperturbed ±Δ/2 for Δ∈[−4v,4v]; numbered 0a because the note's existing Fig. 1 comes later; checked in the JSXGraph harness)
+manim: 0
+rename: Degenerate perturbation theory and oscillator transitions.md -> Degenerate perturbation theory and the time-evolution operator.md
+
+=== 02 Physics/03 Quantum Mechanics/02 Quantum Mechanics Course/16 Perturbation Theory/Einstein coefficients and electric dipole transition rates.md
+applied: removed exam and lecture remarks (midterm, February 12 lecture, "Yuri chooses exam problems", "notes repeat the derivation") and the "k_B = 1" remark; merged the two detailed-balance derivations into one (lower state 0, upper state n) with a list of the three processes and the argument that equilibrium requires spontaneous emission; added a section relating per-mode A = B to A21/B21 = ħω³/(π²c³) by mode counting; added a units callout (Gaussian here, SI in 16.06) and the SI form of dP/dΩ; added the (1+cos²θ)/2 pattern for Δm = ±1; split into H2/H3 sections; TLDR and quantity table updated (A21, B21, u(ω), ε0, θ).
+skipped: none
+graphs: 1 (Fig. 19a, polar dipole patterns sin²θ for Δm=0 and (1+cos²θ)/2 for Δm=±1 with z as dipole axis; checked in the JSXGraph harness)
+manim: 0
+
+=== 02 Physics/03 Quantum Mechanics/02 Quantum Mechanics Course/16 Perturbation Theory/Heisenberg and interaction pictures in perturbation calculations.md
+applied: split into "Schrödinger, Heisenberg, and interaction pictures", "Driven oscillator examples", "Dyson series and time ordering", and "Further first-order examples"; moved Sakurai chapter 5, homework 5.28, Landau-Lifshitz and the handwritten-1/2 remark to the Source section; added closed forms for the force step (Poisson |c_n|², |c0|² = exp(−mωx0²/2ħ), coherent-state motion x0(1−cos ωt)) and the closed return amplitude c̃0 with |c̃0|² = exp[−4|α|² sin²(ωt0/2)] (checked against the first-order pulse result in the golden-rule note); added the classical/Ehrenfest check of ⟨x(t)⟩ and the resonance discussion (linear growth, failure of first order); intro list comparing the pictures; TLDR and table updated (α, E_n^pert, θ, c̃0).
+skipped: [Structure] order (1) pictures, (2) Dyson, (3) examples changed to pictures, driven-oscillator examples, Dyson series, further examples, so the series figure numbers stay in order (Fig. 2 before Fig. 3) and the first-order oscillator examples follow the coefficient equations they use.
+graphs: 1 (Fig. 2b, ⟨x⟩ in units F0/(mω0²) vs ω0t ∈ [0,60] for ω/ω0 = 0.5 and 0.95 with the beat envelope; time-axis label moved below the 60 tick after the harness check)
+manim: 1 (Fig. 2a, sudden force step: old and shifted parabola, Gaussian density oscillating rigidly between 0 and 2x0 with |c0|² ≈ 0.32 shown; ran to completion in the manim-web 0.3.24 harness, about 14 s)
+
+=== 02 Physics/03 Quantum Mechanics/02 Quantum Mechanics Course/16 Perturbation Theory/Light–matter coupling, absorption, and induced emission.md
+applied: units callout (SI Maxwell/four-vectors, Gaussian Hamiltonian and rates, table in SI); fixed the φ table description (cA⁰ in SI, A⁰ in Gaussian); replaced "SI normalization of the preceding page" with a reference to the SI four-vector in the same section (it was not another note); removed the midterm line and "the notes give"/"on this page" wording and the handwritten-sign remark; replaced the (2π)⁻³ statement by an explicit three-step derivation from |A|² through u and S to I(ω) that gives the stated Γ_abs (single discrete mode, incoherent band); added a dipole-approximation subsection (e^{−ik·r}≈1, ⟨n|p|i⟩ = imω_ni⟨n|r|i⟩) linking to the Baym 12.1 matrix element; completed the induced-emission argument (detailed balance needs spontaneous emission) with a link to the Einstein-coefficients note; headings H5 to H2/H3, linked the opening second-order section to the golden-rule note; TLDR and table updated (E, B, 𝓔 vectors, r, P_i, P_n, discrete A).
+skipped: none
+graphs: 0
+manim: 0
+
+=== 02 Physics/03 Quantum Mechanics/02 Quantum Mechanics Course/16 Perturbation Theory/Time-dependent transition rates and the golden rule.md
+applied: reordered: general first- and second-order amplitudes first, constant-coupling sine identity moved into the golden-rule derivation, the quadratic-drive sine-envelope fragment moved into "Harmonic perturbation" as an example linked to the interaction-picture note; removed "previous page", "February 9 discussion", handwritten remarks; merged the two golden-rule window paragraphs into one "Time window" paragraph before Fig. 6; added the regimes list, explanation of linear growth, the finished Born cross section dσ/dΩ = m²|Ṽ|²/(4π²ħ⁴) with why L³ cancels; cross-links to the force-pulse closed form and to the second-order slow-switch result; TLDR and table updated (ν±, P, Ṽ).
+skipped: [Graph] "replace" Figs. 4–5: kept both images and added the native plot as a supplement.
+graphs: 1 (Fig. 4a, P = 4 sin²(ΔE t/2)/ΔE² for t = 1, 2, 4 on ΔE ∈ [−10,10] with the 4/ΔE² envelope; checked in the JSXGraph harness, envelope label moved next to the curve)
+manim: 1 (Fig. 6a, kernel P/t for t from 0.3 to 8 over discrete levels of spacing 2 and a slow factor bump, with phase labels "too short", "golden-rule window", "too long"; area kept at 2π by construction (not shaded, to avoid a per-frame area rebuild); ran to completion in the harness, about 18 s)
+
+=== 02 Physics/03 Quantum Mechanics/02 Quantum Mechanics Course/WKB connection formulas, unitarity, and expectation values.md
+applied: new title "WKB connection formulas, unitarity, and expectation values"; heading levels fixed (H2 sections with H3 subsections, no H2 to H5 jump); removed transcription remarks (margin note, handwritten ħ line, boxed properties) and stated the results directly; added why WKB fails at the turning point, the Airy-function check of the connection formula with s = (2m|F|/ħ²)^{1/3}(a−x), the origin of the ½ in the quantization condition and the oscillator example; TLDR and table updated (φ, s, ω).
+skipped: none
+graphs: 1 (Fig. 26b, exact Ai(−s) from scipy as a point curve vs the two WKB asymptotes over s ∈ [−4,10] with the |s|<1 band shaded; checked in the JSXGraph harness)
+manim: 1 (Fig. 26a, z = a + ρe^{iφ} on the upper semicircle with a phase dial for (z−a)^{−1/4} rotating from 0 to −π/4; pointer changed from per-frame become() to rotate() after the harness showed the arrow did not update; about 13 s)
+rename: Quantum rotations, unitarity, and course review calculations.md -> WKB connection formulas, unitarity, and expectation values.md
+
+=== 02 Physics/03 Quantum Mechanics/Hamiltonian of the Hydrogen Atom.md
+applied: added quoted frontmatter title, TLDR, semantic macros, physical-quantities table; replaced "is then given by" with an intro that links [[12.01 Hamiltonian and Separation of Center-of-Mass Motion]] and [[12.07 Fine-Structure and Zeeman Corrections]]; added a size column and sections on α, the Rydberg energy, the fine-structure formula E_nj with the 2P3/2–2P1/2 example (4.5×10⁻⁵ eV, 10.9 GHz), hyperfine size α²(m_e/m_p)Ry with the 21 cm line, and the Lamb shift (not in this Hamiltonian); short physical origin of each term; hyperfine term written as (A/ħ²) I·S for s states so that A is the F=1/F=0 splitting (was A/2 I·S with an undefined A).
+skipped: [Structure] "dimensionally wrong fine-structure formulas": the three formulas (rel, so, Darwin) are dimensionally correct in the current file (probably fixed in the earlier pass), so they were kept; merge into the course chapter not done (note kept as a short overview with links, to keep incoming links).
+graphs: 0
+manim: 0

@@ -1,0 +1,41 @@
+=== 02 Physics/05 Relativity and Gravitation/05 Cosmic Relativity/08 Our Universe/08.04 The Reason Behind the Expansion of the Universe.md
+applied: added a note callout with the standard Newtonian account (comoving sphere, shell/Birkhoff theorem, r'' = -GM(r)/r^2 = -(4piG/3) rho r, which gives (8.16) for p = 0 and Lambda = 0, with a link to Section 8.3.1), and a short statement of where the author disagrees, so readers can compare the two views
+skipped: none (the de Sitter sign/factor problem named in the summary was already explained in the existing text)
+graphs: 0
+manim: 0
+
+=== 02 Physics/05 Relativity and Gravitation/05 Cosmic Relativity/09 Time Dilation and the Twin-Paradox/09.06 The Predictions for Motional Time Dilation.md
+applied: added a short derivation of the equatorial-circuit offset DeltaT = -L(v ± 2u_r)/(2c^2) in the Earth-centred inertial frame, with the factor L/(2c^2) = 0.223 ns per m/s, and a graph of the result
+skipped: none
+graphs: 1 (Fig. 9.1a, eastward and westward DeltaT for v from 0 to 300 m/s with u_r = 465 m/s, L = 40,000 km, gravitational term omitted; values checked in Python, 207 to 274 ns loss eastward and 207 to 140 ns gain westward; labels moved off the curves after the JSXGraph harness check. Numbered 9.1a because the next chapter figure, Fig. 9.2, is in 09.08)
+manim: 0
+
+=== 02 Physics/05 Relativity and Gravitation/05 Cosmic Relativity/10 Cosmic Relativity - The Theory and Its Primary Fundamental Results/10.05 The Gravitational Foundation of Cosmic Relativity.md
+applied: (10.6) now ends with the combined cross term -2v dx dt; added how the off-diagonal component is read off (2 g_0x c dt dx with x^0 = ct, so g_0x = -v/c, and g_00 from the dt^2 term), with a note that the opposite transformation direction gives g_0x = ∓v/c
+skipped: none
+graphs: 0
+manim: 0
+
+=== 02 Physics/05 Relativity and Gravitation/05 Cosmic Relativity/10 Cosmic Relativity - The Theory and Its Primary Fundamental Results/10.07.01 Laws of Dynamics - Newton's Law of Motion.md
+applied: added the explicit longitudinal step gamma m a + gamma^3 m v^2 a/c^2 = gamma^3 m a[(1 - v^2/c^2) + v^2/c^2] = gamma^3 m a via gamma = gamma^3(1 - v^2/c^2); shortened the note box to one line on |Phi_u|; added a paragraph on longitudinal and transverse mass with numbers at 0.5c and 0.9c, and a graph
+skipped: "drop the unexplained sign flip at the end of (10.18)": already removed in the earlier correctness pass
+graphs: 1 (Fig. 10.2a, gamma^3 m and gamma m against v/c from 0 to 0.95, with the rest-mass line; checked in the JSXGraph harness)
+manim: 0
+
+=== 02 Physics/05 Relativity and Gravitation/05 Cosmic Relativity/10 Cosmic Relativity - The Theory and Its Primary Fundamental Results/10.08.03 The Coriolis Force.md
+applied: added a sign check (Omega = Omega z, u = u x gives the force along -y, to the right of the motion, so deflection to the right in the northern hemisphere, linked to 10.09); added a turntable animation with a lead-in paragraph
+skipped: none
+graphs: 0
+manim: 1 (Fig. 10.4d, side-by-side inertial and rotating views of a puck sliding from the centre of a counterclockwise turntable, traced paths, and the Coriolis direction 2m u×Ω as a red arrow perpendicular to the relative velocity; about 12 s; checked in the manim-web 0.3.24 harness: Arrow.become did not follow the puck, so the arrow is a Line plus Polygon that each use become; MathTex labels replaced by Text after a MathJax async failure. Not checked in Obsidian itself)
+
+=== 02 Physics/05 Relativity and Gravitation/05 Cosmic Relativity/10 Cosmic Relativity - The Theory and Its Primary Fundamental Results/10.14 The Unipolar Induction.md
+applied: put the material under three subheadings ("History and experiments", "Standard account for comparison", "The author's two-mechanism model") with a short intro and a three-item summary of the experimental facts; added the standard lab-frame account (EMF = ∫(v×B)·dl = ½BωR², axisymmetric magnet field does not change when the magnet turns) and how it explains all three facts; added the Faraday-disc example (0.1 T, 0.1 m, 3000 rpm gives about 0.16 V); added the expansion of (v ± v_i)^2/(2c^2) that shows how subtracting the common term gives ±v v_i/c^2; updated the TLDR and the physical-quantities table (EMF, rotation rate, radius description)
+skipped: none
+graphs: 0
+manim: 1 (Fig. 10.7a, the three Faraday configurations seen from above (disc turns, magnet turns, both turn) with galvanometer needles that deflect only when the disc turns; about 9 s; checked in the manim-web harness; the EMF label uses Text because MathTex with \mathcal failed with a MathJax async error. Numbered 10.7a because Fig. 10.7 is in 10.10.02 and Fig. 10.8 follows in this note. Not checked in Obsidian itself)
+
+=== 02 Physics/05 Relativity and Gravitation/05 Cosmic Relativity/11 The Crucial Experimental Tests of Cosmic Relativity/11.03.01 The Propagation of Light in a Moving Frame.md
+applied: replaced the source loop table and the four separate note boxes on retained source errors (missing gamma, row a times, 2l+2h, c vs c_w) with one corrected first-order table (apparatus position, O time = GT time, LT time for light) calculated segment by segment, a paragraph that explains the cancellation, and one consolidated note on the source discrepancies; kept the existing correctness note on (11.8)-(11.10); updated the TLDR
+skipped: none
+graphs: 0
+manim: 1 (Fig. 11.2a, the rectangular loop A, b, c, d, a, B moving right at v = 0.2c in frame O with the light pulse and its traced path, and the O-frame time of each leg listed as it ends, ending with the first-order cancellation; about 13 s; checked in the manim-web harness: a VGroup Shift/updater did not move the apparatus, so each part now follows the tracker with its own moveTo updater. Not checked in Obsidian itself)

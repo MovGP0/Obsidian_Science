@@ -1,0 +1,62 @@
+=== 02 Physics/03 Quantum Mechanics/01 Mathematical Foundations/03 The Language of Operators/10 Commutators and Operator Algebra/05 Creation and Annihilation Operators.md
+graph: yes
+manim: yes
+summary: The commutator calculation is correct, but the Hamiltonian factorization and the spectrum are stated without derivation, although the note says they "follow algebraically".
+- [Example] Derive $\hat H=\hbar\omega(\hat a^\dagger\hat a+\tfrac12)$: compute $\hat a^\dagger\hat a=\frac{m\omega}{2\hbar}\hat x^2+\frac{1}{2m\hbar\omega}\hat p^2+\frac{i}{2\hbar}[\hat x,\hat p]$ and show where the $-\tfrac12$ comes from.
+- [Simplify] Add the ladder steps that the introduction describes but the body omits: $[\hat N,\hat a]=-\hat a$, $[\hat N,\hat a^\dagger]=\hat a^\dagger$, $\hat N\hat a|n\rangle=(n-1)\hat a|n\rangle$, $\lVert\hat a|n\rangle\rVert^2=n\ge0$, and termination at $\hat a|0\rangle=0$.
+- [Example] State $\hat a|n\rangle=\sqrt n|n-1\rangle$, $\hat a^\dagger|n\rangle=\sqrt{n+1}|n+1\rangle$, and the inverse relations $\hat x=\sqrt{\hbar/(2m\omega)}(\hat a+\hat a^\dagger)$, $\hat p=i\sqrt{m\hbar\omega/2}(\hat a^\dagger-\hat a)$.
+- [Graph] Plot $V(x)=\tfrac12x^2$ in units of $\hbar\omega$ and $\sqrt{\hbar/(m\omega)}$ for $x\in[-3,3]$ with horizontal lines at $E_n=n+\tfrac12$, $n=0,\dots,4$, and $\hat a^\dagger$/$\hat a$ arrows between neighbouring levels.
+- [Manim] Animate a marker stepping up and down the equally spaced ladder as $\hat a^\dagger$ and $\hat a$ are applied, stopping at $n=0$ where $\hat a|0\rangle=0$, to show termination and the zero-point energy.
+- [Simplify] Replace the two "The source..." notes with direct statements; readers cannot see the source.
+
+=== 02 Physics/03 Quantum Mechanics/01 Mathematical Foundations/Functions of operators, continuous bases, and Gaussian packets.md
+graph: yes
+manim: no
+summary: Mathematically sound transcription of lecture notes (all checked derivations, eigenvectors and Gaussian moments are correct), but out of order, flat in structure, with a wrong physical-quantities table and an incomplete Gaussian example.
+- [Structure] Sections run §1.9, §1.10, then §1.8 (eigenvalue problem), Sakurai 1.2 and Shankar 4.2.4, all as level-5 headings; reorder to §1.8 → §1.9 → §1.10 → Gaussian packet, use H2/H3 headings, and consider moving the Sakurai Pauli expansion to the Pauli formula notes.
+- [Example] The TLDR promises Gaussian wave-packet uncertainty and Fig. 64 shows the momentum amplitude, but the note stops at $\Delta X=\Delta/\sqrt2$; add $\psi(p)=(\Delta^2/(\pi\hbar^2))^{1/4}e^{-ipa/\hbar}e^{-p^2\Delta^2/(2\hbar^2)}$, $\langle P\rangle=0$, $\Delta P=\hbar/(\sqrt2\Delta)$ and the product $\Delta X\Delta P=\hbar/2$.
+- [Intuition] In "Eigenvalues and normalized eigenvectors", note that because $\Omega$ is non-Hermitian its eigenvectors $(1,0,0)$, $(-5,-2,1)/\sqrt{30}$, $(1,0,3)/\sqrt{10}$ are not orthogonal (e.g. $\langle V_1|V_3\rangle=1/\sqrt{10}$), contrasting directly with the preceding Hermitian diagonalization theorem; also replace "using Mathematica" with the one-line hand calculation.
+- [Graph] Plot $|\psi(x)|^2$ and $|\psi(p)|^2$ for the Gaussian packet with $a=2$ and $\Delta=0.5,1,2$ (units $\hbar=1$) side by side, marking $\pm\Delta X$ and $\pm\Delta P$, to replace or complement the scanned Fig. 64 and show the reciprocal widths.
+
+=== 02 Physics/03 Quantum Mechanics/02 Quantum Mechanics Course/01 The Crisis of Classical Physics/Matter waves, diffraction, and early quantum problems.md
+graph: yes
+manim: yes
+summary: Faithful transcription with correct worked numbers, but cluttered with handwriting commentary and has a wrong quantity table, symbol clashes, and an incorrect neutron speed.
+- [Example] Finish the open interval probability: $\int_{0.50}^{0.95}3(1-x)^2\,dx=(0.5)^3-(0.05)^3\simeq0.125$ (with $L=1$ nm), and contrast it with the 0.027 strip near $x=0$.
+- [Manim] Animate the two-wave sum $2A\cos(\tfrac{\Delta k}{2}x-\tfrac{\Delta\omega}{2}t)\cos(k_{\mathrm{avg}}x-\omega_{\mathrm{avg}}t)$ with a carrier crest marker moving at $v_{\mathrm{ph}}$ and an envelope marker at $v_{\mathrm{gr}}$.
+- [Structure] Remove the transcription commentary (handwritten dates, crib sheet, midterm list, "handwritten unit appears..."). Rename "Blackbody radiation problems" (it is a radiation-momentum problem). State the temperatures for Tipler 3.12 parts (b) and (c).
+
+=== 02 Physics/03 Quantum Mechanics/02 Quantum Mechanics Course/01 The Crisis of Classical Physics/Quantization, light, and early atomic models.md
+graph: yes
+manim: no
+summary: Broad lecture transcription with mostly correct derivations, but it has a wrong constant, a wrong integrand, an incomplete example, symbol clashes, and much off-topic marginalia.
+- [Structure] Remove the off-topic marginalia (Predator, Spinal Tap, Ohm's law slope, lab report filename, Igor/MATLAB policy, "date reads 2018") and place the Rutherford substitution directly after example 1 instead of after the Balmer section.
+- [Graph] Plot the Rutherford cumulative fraction $f(\theta)=f(90^\circ)\cot^2(\theta/2)$ and $N(\theta)\propto1/\sin^4(\theta/2)$ on a log scale for $\theta=10^\circ$–$180^\circ$ (7.7 MeV alphas on 1 µm gold), showing the strong forward peaking.
+
+=== 02 Physics/03 Quantum Mechanics/02 Quantum Mechanics Course/03 Measurement, Observables, and Uncertainty/Dirac notation, representations, and quantum uncertainty.md
+graph: no
+manim: no
+summary: A transcription of lecture notes with correct matrix results (AB, BA, $[A,B]$, $\det B=3$, eigenvalues $i,0,1$ verified) but a disordered structure, many "handwritten line" remarks, and an inaccurate quantities table.
+- [Structure] Reorder into a logical sequence (complex numbers, kets and bras, inner products, matrices/transpose/adjoint, Hermitian eigenproblems, expansion in eigenbases, expectation values, uncertainty proof); currently transpose and Hermitian conjugate precede the definitions of matrices and kets, and the uncertainty proof is split across three headings.
+- [Simplify] Remove the editorial remarks about the handwritten notes ("The handwritten line reverses the order…", "The handwritten boxed zero has been corrected", "conflates the coefficient…") and state the correct result directly.
+- [Simplify] Either finish the cofactor computation for $B^{-1}$ (give $B^{-1}$ and verify $BB^{-1}=I$ as the exercise asks) or drop the partial column; the sentence deriving $I\psi=\hat H^{-1}\energy{E}\psi$ adds nothing and can be removed.
+- [Structure] Apply semantic macros consistently: $\mechanical{p}$ is colored but $x$, $\hat x$, $\hat p_x$ are not; use $\mechanical{x}$, $\mechanical{\hat x}$, $\mechanical{\hat p}_x$ as in sibling notes 03.01–03.03.
+
+=== 02 Physics/03 Quantum Mechanics/02 Quantum Mechanics Course/06 One-Dimensional Systems/Free particles, finite barriers, and point interactions.md
+graph: yes
+manim: yes
+summary: The physics checks out (penetration depth 0.20 nm, delta-well R and T, barrier $T^{-1}$, even-state condition all verified), but the note is a lightly edited lecture transcript with stray fragments, repeated derivations, and an unfinished ending.
+- [Structure] Remove transcript artifacts: the heading "##### ) — One-dimensional potentials", "The margin notes quantized energy.", "OH means office hours.", the homework references "Problem 3/problem 2/2.22" without statements, and the notes about corrected handwriting; merge the twice-stated finite-barrier setup (General wavefunctions/Continuity and the numbered recipe) into one pass.
+- [Structure] The centered infinite well section stops after writing the two matching equations; finish it ($\cos(ka/2)=0$ or $\sin(ka/2)=0$, $k_n=n\pi/a$, $E_n=n^2\pi^2\hbar^2/(2ma^2)$) or link to [[06.03 Infinite Potential Well]].
+- [Structure] The physical-quantities table gives $\Psi$ in $\unit{m^{-3/2}}$ "in three dimensions" although the whole note is 1D; give $\unit{m^{-1/2}}$ and add $m$, $\alpha$, $L$, $a$, $z$, $z_0$.
+- [Graph] Under "Finite barrier" plot $T(E/V)$ from the given $T^{-1}$ formula for $z=\sqrt{2mV}L/\hbar=3$ over $0<E/V<1$ (log y-axis), and under "Even functions" plot $\tan z$ and $\sqrt{z_0^2/z^2-1}$ for $z_0=8$ on $0<z<8$ with intersections marked, replacing the hand-sketched Fig. 24.
+- [Manim] After Eq. (3), animate a Gaussian packet's $|\Psi(x,t)|^2$ spreading as the $k$ components dephase, to motivate the $\Psi(x,0)\to\phi(k)\to\Psi(x,t)$ recipe.
+
+=== 02 Physics/03 Quantum Mechanics/02 Quantum Mechanics Course/06 One-Dimensional Systems/Square-well, oscillator, and tunneling problems.md
+graph: yes
+manim: no
+summary: The infinite-well derivation is correct and readable, but the note has a broken quantities table, inconsistent amplitude labels, duplicated sentences, and ends in a one-line stub.
+- [Structure] Delete the duplicated cat-norm sentence ("Each diagonal integral...") and the handwriting remarks ("The handwritten box omits...", "The red note says..."); the "Expectation values" section is a single question, so either complete it (e.g. $\langle x\rangle=L/2$, $\langle x^2\rangle$ for the infinite well) or remove it.
+- [Simplify] The paragraph linking $\Delta x\,\Delta p_y\ge0$ to $\hat{\mathbf x}\cdot\hat{\mathbf y}=0$ is misleading; replace by the statement that $[\hat x,\hat p_y]=0$, so there is no lower bound.
+- [Graph] Under "Infinite square well" plot $\psi_n(x)=\sqrt{2/L}\sin(n\pi x/L)$ and $|\psi_n|^2$ for $n=1,2,3$ offset at $E_n\propto n^2$ on $0\le x\le L$.
+

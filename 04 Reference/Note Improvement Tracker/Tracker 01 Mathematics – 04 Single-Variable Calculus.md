@@ -905,7 +905,7 @@ Correct and carefully convention-aware (the Bernoulli and Euler values, recurren
 
 ### N0273
 
-Note: [[Taylor and Maclaurin series problems|Taylor and Maclaurin series problems]]  
+Note: [[Convergence tests and Taylor series problems|Taylor and Maclaurin series problems]]  
 Priority: high · Graph: yes · Manim: yes
 
 The mathematics that is present is correct, but the note has a wrong physical-quantities table, unfinished exercises, many transcription meta-comments, and a title that does not match its mixed content of convergence tests and Taylor series.

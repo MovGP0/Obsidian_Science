@@ -1,0 +1,48 @@
+=== 02 Physics/07 Astrophysics and Cosmology/Advanced stellar burning, polytropes, and compact stars.md
+graph: yes
+manim: no
+summary: A page-by-page transcription that keeps many handwritten errors, flags some of them in callouts, and has no clear line of argument from burning stages through degeneracy to the Chandrasekhar mass.
+- [Graph] Plot Lane–Emden solutions $\omega(z)$ for $n=0,1,1.5,3,5$ on $0\le z\le10$, marking $z_{3/2}=3.65$ and $z_3=6.90$, to replace the hand sketch in Fig. 24. Optionally add a log-log plot of the white-dwarf mass–radius relation $M\propto R^{-3}$ approaching the Chandrasekhar limit.
+
+=== 02 Physics/07 Astrophysics and Cosmology/Cosmic Background Microwave Radiation.md
+graph: yes
+manim: no
+summary: A two-line stub without frontmatter or TLDR, with a mis-ordered title and a transposed temperature value.
+- [Structure] Rename to "Cosmic microwave background" (standard word order), add quoted frontmatter title, TLDR and quantity table, and use `\thermal{T}` with `\unit{K}`. Update the incoming links in "05 Cosmic Relativity/00 Acronyms.md" and "04 Reference/Note Improvement Tracker.md". Alternatively, turn it into a short hub that links to [[Cosmic energy components and thermal equilibrium]], [[Cosmological horizons, photon multipoles, and density spectra]] and [[Comptonization and the Sunyaev–Zeldovich effect]].
+- [Graph] If expanded, add the blackbody $B_\nu(T_0)$ for 1–1000 GHz with its peak at 160.2 GHz. It could also show the $T\propto1+z$ scaling.
+
+=== 02 Physics/07 Astrophysics and Cosmology/Metric Tensor of the Universe.md
+graph: no
+manim: no
+summary: A short stub with three factual errors that duplicates the FRW metric section of another note and lacks the vault's required frontmatter, TLDR and quantities table.
+- [Structure] Add the quoted frontmatter title, TLDR, Source and Physical quantities table, and either merge into or link to [[General relativity and the expanding-universe metric#Metric of the expanding universe]]; use one time convention ($x^0=t$ with $g_{00}=-c^2$, or $x^0=ct$ with $g_{00}=-1$) consistently.
+
+=== 02 Physics/07 Astrophysics and Cosmology/Post-main-sequence evolution, mass loss, and shell burning.md
+graph: no
+manim: yes
+summary: Largely a transcription of sketches and margin remarks rather than an explanation, with several questionable physics statements and a quantities table merged from many unrelated notes.
+- [Structure] Remove the MACHO anecdote, "BS!" and tick-mark descriptions and rewrite as a narrative (core contraction, mirror principle, shell burning, helium ignition); state the assumed $L$ ratio of 10 in the Earth example (at the RGB tip $L\sim2000L_\odot$ gives ~1900 K) and note later HD 140283 ages (~12–13.7 Gyr) that remove the tension with 13.8 Gyr.
+- [Manim] Move a point along a $1M_\odot$ track on the HR diagram with an inset cross-section showing core contraction, hydrogen shell burning, envelope expansion, the helium flash and the horizontal branch.
+
+=== 02 Physics/07 Astrophysics and Cosmology/Star formation and main-sequence lifetimes.md
+graph: yes
+manim: no
+summary: The note is a fragmentary transcription with stray fragments and margin jokes, several wrong or outdated physics statements, a table copied from other notes, and no lifetime formula despite its title.
+- [Structure] The note opens with leftover fragments: the $\delta_X$ scalings, an axion diagram and a DSNB inset. Move the $\delta_X$ result to the homology note and drop the rest. Despite the title, the note never gives a lifetime formula; add $t_{\mathrm{MS}}\approx10\,\mathrm{Gyr}\,(M/M_\odot)^{-2.5}$ from $t\propto M/L$ with $L\propto M^{3.5}$.
+- [Graph] Make a log–log plot of $t_{\mathrm{MS}}=10\,\mathrm{Gyr}\,(M/M_\odot)^{-2.5}$ for $M=0.08$–$60\,M_\odot$, with a horizontal line at 13.8 Gyr and the 0.08 $M_\odot$ hydrogen-burning limit marked. Also clarify that "20 K lower" refers to Earth's equilibrium temperature: $T\propto L^{1/4}$ and $0.75^{1/4}\approx0.93$.
+
+=== 02 Physics/07 Astrophysics and Cosmology/Stellar remnants and neutron-capture nucleosynthesis.md
+graph: yes
+manim: yes
+summary: The note is a loose transcription full of personal asides and sketch descriptions. Its numbers mostly check (the $10^{53}$ erg TNT comparisons, the α-ladder and the s-process neutron sources), but it has a mislabelled heading, several physics slips and a copied quantities table.
+- [Graph] Plot the binding energy per nucleon $B/A$ from the semi-empirical mass formula for $A=1$–240, marking the peak near $^{56}$Fe/$^{62}$Ni (about 8.8 MeV) and $^{238}$U. The handwritten sketch has no vertical scale.
+- [Manim] Animate the r-process path on an $N$–$Z$ chart: rapid neutron captures push nuclei right to the drip line, waiting points stall at magic $N$, and β⁻ decays then carry the nuclei diagonally back to stability, building the abundance peaks.
+
+=== 02 Physics/07 Astrophysics and Cosmology/Stellar structure equations, homology, and energy transport.md
+graph: yes
+manim: no
+summary: The core results are correct (uniform-density $T$, $P_c$, $T_c$, $\mu$ formulas, the homology matrix and its determinant, the $\delta_X$ scalings), but the very long note has a wrong sound-crossing coefficient, a dimensionally wrong $\sigma_8$ formula, unrelated cosmology sections and a bloated table.
+- [Intuition] In the homology matrix, state which inputs give the example exponents. $\chi_\rho=\chi_T=\lambda=1$ with Thomson opacity ($n=s=0$) and CNO burning ($\nu=15$) gives $(\alpha_R,\alpha_\rho,\alpha_L,\alpha_T)=(7/9,-4/3,3,2/9)$. Kramers opacity with pp burning ($\nu=4$) gives $\alpha_L\approx5.5$, matching the low-mass value of 5.0. Also note that the $\delta_X$ result $L'\propto y^{-1/2}$ assumes Kramers opacity.
+- [Structure] Move "Axions and neutrino magnetic moments", the $\sigma_8$ and power-spectrum material and "Warm dark matter streaming" to a cosmology or particle note. Replace the opening "Dynamical times" display ($W=\Omega/2\approx-GM^2/R$, which mixes $\gamma=4/3$ and $5/3$) with a clean derivation of $\tau_{\mathrm{dyn}}\sim(G\bar\rho)^{-1/2}\approx0.5$–1 h.
+- [Graph] Plot the constant-density profiles $M_r/M=x^3$, $P/P_c=1-x^2$ and $T/T_c=1-x^2$ against $x=r/R$. In a second panel, plot log–log homology lines $L\propto M^{3}$, $L\propto M^{5.5}$ and $R\propto M^{0.78}$ over 0.1–50 $M_\odot$.
+

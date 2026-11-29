@@ -27,7 +27,7 @@ title: "Kyle Kabasares course notes"
   - [[Sequences, series tests, and power-series review]]
   - [[Convergence tests in worked series problems]]
   - [[Power-series intervals and convergence practice]]
-  - [[Taylor and Maclaurin series problems]]
+  - [[Convergence tests and Taylor series problems]]
   - [[08.06 Elementary methods#Divide before using partial fractions|Divide before using partial fractions]]
   - [[09.07 Remainders and error#Choose a Taylor polynomial from the error target|Choose a Taylor polynomial from the error target]]
   - [[13.05 Parameterized curves and surfaces#Arc length from a Cartesian graph|Arc length from a Cartesian graph]]
@@ -182,7 +182,7 @@ title: "Kyle Kabasares course notes"
   - [[02.10 Viscous Drag and Terminal Velocity#Why linear drag changes a projectile’s horizontal motion|Why linear drag changes a projectile’s horizontal motion]]
   - [[String modes, reflection, and dispersion]]
 - **Quantum Mechanics II (Physics 215B, UC Irvine 2018)**
-  - [[Degenerate perturbation theory and oscillator transitions]]
+  - [[Degenerate perturbation theory and the time-evolution operator]]
   - [[Heisenberg and interaction pictures in perturbation calculations]]
   - [[Time-dependent transition rates and the golden rule]]
   - [[Light–matter coupling, absorption, and induced emission]]
@@ -191,7 +191,7 @@ title: "Kyle Kabasares course notes"
   - [[Unitary rotations of spinors and Pauli matrices]]
   - [[Coupled angular momentum and Clebsch–Gordan calculations]]
   - [[Spin in magnetic fields and atomic Zeeman splitting]]
-  - [[Quantum rotations, unitarity, and course review calculations]]
+  - [[WKB connection formulas, unitarity, and expectation values]]
 - **Quantum Mechanics (Physics 137, UC Merced 2015)**
   - [[Quantum states, eigenfunctions, and time evolution problems]]
   - [[Free particles, finite barriers, and point interactions]]

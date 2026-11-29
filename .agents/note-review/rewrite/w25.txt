@@ -1,0 +1,41 @@
+=== 02 Physics/01 Classical Mechanics/14 Small Oscillations and Normal Modes/14.09 Oscillator Chains and Waves.md
+applied: explained the force from both springs in the equation of motion; added "Normal modes" heading with the reason for the wave ansatz and the 1-cos = 2sin² step; added allowed wavenumbers q_j = 2πj/(Na), j = 0..N-1, why there are exactly N modes, first Brillouin zone, the j = 0 rigid translation, N = 4 example with links to [[14.16 Small Oscillations and Normal Modes Exercises]] (exercise 2) and [[16.12 Small Oscillations]]; physical intuition for the long-wave limit and for the zone-edge mode (antiphase neighbours, each spring stretched by 2|η|, force -4kη gives ω = 2√(k/m)); group velocity v_g = a√(k/m)cos(qa/2) → 0 and standing wave at the zone edge; in "Continuum limit" added the Taylor step, the cancellation, and why ka and μ = m/a stay finite (c² = ka/μ), plus c = c_s and the loss of dispersion; TLDR updated; table extended with q_j, v_g, μ
+skipped: none
+graphs: 1 (Fig. 1, dispersion curve on [-π, π] with dashed tangent |q|a, the 8 allowed points for N = 8, zone edges)
+manim: 1 (Fig. 2, ring of 16 masses drawn transversely: travelling mode qa = π/8 with a crest marker, then zone-edge mode qa = π, standing antiphase pattern, marker stops; about 15 s)
+
+=== 02 Physics/01 Classical Mechanics/14 Small Oscillations and Normal Modes/14.15 Resonance in Multimode Systems.md
+applied: added "Modal equations" section (mass-normalized modes, modal damping assumption, Q̈ + 2γQ̇ + ω²Q = u^T F0 cos Ωt, steady-state amplitude, FWHM ≈ 2γ, overlap rule) with links to [[14.04 Normal Modes]], [[14.10 Simultaneous Diagonalization of M and V]]; worked two-mass, three-spring example (link [[14.05 Example of Two Coupled Masses]] with k' = k): drive mass 1 gives both peaks and an antiresonance at √(2k/m), equal drive (same total force) removes the √3 peak because u_2^T F0 = 0; added "Engineering systems" heading with the two design rules from the formula; TLDR updated; table extended with γ, Ω, F0/F, Q_α, u_α, η, m, k, M, t
+skipped: none
+graphs: 1 (Fig. 1, |η1|(Ω) for drive on mass 1 with γ = 0.1 and 0.25, and equal drive with γ = 0.1 dashed; peaks near 1 and √3, minimum near √2; checked numerically)
+manim: 0
+
+=== 02 Physics/01 Classical Mechanics/19 Supplementary Notes/01 Basic Concepts/Brachistochrone vs Geodesic.md
+applied: added quoted title "Brachistochrone vs geodesic" (aliases kept) and TLDR; kept both original definitions; added the common variational setup (length vs time functional) with links to [[Euler-Lagrange equation]] and [[Principle of Least Action]]; derivation T = ∫ds/√(2gh), Beltrami identity h(1+h'²) = 2a, cycloid solution with check, links to [[11.03 Detailed Example of the Brachistochrone]] and [[Cycloids and trochoids]]; intuition why the longer path is faster; tautochrone property; table of length and descent time for line (3.72), circular arc (3.93 / 3.18) and cycloid (4.00 / π) in units a and √(a/g), times in seconds for a = 1 m (computed numerically); geodesic view of the brachistochrone (travel-time metric, Fermat); physical-quantities table
+skipped: none
+graphs: 1 (Fig. 1, line, circular arc and cycloid from (0,0) to (π,-2) with descent times)
+manim: 1 (Fig. 2, three beads released together with v = √(2g|y|) from precomputed travel-time tables; cycloid first, arc just after, line last; about 11 s)
+
+=== 02 Physics/01 Classical Mechanics/19 Supplementary Notes/01 Basic Concepts/Inertial reference frame.md
+applied: added quoted title "Inertial reference frame" (tags kept) and TLDR; kept the original sentence and added the operational definition (free body moves with constant velocity) with an air-table test; Galilean transformation r' = r - Vt with v' and a' and the conclusion that such frames are inertial; accelerating-car example with fictitious force -mA; rotating-carousel example with Coriolis and centrifugal terms; links to [[Newton’s 1st Law]], [[10.14 Lagrangian and the Galilean Principle of Relativity]] and [[02.07 Noninertial Reference Frames]]; physical-quantities table
+skipped: links to glossary entries "Galilean transformation" and "Coriolis" — no such notes exist in the vault; linked 10.14 and 02.07 instead
+graphs: 0
+manim: 1 (Fig. 1, free puck on a counterclockwise turntable: straight path in the ground frame, curved path in the rotating frame, side by side; about 11 s)
+
+=== 02 Physics/01 Classical Mechanics/19 Supplementary Notes/01 Basic Concepts/Material Properties.md
+applied: the note was already in English with title, TLDR, correct Poisson definition and isotropic Hooke's law (fixed in the earlier pass); added a "Stress and strain" section (σ = F/A, ε = Δl/l); moved the display equations in list items onto separate lines; added the uniaxial check of the generalized Hooke's law (σx = Eεx, εy = εz = -νεx) and the meaning of ν = 0.5; added a "Stress–strain curve" section (elastic region, yield, strain hardening, UTS, necking, unloading with permanent strain, rubber); TLDR updated; table extended with σ_yield, σ_UTS, ε_z, F, A
+skipped: translation/frontmatter/table suggestion already done earlier
+graphs: 1 (Fig. 1, schematic stress–strain curves for a steel-like metal and a rubber-like material, with yield point, UTS, fracture and an unloading line)
+manim: 0
+
+=== 02 Physics/01 Classical Mechanics/19 Supplementary Notes/01 Basic Concepts/Phase Space.md
+applied: fixed the configuration-space link to [[Coordinate Systems and Configuration Space|configuration space]] (it resolved to the Robotics note); removed the embed of the missing "Pasted image 20260413201827.png"; rewrote the 1D example so a point is one state, a curve a motion and a region a set of states; added the harmonic-oscillator energy ellipses with semi-axes and direction of motion, link to [[04.05 Phase Space of the Harmonic Oscillator]]; shortened the 3D and general-case text, fixed the "bold symbolled" typo (vectors q and p); added a Liouville paragraph with link to [[12.07 Liouville's Theorem]]; clarified the determinism note; TLDR updated; added a physical-quantities table at the end
+skipped: none (the optional pendulum separatrix is drawn in the animation instead of a second graph)
+graphs: 1 (Fig. 1, oscillator ellipses for E = 0.5, 1, 2, 3 with m = 1, k = 4, direction arrows, one state point and one region; replaces the missing image)
+manim: 1 (Fig. 2, a square of pendulum states under leapfrog flow inside the separatrix shears into a band; live shoelace area stays 0.64; about 17 s)
+
+=== 02 Physics/01 Classical Mechanics/19 Supplementary Notes/02 Newtonian Mechanics/01 Newton's Laws/Verlet Integration.md
+applied: added quoted title "Verlet integration" (tags kept) and TLDR; fixed the broken link to [[Newton’s 2nd Law]]; cleaned the constant-force derivation (no constant c, limits from 0 to t, one symbol x, dummy variable t'); added "The Verlet algorithm" section: position Verlet from the Taylor expansions, velocity Verlet, comparison with explicit Euler (energy factor 1+(ωΔt)², time reversibility, symplectic, bounded energy error); harmonic-oscillator example with closed forms of both methods at the step times (verified numerically); physical-quantities table
+skipped: none
+graphs: 2 (Fig. 1, x(t) for exact, Euler and velocity Verlet with Δt = 0.3 on [0, 30]; Fig. 2, log10(E/E0) for Euler and Verlet)
+manim: 1 (Fig. 3, 25 steps of Euler and velocity Verlet side by side in the phase plane with moving spring-mass blocks; Euler spirals out, Verlet stays closed; about 11 s)

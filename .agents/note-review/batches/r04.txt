@@ -66,7 +66,7 @@
 01 Mathematics/04 Single-Variable Calculus/04 Sequences, Series, and Taylor Expansions/Sequences, series tests, and power-series review.md
 01 Mathematics/04 Single-Variable Calculus/04 Sequences, Series, and Taylor Expansions/Special finite series.md
 01 Mathematics/04 Single-Variable Calculus/04 Sequences, Series, and Taylor Expansions/Special sums and Bernoulli and Euler numbers.md
-01 Mathematics/04 Single-Variable Calculus/04 Sequences, Series, and Taylor Expansions/Taylor and Maclaurin series problems.md
+01 Mathematics/04 Single-Variable Calculus/04 Sequences, Series, and Taylor Expansions/Convergence tests and Taylor series problems.md
 01 Mathematics/04 Single-Variable Calculus/04 Sequences, Series, and Taylor Expansions/Taylor polynomials with error control.md
 01 Mathematics/04 Single-Variable Calculus/04 Sequences, Series, and Taylor Expansions/Tests for positive series.md
 01 Mathematics/04 Single-Variable Calculus/04 Sequences, Series, and Taylor Expansions/Uniform convergence and operations on series.md

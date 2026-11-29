@@ -1,0 +1,53 @@
+=== 02 Physics/05 Relativity and Gravitation/01 Special Relativity/Relativistic formulation of Agular Momentum.md
+graph: no
+manim: no
+summary: An informal draft with a dimensional error, an undefined conservation law, no vault formatting (no TLDR, macros or table), and a title and filename that do not match.
+- [Structure] The frontmatter title "Relativistic formulation" does not match the filename, and "Agular" in the filename is a typo. Rename to "Relativistic formulation of angular momentum" (update the tracker link). Add a TLDR, semantic macros and a physical-quantities table.
+- [Example] Extend the offset-particle example ($\mathbf r=(0,b,0)$, $\mathbf p=(p,0,0)$) by computing $K^i$. It gives $K^y=bE/c$ at $t=0$, and its conservation means the center of energy moves uniformly. That gives a concrete meaning to the boost components.
+- [Simplify] Drop or make concrete the vague "force acts in a direction…" example and the "conversion" section, for instance with a two-particle collision that redistributes orbital angular momentum and conserves the total $M^{\mu\nu}$.
+
+=== 02 Physics/05 Relativity and Gravitation/01 Special Relativity/Spacetime Coordinates.md
+graph: no
+manim: no
+summary: A fragmentary stub with wrong formulas and an outdated imaginary-time framing; it has no frontmatter, TLDR or table.
+- [Structure] Mark the $ict$ (imaginary time) remark as a historical convention no longer used. Add frontmatter, a TLDR, macros and a physical-quantities table. Consider merging this stub into [[Spacetime Interval]] or into "Lorentz transformations and spacetime diagram problems".
+
+=== 02 Physics/05 Relativity and Gravitation/01 Special Relativity/Spacetime Interval.md
+graph: yes
+manim: no
+summary: The note mixes the FLRW metric, Galilean transformations and nonstandard "gravitomagnetic potential of the universe" claims, with several algebra and dimension errors, in a special-relativity folder.
+- [Structure] Separate the special-relativity content (the Minkowski interval $ds^2=-c^2dt^2+dx^2+dy^2+dz^2$ and the timelike/spacelike/null classification, which is correct) from the FLRW material, which belongs under cosmology. Add frontmatter, a TLDR, macros and a table, and fix "It's sign".
+- [Graph] For the interpretation section, draw a light-cone diagram ($ct$ vs $x$ from −2 to 2) with example event pairs marked timelike, null and spacelike, and the hyperbolae $-c^2t^2+x^2=\pm1$.
+
+=== 02 Physics/05 Relativity and Gravitation/02 General Relativity/Centenary Einstein Equation.md
+graph: no
+manim: no
+summary: This presents a nonstandard modification of the field equations as if it were mainstream GR, without a source, with one physical error and no vault formatting.
+- [Structure] Add frontmatter, a TLDR, semantic macros and a physical-quantities table. Link to the standard field equation in [[General Relativity (MIT 8.962 self-study)#The Einstein field equation]] for comparison.
+
+=== 02 Physics/05 Relativity and Gravitation/02 General Relativity/Schwarzschild Metric.md
+graph: yes
+manim: no
+summary: Very short stub with inconsistent units and a misleading description of $r$; it lacks frontmatter, TLDR, and the vault's physical-quantity table.
+- [Structure] Add frontmatter with a quoted title, a TLDR callout, a physical-quantity table with semantic macros, and use $\theta,\phi$ consistently (the text mixes Unicode θ, ϕ with \phi).
+- [Graph] Plot $-g_{tt}=1-r_s/r$ and $g_{rr}=(1-r_s/r)^{-1}$ against $r/r_s$ for $r/r_s\in[1.05,6]$, marking $r=r_s$ where $g_{tt}\to0$ and $g_{rr}\to\infty$ (a coordinate, not a curvature, singularity).
+- [Example] Add worked numbers: $r_s\approx2.95$ km for the Sun and $8.87$ mm for the Earth, and the clock-rate factor $\sqrt{1-r_s/r}\approx1-7\times10^{-10}$ at the Earth's surface.
+- [Links] Link to [[5.1 Schwarzschild black hole]], [[5.1.1 Birkhoff's theorem]], and [[Killing Vector]] (static and spherical symmetries) instead of only a video source.
+
+=== 02 Physics/05 Relativity and Gravitation/03 Relativists Toolkit/04 Lagrangian and Hamiltonian formulations of general relativity/4.2.7 Variation of the Hamiltonian.md
+graph: no
+manim: no
+summary: The long variation is essentially correct (key steps re-derived), but it is very dense, the $S_t$ boundary terms use $h^{ab}$ where the two-surface projector is meant, and the constraint index notation is inconsistent.
+- [Structure] The closing sentence defines "$\mathcal C^a\equiv\hat{\mathcal C}^a/(16\pi)$" but Eqs. (4.65) and (4.73) use the covector $\hat{\mathcal C}_a$, $\mathcal C_a$; use $\mathcal C_a$ consistently.
+- [Simplify] Write the three-dimensional curvature as ${}^3R^{ab}$ and ${}^3G^{ab}$ instead of $R^{ab}$ and $G^{ab}$, since this chapter already uses $R_{\alpha\beta}$ and $G_{\alpha\beta}$ for the four-dimensional tensors.
+- [Structure] Add a short roadmap at the top (vary $N,N^a$ → constraints; vary $p^{ab}$ → $\mathcal H_{ab}$; vary $h_{ab}$ → $\mathcal P^{ab}$; boundary terms cancel because $\delta h_{ab}=\delta N=\delta N^a=0$ on $S_t$) and fold the long $\delta_h$ algebra into collapsible callouts, keeping (4.64) and (4.69)–(4.73) visible.
+- [Intuition] State after Eq. (4.70) that $\mathcal H_{ab}=2NK_{ab}+2N_{(a|b)}$ by Eq. (4.62), so the Hamilton equation $\dot h_{ab}=\mathcal H_{ab}$ reproduces Eq. (4.57); this shows at once that the Hamiltonian is consistent with the Lagrangian definition of $K_{ab}$.
+- [Structure] The file starts with a UTF-8 BOM; save as UTF-8 without BOM.
+
+=== 02 Physics/05 Relativity and Gravitation/05 Cosmic Relativity/01 The paradigm of Cosmic Relativity and its evidence/01.05 The Cosmic Gravitational Metric and the Potentials.md
+graph: no
+manim: yes
+summary: The callouts flag several normalization problems, but the central Galilean-transformation derivation contains a primed/unprimed error that the note does not mention.
+- [Intuition] State plainly in the interpretation that a Galilean relabelling of flat spacetime leaves the curvature zero and reproduces exactly the special-relativistic dilation relative to the original frame. Eq. (1.7) therefore encodes a choice of simultaneity ($t'=t$), not new physics.
+- [Manim] Animate the Galilean shear of a $(t,x)$ grid with the light cone and a moving clock's worldline: the coordinate light speeds become $c\mp v$ while the proper time along the worldline stays the same.
+

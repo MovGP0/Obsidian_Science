@@ -1,0 +1,41 @@
+=== 02 Physics/01 Classical Mechanics/19 Supplementary Notes/05 Lagrangian Mechanics/Principle of Least Action.md
+graph: yes
+manim: yes
+summary: An unfinished derivation that stops before the Euler–Lagrange equation, with examples that illustrate least time or least energy rather than least action.
+- [Simplify] Finish the derivation. State the fixed-endpoint condition $f(t_1)=f(t_2)=0$, compute $dS/d\alpha|_{0}=\int(\partial\mathcal L/\partial g\,f+\partial\mathcal L/\partial\dot g\,\dot f)dt$, integrate by parts, and arrive at the Euler–Lagrange equation. Give $\int_{t_1}^{t_2}$ explicit limits.
+- [Graph] For a ball thrown up ($\mathcal L=\tfrac12m\dot x^2-mgx$ with $x(0)=x(T)=0$), plot the true parabola and the varied paths $\hat g+\alpha\sin(\pi t/T)$ for several $\alpha$. In a second panel, plot $S(\alpha)$ as an upward parabola with its minimum at $\alpha=0$.
+- [Manim] Animate the varied path $\hat g+\alpha f$ as $\alpha$ sweeps from $-1$ to $1$, with a live dot tracing $S(\alpha)$ in a side panel, so the reader sees the action bottom out exactly on the physical trajectory.
+
+=== 02 Physics/01 Classical Mechanics/19 Supplementary Notes/06 Hamiltonian Mechanics/Hamiltonian Equation.md
+graph: yes
+manim: no
+summary: A two-line stub that states $H=T+V$ without its validity conditions and omits Hamilton's equations entirely.
+- [Simplify] Add Hamilton's equations $\dot q_k=\partial H/\partial p_k$, $\dot p_k=-\partial H/\partial q_k$, and work the harmonic oscillator $H=p^2/(2m)+\tfrac12kx^2$.
+- [Graph] Plot the oscillator's phase-space level sets $H=E$ (ellipses), with arrows of the Hamiltonian vector field $(\partial H/\partial p,-\partial H/\partial x)$.
+
+=== 02 Physics/01 Classical Mechanics/19 Supplementary Notes/06 Hamiltonian Mechanics/Legendre transformation.md
+graph: yes
+manim: yes
+summary: A one-sentence stub with no definition; the Glossary already says more than this note.
+- [Simplify] Define $g(p)=\sup_x[px-f(x)]$, or $g(p)=px-f(x)$ with $p=f'(x)$, for convex $f$. Apply it to $L(\dot q)$ to get $H(p)=p\dot q-L$ with $p=\partial L/\partial\dot q$, and show that $L=\tfrac12m\dot q^2-V$ gives $H=p^2/2m+V$.
+- [Graph] Plot a convex $f(x)=x^2/2$ with the tangent line of slope $p$; its intercept with the vertical axis is $-g(p)$. Plot $g(p)=p^2/2$ alongside.
+- [Manim] Animate the tangent line rolling along the convex curve as its slope $p$ increases, with its intercept $-g(p)$ tracing out the transformed function in a second panel.
+
+=== 02 Physics/01 Classical Mechanics/20 Rotational Motion/08 Garden of Delights/01 Gyroscopic Precession.md
+graph: yes
+manim: yes
+summary: Qualitative and directionally correct, but it never derives the precession rate, contains a non sequitur about orbital angular momentum, and relies on static figures for an inherently dynamic effect.
+- [Simplify] Derive the missing quantitative result from Eq. (8.2): $|d\mechanical{\vec L}|=\mechanical\tau\,dt=\mechanical L\,d\mechanical\phi$ gives $\mechanical\omega_P=\mechanical\tau/\mechanical L=\mechanical m\mechanical g\mechanical r/(\mechanical I\mechanical\omega)$, which justifies the stated inverse proportionality and the fast-spin condition $\mechanical\omega_P\ll\mechanical\omega$.
+- [Example] Add a worked bicycle-wheel number set (e.g. $\mechanical m=2\,\unit{kg}$, $\mechanical r=0.15\,\unit m$, $\mechanical I=0.1\,\unit{kg\,m^2}$, $\mechanical\omega=40\,\unit{rad\,s^{-1}}$ giving $\mechanical\omega_P\approx0.74\,\unit{rad\,s^{-1}}$) and check $\mechanical\omega_P\ll\mechanical\omega$.
+- [Graph] Add a 2D graph of $\mechanical\omega_P=\mechanical m\mechanical g\mechanical r/(\mechanical I\mechanical\omega)$ versus $\mechanical\omega\in[5,100]\,\unit{rad\,s^{-1}}$ for the example wheel, with the line $\mechanical\omega_P=\mechanical\omega$ shown to mark where the fast-spin approximation breaks down.
+- [Manim] Animate the top view: $\mechanical{\vec L}$ along the axle, $\mechanical{\vec\tau}$ perpendicular to it, a small $\Delta\mechanical{\vec L}=\mechanical{\vec\tau}\,\Delta t$ added head-to-tail each step, so the axle and $\mechanical{\vec L}$ sweep a horizontal circle while the torque turns with it; place it beside the non-spinning wheel that simply swings down.
+- [Links] Link the angular impulse-momentum theorem before Eq. (8.2) to note 5.7 (Eq. 5.39), the linear analogy before Eq. (8.1) to Eq. (5.33), and the centripetal-force statement to the uniform-circular-motion note.
+
+=== 02 Physics/01 Classical Mechanics/Gravitational potential.md
+graph: yes
+manim: no
+summary: A short, informal note with a wrong sign convention, a wrong statement of the radial dependence and a missing factor in its integral, and without frontmatter or TLDR.
+- [Structure] Add quoted frontmatter title, TLDR, a physical-quantities table, semantic macros and \unit{} units, flag the $\phi_U\approx c^2$ remark as a heuristic order-of-magnitude coincidence (Mach/Sciama-type argument) rather than an established result, and reword the unclear sentence about the Universe being "larger than observed".
+- [Graph] Plot $\Phi(r)=-GM_E/r$ for $r$ from $R_E$ to $10R_E$ (x in units of $R_E$, y in $10^7\,\unit{m^2/s^2}$) with a dashed tangent at $R_E$ showing where the linear approximation $\Delta\Phi\approx g\,\Delta h$ holds and where it fails.
+- [Example] Add a worked check of the table values, e.g. $GM_E/R_E\approx6.3\times10^7\,\unit{m^2/s^2}$ and $GM_\odot/(1\,\mathrm{AU})\approx8.9\times10^8\,\unit{m^2/s^2}$, and relate $|\Phi|$ to escape speed $v_{\mathrm{esc}}=\sqrt{2|\Phi|}$.
+

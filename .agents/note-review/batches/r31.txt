@@ -78,6 +78,6 @@
 02 Physics/03 Quantum Mechanics/02 Quantum Mechanics Course/23 Physical Constants and Units/23.04 Atomic Units.md
 02 Physics/03 Quantum Mechanics/02 Quantum Mechanics Course/23 Physical Constants and Units/23.05 Characteristic Orders of Magnitude.md
 02 Physics/03 Quantum Mechanics/02 Quantum Mechanics Course/24.00 Glossary.md
-02 Physics/03 Quantum Mechanics/02 Quantum Mechanics Course/Quantum rotations, unitarity, and course review calculations.md
+02 Physics/03 Quantum Mechanics/02 Quantum Mechanics Course/WKB connection formulas, unitarity, and expectation values.md
 02 Physics/03 Quantum Mechanics/Hamiltonian of the Hydrogen Atom.md
 02 Physics/03 Quantum Mechanics/Spin Angular Momentum.md

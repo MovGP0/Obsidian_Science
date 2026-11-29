@@ -1,0 +1,31 @@
+=== 01 Mathematics/01 Foundations, Arithmetic, and Algebra/03 Algebra and Equations/Quadratic Formula.md
+graph: no
+manim: no
+summary: Raw two-line stub without frontmatter, TLDR or explanation, and both displayed formulas contain errors.
+- [Structure] Either add frontmatter (quoted title), TLDR and a short note on when the second form avoids cancellation (numerically stable choice of sign), or replace the file by a redirect to [[02.07 Completing the square]] / [[Linear and quadratic equations]].
+
+=== 01 Mathematics/02 Geometry and Trigonometry/04 Polar and Parametric Curves/Quadrics and motion along space curves.md
+graph: yes
+manim: yes
+summary: A long, loosely structured lecture transcription mixing quadric traces, vector calculus, coordinates and kinematics, with about 48 handwritten images, editorial notes about the handwriting, and several symbol and table problems.
+- [Structure] Split the note: the quadric-traces half duplicates [[Quadric surfaces and their classification]] and the space-curve/coordinates half duplicates [[Space curves and moving frames]] and [[04.08 Circular and cylindrical coordinates]]; move each part next to its counterpart, use an h2/h3 hierarchy instead of "##### ", and gather all handwriting remarks into one source callout.
+- [Graph] Replace the handwritten quadric sketches (Figs. 33–56) with native 3D plots: $z=x^2$, $x^2+z^2/4=1$, $x^2/4+y^2/9+z^2=1$, $z^2-x^2-y^2=\pm1$, $z^2=x^2+y^2$, $z=x^2+4y^2$, $z=x^2-4y^2$, each on $[-3,3]^2$; and plot the cone-plane intersection ellipse with the plane $z=(x-6)/3$.
+- [Manim] Animate the left-rolling circle with the marked point $P$, drawing its velocity vector (length $R\omega\sqrt{2(1+\sin\theta)}$) so the reader sees it vanish at the bottom contact and reach $2R\omega$ at the top.
+
+=== 01 Mathematics/08 Fourier Analysis and Transforms/02 Fourier, Laplace, and Z-Transforms/Periodic forcing and Laplace-transform problems.md
+graph: yes
+manim: no
+summary: The calculations are correct, but the note is a raw lecture transcription with page narration, an unfinished problem, an orphan item, dangling references, and a physical-quantities table describing models not in the note.
+- [Structure] "Inverting the shifted quadratic" and "Shifting the starting time to zero" refer to "Example 3", which is never labelled; name the problem ($y''-2y'+5y=8e^t$) or add the label.
+- [Structure] The first section never finishes: give $a_n=4(1-(-1)^n)/(n^2\pi^2)$ ($8/(n^2\pi^2)$ for odd $n$), then $A_0=5/4$ and $A_n=a_n/(4-n^2\pi^2/4)$, and add $c_1\cos2x+c_2\sin2x$ to meet $y(0)=y'(0)=0$; otherwise the stated IVP is left unsolved.
+- [Simplify] Remove page narration ("on the page", "upper margin", "boxed handwritten solution", "appears to have $s-6$") and the orphan "Practice midterm, problem 4b" (or complete it: $x=e^t$ turns the equation into $y_{tt}+\lambda y=0$); regroup the long run of level-5 headings into two level-2 sections (Fourier forcing, Laplace method).
+- [Graph] Plot the sawtooth force partial sums ($N=1,3,10$) and the particular response $x_p(t)$ on $t\in[0,4]$; note in text that $|B_2|\approx0.65$ is the largest coefficient because $2\pi$ is the harmonic closest to $\omega_0=8\,\mathrm{rad/s}$.
+- [Structure] The $y'+6y=e^{4t}$ example duplicates the last section of "Solve equations with Laplace transforms"; keep it in one place and link.
+
+=== 01 Mathematics/11 Discrete Mathematics and Abstract Algebra/03 Groups, Rings, Fields, and Representations/Group.md
+graph: no
+manim: no
+summary: Unformatted stub without frontmatter or TLDR that duplicates 25.01 and misstates what a homomorphism is.
+- [Structure] Add a quoted `title` frontmatter and a TLDR callout, or better replace the stub with a short redirect to [[25.01 Group axioms]] and [[25.02 Subgroups and homomorphisms]]; keep the file name because [[Group]] is linked from the Category Theory note "Functor".
+- [Structure] The file uses CRLF line endings; save with LF.
+

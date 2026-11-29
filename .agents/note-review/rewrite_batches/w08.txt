@@ -1,0 +1,10 @@
+=== 01 Mathematics/07 Complex Numbers and Complex Analysis/03 Laurent Series, Residues, and Conformal Maps/Taylor expansions and Laurent annuli.md
+graph: yes
+manim: no
+summary: The mathematics is correct (rechecked Examples 1-3, the Taylor remainder bound, the $z_0=3$ expansion and all three regions of $-1/((z-1)(z-2))$), but the note mixes sequence limits, Liouville, a worksheet, and two copies of Laurent's theorem, and the D1/D2/D3 example is interrupted by unrelated material.
+- [Structure] Merge the two Laurent-theorem statements ("Laurent's theorem" and "Laurent series"/"Laurent coefficients"), and move "Expansion about $z_0=3$" and the repeated $1/(1-z)$ coefficient paragraph out from between Region $D_2$ and Region $D_3$ so the three regions form one continuous worked example; the Liouville/FTA/mean-value bullets, the worksheet, and the sequences section do not match the title and fit better in a sequences-and-series or Cauchy-formula note.
+- [Structure] Remove the placeholder "**2.** The line for $z^k-z_0^k$ ends after the equals sign." and the many handwriting-correction remarks (boxed $n\to0$, unclear denominator, reversed kernel, dropped minus) or collect them in one collapsed callout.
+- [Example] Worksheet 3 stops after expanding the product; finish it in one line: $\cos(\cos\theta)\cosh(\sin\theta)=\operatorname{Re}\cos(e^{i\theta})$, so the mean value theorem gives $\int_0^{2\pi}\ldots\,d\theta=2\pi\cos0=2\pi$; also state the contour for 1(b) (for example $|z|=2$, inside which $\tan(z/2)$ is analytic since its poles are at $\pm\pi,\pm3\pi,\ldots$).
+- [Intuition] Under "Remarks" add one sentence tying the rule to the examples: the series about $z_0$ converges up to the nearest singularity, which is why $1/(1-z)$ has radius $1$ about $0$ and radius $2$ about $3$, and why $-1/((z-1)(z-2))$ needs three different series about $0$.
+- [Graph] 2D plot on $-1\le x\le 6$ of $1/(1-x)$ together with Taylor partial sums $N=2,5,10$ about $0$ and about $3$ (y clipped to $[-4,4]$), showing convergence on $(-1,1)$ and $(1,5)$ and divergence beyond the distance to the pole at $1$.
+

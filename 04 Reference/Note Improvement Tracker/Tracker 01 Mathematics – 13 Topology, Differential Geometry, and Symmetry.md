@@ -1754,7 +1754,7 @@ A bare link list with a misleading heading and one broken heading link.
 
 ### N0754
 
-Note: [[Homotopology classes in the Axis-Angle Space|Homotopology classes in the Axis-Angle Space]]  
+Note: [[Homotopy classes in the Axis-Angle Space|Homotopology classes in the Axis-Angle Space]]  
 Priority: high · Graph: yes · Manim: yes
 
 Captures the right idea (two loop classes in $SO(3)$) but the description of the space is vague, the winding-number language is inappropriate, and the class labelling is reversed from convention.
@@ -1772,7 +1772,7 @@ Captures the right idea (two loop classes in $SO(3)$) but the description of the
 
 ### N0755
 
-Note: [[Homotopology|Homotopology]]  
+Note: [[Homotopy|Homotopology]]  
 Priority: high · Graph: yes · Manim: no
 
 Informal definition note that contains a wrong statement about homotopy and generalizes winding numbers beyond where they apply.
@@ -1871,7 +1871,7 @@ Valuable step-by-step build-up of Jones vectors, but it contains several physics
 
 ### N0761
 
-Note: [[Pointcaré Sphere|Pointcaré Sphere]]  
+Note: [[Poincaré Sphere|Pointcaré Sphere]]  
 Priority: high · Graph: yes · Manim: yes
 
 Good idea to connect Jones matrices to rotations of a sphere, but the name is misspelled, one normalization is wrong, and the sphere is never defined (no Stokes parameters).

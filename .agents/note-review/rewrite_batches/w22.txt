@@ -1,0 +1,70 @@
+=== 02 Physics/01 Classical Mechanics/07 Rigid Bodies/07.06 Inertia Tensor and Principal Axes.md
+graph: yes
+manim: yes
+summary: The note is correct but dense: the tensor appears without the vector-identity step, and it never states the key consequence that $\mechanical{\vec L}$ need not be parallel to $\mechanical{\vec\omega}$.
+- [Simplify] Show the BAC–CAB step $\mechanical{\vec r}\times(\mechanical{\vec\omega}\times\mechanical{\vec r})=\mechanical{r}^2\mechanical{\vec\omega}-(\mechanical{\vec r}\cdot\mechanical{\vec\omega})\mechanical{\vec r}$, then read off $\mechanical{I}_{ij}$ component by component.
+- [Intuition] State explicitly that $\mechanical{\vec L}\parallel\mechanical{\vec\omega}$ only when $\mechanical{\vec\omega}$ lies along a principal axis; otherwise the bearings must supply a torque (unbalanced wheels), with a link to [[07.14 Examples of Inertia Tensors]].
+- [Example] Work one small example: two equal point masses at $(a,0,a)$ and $(-a,0,-a)$ (a dumbbell tilted at $45^\circ$); compute $\mechanical{\mathbf I}$ and find its principal axes by diagonalization.
+- [Graph] graph3d of the inertia ellipsoid $\mechanical{I}_1x^2+\mechanical{I}_2y^2+\mechanical{I}_3z^2=1$ for $\mechanical{I}_1:\mechanical{I}_2:\mechanical{I}_3=1:2:3$ with the principal axes drawn.
+- [Manim] Animate the tilted dumbbell rotating about a fixed vertical axis, with $\mechanical{\vec\omega}$ fixed and $\mechanical{\vec L}$ (perpendicular to the dumbbell) sweeping a cone, to show why a torque is needed.
+
+=== 02 Physics/01 Classical Mechanics/07 Rigid Bodies/07.08 Euler's Equations.md
+graph: yes
+manim: yes
+summary: The equations are correct, but the note does not derive them from $d\mechanical{\vec L}/dt$ in a rotating frame, and it asserts the intermediate-axis instability without the perturbation argument.
+- [Simplify] Derive the equations from $(d\mechanical{\vec L}/dt)_{\mathrm{space}}=(d\mechanical{\vec L}/dt)_{\mathrm{body}}+\mechanical{\vec\omega}\times\mechanical{\vec L}$ with $\mechanical{\vec L}=(\mechanical{I}_1\mechanical{\omega}_1,\mechanical{I}_2\mechanical{\omega}_2,\mechanical{I}_3\mechanical{\omega}_3)$, showing one component explicitly.
+- [Simplify] Add the linear stability argument: perturb rotation about axis 2 to get $\ddot{\mechanical{\omega}}_1=[(\mechanical{I}_2-\mechanical{I}_3)(\mechanical{I}_1-\mechanical{I}_2)/(\mechanical{I}_1\mechanical{I}_3)]\mechanical{\omega}_2^2\mechanical{\omega}_1$, and note that the coefficient is positive (exponential growth) only for the intermediate axis.
+- [Structure] Clarify the terminology: "free precession" usually refers to the symmetric case $\mechanical{I}_1=\mechanical{I}_2$ (exercise 15 of [[07.15 Rigid-Body Exercises]]); with three distinct moments the motion is a general tumbling in which the $\mechanical{\omega}_i(t)$ are periodic.
+- [Graph] Plot numerically integrated $\mechanical{\omega}_1,\mechanical{\omega}_2,\mechanical{\omega}_3$ against $t$ for $\mechanical{I}=(1,2,3)$, starting near the intermediate axis at $\mechanical{\vec\omega}=(0.01,1,0.01)$, to show the periodic sign flips of $\mechanical{\omega}_2$.
+- [Manim] Animate the tennis-racket (Dzhanibekov) effect: a box spinning about its intermediate axis flips by $180^\circ$ periodically, while spins about the largest and smallest axes stay steady.
+
+=== 02 Physics/01 Classical Mechanics/07 Rigid Bodies/07.10 Symmetric Top and Precession.md
+graph: no
+manim: yes
+summary: The result and example are correct, but the derivation hides the $\sin\mechanical{\theta}$ cancellation behind an undefined $\mechanical{L}_\perp$ and gives no picture of the vector geometry.
+- [Simplify] Define $\mechanical{L}_\perp$ as the horizontal component $\mechanical{I}_3\mechanical{\omega}_s\sin\mechanical{\theta}$ and show $\lvert\mechanical{\vec\tau}\rvert=\mechanical{M}\mechanical{g}\mechanical{d}\sin\mechanical{\theta}$, so that $\signal{\Omega}=\mechanical{\tau}/\mechanical{L}_\perp$ makes the independence from $\mechanical{\theta}$ explicit.
+- [Intuition] Explain the gyroscopic approximation: $\mechanical{\vec L}\approx\mechanical{I}_3\mechanical{\omega}_s\hat e_3$ because spin dominates, and the torque changes the direction of $\mechanical{\vec L}$ but not its magnitude; mention nutation when the approximation is relaxed.
+- [Example] Add a sanity check to the example: $\signal{\Omega}=2\pi/\signal{T}_p\approx\quantity{0.49}{rad\,s^{-1}}\ll\mechanical{\omega}_s=\quantity{1000}{rad\,s^{-1}}$, which confirms the fast-top condition.
+- [Manim] Animate a tilted spinning top whose axis precesses about the vertical, with the horizontal torque vector and $d\mechanical{\vec L}$ drawn tangent to the circle traced by the tip of $\mechanical{\vec L}$.
+
+=== 02 Physics/01 Classical Mechanics/07 Rigid Bodies/Rigid-body rotation, torque, and equilibrium problems.md
+graph: no
+manim: no
+summary: The calculations are correct, but the transcription has broken headings, duplicated sections, unfinished derivations, and almost no semantic macros, which makes it hard to use alongside the 07.xx notes.
+- [Structure] Fix the three malformed headings that begin with ") — " (Moment of inertia of extended objects, Rolling and energy, Angular momentum and rotation), merge the duplicated "Clay dropped onto a potter's wheel" and "Potter's wheel" sections and the two clay-and-rod sections, and update the inbound link in 08.02 that targets the broken heading form.
+- [Structure] Apply semantic macros consistently: most symbols ($m$, $r$, $I$, $\tau$, $T$, $a$, $K$) are bare while a few equations use \mechanical{}; colour them according to AGENTS.md.
+- [Example] Complete the unfinished items: "Moment of inertia of a disk" stops before $\int_0^R r^2\sigma\,2\pi r\,dr=\tfrac12MR^2$; the potter's wheel needs $I_b=mR^2$ and $\omega_f=\omega_iM/(M+2m)$; the "Practice problem" and the incline–pulley problem (Tipping item 2) give no final acceleration.
+- [Structure] Group the long note into topic sections (moment of inertia, rolling and energy, torque and dynamics, statics, angular momentum) and link each to the corresponding 07.xx theory note.
+- [Simplify] Remove the editorial remarks about the handwritten source ("The handwritten expansion reverses the factors", "The boxed force equation in the notes drops the minus sign") or collect them in one source callout.
+
+=== 02 Physics/01 Classical Mechanics/08 Fundamentals of Fluid Mechanics/08.08 Euler Equation for Fluid Flow.md
+graph: no
+manim: no
+summary: The note is correct but very compressed: it only names the material derivative, the pressure-force density, and the route to Bernoulli.
+- [Simplify] Introduce the material derivative $D/Dt=\partial_t+\mechanical{\vec v}\cdot\nabla$ with a concrete picture: in steady flow through a nozzle, $\partial_t\mechanical{\vec v}=0$, yet each parcel accelerates.
+- [Simplify] Derive the right-hand side from the pressure force on a small cube, $-(\partial\mechanical{p}/\partial x)\,dx\,dy\,dz$ per component, which gives the force density $-\nabla\mechanical{p}$.
+- [Example] Show the steady-flow route to Bernoulli: use $(\mechanical{\vec v}\cdot\nabla)\mechanical{\vec v}=\nabla(\tfrac12\mechanical{v}^2)-\mechanical{\vec v}\times(\nabla\times\mechanical{\vec v})$, take the component along $\mechanical{\vec v}$, and recover [[08.06 Bernoulli's Equation]].
+- [Structure] Write the generalized Bernoulli equation explicitly, $\mechanical{\rho}\,\partial_t\mechanical{\Phi}+\mechanical{p}+\tfrac12\mechanical{\rho}\mechanical{v}^2+\mechanical{\rho}\mechanical{g}\mechanical{z}=f(t)$, instead of only naming it, and derive the continuity equation from a control volume in one line.
+
+=== 02 Physics/01 Classical Mechanics/08 Fundamentals of Fluid Mechanics/08.13 Flotation and Stability.md
+graph: no
+manim: yes
+summary: The note is qualitatively correct but very thin: it gives no formula for the metacentric height, no righting moment, and no example.
+- [Simplify] Add the quantitative core: the righting moment $\approx\mechanical{\rho}_f\mechanical{g}\mechanical{V}\,\overline{GM}\sin\phi$ and $\overline{BM}=\mechanical{I}_{\mathrm{wl}}/\mechanical{V}$ (second moment of the waterline area divided by the displaced volume), so that $\overline{GM}=\overline{BM}-\overline{BG}$.
+- [Example] Work a floating rectangular block of width $b$ and draft $h$: $\overline{BM}=b^2/(12h)$; find the width-to-height ratio at which it becomes unstable.
+- [Intuition] Explain why a floating body can be stable with $G$ above the centre of buoyancy (the centre of buoyancy moves sideways when the body tilts), unlike a fully submerged body, which needs $G$ below it.
+- [Structure] Use the common notation $B$ and $\overline{GM}$ (positive when $M$ is above $G$), and avoid $M$ for the metacenter where $\mechanical{M}$ denotes mass, or add a warning.
+- [Manim] Animate a floating box tilting by a small angle: the submerged wedge shifts, the centre of buoyancy moves sideways, the buoyancy line meets the centreline at $M$, and the weight–buoyancy couple turns the box back.
+
+=== 02 Physics/01 Classical Mechanics/08 Fundamentals of Fluid Mechanics/Buoyancy, continuity, and Bernoulli problems.md
+graph: yes
+manim: yes
+summary: The arithmetic checks out, but the note is a loose lecture transcription: it mixes in unrelated topics (gravitation, Doppler), includes meta-commentary about the source pages, and has a broken heading.
+- [Structure] Fix the malformed heading "##### ) — Archimedes' principle". Move "Fluid statics" (pressure, density, the nail example) to the top, because buoyancy depends on it. Move or link out the "Newton's law of universal gravitation" and "Doppler effect" sections, which do not belong in a fluids note.
+- [Simplify] Remove source-referencing sentences such as "The page labels the densities $\rho_1$ and $\rho_2$…", "Find the exit speed $v_2$ for the pipe on the preceding page", "The notes call this the Bernoulli effect", and "The example is titled 'hot air balloon'…". State the physics directly.
+- [Example] Finish the balloon example: give $m_c=\tfrac43\pi r^3(\rho_{\mathrm{air}}-\rho_{\mathrm{He}})-m_b$ and a numerical case (e.g. $r=5\,\mathrm{m}$) instead of stopping at "Solve this equation for $m_c$". In "Displacement and buoyancy", add the one-line inequality $m/\rho_w > m/\rho_{\mathrm{metal}}$ that explains why the water level falls.
+- [Intuition] In the Bernoulli section, say that $P+\tfrac12\rho v^2+\rho gy$ is mechanical energy per unit volume (work done by pressure plus kinetic plus potential energy). Add a one-line caveat to the wing paragraph: Bernoulli describes the pressure difference but does not by itself explain why the upper flow is faster.
+- [Graph] Add a 2D plot for the narrowing pipe at fixed flow rate $R$: $v(A)=R/A$ and $P(A)=P_1+\tfrac12\rho R^2(1/A_1^2-1/A^2)$ against $A$. Alternatively, plot the Torricelli speed $v_1=\sqrt{2g(y_2-y_1)}$ against water depth from 0 to 2 m.
+- [Manim] Animate fluid parcels (dots) moving through a pipe that narrows and then widens. The parcels should speed up in the narrow section while a pressure bar above each section drops, showing $A_1v_1=A_2v_2$ and the Bernoulli pressure drop together.
+- [Structure] The physical-quantities table lists $\mechanical{\rho}$ twice and omits $P$, $v$, $A$, $V_f$, $R$ and $f$. Merge the duplicate row and add the missing symbols.
+

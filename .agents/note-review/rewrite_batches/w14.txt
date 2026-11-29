@@ -1,0 +1,16 @@
+=== 01 Mathematics/10 Numerical Methods and Optimization/04 Linear, Nonlinear, and Discrete Optimization/Constrained estimation and model fitting.md
+graph: yes
+manim: no
+summary: The corrected calculations are right (the score-equation root $0.94161$ verifies), but the note is a lecture log with unfinished conclusions and a meaningless physical-quantities table.
+- [Example] State the conclusions: on the unit circle $x^2-2y^2$ has maximum $1$ at $(\pm1,0)$ and minimum $-2$ at $(0,\pm1)$; the two-team model gives $p_1=w_1/(w_1+w_2)$.
+- [Simplify] Remove "The page marks this lecture as missed" and the handwritten-error commentary once the correct values are given.
+- [Graph] Contour plot of $x^2-2y^2$ with the unit circle and the four candidates, and the Dream Team log-likelihood against $p\in[0.2,3]$ with its maximum at $0.9416$.
+
+=== 01 Mathematics/10 Numerical Methods and Optimization/04 Linear, Nonlinear, and Discrete Optimization/Linear programming and gradient-search problems.md
+graph: yes
+manim: no
+summary: Very long lecture log mixing gradient search, LP modeling, simplex and search-path modeling; the checked calculations are right, but examples are unfinished and the physical-quantities table is unrelated.
+- [Example] Finish the open examples: jewelry optimum $(10,5)$ with value $250$; sofa/chair optimum $(18,10)$ with value $2250$; the simplex example $\max x+y$ ends at $(16,6)$ with value $22$. Also state the chicken-stock content (7 g protein, 4 iron units per ounce) in the soup problem statement.
+- [Structure] Split into separate notes (convexity and projected gradient ascent; LP formulation and standard form; simplex start; search-path probability; line search and Newton), remove the logistics (10% deduction, meetings with Terese, the 2016 date remark), and fix the numbered list that starts at "2." and the orphan "**3.**".
+- [Graph] Native plots of the bakery polygon with revenue contours and optimum $(5/3,10/3)$, and of the five-corner region of the simplex example with optimum $(16,6)$.
+

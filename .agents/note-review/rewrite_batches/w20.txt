@@ -1,0 +1,66 @@
+=== 02 Physics/01 Classical Mechanics/02 Newton's Three Laws/Newton’s laws, friction, and drag problems.md
+graph: yes
+manim: no
+summary: Long transcription with mostly correct worked problems, but broken headings, orphaned fragments from other problems, and missing problem statements make it hard to follow.
+- [Structure] Fix malformed headings ("##### )", "**)**", "##### ) — Week 4 worksheet 1", "##### ) — Block released from rest", "##### ) — Drag force", "##### ) — Dot product") and remove non-content fragments (the "5.7" and "6.13" stubs, the remark about Euler's identity).
+- [Structure] The opening "(b) Apex / (a) Cliff height / (c) Velocity at the cliff" solution belongs to problem 4.44 whose statement is in "Kinematics, projectiles, and circular motion problems"; move it there, together with the projectile problems 4.45–4.79 and the worksheet projectiles, so this note covers only forces, friction, drag and circular dynamics as its title says.
+- [Example] Finish the dot-product example with the angle: $\cos\theta=-47/\sqrt{83\cdot29}\approx-0.958$, so $\theta\approx163^\circ$.
+- [Graph] Replace the scanned "Approach to terminal speed" sketch with a native plot of $v(t)=v_t\tanh(gt/v_t)$ for $v_t=\quantity{40.4}{m\,s^{-1}}$ (problem 4) over $t\in[0,15]\,\unit{s}$, and the static-to-kinetic friction plot with a native graph.
+- [Simplify] Apply semantic macros to the many plain symbols ($T$, $m$, $g$, $F_N$, $\mu_k$ in the equations) and keep macro arguments to the symbol only ($\mechanical{v}_x$, not $\mechanical{v_x}$ as in problem 4.79).
+
+=== 02 Physics/01 Classical Mechanics/02 Newton's Three Laws/Projectile motion with linear and quadratic drag.md
+graph: yes
+manim: yes
+summary: The linear-drag derivation and weak-drag expansions are correct, but the note repeats the same integration three times, includes unrelated sections, and has a corrupted quantities table.
+- [Structure] Merge the three overlapping sections ("Adding linear air resistance", "Projectile motion with linear drag", "Integrating the linear-drag equations") into one clean derivation of $\mechanical{x}(t)$ and $\mechanical{y}(t)$; move "Sliding in a circular track" to the pendulum note and "Momentum of a system" to Chapter 5.
+- [Graph] Plot the trajectory $\mechanical{y}(\mechanical{x})$ with and without linear drag for the same launch (e.g. $\mechanical{v}_0=\quantity{30}{m\,s^{-1}}$, $\theta=45^\circ$, $\mechanical{k}=0,0.1,0.3\,\unit{s^{-1}}$) using the parametric forms $\mechanical{x}(t)$, $\mechanical{y}(t)$ given in the note, showing the shortened, asymmetric path and the vertical asymptote at $\mechanical{x}=\mechanical{v}_{0x}/\mechanical{k}$.
+- [Manim] Animate two projectiles launched together, one drag-free and one with linear drag, with velocity arrows; the drag projectile's horizontal velocity decays exponentially and it lands earlier and shorter, matching $\mechanical{R}'\approx\mechanical{R}(1-4\mechanical{k}\mechanical{v}_{0y}/(3\mechanical{g}))$.
+- [Intuition] Interpret the weak-drag result: the factor $\mechanical{k}\mechanical{v}_{0y}/\mechanical{g}=\mechanical{v}_{0y}/\mechanical{v}_{\mathrm{ter}}$ compares the launch speed with terminal speed, giving a clear validity criterion; also note that the $\quantity{201.6}{km}$ drag-free example is far outside this regime.
+- [Simplify] Remove sentences about the scan ("The height formula at the edge of the scan is partly clipped", "The horizontal line on the scan appears to omit the minus sign") once the equations are verified, and color $\phi$, $\theta$ with the mechanical macro for consistency.
+
+=== 02 Physics/01 Classical Mechanics/03 Work, Energy, and Conservation/03.11 Central Forces and Effective Potential.md
+graph: yes
+manim: yes
+summary: Correct but very compressed; the effective potential is introduced without derivation, example, or the plot that is its whole point.
+- [Simplify] Derive $\energy{U}_{\mathrm{eff}}$: write $\energy{E}=\tfrac12\mechanical{m}(\mechanical{\dot r}^2+\mechanical{r}^2\mechanical{\dot\phi}^2)+\energy{U}$ using the polar velocity from 1.8, then substitute $\mechanical{\dot\phi}=\mechanical{L}/(\mechanical{m}\mechanical{r}^2)$.
+- [Graph] Plot for the Kepler case $\energy{U}=-\mechanical{k}/\mechanical{r}$ (scaled units $\mechanical{k}=\mechanical{L}=\mechanical{m}=1$, $\mechanical{r}\in[0.2,6]$): $\energy{U}$, the barrier $1/(2\mechanical{r}^2)$, their sum $\energy{U}_{\mathrm{eff}}$ with minimum at $\mechanical{r}=1$, and horizontal lines for a bound ($\energy{E}<0$), circular ($\energy{E}=-1/2$) and unbound ($\energy{E}>0$) orbit with turning points marked.
+- [Manim] Animate an elliptical orbit in the plane side by side with a dot moving back and forth between the turning points in the $\energy{U}_{\mathrm{eff}}(\mechanical{r})$ well, synchronised so the radial oscillation corresponds to perihelion/aphelion.
+- [Intuition] Explain the barrier physically: as $\mechanical{r}$ shrinks at fixed $\mechanical{L}$, the angular speed and hence the tangential kinetic energy grow like $1/\mechanical{r}^2$, which is why it acts as a repulsive potential in the radial equation.
+
+=== 02 Physics/01 Classical Mechanics/03 Work, Energy, and Conservation/Conservative forces, work integrals, and potential.md
+graph: yes
+manim: yes
+summary: An accurate but scattered lecture transcription that mixes summation notation, vector identities, rocket and polar-velocity review into the conservative-force story, and contains several broken internal links.
+- [Structure] Move the summation, BAC–CAB, Levi-Civita, rocket, and polar-velocity sections to the vector-math and rocket notes, or into a clearly labelled appendix. Reorder the rest as: work–energy theorem → path a/b example → path dependence → potential → $\vec F=-\nabla U$ → curl test → 1D potentials and turning points.
+- [Intuition] After computing $\energy{W}_a=2$ and $\energy{W}_b=3/2$, say explicitly that the field $(\mechanical{y},2\mechanical{x})$ is not conservative because $\partial F_y/\partial x-\partial F_x/\partial y=1\ne0$. This is the payoff of the example, and the curl section should refer back to it.
+- [Graph] Add a native 2D vector-field plot of $\vec F=(y,2x)$ on $[0,1.2]^2$, with path a (through $Q=(1,0)$), path b (diagonal) and path c ($y=x^2$) overlaid. Label each path with its work: 2, 3/2, and $\int_0^1(x^2+4x^2)\,dx=5/3$.
+- [Manim] Move a particle along paths a, b and c in turn, drawing the local $\vec F\cdot\mathrm d\vec r$ arrow and a running work counter, so the reader sees the three totals diverge.
+
+=== 02 Physics/01 Classical Mechanics/03 Work, Energy, and Conservation/Work, energy, and mechanical power problems.md
+graph: yes
+manim: no
+summary: Numerically sound worked problems, but the note is a long chronological dump with broken headings, missing given data, and much unrelated kinematics and force material.
+- [Structure] Fix the broken headings "##### )" and "##### ) — Hooke's law". Move the projectile ("Week 2 worksheet", "Chapter 4") and pure force-balance material ("Chapter 6", "Chapter 8") to the Newton's-laws or kinematics notes, so this note covers work, energy and power only.
+- [Simplify] Use one notation throughout. Many symbols are uncoloured ($F$, $v$, $m$, $K$, $U$) next to macro-coloured ones; apply \mechanical{} and \energy{} consistently, and use one symbol for kinetic friction ($F_{\mathrm k}$ and $f_{\mathrm k}$ are both used).
+- [Graph] Replace the "Work as area under force curve" image with a native plot of the spring force $F=kx$ for $x\in[0,0.03]\unit{m}$ with $k=500\unit{N/m}$, shading the triangle whose area is $0.225\unit{J}$, to tie together the area picture and the next example.
+- [Intuition] In "Work by a nonconservative force", add one sentence explaining why $W_{\mathrm{nc}}=\Delta K+\Delta U$: the conservative work is already counted as $-\Delta U$. Then add a one-line flowchart: identify forces → conservative ones go into $U$ → the rest go into $W_{\mathrm{nc}}$.
+- [Example] The email problem should end with the explicit result $v_f=\sqrt{2g\Delta s(m_2\sin\theta-m_1-\mu_k m_2\cos\theta)/(m_1+m_2)}$ and a check that $v_f$ is real only when $m_2\sin\theta>m_1+\mu_k m_2\cos\theta$.
+
+=== 02 Physics/01 Classical Mechanics/04 Oscillations/04.14 Introduction to Coupled Oscillations.md
+graph: yes
+manim: yes
+summary: The normal modes are stated without derivation, and the beat behaviour, the most physical part, is only described in words.
+- [Simplify] Derive the modes by adding and subtracting the two equations. This gives $\ddot q_\pm+\omega_\pm^2q_\pm=0$ for $q_\pm=x_1\pm x_2$ directly and shows why the coordinates decouple.
+- [Example] Give the explicit solution for $x_1(0)=a$, $x_2(0)=0$, both at rest: $x_1=a\cos(\Delta t)\cos(\bar\omega t)$ and $x_2=a\sin(\Delta t)\sin(\bar\omega t)$, with $\bar\omega=(\omega_++\omega_-)/2$ and $\Delta=(\omega_--\omega_+)/2$. The energy swaps completely after $t=\pi/(2\Delta)$.
+- [Graph] Plot $x_1(t)$ and $x_2(t)$ for $k'/k=0.1$ over two full exchange cycles, with their envelopes.
+- [Manim] Animate two masses between three springs, the middle spring drawn thinner. Start with only mass 1 displaced, and let the motion pass back and forth while bar meters show $E_1$ and $E_2$.
+- [Intuition] Explain why the symmetric mode has frequency $\sqrt{k/m}$ (the middle spring is never stretched) and the antisymmetric mode is stiffer (the middle spring is stretched by twice the displacement on each side).
+
+=== 02 Physics/01 Classical Mechanics/04 Oscillations/Free, damped, and driven oscillator calculations.md
+graph: yes
+manim: no
+summary: The algebra is correct, but the notation keeps switching and a damping convention conflicts with the chapter notes, which makes this lecture transcription hard to use.
+- [Simplify] The complex frequency is first written $\signal{p}=\signal{\delta}+j\signal{\eta}$, renamed to $\signal{s}+j\signal{n}$, and $\signal{\delta}$ later becomes the phase lag. Use a single pair, for example $p=\omega_d+i\gamma/2$, from the start.
+- [Structure] Drop the transcription asides (the date discrepancy, the margin note about $c=\lambda f$ and $4\unit{m/s}$), and remove the self-link in "Response when the force is switched on".
+- [Graph] Replace the scanned "Resonant buildup" and "Slow modulation and beats" images with native plots. Plot $x_T=C[\cos\omega t-\cos\omega_0t]$ for $\omega=0.9\omega_0$, and $A\sin(\omega_0t)(1-e^{-\gamma t/2})$ for $\gamma=0.1\omega_0$, each with its envelope.
+

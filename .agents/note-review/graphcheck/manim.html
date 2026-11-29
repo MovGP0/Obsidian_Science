@@ -1,0 +1,46 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Manim check</title>
+<style>
+body{font-family:sans-serif;background:#fff;margin:16px}
+.fig{border:1px solid #ccc;margin:0 0 28px;padding:8px;max-width:760px}
+.fig h3{font-size:13px;margin:0 0 6px;word-break:break-all}
+.view{width:640px;height:360px;background:#000}
+.st{font-size:12px;margin-top:4px;font-family:monospace}
+.err{color:#b00;white-space:pre-wrap}
+</style></head><body>
+<div id="out"></div>
+<script src="manimblocks.js"></script>
+<script type="module">
+// Mimics the Obsidian Manim Renderer plugin: each block is async JS called with (scene, manim, container).
+import * as manim from 'https://cdn.jsdelivr.net/npm/manim-web@0.3.24/+esm';
+const AsyncFunction = Object.getPrototypeOf(async function () {}).constructor;
+const out = document.getElementById('out');
+window.MANIM_RESULTS = [];
+const PARALLEL = location.search.includes('par');
+const runs = [];
+const Q = new URLSearchParams(location.search);
+const FROM = +(Q.get('from') || 0), TO = +(Q.get('to') || MANIM_BLOCKS.length);
+for (const [i, b] of MANIM_BLOCKS.entries()) {
+  if (i < FROM || i >= TO) continue;
+  const run = (async () => {
+  const d = document.createElement('div'); d.className = 'fig';
+  d.innerHTML = `<h3>${b.note} — manim block ${b.idx}</h3>`;
+  const view = document.createElement('div'); view.className = 'view'; view.id = 'm' + i; d.appendChild(view);
+  const st = document.createElement('div'); st.className = 'st'; st.textContent = 'running'; d.appendChild(st);
+  out.appendChild(d);
+  try {
+    const program = new AsyncFunction('scene', 'manim', 'container', b.code);
+    const scene = new manim.Scene(view, {autoResize: true});
+    await program(scene, manim, view);
+    st.textContent = 'Animation complete';
+    window.MANIM_RESULTS.push({i, ok: true});
+  } catch (e) {
+    st.className = 'st err'; st.textContent = 'ERROR: ' + (e && e.stack || e);
+    window.MANIM_RESULTS.push({i, ok: false, err: String(e)});
+  }
+  })();
+  if (PARALLEL) runs.push(run); else await run;
+}
+await Promise.all(runs);
+window.MANIM_DONE = true;
+</script></body></html>

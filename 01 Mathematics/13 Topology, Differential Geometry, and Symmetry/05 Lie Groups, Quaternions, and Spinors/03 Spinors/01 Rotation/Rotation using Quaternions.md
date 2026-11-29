@@ -66,7 +66,7 @@ Replace $q$ by $-q$. The two minus signs in $(-q)\,v\,(-q)^{*}=q\,v\,q^{*}$ canc
 - at $θ=2\pi$, $q=\cos\pi=-1$: the object is back in its original orientation, but $q$ is not;
 - at $θ=4\pi$, $q=\cos2\pi=+1$: both are back.
 
-This is the same double cover as $SU(2)\to SO(3)$; refer to [[Rotation using Matrices]] and [[Homotopology classes in the Axis-Angle Space]].
+This is the same double cover as $SU(2)\to SO(3)$; refer to [[Rotation using Matrices]] and [[Homotopy classes in the Axis-Angle Space]].
 
 ```manim
 const { Circle, Line, Arrow, Dot, Text, MathTex, ValueTracker, Create, FadeIn, linear } = manim;

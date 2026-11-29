@@ -8,7 +8,7 @@ for pat in pats:
         if not os.path.isfile(f):
             continue
         t = open(f, encoding="utf-8").read()
-        for i, m in enumerate(re.finditer(r"```graph\n(.*?)\n```\s*\n?(\*\*Fig\.[^\n]*)?", t, re.S)):
+        for i, m in enumerate(re.finditer(r"```graph(?:3d)?\n(.*?)\n```\s*\n?(\*\*Fig\.[^\n]*)?", t, re.S)):
             blocks.append({"note": os.path.basename(f), "idx": i + 1, "yaml": m.group(1), "caption": m.group(2) or ""})
 open(os.path.join(out, "blocks.js"), "w", encoding="utf-8").write("const BLOCKS = " + json.dumps(blocks, ensure_ascii=False) + ";\n")
 print(len(blocks), "blocks")

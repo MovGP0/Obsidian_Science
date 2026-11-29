@@ -502,7 +502,7 @@ graph: no
 manim: no
 summary: Exercise list; the stated results check out (exercises 1, 2, 6, 7, 8, 10 verified).
 - [Structure] Exercise 3 uses the label "Source condition" and refers to "the source"; restate it as a normal exercise with a result line.
-=== 02 Physics/03 Quantum Mechanics/02 Quantum Mechanics Course/16 Perturbation Theory/Degenerate perturbation theory and oscillator transitions.md
+=== 02 Physics/03 Quantum Mechanics/02 Quantum Mechanics Course/16 Perturbation Theory/Degenerate perturbation theory and the time-evolution operator.md
 priority: high
 graph: yes
 manim: no

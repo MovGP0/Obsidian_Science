@@ -1,0 +1,15 @@
+=== 02 Physics/05 Relativity and Gravitation/05 Cosmic Relativity/11 The Crucial Experimental Tests of Cosmic Relativity/11.04 The Experiment on the One-Way Relative Velocity of Light.md
+graph: no
+manim: yes
+summary: Detailed description of the sound and light loop experiments with well-recreated graphs, but the light set-up (lab-fixed mirrors, moving source/detector) produces the measured slope also in standard relativity, which the note does not say.
+- [Simplify] Replace the note box on $3.3\times10^{-7}\,\unit{ns}$ by the correct value $\delta T=3.3\times10^{-8}\,\unit{ns}=33\,\unit{as}$ at $1\,\unit{m/s}$.
+- [Manim] Animate the light loop with fixed mirrors and a moving detector/beam splitter: two counter-propagating pulses, the detector advancing during transit, and the resulting path-length difference, to show where the measured phase comes from.
+
+=== 02 Physics/05 Relativity and Gravitation/05 Cosmic Relativity/FLRW Metric and Cosmic Time.md
+graph: yes
+manim: yes
+summary: Loose bullet-list explanation of the FLRW metric that lacks the vault's frontmatter and TLDR conventions, contains a typo in the main formula, and never connects to Cosmic Relativity.
+- [Structure] Add the quoted frontmatter title and a TLDR as the Obsidian skill requires, turn the bullet glossary into prose plus a physical-quantities table, and add a section linking FLRW cosmic time to the Cosmic Relativity claims in [[15.00 Relativity and Quantum Entanglement]] and [[16.03 Physical Absolute Space and Absolute Time]].
+- [Graph] Plot $a(t)/a_0$ against $t/t_0$ for radiation ($t^{1/2}$), matter ($t^{2/3}$), and de Sitter ($e^{H(t-t_0)}$) expansion, all normalised at $t_0$.
+- [Manim] Animate a comoving grid of galaxies whose coordinate labels stay fixed while proper separations grow with $a(t)$, with identical comoving clocks ticking in step to show the meaning of cosmic time.
+

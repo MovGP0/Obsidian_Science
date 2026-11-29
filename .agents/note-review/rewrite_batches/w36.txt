@@ -1,0 +1,54 @@
+=== 02 Physics/04 Quantum Field Theory and Particle Physics/02 Elementary Particles/04 Symmetries/4.6 Parity.md
+graph: no
+manim: yes
+summary: Good conceptual treatment of parity, helicity and intrinsic parity, but the central Wu-experiment statement has the electron direction reversed and the meson table uses obsolete names.
+- [Manim] Animate the cobalt nucleus with spin arrow and emitted electrons, then reflect it in a mirror: the spin (axial vector) flips while the electron momenta (polar vectors) do not, showing why an asymmetric emission pattern violates parity.
+- [Simplify] In the pion-decay paragraph, add a small sketch or sentence with explicit arrows: $\pi^-$ at rest, $\mu^-$ to the left with spin left, $\bar\nu_\mu$ to the right with spin right, so "opposite spins + opposite momenta = equal helicity" is visible.
+
+=== 02 Physics/04 Quantum Field Theory and Particle Physics/02 Elementary Particles/05 Bound States/5.10 Baryon Masses and Magnetic Moments.md
+graph: yes
+manim: no
+summary: The derivations are clear, but the note contains a swapped table row, a wrong prefactor, a missing sign, and inconsistent quark masses.
+- [Graph] Dot plot of predicted versus measured values per baryon (Table 5.5 moments in $\mu_N$, $y\in[-2,3]$; Table 5.6 masses, $y\in[900,1700]$ MeV) to show the quality of the fit.
+
+=== 02 Physics/04 Quantum Field Theory and Particle Physics/02 Elementary Particles/05 Bound States/5.2 The Hydrogen Atom.md
+graph: yes
+manim: no
+summary: Clear overview of the hydrogen spectrum, but the Rydberg constant formula is dimensionally wrong.
+- [Graph] Energy-level plot $E_n=-13.6/n^2$ eV for $n=1\ldots6$ with arrows for the Lyman ($n_f=1$), Balmer ($n_f=2$) and Paschen ($n_f=3$) series, as a native supplement to the raster Fig. 5.1.
+- [Graph] Plot radial probability densities $r^2\lvert R_{nl}\rvert^2$ for $1s,2s,2p,3s,3p,3d$ versus $r/a\in[0,25]$ to make (5.28) concrete.
+- [Example] Add a worked Balmer-alpha line: $1/\lambda=R(1/4-1/9)$ gives $\lambda=656$ nm.
+- [Simplify] Note that (5.28) uses the old Laguerre convention $L^p_{q-p}$ of (5.30), which differs from the modern one in normalization, so readers comparing with current texts are not confused.
+
+=== 02 Physics/04 Quantum Field Theory and Particle Physics/02 Elementary Particles/05 Bound States/5.3.1 The Relativistic Correction.md
+graph: no
+manim: no
+summary: Short, clear derivation, but the final result has the wrong power of $n$.
+- [Example] Show the intermediate step $E_n^2-2E_n\langle V\rangle+\langle V^2\rangle=\alpha^4m^2c^4\left[\frac{1}{(l+1/2)n^3}-\frac{3}{4n^4}\right]$ so readers can verify (5.42).
+- [Structure] The note lacks the source_pdf/source_page frontmatter that sibling notes carry; add it for consistency.
+
+=== 02 Physics/04 Quantum Field Theory and Particle Physics/02 Elementary Particles/05 Bound States/5.3.2 Spin-Orbit Coupling.md
+graph: yes
+manim: no
+summary: Good physical explanation with a native level diagram, but the combined fine-structure formula has the wrong power of $n$ and one symbol clash.
+- [Graph] Redraw Fig. 5.2 to scale for $n=2,3$ using (5.52) (shifts in units of $\alpha^4mc^2$), or add a small plot of $\Delta E_{\mathrm{fs}}$ versus $j$ for $n=1\ldots4$; the current diagram is admittedly not to scale (the n=4 shift is drawn larger than the n=2 shift).
+- [Example] Add the numerical $n=2$ splitting: $E(2P_{3/2})-E(2P_{1/2})=\alpha^4mc^2/32=4.5\times10^{-5}$ eV (10.9 GHz).
+- [Intuition] Explain in one sentence why the Thomas factor 1/2 appears (rotating rest frame of the accelerated electron) before quoting (5.47).
+
+=== 02 Physics/04 Quantum Field Theory and Particle Physics/02 Elementary Particles/07 Quantum Electrodynamics/7.9 Renormalization.md
+graph: yes
+manim: no
+summary: The renormalization argument and the numbers ((7.181), (7.186), (7.188), the $6\times10^{-6}$ estimate) are correct, but one Dirac-equation line is mistranscribed and the key figure is a raster scan rather than a native plot.
+- [Graph] Replace the PNG Fig. 7.11 (`elementary-particles-fig-7-11-source-plot.png`) with a native plot of $f(x)=6\int_0^1z(1-z)\ln(1+xz(1-z))\,dz$ for $x\in[10^{-2},10^{3}]$ on a log $x$ axis, together with $x/5$ and $\ln x$ (and optionally $\ln x-5/3$, the true large-$x$ asymptote).
+- [Graph] Add a plot of the running coupling (7.188), $1/\alpha(q^2)$ versus $\log_{10}(-q^2/m^2c^2)$ from $10^{-2}$ to $10^{10}$, marking the head-on $v=c/10$ point of Problem 7.41 (correction $\approx6\times10^{-6}$), and note that the measured $1/\alpha\approx128$ at the $Z$ mass also includes muon, tau, and quark loops.
+- [Simplify] (7.178)–(7.180): the letter $x$ is first a mass-squared integration variable in $\int_{m^2}^{\infty}dx/x$ and then the dimensionless argument of $f(x)$; rename the dummy variable (e.g. $\int_{m^2}^{\infty}d\kappa^2/\kappa^2$) and say that the $c^2$ factors are suppressed in those limits.
+- [Intuition] Point 2: add the physical picture: virtual pairs act as a polarizable dielectric, so at large distance (small $|q^2|$) the charge is screened and $\alpha(0)\approx1/137.036$, while probing closer (large $|q^2|$) sees more of the bare charge, hence $\alpha$ grows.
+- [Links] Dead superscripts `<sup>7</sup>` and `<sup>8</sup>` should link to [[7.B References and Notes]]; "Chapter 2" and "Chapter 6" should link to the corresponding notes; "Section 7.6" should link to [[7.6 Examples]].
+
+=== 02 Physics/04 Quantum Field Theory and Particle Physics/02 Elementary Particles/10 Weak Interactions/10.6 Neutral Weak Interactions.md
+graph: yes
+manim: no
+summary: The long derivations are well transcribed and mostly correct (10.100–10.117 verified), but there are two real formula errors and many outdated experimental statements.
+- [Graph] Plot the ratio (10.116) against $2E$ from 10 to 150 GeV on a log y-axis with the bracket = 2, $M_Zc^2=91.19$ GeV, and $\hbar\Gamma_Z=2.50$ GeV (this is Problem 10.22). Optionally add the angular distribution (10.111) to show the forward–backward asymmetry term.
+- [Simplify] Between (10.109) and (10.110), give the CM dot products $p_1\cdot p_3=(E/c)^2(1-\cos\theta)$ and $p_1\cdot p_4=(E/c)^2(1+\cos\theta)$, which produce $(1+\cos^2\theta)$ and $-8\cos\theta$.
+

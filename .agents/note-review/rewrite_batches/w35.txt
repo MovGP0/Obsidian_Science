@@ -1,0 +1,57 @@
+=== 02 Physics/04 Quantum Field Theory and Particle Physics/01 Quantum Field Theory/09 Renormalization/09.03.03 Vertex Correction Γμ(p′, p) and Anomalous Moment.md
+graph: yes
+manim: no
+summary: The Schwinger result $\alpha/2\pi\approx1.16\times10^{-3}$ and both parameter integrations are correct, but the note keeps a wrong (9.62), a sign-wrong $\Delta_\Lambda$ (9.67), reversed factors in (9.68)/(9.71) and wrong gamma identities in the main text, and it skips the actual extraction of $F_2$.
+- [Structure] Replace the source-printed (9.62), (9.67), (9.68), (9.71) and the gamma identities by their correct forms ($\Delta_\Lambda=m^2(x+y)^2-xyq^2$; the factor containing $\not p'-\not k$ to the left of $\gamma^\mu$; $\gamma^\alpha\not A\gamma^\mu\not B\gamma_\alpha=-2\not B\gamma^\mu\not A+(4-d)\not A\gamma^\mu\not B$, etc.) and use the overall $-ie^2$ in (9.63); then delete the six corrective callouts.
+- [Example] The coefficient $2m^2z(1-z)$ is only asserted; add the short derivation in $d=4$ (reduce $\bar N^\mu$ with the contraction identities, move $\not p$ right and $\not p'$ left to use the Dirac equation, apply the Gordon identity, and symmetrise in $x\leftrightarrow y$) so the anomalous moment actually follows from the numerator.
+- [Graph] Plot $F_2(q^2)/F_2(0)$ for spacelike transfer, $-q^2/m^2\in[0,20]$, using the closed form $\theta/\sinh\theta$ with $-q^2=4m^2\sinh^2(\theta/2)$ (checked numerically against the parameter integral), showing that the anomaly is a low-momentum-transfer property.
+- [Simplify] In (9.70) remove the redundant arrow that maps the expression to itself.
+- [Example] Update the precision statement with the 2023 Penning-trap value $a_e=0.001\,159\,652\,180\,59(13)$ and compare with $\alpha/2\pi=0.001\,161\,41$, so the reader sees the size of the higher orders (about $-1.8\times10^{-6}$, dominated by the $-0.328(\alpha/\pi)^2$ term).
+
+=== 02 Physics/04 Quantum Field Theory and Particle Physics/01 Quantum Field Theory/09 Renormalization/09.06.03 Self-Energy Estimate - The Bethe Method.md
+graph: no
+manim: no
+summary: The notes correctly diagnose that both source equations (9.89) and (9.90) are wrong (dimension mismatch, factor 8 and factor 2), but the note never presents the correct derivation, so the reader is left with two flagged formulas.
+- [Structure] Replace (9.89) by Bethe's result $\Delta E_{nS}=\frac{4\alpha(Z\alpha)^4m}{3\pi n^3}\ln\frac{m}{\langle E_n\rangle}$ (showing $|\psi_n(0)|^2=(Z\alpha m)^3/(\pi n^3)$) and (9.90) by $\frac{\alpha^5m}{6\pi}[\ln(1/\alpha^2)+C']$, removing the source formulas and the three corrective notes.
+- [Example] Add the numerical evaluation: with Bethe's average excitation energy $\langle E\rangle\approx17.8\,\mathrm{Ry}$ for $2S$, $\frac{\alpha^5m}{6\pi}\ln\frac{m}{17.8\,\mathrm{Ry}}\approx1040\,\mathrm{MHz}$, whereas the naive $\ln(1/\alpha^2)$ gives about $1335\,\mathrm{MHz}$; this shows why the Bethe logarithm matters.
+- [Simplify] Sketch the physical derivation in a few lines: the subtracted nonrelativistic self-energy is $\frac{2\alpha}{3\pi m^2}\sum_m|\mathbf p_{nm}|^2(E_m-E_n)\ln\frac{m}{|E_m-E_n|}$, and the sum rule $\sum_m|\mathbf p_{nm}|^2(E_m-E_n)=\tfrac12\langle\nabla^2V\rangle=2\pi Z\alpha|\psi_n(0)|^2$ produces the $|\psi_n(0)|^2$ factor.
+- [Simplify] Replace the "equivalence principle" wording by "the high-frequency part is identical for bound and free electrons" and drop the note explaining it.
+
+=== 02 Physics/04 Quantum Field Theory and Particle Physics/01 Quantum Field Theory/11 Functional Integrals/11.02.02 The Free Scalar Field and Gaussian Functional Integrals.md
+graph: yes
+manim: no
+summary: The derivation is correct up to the boxed result, but the box itself is wrong and the reader must follow several "the source writes/calls" corrections to reach the right propagator.
+- [Simplify] Rewrite Example 11.4 as one clean computation (first derivative, second derivative, factor $1/i^2$, result $i\Delta_F$) and remove the "source calls" and "next line of the source" passages and the callout that reconciles them.
+- [Simplify] The source-term display drops the $-i\epsilon$ that the line above kept; keep it consistently or state once that it is implicit from here on.
+- [Graph] Plot the Euclidean free propagator $\Delta_E(r)=mK_1(mr)/(4\pi^2r)$ against $r\in[0.1,5]/m$ together with the massless $1/(4\pi^2r^2)$ on a log scale, to show short-distance agreement and exponential decay beyond the Compton length.
+- [Example] For Wick's theorem, write the four-point result explicitly: $\langle\phi_1\phi_2\phi_3\phi_4\rangle=(i\Delta_{12})(i\Delta_{34})+(i\Delta_{13})(i\Delta_{24})+(i\Delta_{14})(i\Delta_{23})$.
+
+=== 02 Physics/04 Quantum Field Theory and Particle Physics/01 Quantum Field Theory/12 Non-Abelian Gauge Theories/12.06.01 Structure of the One-Loop Calculation.md
+graph: no
+manim: no
+summary: The note is dominated by caveats about the source's non-standard polarization normalization, so a reader cannot extract a clean, correct calculation.
+- [Simplify] Rewrite the gauge-sector result in the background-field gauge, where the coefficients are clean and gauge independent: $\signal{\Pi}_{\mathrm{BF}}=\frac{\signal{g}_s^2}{16\pi^2}\left(\frac{11}{3}C_A-\frac43T_FN_f\right)\ln(\energy{\mu}^2/(-\mechanical{k}^2))$, which gives $\beta_0$ directly; then the four source-normalization callouts can shrink to one sentence.
+- [Example] Alternatively show the ordinary covariant-gauge numbers explicitly, $Z_3=1+\frac{\signal{g}_s^2}{16\pi^2\varepsilon}\left[\left(\frac{13}{6}-\frac{\xi}{2}\right)C_A-\frac43T_FN_f\right]$ and $Z_1$ from the three-gluon vertex, and combine $Z_g=Z_1Z_3^{-3/2}$ so the $\xi$-dependence visibly cancels.
+- [Structure] Group all source-convention remarks (factor-two normalization, tadpole vanishing in dimensional regularization, external-momentum arrows) into one callout at the end, keeping the main text a linear derivation.
+
+=== 02 Physics/04 Quantum Field Theory and Particle Physics/02 Elementary Particles/01 Historical Introduction to the Elementary Particles/1.5 Neutrinos (1930-1962).md
+graph: yes
+manim: no
+summary: Long and well narrated, but several physics claims are now wrong or outdated and need visible modern-status callouts.
+- [Example] Evaluate (1.7) for free neutron decay: $E=(m_n^2-m_p^2+m_e^2)c^2/2m_n=1.293\,\unit{MeV}$, so $T_{\max}=0.782\,\unit{MeV}$; for tritium the endpoint is $18.6\,\unit{keV}$.
+- [Graph] Plot the allowed beta spectrum $N(T)\propto pE(T_0-T)^2$ for tritium ($T_0=18.6\,\unit{keV}$, ignoring the Fermi function) against the single spike that a two-body decay would give at $T_0$. Remove the BOM and convert CRLF to LF.
+
+=== 02 Physics/04 Quantum Field Theory and Particle Physics/02 Elementary Particles/01 Historical Introduction to the Elementary Particles/1.7 The Eightfold Way (1961-1964).md
+graph: yes
+manim: no
+summary: The native octet and decuplet diagrams are a strong addition, but the decuplet has a wrong label, and the key Gell-Mann–Okubo prediction is only mentioned, never shown.
+- [Example] Show the equal-spacing prediction: with PDG masses $\Delta(1232)$, $\Sigma^*(1384.6)$, $\Xi^*(1533.4)$ the spacings are about 153 and 149 MeV, giving $m_\Omega\approx1682$ to $1684\,\unit{MeV}/c^2$ versus the measured $1672.45\pm0.29\,\unit{MeV}/c^2$ (lifetime $0.821\times10^{-10}\,\unit{s}$).
+- [Graph] Plot decuplet mass (MeV) against strangeness $S=0,-1,-2,-3$ with the PDG points and a straight-line fit through the first three, extrapolated to $S=-3$ to show the $\Omega^-$ prediction.
+- [Structure] The Fig. 1.11 caption is a bold paragraph below the graph block; mark it as the graph's caption in the skill's caption format. Make the physical-quantities $c$ unit consistent with the other chapter notes (cm/s versus m/s). Remove the BOM and convert CRLF to LF.
+
+=== 02 Physics/04 Quantum Field Theory and Particle Physics/02 Elementary Particles/01 Historical Introduction to the Elementary Particles/1.8 The Quark Model (1964).md
+graph: no
+manim: yes
+summary: Quark diagrams and the decuplet and nonet tables are correct, but the claims about exotic hadrons and colour singlets are now false, and the nonet table assignment is misleading.
+- [Manim] Animate a meson as a $q\bar q$ pair joined by a colour flux tube: pulling the quarks apart stretches the tube until it breaks into two $q\bar q$ pairs instead of freeing a quark, making confinement intuitive. Remove the BOM and convert CRLF to LF.
+

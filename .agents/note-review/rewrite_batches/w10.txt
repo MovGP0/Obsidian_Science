@@ -1,0 +1,69 @@
+=== 01 Mathematics/09 Differential Equations and Dynamical Systems/01 Ordinary Differential Equations/Higher-order equations and initial-value data.md
+graph: no
+manim: no
+summary: Mathematically mostly correct, but it reads as a raw lecture transcription with course logistics, source-commentary, empty headings, and an unfinished example.
+- [Structure] Remove the course logistics (office hours, midterm dates) and all meta-commentary about the handwritten source ("The final boxed line in the source omits...", "The source uses 'independent' for that second condition...", "one handwritten heading", "The Math 24 review lists...").
+- [Example] Variation of parameters for $x^2y''-3xy'+3y=4x^7$ stops after the first equation; finish it: $W=2x^3$, $v_1'=-2x^5$, $v_2'=2x^3$, $y_p=x^7/6$, $y=x^7/6+C_1x+C_2x^3$ (or link to the completed version in Power-series solutions and forcing methods).
+- [Simplify] Boundary-value section: the two paragraphs on $y''+4y=0$ with endpoints $0$ and $2\pi$ contradict each other in their data ($y(0)=-2$ vs $2$, $y(2\pi)=-2$ vs $3$); keep one clean trio: unique ($y(\pi/4)=10$), infinitely many (equal endpoint values), none (unequal endpoint values).
+- [Structure] Empty heading "Intervals of validity" and the heading "Systems and the matrix exponential" with no matrix exponential; also substantial overlap with Linear equations and order reduction; merge or cross-link.
+- [Links] Add links to [[14.04 Constant-coefficient equations]] and [[Linear equations and order reduction]] where the characteristic-equation and Wronskian material repeats.
+
+=== 01 Mathematics/09 Differential Equations and Dynamical Systems/01 Ordinary Differential Equations/Power-series solutions and forcing methods.md
+graph: yes
+manim: no
+summary: The worked calculations are correct (recurrences, undetermined coefficients, Airy series), but the note is a raw transcription with repeated sections and frequent commentary about the handwriting.
+- [Structure] Remove all handwriting meta-commentary (e.g. "The second derivative mark beside $a_1(t)$...", "The exponent at the top of the page appears positive", "The handwritten sine and cosine labels appear reversed", "The last handwritten line appears to say $c_{k+1}$") and merge the two duplicate $y'+y=0$ series sections and the two Airy sections.
+- [Simplify] Reorder as: power series and Taylor review, ordinary vs singular points, the radius theorem, examples ($y'+y=0$, $y''+y=0$, Airy), then undetermined coefficients and variation of parameters; the forcing methods and the system rewrite of $u''+11u'+24u=t^2$ do not belong between series sections.
+- [Intuition] State the radius guarantee explicitly: the series about an ordinary point converges at least up to the distance to the nearest (possibly complex) singular point, and use example 3 ($x=\pm i$, radius at least $1$ about $0$) to illustrate why complex singularities matter.
+- [Simplify] Undetermined coefficients is introduced for $y''+p(x)y'+q(x)y=g(x)$; say it is a constant-coefficient method with forcing of exponential, polynomial, or sinusoidal type.
+- [Graph] Plot the Airy-type solutions $y_1,y_2$ of $y''+xy=0$ on $x\in[-6,6]$ (oscillatory for $x>0$, monotone for $x<0$), computed from partial sums or numerically.
+
+=== 01 Mathematics/09 Differential Equations and Dynamical Systems/02 Linear Systems, Stability, and Phase Portraits/Linear systems and matrix exponential calculations.md
+graph: yes
+manim: no
+summary: Calculations are correct (Ex. 14, eigenpairs, diagonalization, adjugate, variation of constants all verified), but the transcription is fragmentary, repeats the same diagonalization example three times, and drifts into unrelated topics.
+- [Structure] "Example 3" names two different things (the third-order equation and later the variation-of-constants problem with $A=\operatorname{diag}(1,2)$), and "The lecture returns to Example 1" refers to an Example 1 that is never shown; renumber or state Example 1 explicitly.
+- [Structure] Merge the three passes over $A=\begin{pmatrix}4&-2\\1&1\end{pmatrix}$ ("A nondiagonal coefficient matrix", "Solving a system by diagonalization", "Review of diagonalization") into one derivation, and move the off-topic fragments (forced second-order equations, Laplace transform, power-series ratio test) to their own notes or remove them.
+- [Example] Complete Exercise 25 instead of leaving it: at $t=0$ the Wronskian is $\det\begin{pmatrix}6&-3&2\\-1&1&1\\-5&1&1\end{pmatrix}=20$, and since $\operatorname{tr}A=0$ Abel's formula gives $W(t)=20$ for all $t$, so the three solutions are independent.
+- [Simplify] Delete the remarks about the handwriting ("The opening matrix on this page appears to have $-1$", the margin adjugate with $-1$, "The initial-value list uses $y(0)$ twice") once the equations are settled; they distract from the mathematics.
+- [Graph] Plot the phase portrait of $x'=4x-2y$, $y'=x+y$ on $[-3,3]^2$ (unstable node, eigenlines $y=x$ for $\lambda=2$ and $y=x/2$ for $\lambda=3$) with the trajectory $(3e^{2t}-2e^{3t},3e^{2t}-e^{3t})$ from $(1,2)$.
+- [Intuition] In the repeated-eigenvalue example $\begin{pmatrix}4&1\\-1&2\end{pmatrix}$, show $e^{At}=e^{3t}(I+t(A-3I))$ since $(A-3I)^2=0$, so the reader sees the exponential still works without diagonalization.
+
+=== 01 Mathematics/09 Differential Equations and Dynamical Systems/02 Linear Systems, Stability, and Phase Portraits/Linearization, phase portraits, and nonlinear maps.md
+graph: yes
+manim: yes
+summary: The linearizations, Jacobians, nondimensionalization, and logistic-map algebra are correct, but the note is a loosely ordered transcription with many scanned sketches and a quantities table copied from unrelated notes.
+- [Example] Finish the example $x'=2x-y-x^2$, $y'=x-2y+y^2$: the Jacobian $\begin{pmatrix}2&-1\\1&-2\end{pmatrix}$ has $\lambda^2-3=0$, so $\lambda=\pm\sqrt3$ and the origin is a saddle.
+- [Graph] Replace the scanned case figures 63–70 with native phase portraits of canonical matrices (e.g. $\operatorname{diag}(-1,-2)$, $\operatorname{diag}(1,2)$, $\begin{pmatrix}-0.2&-1\\1&-0.2\end{pmatrix}$, $\begin{pmatrix}0&-1\\1&0\end{pmatrix}$), and plot the dimensionless predator–prey orbits as level curves of the conserved quantity $H=\epsilon(\bar R-\ln\bar R)+(\bar W-\ln\bar W)$ for $\epsilon=0.5$ on $(0,3]^2$.
+- [Manim] Animate a cobweb for the logistic map $x_n=\beta x_{n-1}(1-x_{n-1})$ at $\beta=1$ (slow decay to $0$, the note's example), then $\beta=2.5$ (fixed point $0.6$) and $\beta=3.2$ (two-cycle), to show why discrete Euler steps can behave unlike the continuous logistic curve.
+- [Structure] Remove the unfinished fragments (age-group population model, "$dp_1/dt=\alpha p_1+\beta p_2-r\ldots$", Fibonacci reminder) and the sentences describing handwriting errors, and order the material as Jacobian linearization, linear 2D classification, predator–prey analysis, difference equations.
+
+=== 01 Mathematics/09 Differential Equations and Dynamical Systems/03 Boundary-Value Problems and Eigenfunctions/Endpoint eigenvalues and Fourier orthogonality.md
+graph: yes
+manim: no
+summary: The eigenvalue cases and Fourier coefficients are correct, but the transcription has unfinished fragments, an incomplete Neumann case, and a quantities table describing models that are not in the note.
+- [Example] Finish the opening comparison for $y''+25y=\cos t$: $y_p=\cos t/24$; the IVP gives $C_1=23/24$, $C_2=1$ uniquely, whereas the boundary data $y(\pi/2)=1$, $y'(0)=5$ give $C_2=1$ and leave $C_1$ arbitrary (infinitely many solutions), which is exactly the point of contrasting IVPs and BVPs.
+- [Structure] Complete "Zero derivative at both endpoints" with the positive case ($\lambda_n=(n\pi/L)^2$, $y_n=\cos(n\pi x/L)$), and either solve "Review of systems" (eigenvalues $\pm4$ of $\begin{pmatrix}3&1\\7&-3\end{pmatrix}$) or remove it.
+- [Graph] Plot $f(x)=x$ on $[-3,3]$ with its periodic extension and the Fourier partial sums for $N=2$ and $N=10$, showing convergence inside $(-1,1)$ and the midpoint value $0$ at $x=\pm1$; also replace the scanned Fig. 1 with a native plot of $\sin(\pi x/L)$.
+- [Simplify] Remove the sentences about the handwriting ("The handwritten denominators still show $n\pi$", "The distinction between $m$ and $n$ is implicit...") and the forced-vibration paragraph, which is unrelated to the eigenvalue topic.
+
+=== 01 Mathematics/09 Differential Equations and Dynamical Systems/03 Boundary-Value Problems and Eigenfunctions/Fourier convergence and Sturm–Liouville examples.md
+graph: yes
+manim: yes
+summary: All computed coefficients are correct (step, piecewise, $|x|$, Bessel and Cauchy–Euler forms verified), but several examples stop before the answer and the structure is fragmentary.
+- [Example] Finish the Cauchy–Euler problem: with $t=\ln x\in[0,\pi]$ and $Y(0)=Y(\pi)=0$ the eigenpairs are $\lambda_n=n^2$, $y_n=\sin(n\ln x)$, $n\ge1$, orthogonal with weight $1/x$.
+- [Example] Finish the even examples: for $f=5-|x|$ on $[-2,2]$, $a_0=8$ and $a_n=8/(n^2\pi^2)$ for odd $n$ (zero for even $n$); the $6-|x|$ case has the same $a_n$ and $a_0=10$.
+- [Graph] Plot the step function's partial sums $\tfrac12+\sum_{n\le N}b_n\sin(nx)$ for $N=1,5,25$ on $[-\pi,\pi]$ with the midpoint $1/2$ marked, showing the Gibbs overshoot of about $9\%$ of the jump that does not shrink with $N$.
+- [Manim] Animate the step-function series by adding odd harmonics one at a time, with the overshoot spike narrowing but keeping its height, to separate pointwise convergence from the Gibbs phenomenon.
+- [Intuition] Point out that Legendre ($p=1-x^2$ on $[-1,1]$) and Bessel ($p=x$ at $x=0$) are singular Sturm–Liouville problems because $p$ vanishes at an endpoint, which is why boundedness replaces boundary values there.
+- [Structure] Fix the heading "4 on Sturm–Liouville problems" (presumably "Section 11.4") and the property list that starts at "2."; merge the duplicated conversion formulas for $p,q,r$.
+
+=== 01 Mathematics/09 Differential Equations and Dynamical Systems/03 Boundary-Value Problems and Eigenfunctions/Weighted eigenfunctions and Rayleigh bounds.md
+graph: yes
+manim: no
+summary: The Rayleigh-quotient derivations, trial values ($12$, $10$, $\pi^2$), and density bounds are correct, but the note repeats the Sturm–Liouville setup several times, leaves its applications unfinished, and has a corrupted quantities table.
+- [Example] Finish the $\mechanical{c}^2(x)=1+4x^2(x-\tfrac12)^2$ exercise: on $[0,1]$, $1\le\mechanical{c}^2\le2$, so $\mechanical{\rho}=1/\mechanical{c}^2\in[1/2,1]$ and $\pi\le\sqrt{\lambda_1}\le\sqrt2\,\pi$, i.e. $3.14\le\omega_1\le4.44$.
+- [Example] Note that the tent $u_{T1}=2u_{T2}$, so its quotient is also $12$ (the quotient is scale invariant), and finish the mixed example $\phi''+(\lambda-1)\phi=0$, $\phi(0)=\phi'(1)=0$: $\lambda_n=1+(n+\tfrac12)^2\pi^2$, so $\lambda_1=1+\pi^2/4\approx3.47$.
+- [Graph] Plot the trial functions normalized to unit $L^2$ norm (tent, $x(1-x)$, $\sin\pi x$) on $[0,1]$ with their quotients $12$, $10$, $9.87$ in the legend, showing that trials closer to the true mode give tighter upper bounds.
+- [Structure] Merge the three restatements of the regular Sturm–Liouville problem and Rayleigh quotient into one, fix the dangling "and 68" after the two wiki links, and make the property list start at 1.
+

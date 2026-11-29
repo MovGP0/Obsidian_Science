@@ -1,0 +1,49 @@
+=== 03 Engineering/01 Robotics/Configuration Space.md
+applied: quoted frontmatter title and TLDR; intro that defines a configuration with the 2R-arm example; explanation of topology (periodic coordinates -> S1); new subsection "Example: the torus of a 2R arm" (flat square with identified edges vs torus, one path drawn on both); fixed the sphere example: (θ, φ) are polar angle and longitude (was "longitude, latitude"); pole singularity explained as a chart singularity (longitude undefined at the poles), "analogous to gimbal lock" of Euler angles on SO(3); table: "3D Configuration Tube" -> ℝ² × S¹, SO(2) has the shape of S¹, SE(3) notation; physical quantities table
+skipped: none
+graphs: 2 (Fig. 1 flat square [0,2π)² with identified edges and the wrapped path; Fig. 2 graph3d torus R = 2, r = 0.7 with the same path and the glued seams)
+manim: 0
+
+=== 03 Engineering/01 Robotics/Degrees of Freedom.md
+applied: quoted title, TLDR, short motivation (door, sliding coin, link to C-space); derivation of Grübler's formula as freedoms minus constraints; sentence on how the constraint counts c in the joint table follow from m - f; captions Fig. 1-3 and Fig. 5 for the existing images (images kept); explanation of why the third parallel link is redundant (adds one body and two joints, net -1 in the count, removes no motion)
+skipped: physical quantities table - the note has only counts (DoF, m, N, J, f), no physical quantities; its variable table is kept
+graphs: 0
+manim: 1 (Fig. 4 parallelogram linkage moving with 1 DoF while the counter shows Grübler 0; the middle link is removed and the count becomes 1)
+
+=== 03 Engineering/01 Robotics/Holonomic and Pfaffian constraints.md
+applied: quoted title and TLDR; intro that defines θ ∈ ℝⁿ and k constraints (where vs how); holonomic constraints written as g_i(θ) = 0 with dimension n - k; nonholonomic defined as non-integrable; fixed the misaligned " >-" callout lines so the car example is one callout; chain-rule reason for the Jacobian rows; side-by-side table: rolling wheel ẋ - rβ̇ = 0 (integrates to x - rβ = c) vs unicycle ẋ sinφ - ẏ cosφ = 0, with the reachability argument; physical quantities table
+skipped: none (wheel angle written as β instead of θ, because θ is the configuration vector in this note)
+graphs: 0
+manim: 0
+
+=== 03 Engineering/01 Robotics/Unicycle Model.md
+applied: quoted title and TLDR; intro now separates unicycle / differential drive from a steered car (bicycle model, minimum turning radius); reference point corrected (contact point / axle midpoint); closed-form constant-input trajectories; "Eliminating the speed" derived without division by cos φ or sin φ; non-holonomy argument rewritten: 2 allowed velocity directions, Lie bracket gives sideways motion, every (x, y, φ) reachable, note that "same position with different orientations" is not the point; semantic macros; see-also link; physical quantities table
+skipped: none
+graphs: 1 (Fig. 1 paths for v = 1 m/s, ω ∈ {0, ±0.5, ±1} rad/s, t ∈ [0, 6] s)
+manim: 1 (Fig. 2 parallel parking with four arcs - forward-left, forward-right, backward-right, backward-left - with heading t and forbidden lateral n arrows, ending in a pure sideways shift with heading 0; maneuver checked numerically)
+
+=== 03 Engineering/02 Signal Processing/01 Fourier Transformation/Fourier Transformation.md
+applied: quoted title and TLDR; new section "Idea" (correlate with e^{i2πft}, magnitude/phase meaning, winding picture, center of mass = windowed transform / T_w, value 0.5 at f0 and 1 at f = 0 checked numerically); inverse transform in words; worked example rect pulse -> T sinc(fT) with main-lobe width 2/T; Gaussian pair and time-bandwidth trade-off (σ_t σ_f ≥ 1/(4π)); note that QDFT/QDWT are not standard names but DFT/DWT of quantized samples; both existing tables kept; physical quantities table
+skipped: none
+graphs: 2 (Fig. 2 rectangular pulse T = 1 s and |T sinc(fT)| on f ∈ [-5, 5]; Fig. 3 Gaussian pulses τ = 1 s and 0.5 s and their spectra)
+manim: 1 (Fig. 1 winding of x(t) = 1 + cos(2π·2t) while f sweeps 0.5 -> 3 Hz, with the center of mass and its distance from the origin plotted against f)
+
+=== 03 Engineering/02 Signal Processing/02 Wavelet Transformation/01 Wavelets/Shannon (Sinc‑based) Wavelet.md
+applied: quoted title and TLDR; caption for the existing image (Fig. 1; checked that it shows the unshifted ψ plotted over πt); new section "Idea: two ideal low-pass filters" (band-pass box = low-pass 2π minus low-pass π, inverse transform of a box, so ψ = 2 sinc(2t) - sinc(t)); comment on 1/t decay vs exact band and a link to Db4; father: link to the sampling theorem; mother section now presents the unshifted and shifted forms consistently; band of ψ_{n,k} and why the scales are orthogonal; explanation of the two Π boxes; the Fourier convention and phase-factor statement kept (re-derived, consistent)
+skipped: physical quantities table - t and ω are dimensionless here, as in the other wavelet notes
+graphs: 1 (Fig. 2 ψ(t) on t ∈ [-8, 8] with the ±2/(π|t|) envelope, beside 2π|Ψ(ω)| boxes on π ≤ |ω| ≤ 2π)
+manim: 0
+
+=== 03 Engineering/02 Signal Processing/02 Wavelet Transformation/Father and Mother Wavelets.md
+applied: quoted title and TLDR; new subsection "Mirror symmetry and power complementarity" (|G(ω)| = |H(ω+π)|, |H|² + |G|² = 2, closed forms for Haar and 4-tap Db4); re-checked all relations in the note (G(z), G(ω), the inverse relation, the index-shift remark) numerically and symbolically - no errors found
+skipped: physical quantities table - the note has no physical quantities
+graphs: 1 (Fig. 1 |H(ω)| and |G(ω)| for Haar and Db4 on ω ∈ [0, π], verified numerically against the filter coefficients)
+manim: 0
+
+=== 04 Reference/02 Units and Constants/SI Base Units.md
+applied: quoted title and TLDR; short intro that explains how a definition by a fixed constant reads (metre example) and which units depend on which; all seven derivations and the constants re-checked dimensionally and numerically - correct, so not changed
+skipped: physical quantities table - the existing constants table already lists every constant, and a second table would duplicate it
+graphs: 0
+manim: 0
+
+notes: all graphs and animations were render-checked with headless Chrome against a private copy of graphcheck under the session scratchpad (final frames checked; Obsidian reading mode not opened). The vault copy of Set-ObsidianNoteFormat.ps1 is missing (the scripts folder is empty), so UTF-8 without BOM and LF were checked with Python instead. The Unicycle animation uses Arrow.putStartAndEndOn and the Fourier animation uses DecimalNumber.setValue (both are in the manim-web 0.3.24 declarations), because become() did not update Arrow and Text objects.

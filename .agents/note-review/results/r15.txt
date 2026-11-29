@@ -400,7 +400,7 @@ summary: A bare link list with a misleading heading and one broken heading link.
 - [Links] "[[Rotation#Axis-Angle Vector|Axis-Angle Vector]]" points to a heading that does not exist; Rotation.md's heading is "Rotation using Axis-Angle Vector", so link [[Rotation using Axis-Angle Vector]] directly.
 - [Correctness] The heading "Algebraic Spaces of Rotation $SO(n)$" lists complex numbers, quaternions and spinors, which represent $U(1)\cong SO(2)$ and $SU(2)=\mathrm{Spin}(3)$ (a double cover), not $SO(n)$ itself; retitle e.g. "Representations of rotations" and state which group each item realizes.
 - [Structure] Add frontmatter with a quoted title, a TLDR, and one line per item saying what it parametrizes (3 parameters for $SO(3)$, unit quaternion on $S^3$, etc.).
-=== 01 Mathematics/13 Topology, Differential Geometry, and Symmetry/05 Lie Groups, Quaternions, and Spinors/03 Spinors/01 Rotation/Homotopology classes in the Axis-Angle Space.md
+=== 01 Mathematics/13 Topology, Differential Geometry, and Symmetry/05 Lie Groups, Quaternions, and Spinors/03 Spinors/01 Rotation/Homotopy classes in the Axis-Angle Space.md
 priority: high
 graph: yes
 manim: yes
@@ -411,7 +411,7 @@ summary: Captures the right idea (two loop classes in $SO(3)$) but the descripti
 - [Links] "[[Vector|Vectors]]" has no target note or alias in the vault; link an existing vector note (e.g. in "03 Linear Algebra/01 Vectors and Bases").
 - [Graph] Add a 2D graph of a disk of radius $\pi$ (a slice of the ball) showing a loop with one antipodal jump and a loop with two jumps, and the two-jump loop being deformed so its jump points meet and cancel.
 - [Manim] Animate the two antipodal jump points of a class-two loop sliding along the boundary until they coincide and the loop contracts to a point, while a class-one loop cannot do so; this is the core argument and is inherently a continuous deformation.
-=== 01 Mathematics/13 Topology, Differential Geometry, and Symmetry/05 Lie Groups, Quaternions, and Spinors/03 Spinors/01 Rotation/Homotopology.md
+=== 01 Mathematics/13 Topology, Differential Geometry, and Symmetry/05 Lie Groups, Quaternions, and Spinors/03 Spinors/01 Rotation/Homotopy.md
 priority: high
 graph: yes
 manim: no
@@ -472,7 +472,7 @@ summary: Valuable step-by-step build-up of Jones vectors, but it contains severa
 - [Correctness] In "Phase Shift", adding $φ=\pi/2$ gives $\cos(θ+\pi/2)=-\sinθ$, not $\sinθ$; the quoted identity $\sinθ=\cos(θ-\pi/2)$ corresponds to $φ=-\pi/2$.
 - [Correctness] Symbol inconsistency: amplitudes appear as $A_x$, $Aʸ$ (Unicode superscript) and $A^x,A^y$, components as bold $\mathbf E^x$ and plain $E^x$; also fix the typos "$eit$", "$\mathbf{_x}$", "_x-direction", "non-traverse", and replace "density in time/space" by frequency $ω/2\pi$ and inverse wavelength $k/2\pi$.
 - [Manim] Animate the real field vector $(\cos t,\cos(t+φ_y))$ tracing a line, ellipse, and circle as $φ_y$ goes from $0$ to $\pi/2$ to $\pi$, together with the propagating helix along $z$; the "check" callout already computes these snapshots.
-=== 01 Mathematics/13 Topology, Differential Geometry, and Symmetry/05 Lie Groups, Quaternions, and Spinors/03 Spinors/02 Examples from Physics/01 Polarization/Pointcaré Sphere.md
+=== 01 Mathematics/13 Topology, Differential Geometry, and Symmetry/05 Lie Groups, Quaternions, and Spinors/03 Spinors/02 Examples from Physics/01 Polarization/Poincaré Sphere.md
 priority: high
 graph: yes
 manim: yes

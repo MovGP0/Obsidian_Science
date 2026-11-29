@@ -1,0 +1,16 @@
+=== 02 Physics/07 Astrophysics and Cosmology/Thermonuclear rates and hydrogen-burning chains.md
+graph: yes
+manim: no
+summary: The core nuclear-rate physics is right ($\pi\bar\lambda^2=0.657$ b/($\mu\epsilon$), $\eta=0.1574\ldots$, the partial-wave annulus, $\epsilon_{\mathrm{grav}}$, a Gamow peak of about 30 keV), but the CNO chain is wrong, the rate prefactor has the wrong mass power, symbols clash, and many personal asides clutter the note.
+- [Structure] Remove the margin asides ("Texas accent", "Communism", "Monster salary", EM drive and others). Clarify that $Q_{\mathrm{eff,pp}}\approx13$ MeV is per pp reaction, i.e. half of the 26.2 MeV released per $^4$He.
+- [Graph] Plot the Gamow peak: $e^{-E/kT}$, $e^{-b/\sqrt E}$ with $b=31.28\,Z_1Z_2\,\mu^{1/2}\,\mathrm{keV^{1/2}}$, and their product for $^{12}$C + p at $T_6=20$ and 22, over $E=0$–100 keV. The peak sits near 29 keV, and comparing the two areas shows the $T^{\sim16}$ sensitivity.
+
+=== 02 Physics/07 Astrophysics and Cosmology/Variable stars and stellar pulsation.md
+graph: yes
+manim: yes
+summary: Mostly a list of class names, sketch descriptions and margin remarks with almost no physics, plus several factual slips in the class table.
+- [Structure] The opening Kr/Rb neutron-capture sketch and "Murdered by Burbidge" belong in the nucleosynthesis note. The quantities table lists unrelated symbols ($a$ twice, $K$, $h$, neutron-drip $Z$ and $N$, total lifetime $\tau$).
+- [Intuition] Add the physics the note lacks: the κ mechanism, in which the He II ionization zone traps heat on compression and acts as a valve, and the period–mean-density relation $\Pi\sqrt{\bar\rho/\bar\rho_\odot}\approx Q$ with $Q\approx0.03$–0.04 d for Cepheids.
+- [Graph] Plot the Leavitt law $M_V=-2.43(\log P-1)-4.05$ for classical Cepheids with $P=1$–100 d. Add Type II Cepheids about 1.5 mag fainter and RR Lyrae at $M_V\approx0.6$, $P\approx0.5$ d.
+- [Manim] Animate a radially pulsating star whose ionization layer changes opacity, together with synchronized radius and light curves, to show the driving and the phase lag between maximum light and minimum radius.
+

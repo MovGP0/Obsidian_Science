@@ -1,0 +1,44 @@
+=== 02 Physics/04 Quantum Field Theory and Particle Physics/02 Elementary Particles/11 Gauge Theories/11.9 The Higgs Mechanism.md
+graph: no
+manim: no
+summary: The narrative is clear and the mass (11.132) is correct, but the key bilinear term is printed as imaginary, and the experimental status is badly outdated.
+- [Intuition] Add a degree-of-freedom count before and after the gauge choice: $2+2$ (complex scalar plus massless vector) equals $1+3$ (Higgs plus massive vector).
+- [Simplify] After (11.131), group the terms by role (free fields, mass terms, bilinear mixing, interactions) and point out that the $\frac12(q\mu/\lambda\hbar c)^2A^2$ term comes from $|iqA\,v/\hbar c|^2$ with $v=\mu/\lambda$.
+
+=== 02 Physics/04 Quantum Field Theory and Particle Physics/03 Gauge Theories/02 Lagrangian Formalism and Conservation Laws/2.3 Symmetries and Conservation Laws.md
+graph: no
+manim: no
+summary: Clear Noether examples, but the index placement of the stress tensor and the sign of the isospin current are internally inconsistent.
+- [Example] Compute $\Theta^{00}$ for the Klein–Gordon Lagrangian (2.2.1): $\tfrac12(\dot\phi^2+|\nabla\phi|^2+m^2\phi^2)\ge0$. This shows that (2.3.10) is the familiar positive energy density.
+- [Structure] Fix the comma in "will, therefore change".
+
+=== 02 Physics/04 Quantum Field Theory and Particle Physics/03 Gauge Theories/03 The Idea of Gauge Invariance/3.5 Phase Invariance in Field Theory.md
+graph: yes
+manim: no
+summary: Central derivation of scalar and spinor QED, with a current that vanishes identically as written and several small errors.
+- [Structure] Fix the typos "section section 2.2" and "orbitcollected".
+- [Graph] Plot $rV(r)\propto e^{-r/r_0}$ against $r/r_0\in[0,3]$ together with the pure Coulomb value 1, to show what the photon-mass bound $r_0>2\times10^8\,\mathrm{km}$ constrains.
+
+=== 02 Physics/04 Quantum Field Theory and Particle Physics/03 Gauge Theories/08 Strong Interactions among Quarks/8.5 QCD Corrections to Deeply Inelastic Scattering.md
+graph: yes
+manim: yes
+summary: An excellent intuitive structure (the QED prototype, then splitting functions and moments), but it contains several verifiable formula errors, and the long moment algebra would benefit from plots.
+- [Graph] Plot the nonsinglet moment ratios $\Delta_n(Q^2)/\Delta_n(Q_0^2)$ from (8.5.59) for $n=2,\dots,6$ with $n_f=4$, $\Lambda=0.2\,\mathrm{GeV}$, $Q_0^2=4\,\mathrm{GeV}^2$, and $Q^2$ from 4 to $10^4\,\mathrm{GeV}^2$ (log axis). Add a second panel with the $n=2$ singlet and gluon momentum fractions approaching $9/17$ and $8/17$, which shows how slow the approach to the asymptotic limit is.
+- [Manim] Animate the Gedankenexperiment of figures 8.27–8.30: as the resolution $\tau$ grows, the electron's $\delta(z-1)$ spike leaks into a continuum through $e\to e\gamma$ and then $\gamma\to e^+e^-$, with the histograms $e(x,\tau)$ and $\gamma(x,\tau)$ updating live. Motion makes the "PDFs depend on resolution" idea concrete.
+
+=== 02 Physics/04 Quantum Field Theory and Particle Physics/Nuclear and quantum statistics review calculations.md
+graph: yes
+manim: no
+summary: A grab bag of correct worked numbers (angular-momentum angles, Be-8, carbon-nucleus forces, range-mass estimate all verify), but the physical-quantities table is wrong, several letters are reused, and some results are left unfinished.
+- [Example] Finish the open calculations: the hydrogen population ratio is $4e^{-404}\approx10^{-175}$ at 293 K, Homework 13.1 gives $\langle K\rangle=\mechanical{m}/\lambda=2k_BT$ (flux-weighted, larger than $\tfrac32k_BT$), and $\Pr(a_0\le r\le2a_0)\approx0.049$ for the 2p state.
+- [Structure] Split into topic sections (nuclear basics, angular momentum, statistics, wells, hydrogen) or move items to their topical notes; the title "Nuclear and quantum statistics" hides the angular-momentum and finite-well material, and Be-8 duplicates the other two nuclear notes.
+- [Graph] Plot $f_{\mathrm{BE}}$, $f_{\mathrm{MB}}$, $f_{\mathrm{FD}}$ versus $(E-\mu)/k_BT$ from $-3$ to 5 (with $B=1$) as a native graph to replace or accompany Fig. 70, and $P(r)=r^4e^{-r/a_0}/(24a_0^5)$ on $0\le r\le12a_0$ with the shaded interval $[a_0,2a_0]$.
+
+=== 02 Physics/04 Quantum Field Theory and Particle Physics/Standard Model.md
+graph: yes
+manim: yes
+summary: A useful overview of the SM Lagrangian, but it lacks frontmatter and TLDR, contains several sign and factor errors, and has broken LaTeX column vectors.
+- [Structure] Add quoted frontmatter title, TLDR, semantic macros, a units column, and move the symbol table to a "Physical quantities" section at the end per the Obsidian skill; add the mixing relations $A_\mu=\sin\theta_WW^3_\mu+\cos\theta_WB_\mu$, $e=g\sin\theta_W$.
+- [Graph] 3D surface of $V(\phi)=\mu^2\lvert\phi\rvert^2+\lambda\lvert\phi\rvert^4$ over $(\mathrm{Re}\,\phi,\mathrm{Im}\,\phi)\in[-1.5,1.5]^2$ with $\mu^2=-1$, $\lambda=0.5$ (Mexican hat).
+- [Manim] Animate $\mu^2$ going from $+1$ to $-1$ so the bowl morphs into the hat and a ball rolls to the circle of minima at $\lvert\phi\rvert=v/\sqrt2$.
+

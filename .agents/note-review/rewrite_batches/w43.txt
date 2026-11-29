@@ -1,0 +1,52 @@
+=== 02 Physics/06 Electromagnetism and Waves/Acoustic Doppler shift and wave optics practice.md
+graph: yes
+manim: yes
+summary: The worked numbers check out, but the note is a loose collection of unrelated exercises (springs, complex numbers, Young's modulus) with a physical-quantities table copied from another note and several symbol clashes.
+- [Structure] Split the note: the quiz items on complex polar form, the mass between springs and the midpoint mass, and the Young's-modulus elongation do not belong under "Doppler shift and wave optics"; move them to the vibrations or string notes and keep Doppler and refraction here.
+- [Simplify] The paragraph "Equating the two shifts gives ... $\mechanical{v}=\mechanical{v}_o\mechanical{v}_s/(\mechanical{v}_o-\mechanical{v}_s)$" has no stated problem and remarks on "the final handwritten expression"; state the question (which speeds give the same shift) or remove it, and drop the handwriting commentary such as "resolving the interchanged expressions in the working".
+- [Graph] Plot $f_o/f_s=1/(1-M\cos\theta)$ versus $\theta\in[0,\pi]$ for Mach numbers $M=0.2,0.5,0.8$ to show the forward-backward asymmetry of the moving-source result.
+- [Manim] Animate expanding circular wavefronts from a source moving at $M=0.5$, $1$ and $1.5$ to show bunching ahead, the Mach-1 pile-up and the Mach cone of Fig. 61.
+
+=== 02 Physics/06 Electromagnetism and Waves/Electric potential, capacitors, and Kirchhoff calculations.md
+graph: yes
+manim: no
+summary: The Kirchhoff and RC derivations are correct, but the note contains a wrong line-integral setup, a wrong breakdown field and induced-field formula, a mislabelled example, and a heavily copied quantities table buried under handwriting commentary.
+- [Structure] The heading "Current and conductivity. Example problem" covers a parallel-capacitor energy example and its $\electric{K}_E=2.50$ is never used; rename the heading and either use the dielectric constant or drop it. Link the disk subsection to [[Electric potential on the axis of a charged disk]] instead of repeating it.
+- [Simplify] Remove transcription remarks that carry no physics ("decorative STEM lettering", "The year is written as 2013", "It's so beautiful", "tuck & roll", the faint substitution bounds $-1$ and $1$), and rename the oscillation constant $C$ in $f''=-Cf$ to $\omega^2$ so it does not clash with capacitance.
+- [Graph] Plot $Q(t)/Q_{\max}=e^{-t/\tau}$ for discharging and $Q(t)/C\mathcal E=1-e^{-t/\tau}$ for charging, $t/\tau\in[0,5]$, marking $t=\tau$ (37% and 63%).
+
+=== 02 Physics/06 Electromagnetism and Waves/Magnetic materials, bound currents, and interface problems.md
+graph: yes
+manim: no
+summary: The scalar-potential results for the uniformly magnetized sphere and the volume part of the $r^2$-magnetized sphere are correct, but several problems stop halfway, one internal link points to the wrong section, symbols clash, and course logistics are mixed in.
+- [Links] Magnetic scalar potential for a hard magnet: "uses the bound-current integral from [[#Hysteresis and two simple material models|...]]" points to the wrong section; the integral is in "Bound currents in a hard magnet", so the link should be [[#Bound currents in a hard magnet]].
+- [Example] Sphere with radially varying magnetization: add the surface term $\magnetic{M}_0\mechanical{R}^4\cos\theta\,\mechanical{r}_<\!/(3\mechanical{r}_>^2)$ and finish; the totals simplify to $\magnetic{\phi}_{\mathrm m,\mathrm{in}}=\magnetic{M}_0\mechanical{r}^3\cos\theta/5$ and $\magnetic{\phi}_{\mathrm m,\mathrm{out}}=\magnetic{M}_0\mechanical{R}^5\cos\theta/(5\mechanical{r}^2)$, the dipole field of total moment $4\pi\magnetic{M}_0\mechanical{R}^5/5$, which is a nice consistency check.
+- [Example] Magnetostatics in media: complete the sphere in a uniform field with the second condition $\magnetic{\mu}\,\partial_r\magnetic{\phi}_{\mathrm{in}}=\magnetic{\mu}_0\,\partial_r\magnetic{\phi}_{\mathrm{out}}$ and state $\magnetic{\mathbf B}_{\mathrm{in}}=3\magnetic{\mu}\magnetic{B}_0\hat{\mathbf z}/(\magnetic{\mu}+2\magnetic{\mu}_0)$; similarly state the transversely magnetized cylinder result $\magnetic{\mathbf H}_{\mathrm{in}}=-\magnetic{M}_0\hat{\mathbf x}/2$ instead of leaving only the unevaluated integral.
+- [Structure] Remove study logistics (the Jackson chapter reading list and "being around the average is fine") and merge the duplicated "Magnetostatics review" and "Magnetic scalar potential for a hard magnet" material; extend the quantity table with $\electric{\rho}$, $\electric{\phi}$, $\electric{\varepsilon}_0$, $\electric{q}_{\ell m}$, $\magnetic{M}_0$, $\magnetic{B}_0$, $\circuit{I}$, $\mechanical{R}$, and $G$.
+- [Graph] Plot $\magnetic{B}_z$ along the $\mechanical{z}$ axis for the uniformly magnetized sphere ($\magnetic{B}=2\magnetic{\mu}_0\magnetic{M}_0/3$ inside, $2\magnetic{\mu}_0\magnetic{M}_0\mechanical{R}^3/(3\mechanical{z}^3)$ outside) together with $\magnetic{H}_z$ (jumping from $-\magnetic{M}_0/3$ to the outside dipole value) for $0\le\mechanical{z}\le3\mechanical{R}$, showing that $\magnetic{B}_\perp$ is continuous while $\magnetic{H}_\perp$ jumps.
+
+=== 02 Physics/06 Electromagnetism and Waves/Mechanical oscillation and traveling-wave problems.md
+graph: yes
+manim: yes
+summary: The mechanics is correct and all numbers recompute (3L/4, 11/10 ML², 22 m/s, 2.35 m/s), but the note starts with unrelated exam-review leftovers, has broken headings, uses almost no semantic macros, and overloads several letters.
+- [Structure] Remove or relocate the opening exam-review items "2." (pulley torque) and "3." (rod center of mass) to the Newtonian mechanics notes, and fix the three broken headings "##### ) — Oscillatory motion", "##### ) — Energy of a mass–spring oscillator" and "##### ) — Wave motion".
+- [Example] Finish the dangling problems: the amplitude for initial velocity $v_i$ at equilibrium is $A=v_i\sqrt{m/k}=v_i/\omega$; the vertical spring shift is $d=mg/k$; and define $\omega_d=\sqrt{k/m-b^2/(4m^2)}$ in Damped harmonic motion, where it is used undefined.
+- [Simplify] Delete the confusing remark under the energy section that "The last handwritten expression uses $\omega$ instead of $\omega^2$ inside the root", since the displayed $v=\pm\omega\sqrt{A^2-x^2}$ is already correct, and likewise trim the exchanged-label commentary in the hearing-range paragraph.
+- [Graph] Plot $x$, $v$, $a$ for $x=A\cos\omega t$ over two periods on shared time axes (replacing the sketch in Fig. 190), and the three damping regimes $x(t)$ for $\zeta=b/(2\sqrt{mk})=0.1,1,2$ with $x(0)=1$, $\dot x(0)=0$, including the $\mathrm{e}^{-bt/2m}$ envelope and the $1/\mathrm{e}$ time $2m/b$.
+- [Manim] Doppler shift: animate circular wavefronts emitted by a source moving at $v_s=0.5v$, showing compressed spacing ahead and stretched spacing behind, next to a stationary source; optionally a second scene showing $f(x-vt)+f(x+vt)$ pulses passing through each other.
+
+=== 02 Physics/06 Electromagnetism and Waves/Spherical harmonics and magnetic dipole boundary problems.md
+graph: yes
+manim: no
+summary: A fragmentary homework-review note: the divergence and kernel-expansion steps are correct, but it has a broken self-link, an ambiguous statement about $\mathbf H$ in Problem 6-2, no completed boundary-value solution, and no physical-quantities table.
+- [Structure] "Spherical-harmonic solution": complete the matching. With $A=0$ and $D$ fixed by the central dipole, the two conditions give $C=\dfrac{2(\mu-\mu_0)}{\mu+2\mu_0}\dfrac{D}{R^3}$ and $B=\dfrac{3\mu}{\mu+2\mu_0}D$, with $D=\tfrac{m_0}{4\pi}\sqrt{4\pi/3}$ from $\cos\theta=\sqrt{4\pi/3}\,Y_{10}$. State whether the interior is the permeable region, because inside a medium $\mu$ the singular coefficient becomes $(\mu_0/\mu)m_0/4\pi$, and check the limit $\mu=\mu_0$ (pure dipole, $C=0$).
+- [Structure] Problem 6-2 mixes a magnetization problem with a polarization profile under one heading. Split these into separate subsections, finish the polarization potential (interior and exterior radial integrals), and add a physical-quantities table ($\phi_m$, $\mathbf M$, $\mathbf P$, $P_0$, $R$, $\mu$, $\mathbf m_0$, $A$–$D$).
+- [Graph] For the finished Problem 6-3, plot $B_r$ on the axis versus $r/R\in[0,3]$ for $\mu/\mu_0=1,10,100$, showing the interior uniform term $-C$ added to the dipole term and the enhanced exterior dipole $B$.
+
+=== 02 Physics/06 Electromagnetism and Waves/Superposition, electric flux, and Gauss’s law problems.md
+graph: yes
+manim: no
+summary: A faithful but cluttered lecture transcription in which correct worked examples sit beside uncorrected handwritten errors, transcription commentary, and an over-long quantity table.
+- [Example] "Hollow sphere": the note says the first attempt is wrong but never gives the answers; add $E_A=0$ (no enclosed charge), $E_B=\electric{k}(4.52\,\unit{nC})/r^2$ inward for $6<r<10\,\unit{cm}$, and $E_C=\electric{k}(8.04\,\unit{nC})/r^2$ outward using $Q_{\mathrm{outer}}=+12.57\,\unit{nC}$; similarly finish "Calculating the electric field" with $\electric{\vec E}_{\mathrm{net}}\approx(-8.50\,\hat\imath-2.84\,\hat\jmath)\times10^4\,\unit{N\,C^{-1}}$, $|\electric{E}|\approx8.96\times10^4\,\unit{N\,C^{-1}}$.
+- [Graph] Plot $E(r)$ for a uniformly charged sphere ($\electric{k}\electric{Q}r/R^3$ inside, $\electric{k}\electric{Q}/r^2$ outside) with $R=1$, $\electric{k}\electric{Q}=1$, $r\in[0,4]$, replacing the "schematic" handwritten sketch; optionally overlay the finite-line field $\electric{k}\electric{Q}/(x\sqrt{x^2+L^2/4})$ against the infinite-line $2\electric{k}\electric{\lambda}/x$ and point-charge $\electric{k}\electric{Q}/x^2$ limits for $L=1$, $x\in[0.05,5]$ on log–log axes.
+

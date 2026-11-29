@@ -1,0 +1,5 @@
+=== 02 Physics/03 Quantum Mechanics/Spin Angular Momentum.md
+applied: wrote the placeholder as a full note: TLDR, Stern-Gerlach motivation (classical vs observed), spin algebra and eigenvalues, spin-1/2 basis and Pauli matrices with checked properties, eigenstates along x/y, general spinor and Bloch angles, worked example (theta=60 deg), incompatible-components limiting case, spin magnetic moment and Zeeman splitting, 2pi sign change, summary, physical-quantities table; links to 22.07 Angular Momentum and Spin, 10.00-10.05, Stern-Gerlach-Experiment, rotations note, hydrogen Hamiltonian
+skipped: deletion option not taken (note is linked from Stern-Gerlach-Experiment and Spacetime Interval, so writing it keeps those links useful)
+graphs: 0
+manim: 0

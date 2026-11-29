@@ -1,0 +1,43 @@
+=== 02 Physics/05 Relativity and Gravitation/05 Cosmic Relativity/05 Simultaneity and the synchronisation of time/05.03 Einstein's Discussion of Simultaneity in the STR.md
+applied: TLDR now states the standard resolution; short three-point intuition (events vs. frame times, relativity of simultaneity) in "Physical question and model"; "Reading guide" note callout at the start of the lecture account saying the argument is contested and that STR resolves it by the relativity of simultaneity of the emissions; new worked example in "Interpretation and checks": Lorentz transformation (5.3a), train-frame emission events (5.3b), arrival times on the clock of O′ (5.3c), cross-check with time dilation (1/(γ(1+β)) = γ(1-β)), event table for β = 0.5; Minkowski diagram and two-frame animation; quantities table gains β, t/t′, x/x′, emission and arrival times
+skipped: none
+graphs: 1 (Fig. 5.3a, Minkowski diagram β = 0.5 with emission events, light rays meeting on O at ct = L/2, O′ worldline x = 0.5ct hitting the B ray first, t′ = 0 line and constant-t′ lines through both flashes)
+manim: 1 (Fig. 5.3b, the flashes in the platform frame and then in the train frame with Lorentz-transformed event times; B reaches O′ first in both; about 15 s)
+
+=== 02 Physics/05 Relativity and Gravitation/05 Cosmic Relativity/05 Simultaneity and the synchronisation of time/05.04 Einstein's Fallacy on the Relativity of Simultaneity.md
+applied: title kept; TLDR now says the standard analysis finds no fallacy; "Reading guide" note callout at the top of the lecture account (contested reading, emissions not simultaneous in the train frame, Einstein's conclusion follows); new subsection "The train example in one spacetime diagram" (emission times ct′ = ∓γβL/2, reception events agreed by all frames, both frame explanations give the same measured order); new subsection "The room example with recorded stamps" with wall detectors and clocks, Eq. (5.5a) t′_A, t′_B = γL/(2c)(1 ± β), and the statement that stamps are agreed and only the order of distant events is frame-dependent; quantities table gains β, t/t′, x, t′_A/t′_B
+skipped: none
+graphs: 1 (Fig. 5.4a, platform and train axes for β = 0.6: flashes on t = 0, dotted constant-t′ lines to the O′ worldline at ct′ = ∓0.75, reception events on O and O′)
+manim: 1 (Fig. 5.5a, light from the room centre to both walls in the room frame and in the frame of O′, wall detectors stamp room-clock readings 1.00, O′ clocks give 0.50 and 2.00; about 13 s)
+
+=== 02 Physics/05 Relativity and Gravitation/05 Cosmic Relativity/07 Einstein's General Theory of Relativity/07.02 General Theory of Relativity as a Theory of Gravity.md
+applied: TLDR updated (route to 1915 equation and weak-field Newtonian limit); three-part overview; lecture account split into subsections (gravity from coordinate transformations; why second derivatives; Einstein's route 1913–1915; weak-field limit); note callout labels 9+3+4 = 16 → 10 as a count of metric potentials, not of curvature (Riemann 20 = Ricci 10 + Weyl 10); weak-field subsection starts with a sign-convention callout (+,−,−,−), g^ij ≈ −δ^ij, g00 ≈ 1+2φ/c², a three-step plan, the slow-motion argument for keeping only Γ^i_00, the explicit step Γ^i_00 ≈ +½∂_i h00, and a numerical check at the Earth's surface (h00 ≈ −1.4×10⁻⁹, field points inward); re-derived (7.7)–(7.11), signs consistent
+skipped: none
+graphs: 0
+manim: 0
+
+=== 02 Physics/05 Relativity and Gravitation/05 Cosmic Relativity/07 Einstein's General Theory of Relativity/07.04 The GTR as the Geometric Theory of Gravity.md
+applied: replaced the source's dimensionally inconsistent (7.15) by the standard geodesic-deviation equation D²ξ^i/dτ² = −R^i_jkl u^j ξ^k u^l (7.15) and its Newtonian limit ξ̈^i = −(∂i∂jφ)ξ^j (7.15a); the note callout now records the source's construction and the dimensions; Earth tidal example (7.15b) with radial +2GMξ/r³, transverse −GMξ/r³ (twice), zero trace ↔ ∇²φ = 0 ↔ R00 = 0, Weyl interpretation, numbers at the Earth's surface (GM/r³ ≈ 1.5×10⁻⁶ s⁻², ≈3×10⁻⁶ m/s² per metre); uniform dust-ball example (V̈/V = −4πGρ, Ricci) and explicit dust check of (7.16); TLDR updated; quantities table: removed rows for symbols no longer used (v′, v1, v2, a_rel), added u,v unit directions, four-velocity u^j, separation ξ, proper time τ
+skipped: none
+graphs: 0
+manim: 1 (Fig. 7.2a, left: free cloud falling to the Earth stretches radially and squeezes transversely at leading-order constant volume; right: cloud at the centre of a uniform dust ball shrinks isotropically; about 11 s)
+
+=== 02 Physics/05 Relativity and Gravitation/05 Cosmic Relativity/07 Einstein's General Theory of Relativity/07.06 The GTR and Its Galilean Metrics.md
+applied: replaced the split expansion (7.25)–(7.26), which mixed dt and dT, by completing the square: (7.25) −A dt² + 2v dr dt = −A(dt − v dr/A)² + v²dr²/A with A = c² − v², dt = dT + β dr, β = v/(c² − v²) (integrable, depends only on r), and (7.26) dr² coefficient 1 + v²/(c² − v²) = 1/(1 − 2GM/c²r), leading to (7.27); checked that the Langevin cross terms (7.21)–(7.22) and the ingoing Painlevé sign in (7.23) are correct; added a paragraph on radial light cones in both charts (dr/dt = −v ± c vs. dr/dT = ±c(1 − 2GM/c²r)) and infinite Schwarzschild time to the horizon; TLDR updated; quantities table gains A and β
+skipped: none
+graphs: 0
+manim: 1 (Fig. 7.4a, radial light cones and an infalling raindrop observer in Painlevé coordinates (cones tilt and cross r_s smoothly) and in Schwarzschild coordinates (cones close up, worldline bends towards the horizon); about 14 s)
+
+=== 02 Physics/05 Relativity and Gravitation/05 Cosmic Relativity/08 Our Universe/08.01 Our Physical Universe Before 1930.md
+applied: age updated to 13.8×10⁹ yr (Planck 2018) in text and table; concrete size comparison (about 1 Mpc against a comoving horizon radius of about 14 Gpc, ratio about 1/14 000 in size and below 10⁻¹² in volume); short explanation of the three matter-only Friedmann solutions (cycloid for k = +1 with Ω₀ = 2, t^(2/3) for k = 0, open parametric solution for k = −1 with Ω₀ = 0.3) and their ages 0.57, 0.67, 0.81 H₀⁻¹; quantities table gains H₀ and Ω₀
+skipped: none
+graphs: 1 (Fig. 8.1a, a(t) of the k = +1, 0, −1 matter-only models normalised to the same H₀ and a(t₀) = 1, plotted against (t − t₀)H₀)
+manim: 0
+
+=== 02 Physics/05 Relativity and Gravitation/05 Cosmic Relativity/08 Our Universe/08.03.01 The Cosmological Principle and the Expansion.md
+applied: added the two-line comoving-coordinate derivation that v = Hd holds for every galaxy (index of the observer drops out); added an age comparison for H₀ = 67.7 km/s/Mpc: Milne 1/H₀ ≈ 14.4 Gyr, Einstein–de Sitter 2/3 H₀⁻¹ ≈ 9.6 Gyr, ΛCDM (Ωm = 0.31, ΩΛ = 0.69) 0.955 H₀⁻¹ ≈ 13.8 Gyr; TLDR updated; quantities table gains Ωm, ΩΛ and the grid positions; checked (8.9)–(8.16), Λ term present in (8.15)
+skipped: none (the printed-equation callouts and the Milne statement were already corrected in the earlier pass)
+graphs: 1 (Fig. 8.4a, a(t) for Milne, Einstein–de Sitter and ΛCDM with the same H₀, t = 0–30 Gyr, model ages marked)
+manim: 1 (Fig. 8.3a, uniform grid of galaxies scaled by a(t) with velocity arrows proportional to distance, seen first from galaxy A and then from galaxy B; about 15 s)
+
+notes: all figures were checked in the private graphcheck copy (JSXGraph and manim-web 0.3.24 in a browser; every manim block ran to "Animation complete"); not checked in Obsidian reading mode itself. The skill's formatter script (.agents/skills/obsidian/scripts/Set-ObsidianNoteFormat.ps1) is missing in this checkout, so UTF-8 without BOM and LF were checked with a Python byte check instead.

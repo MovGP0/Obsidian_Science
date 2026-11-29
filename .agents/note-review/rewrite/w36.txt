@@ -1,0 +1,41 @@
+=== 02 Physics/04 Quantum Field Theory and Particle Physics/02 Elementary Particles/04 Symmetries/4.6 Parity.md
+applied: short paragraph after the Wu mirror argument that explains why the mirror flips the spin (axial, from rotation) but not the electron momentum (polar); explicit-arrow sentence in the pion-decay paragraph (mu- left with spin left, anti-nu right with spin right, so equal helicity); manim Fig. 4.8a; nuclear spin J added to the physical-quantities table
+skipped: none (electron direction in the Wu statement and the meson names were already corrected in the earlier pass)
+graphs: 0
+manim: 1 (Fig. 4.8a, Co-60 nucleus with flattened rotation arrow, spin J and mostly downward electrons, dashed mirror, mirrored rotation, J flips from up to down while the electron arrows keep their direction, final text that the mirror process is not observed; ran to completion in the manim-web 0.3.24 harness, about 14 s)
+
+=== 02 Physics/04 Quantum Field Theory and Particle Physics/02 Elementary Particles/05 Bound States/5.10 Baryon Masses and Magnetic Moments.md
+applied: dot plot of predicted versus current measured octet magnetic moments (y from -2 to 3 nuclear magnetons); dot plot of calculated versus observed octet and decuplet masses (y from 900 to 1700 MeV/c^2) with octet/decuplet divider; short lead-in sentences and captions that state the size of the deviations
+skipped: none
+graphs: 2 (Fig. 5.13a moments, Fig. 5.13b masses; checked in the JSXGraph harness)
+manim: 0
+
+=== 02 Physics/04 Quantum Field Theory and Particle Physics/02 Elementary Particles/05 Bound States/5.2 The Hydrogen Atom.md
+applied: note callout on the old Laguerre convention of (5.30) with the relation L(5.30) = q! L(modern) and the modern normalization factor; split the long paragraph after (5.30); to-scale energy-level graph with Lyman, Balmer and Paschen arrows and the H-alpha line; worked Balmer-alpha example (1/lambda = 5R/36, lambda = 656 nm, with the reduced-mass remark); radial-density graph r^2|R_nl|^2 for 1s to 3d with explanatory paragraph; R_nl added to the physical-quantities table
+skipped: none
+graphs: 2 (Fig. 5.1a energy levels and series, Fig. 5.1b radial densities for r/a in [0, 25]; normalization of all six densities checked numerically; checked in the JSXGraph harness)
+manim: 0
+
+=== 02 Physics/04 Quantum Field Theory and Particle Physics/02 Elementary Particles/05 Bound States/5.3.1 The Relativistic Correction.md
+applied: source_pdf, source_page 152, pdf_page 160 frontmatter; short motivating paragraph (v about alpha c, first-order perturbation theory); intermediate step with E_n^2, <V>, <V^2> and the bracket alpha^4 m^2 c^4 [1/((l+1/2) n^3) - 3/(4 n^4)] before (5.42) (verified by hand); more specific TLDR
+skipped: none
+graphs: 0
+manim: 0
+
+=== 02 Physics/04 Quantum Field Theory and Particle Physics/02 Elementary Particles/05 Bound States/5.3.2 Spin-Orbit Coupling.md
+applied: one-sentence physical explanation of the Thomas factor 1/2 (non-collinear boosts contain a rotation; the electron rest frame rotates and cancels half the precession); worked n = 2 example (-5/128 and -1/128 alpha^4 mc^2, splitting alpha^4 mc^2/32 = 4.53e-5 eV, 10.9 GHz); log-scale plot of -Delta E_fs versus j for n = 1..4 from (5.52); also added source_pdf/source_page 153/pdf_page 161 frontmatter for consistency with 5.3.1; E, Delta E and h added to the physical-quantities table
+skipped: redraw of Fig. 5.2 to scale (chose the suggested alternative plot of Delta E_fs versus j instead; the existing native level diagram is kept unchanged)
+graphs: 1 (Fig. 5.2a; checked in the JSXGraph harness)
+manim: 0
+
+=== 02 Physics/04 Quantum Field Theory and Particle Physics/02 Elementary Particles/07 Quantum Electrodynamics/7.9 Renormalization.md
+applied: replaced the raster Fig. 7.11 embed with a native log-x plot of f(x) (closed form checked against numerical integration), x/5, ln x and the true asymptote ln x - 5/3; new running-coupling plot 1/alpha(q^2) for -q^2/m^2c^2 from 1e-2 to 1e11 with the Problem 7.41 point (6e-6) and the electron-loop-only value at the Z mass, plus the remark that the measured 1/alpha about 128 includes muon, tau and quark loops; dummy variable x in (7.178)-(7.179) renamed to kappa^2 with a note on the suppressed c factors and the meaning of x in (7.180); dielectric-screening intuition in point 2; links for superscripts 7 and 8 to [[7.B References and Notes]], Chapter 2 (both mentions) to [[2.3 Quantum Chromodynamics (QCD)]], Chapter 6 to [[6.6 Higher-Order Diagrams]], Section 7.6 to [[7.6 Examples]]; kappa^2 added to the table; TLDR updated
+skipped: none (the Dirac-equation line was already correct)
+graphs: 2 (Fig. 7.11 native replacement, Fig. 7.11a running coupling; checked in the JSXGraph harness). The PNG elementary-particles-fig-7-11-source-plot.png stays on disk in Attachements but is no longer embedded.
+manim: 0
+
+=== 02 Physics/04 Quantum Field Theory and Particle Physics/02 Elementary Particles/10 Weak Interactions/10.6 Neutral Weak Interactions.md
+applied: CM dot products p1.p3 = p2.p4 = (E/c)^2(1 - cos theta), p1.p4 = p2.p3 = (E/c)^2(1 + cos theta) between (10.109) and (10.110), with the two combinations that give (1 + cos^2 theta) and -8 cos theta and a remark on the forward-backward asymmetry; log-scale plot of the ratio (10.116) for 2E from 10 to 150 GeV with the (10.117) approximation; corrected two numbers: at 2E = M_Z c^2/2 the full ratio (10.116) is 1/72 = 1.4 % (the "less than 1 %" came from the rough form (10.117)), and (10.118) with M_Z c^2 = 91.19 GeV and 2.5 GeV gives about 170, not 200; three-momenta row added to the table
+skipped: optional angular-distribution plot of (10.111) (the dot-product step now explains the asymmetry term; another figure would add little); other outdated experimental statements were not in the suggestions
+graphs: 1 (Fig. 10.10a; checked in the JSXGraph harness, the Z peak renders at about 166)
+manim: 0

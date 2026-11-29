@@ -1,0 +1,43 @@
+=== 02 Physics/05 Relativity and Gravitation/05 Cosmic Relativity/01 The paradigm of Cosmic Relativity and its evidence/01.07 Summary of the Primary Results of Cosmic Relativity.md
+applied: TLDR updated; "how to read" guide added; the fourteen results moved to ### subsections under "Lecture account", each with a one-line status callout (shared with standard physics / distinctive claim); Eq. (1.16) clarified (T, T' as clock readings); source-equation callout extended with the sign error in the middle form of Eq. (1.11) (reactive vs applied force, the two sign changes cancel in Eq. 1.12); spin callout extended (phase per orbit is pi, independent of n, so the printed "pi n" does not follow); physical-quantities table cut from 47 to 36 rows by merging related symbols and dropping the unused local potential phi
+skipped: separate callouts for each result instead of subsections (subsections with status callouts keep the existing headings and links)
+graphs: 0
+manim: 0
+
+=== 02 Physics/05 Relativity and Gravitation/05 Cosmic Relativity/03 Electrodynamics, light and relativity/03.01.01 Roemer's Method.md
+applied: TLDR updated; intuitive "distant clock" picture; split the long lecture paragraphs; new section on the accumulated delay (2 AU/c = 998 s = 16.6 min, Roemer's own ~22 min, inverse estimate c = 3.0e8 m/s); checks section (sum of ~113 shifts of ~9 s gives ~1000 s; why the accumulated delay is more robust); note that the true maximum single shift is ~14 s, not 15 s; table rows for the new symbols. The source estimate c = 2vT/DeltaT (3.1e8 m/s) was already consistent and was kept
+skipped: none
+graphs: 1 (Fig. 3.1a, accumulated delay delta t(tau) in min and per-interval shift in s over one synodic period, 1 AU / 5.2 AU circular orbits, quadratures marked)
+manim: 1 (Fig. 3.1b, Earth and Jupiter orbiting, Io eclipse flashes with light fronts travelling to Earth, chart of observed interval minus Io period building up: longer while receding, shorter while approaching)
+
+=== 02 Physics/05 Relativity and Gravitation/05 Cosmic Relativity/03 Electrodynamics, light and relativity/03.04 The Speed of Light in Moving Media - Fresnel Drag.md
+applied: TLDR updated; new worked derivation with general drag coefficient f (0, 1 - 1/n^2, 1), Delta t = 4 L n^2 f v / c^2 for two tubes, Delta N = 4 L n^2 f v/(lambda c), link to the caption formulas; numerical example near Fizeau's values (0, 0.21, 0.47 fringe vs reported 0.23); table rows for f and Delta t
+skipped: Michelson-Morley 1886 water point in the graph (I could not verify their tube length/speed/fringe values; not plotted to avoid invented data). The interactive slider of the animation replaced by three sequential runs with f = 0, 0.44, 1 (sliders are not supported in the plugin lifecycle)
+graphs: 1 (Fig. 3.4a, predicted fringe shift vs flow speed 0-8 m/s for no, Fresnel and complete drag, with Fizeau's 1851 point)
+manim: 1 (Fig. 3.4b, pulses with and against the flow in a water tube for f = 0, 0.44, 1, with the resulting delays listed)
+
+=== 02 Physics/05 Relativity and Gravitation/05 Cosmic Relativity/03 Electrodynamics, light and relativity/03.05 The Doppler Effect.md
+applied: TLDR updated; moving-source / moving-observer pictures and an explicit sign convention; corrected forms in place of the printed errors: Eq. (3.5) c_w, Eq. (3.8) u_s, Eq. (3.9) nu(1 - u_s/c + u_s^2/2c^2), Eq. (3.11) with |u_o|, Eq. (3.12) with the factor nu, Hubble law cz = Hd, 1 Mpc = 3.26e6 ly, standard z = (nu - nu')/nu'; check that Eq. (3.12) depends only on the relativistic relative velocity w; small Hubble example (z = 0.01 -> 43 Mpc); the three source-error callouts merged into one "Corrections to the printed source" callout listing the printed forms; table updated (z, H, w)
+skipped: none (the existing callout on the outdated "observer motion untested" claim was kept)
+graphs: 1 (Fig. 3.5a, nu'/nu vs beta in [-0.9, 0.9]: classical source, classical observer, relativistic, transverse source and transverse observer)
+manim: 1 (Fig. 3.5b, wavefronts of a moving source in a medium, then a moving vs a resting observer with crest-arrival flashes, then a light source at 0.6c with the gamma-stretched emission period)
+
+=== 02 Physics/05 Relativity and Gravitation/05 Cosmic Relativity/03 Electrodynamics, light and relativity/03.06 Experiments Designed to Detect the Stationary Ether.md
+applied: TLDR updated; Eq. (3.19) now gives the correct leading term (L/c)(v^2/c^2), with the expansions shown and a plain-words explanation; the source's factor 2 kept only in the callout; average speed written (c-> + c<-)/2 = c; return time renamed delta t_b with grouped denominator; rotation paragraph explains that the source's (4L/c)(v^2/2c^2) is the total change between orientations; worked example with the 1887 numbers (L = 11 m, lambda = 550 nm, v/c = 1e-4 -> 0.4 fringe; observed < 1/20 and probably < 1/40, i.e. v < ~5 km/s); interpretation section updated; table rows for lambda, Delta N/N, alpha, delta t_b
+skipped: unifying the frame labels that change mid-note (not a tagged suggestion; would need rewording of the source's lecture text); the 90-degree rotation part of the animation (covered by Fig. 3.6a, keeps run time under 20 s)
+graphs: 1 (Fig. 3.6a, predicted N(alpha) = (L v^2/lambda c^2) cos 2alpha over 0-360 degrees with the +-0.01 fringe observed band)
+manim: 1 (Fig. 3.6b, interferometer moving through the ether frame at 0.5c: longitudinal pulse lags, transverse zig-zag; rigid arms give 0.36 s lag, contracted arm gives simultaneous return)
+
+=== 02 Physics/05 Relativity and Gravitation/05 Cosmic Relativity/03 Electrodynamics, light and relativity/03.07 The Trouton-Noble Experiment.md
+applied: TLDR updated; induced field written B = v x E / c^2 (SI); magnetic energy derived with the full coefficient E_m = E_0 (v^2/c^2) sin^2 theta, E_0 = eps0 E^2 A d / 2; Eq. (3.29) now has energy units; explanation of the factor 2 in the twice-daily signal; order-of-magnitude section (example capacitor 1.8e-4 J, T_max 1.8e-12 N m at 30 km/s and 2.7e-10 N m at 370 km/s; quartz-fibre torsion constant 1.6e-9 N m/rad gives 1e-3 rad; source's 10 km/s sensitivity corresponds to ~2e-13 N m), clearly labelled as example values, not the original apparatus; callout rewritten to list the printed source forms; interpretation section with unit check and the standard resolution (field angular momentum and stresses); table rows for E_0, T_max, kappa, r, l, G
+skipped: comparison with the actual torsion-fibre constant of the original 1903 apparatus (value not available to me; replaced by a labelled plausibility estimate)
+graphs: 0
+manim: 1 (Fig. 3.8a, lab top view with the velocity direction turning once per sidereal day; predicted capacitor swinging as sin 2theta vs observed fixed capacitor; deflection-vs-time chart)
+
+=== 02 Physics/05 Relativity and Gravitation/05 Cosmic Relativity/04 The special theory of relativity and its empirical foundations/04.03.01 The Doppler Effect in the STR.md
+applied: TLDR updated; angle symbols unified: theta_S (source rest frame) in Eqs. (4.17), (4.18), (4.21) and theta_O (observer rest frame) in Eqs. (4.19), (4.20), (4.22), with definitions; new subsection "One ray, two angles" with the aberration formula, proof that Eqs. (4.17) and (4.19) give the same frequency for the same ray, the two transverse cases, and a beta = 0.3 example (72.5 degrees, +4.8 % / -4.6 %, nu' = nu at 81.2 / 98.8 degrees); new callout "Standard view of the source's claims"; angle callout rewritten; table rows for theta_S, theta_O/theta', beta, gamma
+skipped: none
+graphs: 1 (Fig. 4.3a, nu'/nu vs ray angle for beta = 0.3 from Eq. 4.17 with the source-frame angle and Eq. 4.19 with the observer-frame angle; crossings of 1 at 81.2 and 98.8 degrees, gamma and 1/gamma marked at 90 degrees)
+manim: 1 (Fig. 4.3b, source moving at 0.6c past a lab detector; photon emitted at 90 degrees in the source frame arrives tilted with gamma nu; photon arriving at 90 degrees in the lab has nu/gamma)
+
+Validation: all graphs rendered in a headless JSXGraph check page and all manim blocks ran to "Animation complete" in a headless manim-web 0.3.24 check page (scratchpad copy of graphcheck); label overlaps fixed. Not checked in Obsidian reading mode itself. Notes are UTF-8 without BOM, LF, balanced $ / $$ and code fences, one TLDR each. The formatter script Set-ObsidianNoteFormat.ps1 linked in the skill does not exist under .agents/skills/obsidian/scripts, so the format was checked with a Python byte check instead.

@@ -1,0 +1,29 @@
+=== 02 Physics/01 Classical Mechanics/19 Supplementary Notes/05 Lagrangian Mechanics/Principle of Least Action.md
+applied: added frontmatter title and TLDR; replaced non-semantic \color{brown} with energy/mechanical macros; explicit limits t1..t2 on the action; fixed-endpoint condition f(t1)=f(t2)=0; completed the derivation (differentiate under the integral, integrate by parts, boundary term vanishes, fundamental lemma) to the Euler-Lagrange equation (6) with a check for free fall; worked ball-thrown-up example with S(alpha) = -m g^2 t2^3/24 + pi^2 m alpha^2/(4 t2) (verified numerically); captioned existing SVG as Fig. 1; stationary-vs-minimum note; links to Euler-Lagrange equation and Lagrange Equation; fixed typo "Refaction"; physical-quantities table
+skipped: none
+graphs: 2 (Fig. 2 varied paths, Fig. 3 S(alpha) parabola)
+manim: 1 (Fig. 4 varied path sweep with live S(alpha) dot)
+
+=== 02 Physics/01 Classical Mechanics/19 Supplementary Notes/06 Hamiltonian Mechanics/Hamiltonian Equation.md
+applied: added frontmatter title and TLDR; conjugate momentum definition; Hamilton's equations with interpretation and conservation of H; exact conditions and Euler-theorem proof for H=T+V, with counterexamples; harmonic-oscillator worked example (H, equations of motion, phase-space ellipses, numbers); links to Legendre transformation, 12.03 and 12.04; semantic macros; physical-quantities table
+skipped: none
+graphs: 1 (Fig. 1 phase-space ellipses with Hamiltonian vector field arrows)
+manim: 0
+
+=== 02 Physics/01 Classical Mechanics/19 Supplementary Notes/06 Hamiltonian Mechanics/Legendre transformation.md
+applied: added frontmatter title and TLDR; idea section; definition g(p)=sup_x[px-f(x)] and the p=f'(x) form; geometric meaning (intercept -g(p), max gap between px and f); inverse g'(p)=x; example x^2/2 -> p^2/2; mechanics application L -> H with p = dL/dqdot and L = m qdot^2/2 - V giving H = p^2/2m + V; link to 12.02 Legendre Transformation; kept original sentence and links; physical-quantities table
+skipped: none
+graphs: 2 (Fig. 1 convex f with tangent and intercept, Fig. 2 g(p))
+manim: 1 (Fig. 3 tangent rolling along the curve, intercept tracing g(p))
+
+=== 02 Physics/01 Classical Mechanics/20 Rotational Motion/08 Garden of Delights/01 Gyroscopic Precession.md
+applied: derived omega_P = tau/L = m g r/(I omega) as Eq. (8.3) with validity condition; bicycle-wheel example (omega_P ~ 0.74 rad/s, ratio 0.018); reworded the orbital-angular-momentum paragraph into a new section that states the L_z = 0 argument explicitly and quantifies the dip (~0.5 deg); linked Eq. 5.33, Eq. 5.39 (note 5.7) and 01.06 Circular Motion; momentum-analogy sentence; updated TLDR and physical-quantities table (m, g, I, r, phi, L_z)
+skipped: none
+graphs: 1 (Fig. 8.4 omega_P vs omega with omega_P = omega and omega_P = 0.1 omega lines)
+manim: 1 (Fig. 8.5 top view of L turning by head-to-tail dL = tau dt, beside the non-spinning wheel swinging down)
+
+=== 02 Physics/01 Classical Mechanics/Gravitational potential.md
+applied: added frontmatter title, TLDR, semantic macros and \unit/\quantity units; sign/1/r/integral statements checked (already correct after earlier pass); potential energy per unit mass and unit; near-surface linear approximation with error factor 1+h/R_E; worked check of Earth and Sun values and escape speeds (11.2 and 42 km/s); shell-mass explanation for the integral; numeric evaluation of Phi_U ~ 7e16; reworded the "larger than observed" sentence (past light cone); flagged Phi_U ~ c^2 as a heuristic Mach/Sciama-type order-of-magnitude coincidence; physical-quantities table
+skipped: none
+graphs: 1 (Fig. 1 Phi(r) from R_E to 10 R_E with tangent at R_E)
+manim: 0

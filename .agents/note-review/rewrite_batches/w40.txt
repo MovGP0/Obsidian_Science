@@ -1,0 +1,52 @@
+=== 02 Physics/05 Relativity and Gravitation/05 Cosmic Relativity/05 Simultaneity and the synchronisation of time/05.03 Einstein's Discussion of Simultaneity in the STR.md
+graph: yes
+manim: yes
+summary: The lecture's central STR deduction contradicts the invariance of event coincidence, and only the short interpretation section corrects it.
+- [Structure] Put a visible callout at the start of the lecture account. It should say that the note presents the author's contested argument and that standard special relativity resolves it through the relativity of simultaneity of the emission events. Readers should not have to reach "Interpretation and checks" to find this.
+- [Graph] Add a Minkowski diagram ($\mechanical{x}$, $\mechanical{c}t$, β = 0.5): emission events at $(\pm\mechanical{L}/2,0)$, light lines meeting on O's worldline at $\mechanical{c}t=\mechanical{L}/2$, and O′'s worldline $\mechanical{x}=\beta\mechanical{c}t$ crossing the B ray first. Overlay the $t'=0$ line to show that the emissions are not simultaneous for O′.
+- [Manim] Animate the same flashes twice, in the platform frame and in the train frame, with Lorentz-transformed event times. In both, the B ray reaches O′ before the A ray, so the arrival order agrees.
+
+=== 02 Physics/05 Relativity and Gravitation/05 Cosmic Relativity/05 Simultaneity and the synchronisation of time/05.04 Einstein's Fallacy on the Relativity of Simultaneity.md
+graph: yes
+manim: yes
+summary: The note states as proven an inconsistency in special relativity that rests on a frame error. The interpretation section corrects it, but the main text does not.
+- [Structure] The title states the source's claim as fact. Keep the title for the source structure, but add a top callout stating that this is the author's contested reading and that the standard analysis finds no fallacy.
+- [Graph] Add a spacetime diagram with platform and train axes (β = 0.6): the two flashes on the platform $t=0$ line, their positions on the train's $t'$ axis, and the reception events on O and O′. This shows directly that the emissions are not simultaneous in the train frame.
+- [Manim] Animate Fig. 5.5 (light from the room centre to both walls) in both frames, with detectors at the walls that stamp local clock times. Show that each frame's synchronised clocks record the stamps consistently.
+
+=== 02 Physics/05 Relativity and Gravitation/05 Cosmic Relativity/07 Einstein's General Theory of Relativity/07.02 General Theory of Relativity as a Theory of Gravity.md
+graph: no
+manim: no
+summary: Valuable historical route to the field equations, but the weak-field part mixes metric signatures, drops factors of 2, and gives the Newtonian equation of motion with the wrong sign.
+- [Simplify] The 9 + 3 + 4 = 16 → 10 component count is heuristic and conflicts with the next paragraph's 20 Riemann components; label it explicitly as a counting of metric potentials, not of curvature components.
+- [Structure] Put the weak-field derivation (7.6)–(7.11) in its own subsection with a one-line statement of the sign convention, separate from the history of November 1915.
+
+=== 02 Physics/05 Relativity and Gravitation/05 Cosmic Relativity/07 Einstein's General Theory of Relativity/07.04 The GTR as the Geometric Theory of Gravity.md
+graph: no
+manim: yes
+summary: Rich and mostly sound geometric discussion, but the Baez–Bunn volume equation is missing a factor and is dimensionally inconsistent, the gravitomagnetic metric estimate is dimensionally wrong, and the Ricci-tensor reduction is misdescribed.
+- [Simplify] Eqs. (7.14)–(7.15) reuse $\alpha$ and $u$ with changed meanings (flagged in the callout); rewrite with the standard geodesic-deviation equation $D^2\xi^i/d\tau^2=-R^i{}_{jkl}u^j\xi^ku^l$ and its Newtonian limit $\ddot\xi^i=-(\partial_i\partial_j\phi)\xi^j$, which is shorter and dimensionally clean.
+- [Example] Add the Earth tidal example from Fig. 7.1: for separation $\xi$, radial stretching $2GM\xi/r^3$ and transverse squeezing $GM\xi/r^3$ in each of two directions; the trace is zero in vacuum, which is the content of $R_{00}=0$ and connects directly to (7.16).
+- [Manim] Animate a small spherical cloud of free particles falling towards Earth, deforming into a prolate ellipsoid with unchanged volume (vacuum, Weyl) and, in a second scene inside a uniform dust ball, shrinking in volume at rate $\ddot V/V=-4\pi G\rho$ (Ricci).
+
+=== 02 Physics/05 Relativity and Gravitation/05 Cosmic Relativity/07 Einstein's General Theory of Relativity/07.06 The GTR and Its Galilean Metrics.md
+graph: no
+manim: yes
+summary: The Painlevé-to-Schwarzschild algebra is mostly right, but the Langevin cross-term signs are wrong, the "Galilean transformation" to the Painlevé metric is not a coordinate transformation, and the split expansion (7.25)–(7.27) is confusing.
+- [Simplify] Replace (7.25)–(7.26), which mix $dt$ and $dT$, by completing the square: with $dt=dT+\beta\,dr$, $\beta=v/(c^2-v^2)$, the cross term vanishes and the $dr^2$ coefficient becomes $1+v^2/(c^2-v^2)=1/(1-2GM/c^2r)$, giving (7.27) in two lines.
+- [Manim] Animate infalling "raindrop" observers in Painlevé coordinates: light cones tilting inward as $r$ decreases and crossing $r=2GM/c^2$ smoothly, contrasting with Schwarzschild coordinates where the cones close up at the horizon.
+
+=== 02 Physics/05 Relativity and Gravitation/05 Cosmic Relativity/08 Our Universe/08.01 Our Physical Universe Before 1930.md
+graph: yes
+manim: no
+summary: Engaging historical overview, but it contains several factual errors about telescopes, Einstein's modified Poisson equation and de Sitter's model, and keeps a field equation without its factor $1/2$.
+- [Simplify] Update "present theoretical age 14 billion" to $13.8\times10^9$ yr (Planck 2018) and give the size ratio concretely (about $1\,\mathrm{Mpc}$ against a comoving horizon radius of about $14\,\mathrm{Gpc}$).
+- [Graph] Plot $a(t)$ for the three Friedmann cases $k=+1,0,-1$ with matter only (parametric cycloid for $k=+1$, $t^{2/3}$ for $k=0$, open solution for $k=-1$), on common axes normalised to the same present $H_0$, to illustrate the finite and infinite Universes mentioned.
+
+=== 02 Physics/05 Relativity and Gravitation/05 Cosmic Relativity/08 Our Universe/08.03.01 The Cosmological Principle and the Expansion.md
+graph: yes
+manim: yes
+summary: The derivation (8.12)–(8.14) of the Friedmann equation is correct and nicely compact, but several printed equations are left wrong with callouts, the $\Lambda$ term disappears between (8.14) and (8.15), and the Milne-model statement is outdated.
+- [Graph] Plot $H(t)$ or $a(t)$ for the Milne model ($a\propto t$), Einstein–de Sitter ($a\propto t^{2/3}$) and $\Lambda$CDM, all normalised to the same $H_0$, over $t=0$–$30\,\mathrm{Gyr}$, to show how the age $T_0=1/H_0$ of the Milne model compares with $\tfrac23H_0^{-1}$ and $0.95H_0^{-1}$.
+- [Manim] Animate Fig. 8.3: a uniform grid of galaxies scaling by $a(t)$, with velocity arrows proportional to distance drawn from two different chosen galaxies, showing that $v=Hd$ holds from every point.
+

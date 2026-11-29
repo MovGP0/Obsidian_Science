@@ -1,0 +1,61 @@
+=== 01 Mathematics/10 Numerical Methods and Optimization/01 Error, Floating Point, and Root Finding/Bisection, fixed-point, Newton, and secant iterations.md
+graph: yes
+manim: yes
+summary: Mathematically sound transcription (Newton and secant error constants check out), but it reads as a lecture log with symbol reuse, empty headings, and misplaced Taylor material.
+- [Structure] Move the Taylor-remainder examples ($R_2$ bound, $e^x$ about $a=1$, $e^\xi/5!$ bound), "Root-finding comparisons" (actually a chapter review list) and "Taylor polynomial example 1" to the Taylor note; fill or remove the empty headings "Fixed-point iteration" and "Proof of the fixed-point theorem" and the stray "2.3" numbering.
+- [Simplify] Name the function behind $|R_2|=|x^3e^\xi(\cos\xi-\sin\xi)/3|$ ($f=e^x\sin x$, $f'''=2e^x(\cos x-\sin x)$), and finish the $g(x)=x^2+3/16$ example: fixed points $1/4$ and $3/4$, with $g'(1/4)=1/2$ (attracting) and $g'(3/4)=3/2$ (repelling).
+- [Graph] Cobweb plot of $y=e^{-x}$ and $y=x$ on $[0,1.2]$ with iterates from $x_0=1$, plus a semilog plot of $|x_k-x^*|$ against $k$ for bisection, fixed point, Newton and secant on $x^3+4x^2-10$ starting from $[1,2]$.
+- [Manim] Animate successive Newton tangents and secant lines on $x^3+4x^2-10$, with the error digits shown doubling (Newton) versus growing by about 1.6 (secant).
+
+=== 01 Mathematics/10 Numerical Methods and Optimization/01 Error, Floating Point, and Root Finding/Taylor error bounds and finite-digit arithmetic.md
+graph: yes
+manim: no
+summary: Most derivations are correct, but the note mixes course logistics with content, misquotes a bound, carries a wrong internal link, and has a meaningless physical-quantities table.
+- [Simplify] Remove grading percentages, the midterm date, "previous page" references and the repeated decimal-machine-number paragraph; move the nonlinear-equation examples and stopping tests to the root-finding notes.
+- [Graph] Log-log plot of forward-difference error for $\sin$ at $1.2$ for $h\in[10^{-12},10^{-1}]$: truncation line $0.466h$, roundoff curve $\approx\varepsilon/h$ with $\varepsilon=2^{-52}$, their sum, and the table values as points; optionally $e^x$ with $P_1,\ldots,P_4$ on $[-1,1]$.
+
+=== 01 Mathematics/10 Numerical Methods and Optimization/02 Interpolation, Approximation, and Quadrature/Chebyshev nodes and least-squares approximation.md
+graph: yes
+manim: no
+summary: The calculations are correct (both cubic interpolants reproduce), but headings are mislabelled, the comparison is never concluded, and lecture logistics clutter the note.
+- [Structure] The heading "Least-squares approximations" actually covers Chebyshev nodes on $[a,b]$ and the $xe^x$ comparison; rename it and move the review bullets, textbook page list and exercise table out of the content (another note links to this heading, so update that link).
+- [Simplify] Replace "the weight on the preceding page" by $w(x)=1/\sqrt{1-x^2}$ and state $\alpha_0=\pi$, $\alpha_j=\pi/2$ ($j\ge1$); avoid reusing $\alpha,\beta$ in the cosine identity.
+- [Example] Conclude the comparison: max error on $[0,1.5]$ is about $0.031$ for equally spaced nodes and $0.021$ for mapped Chebyshev nodes, within the scaled bound $(0.75)^4\,5.5e^{1.5}/(2^3\,4!)\approx0.041$; also give the mapped nodes accurately ($1.443, 1.037, 0.463, 0.057$).
+- [Graph] Plot $f-P_3$ and $f-\widetilde P_3$ on $[0,1.5]$ to show equioscillation, and $T_0,\ldots,T_4$ on $[-1,1]$.
+
+=== 01 Mathematics/10 Numerical Methods and Optimization/02 Interpolation, Approximation, and Quadrature/Finite differences and Richardson calculations.md
+graph: yes
+manim: no
+summary: The derivations and coefficients are correct, but quadrature fragments, handwritten-value commentary, and three separate Richardson derivations make it hard to follow.
+- [Structure] The opening Gaussian-quadrature fragment ($\int_2^7x\cos x$) and the closing trapezoid/closed Newton–Cotes fragments belong in the quadrature notes; remove "next page" and "preceding page" artifacts.
+- [Intuition] State that the tabulated data are $f(x)=e^{1.5x}$, so $f'(1.2)=1.5e^{1.8}\approx9.07447$; this makes the quoted errors $0.17229$ and $0.00892$ checkable. Add the missing results: $(2N(-h/2)+N(h))/3\approx9.0918$ (error $0.017$) and the three-step value $\approx9.0731$ (error $0.0014$).
+- [Simplify] Replace the three separate Richardson derivations with one rule for first-order methods, $M\approx(rN(h/r)-N(h))/(r-1)$, where $r=4$ and $r=-2$ give the two cases in the note.
+- [Graph] Log-log plot of the error against $h$ for the forward difference, the centered difference and first-order Richardson for $e^{1.5x}$ at $1.2$, with reference slopes 1 and 2.
+
+=== 01 Mathematics/10 Numerical Methods and Optimization/02 Interpolation, Approximation, and Quadrature/Least-squares and numerical calculus review problems.md
+graph: yes
+manim: no
+summary: A review page that duplicates other notes, leaves its main examples unfinished, and carries a wrong physical-quantities table.
+- [Structure] The $(0,6),(1,0),(2,0)$ least-squares example duplicates the Chebyshev note, and the Richardson tables and derivations duplicate the Finite differences note; consolidate and link instead.
+- [Example] Finish the open examples: the height–weight data give $\bar x=65.125$, $\bar y=120$, $b_1\approx4.706$, $b_0\approx-186.47$; the continuous fit of $e^x$ on $[-1,1]$ gives $a_0=\sinh1\approx1.1752$ and $a_1=3/e\approx1.1036$.
+- [Simplify] Once correct values are given, drop the "PatrickJMT", "this page" and handwritten-value commentary (e.g. $7.08286876$, $9.06552213$); in "Trapezoid rule from the Lagrange interpolant" give the linear formula before the quadratic one.
+- [Graph] Scatter plot of the height–weight data with the fitted line and vertical residual segments; $e^x$ with its least-squares line on $[-1,1]$.
+
+=== 01 Mathematics/10 Numerical Methods and Optimization/02 Interpolation, Approximation, and Quadrature/Polynomial and spline interpolation problems.md
+graph: yes
+manim: no
+summary: Long lecture log with correct core derivations, but it contains off-topic openings, an admittedly wrong divided-difference table, unfinished examples, and a wrong physical-quantities table.
+- [Structure] The opening Taylor $P_4$ and bisection examples belong to other notes; remove "Midterm scheduled for November 1", "October 7 example" and the empty heading "Interpolation error".
+- [Simplify] Replace the partial Newton table, whose entries "do not match $e^{x_i}$", with a correct worked table (e.g. $e^x$ at $0,0.5,1,1.5,2$).
+- [Example] Finish the open examples: for $1/x$ at $x=3$ the actual error is $1/264\approx0.0038$ against the bound $9/256\approx0.035$; the natural spline system for $(1,1),(2,1/2),(3,1/3),(4,1/4)$ gives $M_2=1/2$, $M_3=0$, and $s(2.5)\approx0.3854$ versus $0.4$.
+- [Graph] Plot $1/x$ and $P_2$ on $[2,4]$ with the error $f-P_2$ and the envelope $|k(x)|/16$, and the natural spline through the four $1/x$ points.
+
+=== 01 Mathematics/10 Numerical Methods and Optimization/02 Interpolation, Approximation, and Quadrature/Trapezoidal, Simpson, and Gaussian quadrature.md
+graph: yes
+manim: no
+summary: The derivations and numbers are correct, but the note is a lecture transcript that overlaps two other quadrature notes and has a wrong physical-quantities table.
+- [Simplify] Remove lecturer headings ("Dr. Kim", "Dr. Tokman"), "Tuesday" and "page" remarks; if "Dr. Kim. Numerical integration" is renamed, update the link from Quadrature from interpolation. Merge "Step 3"–"Step 6" headings and the two list items into one numbered construction.
+- [Simplify] Write the single-panel trapezoid error as $-(b-a)^3f''(\mu)/12$ rather than $-h^2(b-a)f''(\mu)/12$ with $h=b-a$, which suggests the composite form.
+- [Structure] Content overlaps Quadrature from interpolation and Gaussian and Romberg quadrature; keep the derivations here and link to those notes for the summaries.
+- [Graph] Plot $x\cos3x-\cos x$ on $[-1,1]$ with the 2-point and 3-point Gauss nodes and the Simpson nodes, and the monic Legendre polynomials $P_1,\ldots,P_4$.
+

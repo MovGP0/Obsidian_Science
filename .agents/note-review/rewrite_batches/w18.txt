@@ -1,0 +1,48 @@
+=== 01 Mathematics/13 Topology, Differential Geometry, and Symmetry/05 Lie Groups, Quaternions, and Spinors/03 Spinors/02 Examples from Physics/Vector Representation of Spinors in Physics.md
+graph: no
+manim: no
+summary: A three-line note whose only equation and table both contain errors.
+- [Example] Add a worked case, e.g. $\ket{\uparrow_x}=\tfrac1{\sqrt2}(1,1)^T$ giving $50\%$ up and $50\%$ down along $z$, and the bra $\bra\phi=(\alpha^*,\beta^*)$ for computing $\braket{\phi|\phi}$.
+
+=== 01 Mathematics/13 Topology, Differential Geometry, and Symmetry/05 Lie Groups, Quaternions, and Spinors/Quaternions.md
+graph: no
+manim: no
+summary: An early sketch with errors, no TLDR or prose, and content that conflicts with the careful [[Quaternion algebra]] note.
+- [Structure] Quote the title, add a TLDR, and turn this note into a short hub linking [[Quaternion algebra]], [[Rotation conventions and quaternions]], [[Quaternion interpolation and applications]] and [[Dual quaternions and rigid transformations]] instead of duplicating the multiplication table.
+
+=== 01 Mathematics/13 Topology, Differential Geometry, and Symmetry/07 Category Theory/Category Theory.md
+graph: no
+manim: no
+summary: A three-line stub without frontmatter or TLDR that describes category theory only vaguely and does not link the other notes in its folder.
+- [Structure] Add a quoted title and TLDR, and turn the note into a hub linking [[Category]], [[Functor]], [[Isomorphism]], [[Equivalence]] and [[Category of Categories]].
+- [Simplify] Replace "used to transform a mathematical problem expressed in one way into another representation" with a precise description: category theory studies objects through the structure-preserving maps between them, and functors transport problems between areas.
+- [Example] Give one concrete translation: the fundamental-group functor $\pi_1$ turns "is there a retraction $D^2\to S^1$?" into "is there a factorization $\mathbb Z\to0\to\mathbb Z$ of the identity?", which is clearly impossible.
+
+=== 01 Mathematics/13 Topology, Differential Geometry, and Symmetry/07 Category Theory/Category.md
+graph: yes
+manim: no
+summary: An informal draft without frontmatter or TLDR that contains several definitional errors.
+- [Graph] Add a small commutative diagram (triangle $A\to B\to C$ with $g\circ f$) as an image instead of only external links.
+- [Structure] Add a quoted title and TLDR, and fix the spelling ("A identity", "it's", "than").
+
+=== 01 Mathematics/13 Topology, Differential Geometry, and Symmetry/07 Category Theory/Equivalence.md
+graph: no
+manim: no
+summary: A short draft without frontmatter whose definitions are garbled.
+- [Example] Add the standard example: finite-dimensional real vector spaces are equivalent to the category with objects $n\in\mathbb N$ and $m\times n$ matrices as morphisms, although the two categories are not isomorphic.
+- [Structure] Add a quoted title and TLDR.
+
+=== 01 Mathematics/13 Topology, Differential Geometry, and Symmetry/07 Category Theory/Functor.md
+graph: no
+manim: no
+summary: A brief draft without frontmatter whose opening sentence is wrong.
+- [Simplify] State the functor rules precisely: $F(f)$ is a morphism $F(X)\to F(Y)$ for $f:X\to Y$, and $F(\mathrm{id}_X)=\mathrm{id}_{F(X)}$; "a identity of $C$ becomes an identity in $D$" does not say which identity.
+- [Simplify] In "Free Group Functor", replace "by adding the required properties" with the construction (reduced words in $S\cup S^{-1}$ under concatenation) and mention that it is left adjoint to the forgetful functor $U$.
+- [Structure] Add a quoted title and TLDR, write $\mathbf{Grp}$ and $\mathbf{Set}$ consistently, and replace "Ie." with "For example".
+
+=== 01 Mathematics/13 Topology, Differential Geometry, and Symmetry/07 Category Theory/Isomorphism.md
+graph: no
+manim: no
+summary: A two-sentence draft without frontmatter whose definition is garbled.
+
+

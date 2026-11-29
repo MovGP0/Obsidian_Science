@@ -1,0 +1,51 @@
+=== 01 Mathematics/03 Linear Algebra/01 Vectors and Bases/Basis change.md
+graph: no
+manim: no
+summary: A terse formula stub without frontmatter title, TLDR, or explanation, with a typo and confusing index conventions.
+- [Simplify] State explicitly that upper-index $e^j$ denotes the dual (covector) basis and lower-index $e_j$ the basis vectors; as written, the headings "Basis change on Vector/Covector" suggest that basis vectors and vector components transform with the same matrix, which would contradict invariance of $v=v^je_j$.
+- [Structure] Add frontmatter with a quoted title and a TLDR, define $B$ (which basis is expressed in which), and remove the leading blank line.
+- [Example] Add a 2D example (for example $e'_1=2e_1$, $e'_2=e_1+e_2$) showing basis vectors transforming with $B$, components with $B^{-1}$, and $v^je_j$ unchanged.
+- [Links] Link [[05.03 Components and bases]], [[11.06 Basis changes]] and [[18.01 Dual spaces]].
+
+=== 01 Mathematics/03 Linear Algebra/01 Vectors and Bases/Cross product.md
+graph: yes
+manim: no
+summary: Short formula note with a wrong index formula and a misleading one-line definition.
+- [Simplify] The skew matrix $[a]$ uses $a_1,a_2,a_3$ while the component form uses $a_x,a_y,a_z$; use one convention, and state magnitude $|a||b|\sin\theta$, orthogonality to both inputs, anticommutativity, and the right-hand rule.
+- [Graph] 3D plot of $\mathbf a=(2,0,0)$, $\mathbf b=(1,2,0)$ and $\mathbf a\times\mathbf b=(0,0,4)$ with the shaded parallelogram of area 4.
+- [Structure] Add a TLDR and quote the Unicode title; link [[Vector calculations and geometric products]] for the full treatment.
+
+=== 01 Mathematics/03 Linear Algebra/01 Vectors and Bases/Scalar Product.md
+graph: no
+manim: no
+summary: Formula stub whose index formula describes the Hadamard product, not the scalar product.
+- [Links] Add a TLDR and link [[05.05 Dot products]] for the derivation and projections.
+
+=== 01 Mathematics/03 Linear Algebra/01 Vectors and Bases/Vector product.md
+graph: no
+manim: yes
+summary: Informal geometric-algebra note with several sign/notation errors and a title that clashes with the standard meaning of "vector product" (cross product).
+- [Structure] Rename to "Geometric product ab" (the vault's [[Cross product]] and [[Vector calculations and geometric products]] use "vector product" for $\times$), add a quoted title and TLDR, and fix "orthorgonal", "Qaternion", "an quaternion".
+- [Manim] Animate multiplying a 2D vector by the rotor $\cos\theta+\sin\theta\,e_xe_y$ to show the bivector acting like $i$ and rotating the vector, which explains the "2D product returns a complex number" claim.
+
+=== 01 Mathematics/03 Linear Algebra/02 Matrices, Linear Maps, and Systems/Scaling Matrices.md
+graph: yes
+manim: no
+summary: Unstructured note with a wrong definition of a scaling matrix and homogeneous matrices presented without explanation as the $\mathbb R^n$ case.
+- [Simplify] Drop the claim that 4D scaling is "useful in physics (relativity)" (Lorentz transformations are not scalings), and note that a negative $s_i$ gives the reflection mentioned in the definition section.
+- [Graph] Plot the unit square and its image under $\operatorname{diag}(2,0.5)$ and $\operatorname{diag}(-1,1)$ on $[-2,2.5]^2$ to show non-uniform scaling and reflection.
+- [Structure] Add frontmatter with a quoted title and a TLDR, fix "it's" to "its", and link [[Skewing Matrices]].
+
+=== 01 Mathematics/03 Linear Algebra/03 Determinants and Eigenvalues/Determinant of a Matrix.md
+graph: no
+manim: no
+summary: Short note with several wrong formulas and misleading geometric claims; it should be rewritten or reduced to links to the correct notes.
+- [Structure] Add frontmatter with a quoted title and TLDR, remove the leading blank line, and link [[10.06 Determinants and trace]] and [[Determinants and oriented area]], which treat the topic correctly.
+
+=== 01 Mathematics/03 Linear Algebra/04 Inner Products, Quadratic Forms, and Factorizations/Hermitian Conjungate.md
+graph: no
+manim: no
+summary: Short note with a wrong identity, a misnamed concept, a misspelled title, and no frontmatter.
+- [Structure] Fix the spelling "Conjungate" to "Conjugate" in the file name, title, and text (incoming links update automatically), add frontmatter with a quoted title and TLDR, and rewrite the garbled final note "When the rotation vector is normalized, that the rotation does not change...".
+- [Links] Link [[10.09 Real and complex matrices]] and [[11.09 Complex inner products]] for the general adjoint and inner product.
+

@@ -11,7 +11,7 @@
 - FIXED | m is both mass and magnetic quantum number, Y both Cartesian factor and angular function | Renamed the particle mass to mu throughout the note and the Cartesian factors X,Y,Z to f(x)g(y)h(z)
 === 02 Physics/03 Quantum Mechanics/02 Quantum Mechanics Course/14 Many-Particle Systems and Identical Particles/14.08 Many-Particle Systems and Identical Particles Exercises.md
 - FIXED | Psi_pm well states clash with Bell states Psi^pm | Renamed the well states to Psi_S (symmetric) and Psi_A (antisymmetric) in Exercises 4, 6, 7, 8 and the table; did not use Phi because Phi^pm are also Bell states
-=== 02 Physics/03 Quantum Mechanics/02 Quantum Mechanics Course/16 Perturbation Theory/Degenerate perturbation theory and oscillator transitions.md
+=== 02 Physics/03 Quantum Mechanics/02 Quantum Mechanics Course/16 Perturbation Theory/Degenerate perturbation theory and the time-evolution operator.md
 - FIXED | Table lists absent symbols (E in N, Delta E/delta E, c, V_0/V, A/B) and misses used ones | Removed those rows, added H/H_0/V, C_ii', epsilon, alpha, a_x/a_y, K_ij, U, Theta, and corrected the E_0 description
 - PARTLY | C_ii' vs C_ij clash, and lambda used for quartic coupling, lambda_j shifts, lambda_n coupling | Renamed the quadratic-form matrix to K_ij and the frequency shifts to kappa_j; kept lambda and lambda_n because both are potential couplings of the same kind distinguished by the subscript
 === 02 Physics/03 Quantum Mechanics/02 Quantum Mechanics Course/16 Perturbation Theory/Einstein coefficients and electric dipole transition rates.md
@@ -39,6 +39,6 @@
 - FIXED | Table lists Gamma but no Gamma appears | Introduced Gamma_2p and Gamma_3p for the quoted rates and the ratio (3.75 checked) and updated the table row; converted CRLF to LF
 === 02 Physics/03 Quantum Mechanics/02 Quantum Mechanics Course/21 Complete Solutions to the Exercises/21.20 Solutions for Variational Methods, WKB, and Scattering.md
 - FIXED | V_0 is an energy in Exercise 6 but energy times length in Exercise 9 | Renamed the Yukawa strength to g (unit J m) throughout Exercise 9 and added it to the table; converted CRLF to LF
-=== 02 Physics/03 Quantum Mechanics/02 Quantum Mechanics Course/Quantum rotations, unitarity, and course review calculations.md
+=== 02 Physics/03 Quantum Mechanics/02 Quantum Mechanics Course/WKB connection formulas, unitarity, and expectation values.md
 - FIXED | Table copied from another note with wrong meanings | Rebuilt the table with hbar, m, x/x_0, psi, E, U, p(x), C coefficients, a/b, F = -U'(a) as the force, z/y/rho, t/epsilon, U(t), H, L/lambda_i, alpha_i
 - PARTLY | Contour helpers rho, varphi, y and epsilon colored; hbar uncolored | Uncolored the contour angle varphi; kept rho and y (lengths) and epsilon (a time step) mechanical, and kept hbar plain because the sibling QM II notes from the same source use plain hbar

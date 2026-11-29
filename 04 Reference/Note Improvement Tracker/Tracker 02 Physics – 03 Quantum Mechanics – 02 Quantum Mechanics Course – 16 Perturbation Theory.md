@@ -145,7 +145,7 @@ Exercise list; the stated results check out (exercises 1, 2, 6, 7, 8, 10 verifie
 
 ### N2168
 
-Note: [[Degenerate perturbation theory and oscillator transitions|Degenerate perturbation theory and oscillator transitions]]  
+Note: [[Degenerate perturbation theory and the time-evolution operator|Degenerate perturbation theory and oscillator transitions]]  
 Priority: high · Graph: yes · Manim: no
 
 A lecture transcript with course logistics, page references, and a physical-quantity table full of symbols the note never uses; the physics shown is mostly correct but disorganized, and the title promises oscillator transitions that never appear.

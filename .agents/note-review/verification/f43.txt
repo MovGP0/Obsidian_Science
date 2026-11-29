@@ -30,7 +30,7 @@
 - REJECTED | With b' = -45° the 135° pair is (a',b'), so B = 0 | The SVG draws b′ 45° below the horizontal a′ axis (angles from horizontal), so (a,b′) = 135° and the others 45°, giving |B| = 2√2 as stated; added "angles measured from the horizontal a′ direction" to the caption to remove the ambiguity
 === 02 Physics/05 Relativity and Gravitation/05 Cosmic Relativity/15 Relativity and Quantum Entanglement/15.05 The Proof of Strict Locality in Quantum Correlations.md
 - FIXED | s, s+, s- listed twice with conflicting units | Removed the J·s row, merged s into the dimensionless row, and rewrote the one dimensional use (action sentence) as ħs±(θi-φ) and ħsφ
-=== 02 Physics/05 Relativity and Gravitation/05 Cosmic Relativity/Universal Clock of Cosmic Relativity.md
+=== 02 Physics/05 Relativity and Gravitation/05 Cosmic Relativity/FLRW Metric and Cosmic Time.md
 - FIXED | Metric prints r²aθ² instead of r²dθ² | Changed to r^2 d\theta^2
 - FIXED | -ds² is not the interval; unrendered \((-+++)\) | Changed to ds² is the Spacetime Interval and signature to $(-,+,+,+)$
 - FIXED | Static universe a(t)=1 is misleading | Heading now says a(t) = 1 at all times; added that it needs ȧ = 0 always and, with matter, Λ and k > 0 (Einstein static universe), so it is not a general FLRW special case

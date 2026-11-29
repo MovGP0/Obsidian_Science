@@ -5,7 +5,7 @@
 - [Correctness] In "Phase Shift", adding $φ=\pi/2$ gives $\cos(θ+\pi/2)=-\sinθ$, not $\sinθ$; the quoted identity $\sinθ=\cos(θ-\pi/2)$ corresponds to $φ=-\pi/2$.
 - [Correctness] Symbol inconsistency: amplitudes appear as $A_x$, $Aʸ$ (Unicode superscript) and $A^x,A^y$, components as bold $\mathbf E^x$ and plain $E^x$; also fix the typos "$eit$", "$\mathbf{_x}$", "_x-direction", "non-traverse", and replace "density in time/space" by frequency $ω/2\pi$ and inverse wavelength $k/2\pi$.
 
-=== 01 Mathematics/13 Topology, Differential Geometry, and Symmetry/05 Lie Groups, Quaternions, and Spinors/03 Spinors/02 Examples from Physics/01 Polarization/Pointcaré Sphere.md
+=== 01 Mathematics/13 Topology, Differential Geometry, and Symmetry/05 Lie Groups, Quaternions, and Spinors/03 Spinors/02 Examples from Physics/01 Polarization/Poincaré Sphere.md
 - [Correctness] "$Q''=\frac12\begin{pmatrix}1&1\\-1&1\end{pmatrix}$" is not unitary; the factor must be $\frac1{\sqrt2}$, as the note's own later callout uses.
 - [Correctness] The name is "Poincaré", not "Pointcaré", in the filename, text and reference label (also "Wikipdia").
 

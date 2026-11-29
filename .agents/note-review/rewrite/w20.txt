@@ -1,0 +1,43 @@
+=== 02 Physics/01 Classical Mechanics/02 Newton's Three Laws/Newton’s laws, friction, and drag problems.md
+applied: fixed all malformed headings (third-law example, Week 4 worksheet, block released from rest, discussion problems, quadratic drag force, dot product); removed the 5.7 and 6.13 stubs and the Euler-identity remark; moved the problem 4.44 fragment (now ordered a, b, c, with a link to its statement in Kinematics, projectiles, and circular motion problems), problems 4.45-4.79, the Week 4 projectile items and the 45° projectile into a labelled "Appendix: projectile problems" at the end of the note; kept the Week 4 Newton's-laws/free-body items in the main part; finished the dot-product example with cos θ = −47/√(83·29) ≈ −0.958, θ ≈ 163°; added the tanh solution for a fall with quadratic drag; applied semantic macros to the plain symbols in all equations (T, m, g, F_N, μ, θ, ...; 4.62 period as \signal{T}); fixed \mechanical{v_x} to \mechanical{v}_x; replaced transcription wording; renumbered figures by order of appearance (range 37-86 unchanged); new TLDR; expanded the physical-quantities table
+skipped: moving the projectile material into the Kinematics note itself (the brief allows edits only to batch notes; the material is in an appendix with links instead)
+graphs: 2 (Fig. 55 static-to-kinetic friction, replacing the scanned image; Fig. 66 v(t) = v_t tanh(gt/v_t) with |a(t)| for v_t = 40.4 m/s, replacing the "Approach to terminal speed" sketch; both image files stay on disk)
+manim: 0
+
+=== 02 Physics/01 Classical Mechanics/02 Newton's Three Laws/Projectile motion with linear and quadratic drag.md
+applied: merged the three overlapping linear-drag sections into one derivation (equations of motion, horizontal motion, vertical motion with general h, trajectory, small-k check); added the terminal-speed interpretation and the validity criterion v0y/v_ter ≪ 1 with numerical comparison (k = 0.1 and 0.3 s⁻¹) and a note that the 201.6 km drag-free example is far outside the regime; noted why linear drag separates the components and quadratic drag does not; removed the scan remarks; colored θ, φ with \mechanical; moved "Sliding in a circular track" and "Momentum of a system" into a labelled section "Other material from the same lectures"; new TLDR; cleaned and extended the quantities table
+skipped: physically moving the circular-track and momentum sections to the pendulum and Chapter 5 notes (outside the batch; kept in a labelled end section)
+graphs: 1 (Fig. 1 trajectories for v0 = 30 m/s, 45°, k = 0, 0.1, 0.3 s⁻¹ with the asymptote x = v0x/k)
+manim: 1 (Fig. 2 drag-free and linear-drag (k = 0.2 s⁻¹) projectiles launched together, with velocity arrows and the decaying horizontal velocity)
+
+=== 02 Physics/01 Classical Mechanics/03 Work, Energy, and Conservation/03.11 Central Forces and Effective Potential.md
+applied: added the assumptions; derived U_eff from the polar energy with φ̇ = L/(m r²); explained the centrifugal barrier physically; added rules for reading the diagram (turning points, circular, bound, unbound); Kepler worked example in scaled units (minimum at r = 1, turning points 0.613 and 2.72 for E = −0.3, 0.458 for E = 0.2); new TLDR; extended the quantities table
+skipped: none
+graphs: 1 (Fig. 3.2 Kepler U, barrier, U_eff, and bound/circular/unbound energy levels with turning points)
+manim: 1 (Fig. 3.3 elliptical orbit with Kepler-equation timing beside a dot oscillating between the turning points in the U_eff well)
+
+=== 02 Physics/01 Classical Mechanics/03 Work, Energy, and Conservation/Conservative forces, work integrals, and potential.md
+applied: reordered the main part as work-energy theorem → parameterized work → paths a, b, new path c (5/3) → path-dependence payoff (curl = 1, Stokes check W_a − W_b = 1/2, W_a − W_c = 1/3) → potential → local work → F = −∇U → closed paths and curl → curl of a conservative force (with back-reference to the example) → curl-free example → explicit time dependence → 1D potentials, spring, pair potential, elapsed time; moved summation, multiparticle force, series, BAC-CAB, triple products, Levi-Civita, rocket and polar-velocity sections into a labelled "Appendix"; merged the duplicate "Work and change in kinetic energy" section into "Parameterizing the work integral"; removed transcription asides and the broken links to the rocket note's scratch-work section; renumbered the pair-potential figure to Fig. 6; new TLDR; removed table rows for quantities that do not occur
+skipped: moving the appendix sections into the vector-math and rocket notes (outside the batch)
+graphs: 1 (Fig. 4 vector field (y, 2x) on [0, 1.2]² with paths a, b, c and their work)
+manim: 1 (Fig. 5 particle along paths a, b, c with force and tangential-component arrows and running work counters)
+
+=== 02 Physics/01 Classical Mechanics/03 Work, Energy, and Conservation/Work, energy, and mechanical power problems.md
+applied: fixed the broken headings ("Hooke's law", "Frictionless incline", "Pulley with the incline mass sliding downhill"; the discussion block is now "Discussion problems: forces on blocks and inclines"); moved the discussion force problems, Week 2 worksheet, Chapter 4, Chapter 6 and Chapter 8 material into a labelled appendix with links to the Newton and kinematics notes; added the explanation of W_nc = ΔK + ΔU and a procedure callout; finished the email problem with v_f = sqrt(2gΔs(m2 sinθ − m1 − μk m2 cosθ)/(m1 + m2)) and the reality condition; completed the m1 force equation (= m1 a); verified the 2.03 m box result (v0 ≈ 5 m/s); applied \mechanical/\energy macros to all equations; unified kinetic friction as f_k; removed transcription asides; renumbered figures by order of appearance (range 87-127 unchanged); new TLDR; rewrote the quantities table (removed the unused torsion-constant row)
+skipped: moving the appendix material into the Newton and kinematics notes (outside the batch); "Motion down a frictionless 10° slope" stays in the main part because it leads into the incline energy example
+graphs: 1 (Fig. 91 spring force F = kx, k = 500 N/m, shaded triangle 0.225 J, replacing the "Work as area under force curve" image, which stays on disk)
+manim: 0
+
+=== 02 Physics/01 Classical Mechanics/04 Oscillations/04.14 Introduction to Coupled Oscillations.md
+applied: derived the normal modes by adding and subtracting the equations; explained the symmetric-mode frequency (middle spring never stretched) and the stiffer antisymmetric mode (stretch 2x1); explicit beat solution x1 = a cos(Δt) cos(ω̄t), x2 = a sin(Δt) sin(ω̄t) with full transfer at π/(2Δ); weak-coupling estimate Δ ≈ ω+ k'/(2k); intro with the physical observation; new TLDR; extended the quantities table
+skipped: none
+graphs: 1 (Fig. 4.2 x1 and x2 with envelopes for k'/k = 0.1 over two full exchange cycles)
+manim: 1 (Fig. 4.3 two masses between three springs, thin middle spring, energy bars cos²(Δt) and sin²(Δt), k'/k = 0.25)
+
+=== 02 Physics/01 Classical Mechanics/04 Oscillations/Free, damped, and driven oscillator calculations.md
+applied: one complex-frequency notation p = ω1 + jη from the start (η = γ/2 decay rate, ω1 damped frequency), δ kept only as the phase lag; removed the date discrepancy, the c = λf margin note and other transcription asides; removed the self-link in "Response when the force is switched on"; added short explanations (energy decays at γ, slow overdamped mode, critical damping, why sin α = 0, phase lag π/2 at resonance, cancellation of free and driven terms at t = 0); new TLDR; removed table rows for quantities from other notes and added p, η, x_T, B, C
+skipped: none
+graphs: 2 (Fig. 9 x_T/C = cos ωt − cos ω0t for ω = 0.9ω0 with envelope, replacing the scanned beats image; Fig. 11 sin(ω0t)(1 − e^{−γt/2}) for γ = 0.1ω0 with envelope, replacing the scanned resonant-buildup image; both image files stay on disk)
+manim: 0
+
+Checks: graph blocks rendered in a JSXGraph mimic and manim blocks run with manim-web 0.3.24 in headless Chrome (all complete, final frames checked); not checked in Obsidian reading mode. UTF-8 without BOM, LF, balanced fences and math delimiters verified with a script (the formatter script referenced by the skill is missing from .agents/skills/obsidian/scripts).

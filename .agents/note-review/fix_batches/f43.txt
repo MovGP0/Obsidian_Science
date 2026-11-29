@@ -45,7 +45,7 @@
 === 02 Physics/05 Relativity and Gravitation/05 Cosmic Relativity/15 Relativity and Quantum Entanglement/15.05 The Proof of Strict Locality in Quantum Correlations.md
 - [Correctness] The quantities table lists $s,s_+,s_-$ twice with conflicting units (J·s in one row, dimensionless "units of ℏ" in another), while (15.16)–(15.20) use them as dimensionless; keep one row with the dimensionless meaning.
 
-=== 02 Physics/05 Relativity and Gravitation/05 Cosmic Relativity/Universal Clock of Cosmic Relativity.md
+=== 02 Physics/05 Relativity and Gravitation/05 Cosmic Relativity/FLRW Metric and Cosmic Time.md
 - [Correctness] The main metric prints "$r^2a\theta^2$"; it must be $r^2d\theta^2$.
 - [Correctness] "$-ds^2$ is the Spacetime Interval" and the unrendered "\((-+++)\)" are wrong or broken: $ds^2$ is the interval, with signature $(-,+,+,+)$ written in math delimiters.
 - [Correctness] "Static Universe ($a(t)=1$)" is misleading: $a=1$ at one instant is only a normalisation; a static universe needs $\dot a=0$ at all times, which for nonzero matter requires $\Lambda$ (the Einstein static universe) and is not a general special case of FLRW.
