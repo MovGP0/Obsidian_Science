@@ -59,7 +59,7 @@ $$
 \approx(2.33,3.81).
 $$
 
-##### )
+##### Weak law of large numbers
 
 Apply Chebyshev's inequality to $Y=\bar X_n$. If $\sigma^2=\operatorname{Var}(X_i)$ is finite, then for each $\varepsilon>0$,
 
@@ -182,6 +182,14 @@ By independence, $\operatorname{Var}(S_n)=\sum_{i=1}^n\operatorname{Var}(X_i)=n\
 | 1,000 | $0.39$ |
 | 100,000 | $0.002$ |
 
+The normal value for $n=34$ is not reliable. The payoff of one bet is very skewed: it is $-1$ most of the time and $35$ rarely. After 34 bets, a player who wins once has $35-33=2>0$ units, and a player who never wins has $-34$ units. Thus being ahead is the same as winning at least once, and the exact probability is
+
+$$
+P(S_{34}>0)=1-\left(\frac{37}{38}\right)^{34}\approx0.596,
+$$
+
+far from the normal value $0.48$. With few trials, the sum of a skewed payoff is still far from normal, and the central limit theorem gives a poor approximation. For $n=1{,}000$ and $n=100{,}000$ the approximation is better, and the downward trend is correct: the negative mean $-n/19$ grows in proportion to $n$, while the standard deviation grows only in proportion to $\sqrt n$.
+
 ##### Rounding error example
 
 An accountant rounds amounts to the nearest dollar. Both 99.53 dollars and 100.46 dollars round to 100 dollars. What is the cumulative effect over 100 amounts?
@@ -234,7 +242,37 @@ With the continuity correction, the normal table gives $P(Z\ge-0.64)=1-0.2611=0.
 
 The notes record $0.7881$ for the approximation without a continuity correction. This corresponds to placing the normal threshold at $20$. Placing it at $21$ instead gives $P(Z\ge (21-22.55)/\sqrt{41(0.55)(0.45)})\approx 0.687$.
 
-**)**
+The figure shows why $20.5$ is the right threshold. Each binomial probability $P(X=i)$ is drawn as a bar of width one from $i-\tfrac12$ to $i+\tfrac12$. The event $X\ge21$ is the set of bars that start at $20.5$. The area under the normal curve to the right of $20.5$ covers the same bars, while thresholds at $20$ or $21$ include half a bar too much or too little.
+
+```graph
+bounds: [7.5, 0.155, 37.5, -0.022]
+height: 380
+width: 680
+drag: false
+showNavigation: false
+keepAspectRatio: false
+defaultAxes:
+  x:
+    withLabel: false
+  y:
+    withLabel: false
+elements: [
+  {type: polygon, def: [[20.5, 0], [20.5, 0.1101], [21.5, 0.1101], [21.5, 0.1223], [22.5, 0.1223], [22.5, 0.1235], [23.5, 0.1235], [23.5, 0.1132], [24.5, 0.1132], [24.5, 0.0941], [25.5, 0.0941], [25.5, 0.0708], [26.5, 0.0708], [26.5, 0.0481], [27.5, 0.0481], [27.5, 0.0294], [28.5, 0.0294], [28.5, 0.0161], [29.5, 0.0161], [29.5, 0.0079], [30.5, 0.0079], [30.5, 0.0034], [31.5, 0.0034], [31.5, 0.0013], [32.5, 0.0013], [32.5, 0.0004], [33.5, 0.0004], [33.5, 0.0001], [34.5, 0.0001], [34.5, 0], [35.5, 0]], att: {fillColor: '#f4a261', fillOpacity: 0.45, borders: {strokeWidth: 0}, vertices: {visible: false}, fixed: true}},
+  {type: curve, def: [[9.5, 9.5, 10.5, 10.5, 11.5, 11.5, 12.5, 12.5, 13.5, 13.5, 14.5, 14.5, 15.5, 15.5, 16.5, 16.5, 17.5, 17.5, 18.5, 18.5, 19.5, 19.5, 20.5, 20.5, 21.5, 21.5, 22.5, 22.5, 23.5, 23.5, 24.5, 24.5, 25.5, 25.5, 26.5, 26.5, 27.5, 27.5, 28.5, 28.5, 29.5, 29.5, 30.5, 30.5, 31.5, 31.5, 32.5, 32.5, 33.5, 33.5, 34.5, 34.5, 35.5, 35.5], [0, 0.0001, 0.0001, 0.0002, 0.0002, 0.0005, 0.0005, 0.0014, 0.0014, 0.0035, 0.0035, 0.0078, 0.0078, 0.0155, 0.0155, 0.0278, 0.0278, 0.0453, 0.0453, 0.067, 0.067, 0.0901, 0.0901, 0.1101, 0.1101, 0.1223, 0.1223, 0.1235, 0.1235, 0.1132, 0.1132, 0.0941, 0.0941, 0.0708, 0.0708, 0.0481, 0.0481, 0.0294, 0.0294, 0.0161, 0.0161, 0.0079, 0.0079, 0.0034, 0.0034, 0.0013, 0.0013, 0.0004, 0.0004, 0.0001, 0.0001, 0, 0, 0]], att: {strokeColor: '#555555', strokeWidth: 1.5}},
+  {type: functiongraph, def: [f:exp(-((x-22.55)**2)/(2*10.1475))/sqrt(2*PI*10.1475), 9.5, 35.5], att: {strokeColor: '#2455e6', strokeWidth: 3}},
+  {type: line, def: [[20.5, 0], [20.5, 0.142]], att: {straightFirst: false, straightLast: false, dash: 2, strokeColor: '#d1495b', strokeWidth: 2, fixed: true}},
+  {type: text, def: [20.3, 0.147, 'x = 20.5'], att: {fixed: true, fontSize: 14, anchorX: 'right', anchorY: 'middle', strokeColor: '#d1495b'}},
+  {type: text, def: [27.0, 0.11, 'normal N(22.55, 10.1475)'], att: {fixed: true, fontSize: 14, anchorX: 'left', anchorY: 'middle', strokeColor: '#2455e6'}},
+  {type: text, def: [27.0, 0.095, 'shaded bars: P(X ≥ 21) = 0.7408'], att: {fixed: true, fontSize: 14, anchorX: 'left', anchorY: 'middle'}},
+  {type: text, def: [27.0, 0.08, 'normal area right of 20.5: 0.7389'], att: {fixed: true, fontSize: 14, anchorX: 'left', anchorY: 'middle'}},
+  {type: text, def: [37.0, -0.012, 'x'], att: {fixed: true, fontSize: 16, anchorX: 'middle', anchorY: 'middle'}},
+  {type: text, def: [8.3, 0.147, 'probability or density'], att: {fixed: true, fontSize: 14, anchorX: 'left', anchorY: 'middle'}}
+]
+```
+
+**Fig. 62a** Computed $\operatorname{Bin}(41,0.55)$ probabilities drawn as unit-width bars, with the normal density of the same mean and variance. The shaded bars form the event $X\ge21$; the normal area to the right of the continuity-corrected threshold $20.5$ approximates it closely.
+
+##### Description and inference
 
 The two goals of statistics are description and inference. Descriptive statistics include the sample mean. Tools for inference include point estimates, confidence intervals, and hypothesis tests. The lecture emphasizes point estimates and confidence intervals, with a note that statistics instructors often devote too much time to hypothesis testing.
 
@@ -252,7 +290,7 @@ The notes describe inference as the process of figuring something out from the d
 
 ##### Exploratory data analysis
 
-A histogram is a binned representation of the data. Its vertical axis shows density or frequency, its breaks mark the boundaries of the bins, and its local peaks are modes. The bin width acts as a smoothing parameter.
+A histogram is a binned representation of the data. Its vertical axis shows density or frequency, its breaks mark the boundaries of the bins, and its local peaks are modes. The bin width acts as a smoothing parameter: narrow bins show noise, and wide bins hide structure.
 
 ![[Kyle Kabasares - Probability and Statistics - Histogram bins breaks and mode.png|**Fig. 63** The sketch identifies the histogram's density or frequency axis, bins, breaks, and a local maximum.]]
 
@@ -260,7 +298,7 @@ A histogram is a binned representation of the data. Its vertical axis shows dens
 
 A kernel density estimate is a continuous graphical representation of the data. It places a mound of probability density at each data point, which the notes describe as convolution. The two choices are the kernel and the bandwidth, with the bandwidth acting as the smoothing parameter.
 
-**)**
+##### Empirical cumulative distribution function
 
 For a dataset of size $n$, the empirical cumulative distribution function is
 
@@ -334,41 +372,11 @@ The five-number summary comprises the minimum, lower quartile (25th percentile),
 
 The interquartile range is $\operatorname{IQR}=Q_3-Q_1$, the upper quartile minus the lower quartile.
 
-**)**
+##### Practice midterm problems
 
-**1a.** Compute the expected product using the joint probabilities.
+The lecture also works through practice midterm items 1a–1c (expected product, dependence, and covariance of a discrete pair), 2 (the defective-chip count), and 3 (a Chebyshev bound for a score with mean 75 and variance 25). The complete solutions are in [[Bootstrap intervals and likelihood examples#Practice midterm 2]]. For item 3, note that $25/20^2=1/16$, so $P(55<X<95)\ge15/16$; the handwriting simplifies $25/400$ to $1/8$ and keeps the wrong inequality direction when taking the complement.
 
-$$
-\begin{aligned}
-E[XY]
-&=(0)(-1)\tfrac16+(1)(-1)\tfrac16+(2)(-1)\tfrac16\\
-&\quad +(0)(1)(0)+(1)(1)\tfrac12+(2)(1)(0)\\
-&=-\tfrac16-\tfrac26+\tfrac12=0.
-\end{aligned}
-$$
-
-**1b.** Independence would require the joint probability to equal the product of the marginals. Here $P(X=1)P(Y=1)=(2/3)(1/2)=1/3$, whereas $P(X=1,Y=1)=1/2$. Thus $X$ and $Y$ are dependent.
-
-**1c.** Compute the marginal expectations.
-
-$$
-E[X]=0\cdot\tfrac16+1\cdot\tfrac23+2\cdot\tfrac16=1,
-\qquad E[Y]=(-1)\tfrac12+1\cdot\tfrac12=0.
-$$
-
-Hence $\operatorname{Cov}(X,Y)=E[XY]-E[X]E[Y]=0-(1)(0)=0$. The variables are uncorrelated.
-
-**2.** Find $P(X<15)$ for the count of defective items when $n=100$ and the defect probability is $p=1/5$. The expected number of defects is $np=20$. The page recalls Chebyshev's inequality, $P(\lvert X-E[X]\rvert\ge a)\le\operatorname{Var}(X)/a^2$, and represents the count by $S_{100}=X_1+\cdots+X_{100}$. For a sum $S_n$ of independent identically distributed variables, the mean is $n\mu$ and the variance is $n\sigma^2$.
-
-**3.** A score $X$ has mean $\mu=75$ and variance $\sigma^2=25$. Find a bound for $P(55\le X\le 95)$. Both endpoints are $20$ points from the mean. Chebyshev's inequality gives
-
-$$
-P(\lvert X-75\rvert\ge 20)\le \frac{25}{20^2}=\frac1{16}.
-$$
-
-Taking the complement gives $P(55<X<95)\ge 15/16$, so the inclusive interval also has probability at least $15/16$. The handwriting simplifies $25/400$ to $1/8$ and keeps the original inequality direction when taking the complement. The fraction and direction above follow from the stated variance and cutoff.
-
-**)**
+##### Review of Chebyshev's inequality and the law of large numbers
 
 The topics are joint distributions, covariance, the law of large numbers, and the central limit theorem.
 
@@ -393,9 +401,7 @@ $$
 =\frac{n\sigma^2}{n^2}=\frac{\sigma^2}{n}.
 $$
 
-Chebyshev's inequality bounds $P(\lvert\bar X_n-\mu\rvert>\varepsilon)$ by $\operatorname{Var}(\bar X_n)/\varepsilon^2=\sigma^2/(n\varepsilon^2)$, which tends to zero.
-
-The preceding bound $\sigma^2/(n\varepsilon^2)$ tends to zero as $n\to\infty$.
+Chebyshev's inequality bounds $P(\lvert\bar X_n-\mu\rvert>\varepsilon)$ by $\operatorname{Var}(\bar X_n)/\varepsilon^2=\sigma^2/(n\varepsilon^2)$, which tends to zero as $n\to\infty$.
 
 **Central limit theorem**
 
@@ -408,6 +414,66 @@ For a uniform population with $E[X]=0.5$, there are many more ways to obtain an 
 ![[Kyle Kabasares - Probability and Statistics - Uniform population in the central limit theorem example.png|**Fig. 67** The population distribution is drawn with a flat density and mean $0.5$.]]
 
 ![[Kyle Kabasares - Probability and Statistics - Bell shaped distribution of sample means.png|**Fig. 68** The sampling distribution of the mean is drawn as a bell curve centered at $\mu$.]]
+
+For a $U(0,1)$ population, $\mu=1/2$ and $\sigma^2=1/12$, so the mean of $n$ draws has standard deviation $\sigma/\sqrt n=1/\sqrt{12n}$. For $n=1$ the distribution is flat. For $n=2$ it is a triangle, because a mean near $0.5$ can come from many pairs, but a mean near 0 needs both draws near 0. For $n=5$ it is already close to a bell, and for $n=30$ it is a narrow bell with standard deviation $0.053$.
+
+```manim
+const { Axes, Rectangle, Text, VGroup, FadeIn, Create, Transform } = manim;
+
+// Exact distribution of the mean of n uniform draws, from repeated discrete convolution.
+const M = 200, nBins = 50;
+const meanBars = (n) => {
+  let pmf = [1];
+  const one = new Array(M).fill(1 / M);
+  for (let k = 0; k < n; k++) {
+    const next = new Array(pmf.length + M - 1).fill(0);
+    for (let i = 0; i < pmf.length; i++) for (let j = 0; j < M; j++) next[i + j] += pmf[i] * one[j];
+    pmf = next;
+  }
+  const probs = new Array(nBins).fill(0);
+  pmf.forEach((p, s) => { const m = (s + 0.5 * n) / (n * M); probs[Math.min(nBins - 1, Math.floor(m * nBins))] += p; });
+  return probs.map((p) => p * nBins); // density height = probability / bin width
+};
+
+const axes = new Axes({
+  xRange: [0, 1, 0.1], yRange: [0, 8, 1], xLength: 9, yLength: 5.2,
+  axisConfig: { includeNumbers: true, decimalPlaces: 1 },
+  yAxisConfig: { decimalPlaces: 0 },
+}).shift([0, 0.2, 0]);
+const xLab = new Text({ text: 'sample mean', fontSize: 24 }).moveTo([0, -3.1, 0]);
+scene.add(axes, xLab);
+
+const barsFor = (n) => new VGroup(...meanBars(n).map((h, i) => {
+  const x0 = i / nBins, x1 = (i + 1) / nBins;
+  const p0 = axes.c2p(x0, 0), p1 = axes.c2p(x1, Math.max(h, 0.002));
+  return new Rectangle({ width: (p1[0] - p0[0]) * 0.92, height: p1[1] - p0[1], color: '#58c4dd', fillOpacity: 0.55, strokeWidth: 1 })
+    .moveTo([(p0[0] + p1[0]) / 2, (p0[1] + p1[1]) / 2, 0]);
+}));
+const normalFor = (n) => {
+  const sd = Math.sqrt(1 / (12 * n));
+  return axes.plot((x) => Math.exp(-0.5 * ((x - 0.5) / sd) ** 2) / (sd * Math.sqrt(2 * Math.PI)), { xRange: [0, 1], numSamples: 200, color: '#fc6255', strokeWidth: 3 });
+};
+const labelFor = (n) => new Text({ text: 'n = ' + n + ',  sd = 1/sqrt(12n) = ' + Math.sqrt(1 / (12 * n)).toFixed(3), fontSize: 26 }).moveTo([2.6, 3.4, 0]);
+
+const ns = [1, 2, 5, 30];
+const bars = barsFor(ns[0]);
+const curve = normalFor(ns[0]);
+const label = labelFor(ns[0]);
+const key = new Text({ text: 'bars: exact distribution of the mean    red: normal N(0.5, 1/(12n))', fontSize: 20 }).moveTo([0, -3.65, 0]);
+await scene.play(new FadeIn(bars, { duration: 1 }), new Create(curve, { duration: 1 }), new FadeIn(label, { duration: 1 }), new FadeIn(key, { duration: 1 }));
+await scene.wait(1);
+for (const n of ns.slice(1)) {
+  await scene.play(
+    new Transform(bars, barsFor(n), { duration: 1.6 }),
+    new Transform(curve, normalFor(n), { duration: 1.6 }),
+    new Transform(label, labelFor(n), { duration: 1.6 }),
+  );
+  await scene.wait(1);
+}
+await scene.wait(1);
+```
+
+**Fig. 68a** Exact distribution of the mean of $n=1,2,5,30$ independent $U(0,1)$ draws (bars), compared with the normal density $N(0.5,1/(12n))$ (red). The distribution becomes bell-shaped, stays centered at $0.5$, and narrows in proportion to $1/\sqrt n$.
 
 ##### Review of the mean and variance of an average
 

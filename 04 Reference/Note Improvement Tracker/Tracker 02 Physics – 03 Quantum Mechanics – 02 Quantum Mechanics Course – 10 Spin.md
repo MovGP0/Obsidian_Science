@@ -17,7 +17,7 @@ The review found 3 possible errors or notation conflicts. 3 of them are verified
 
 ## Tracking table
 
-Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
+Legend: **Status** is Rewritten when the suggestions were applied to the note. **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
 
 | ID | Note | Status | Priority | Graph | Manim | Suggestions |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -29,8 +29,8 @@ Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and *
 | N2099 | [[10.05 Stern–Gerlach Revisited\|10.05 Stern–Gerlach Revisited]] | Analyzed | low | no | yes | [[#N2099\|View]] |
 | N2100 | [[10.06 Introduction to Combining Two Spin-½ Systems\|10.06 Introduction to Combining Two Spin-½ Systems]] | Analyzed | low | no | no | [[#N2100\|View]] |
 | N2101 | [[10.07 Spin Exercises\|10.07 Spin Exercises]] | Analyzed | low | no | no | [[#N2101\|View]] |
-| N2102 | [[Spin in magnetic fields and atomic Zeeman splitting\|Spin in magnetic fields and atomic Zeeman splitting]] | Analyzed | high | yes | no | [[#N2102\|View]] |
-| N2103 | [[Unitary rotations of spinors and Pauli matrices\|Unitary rotations of spinors and Pauli matrices]] | Analyzed | high | no | yes | [[#N2103\|View]] |
+| N2102 | [[Spin in magnetic fields and atomic Zeeman splitting\|Spin in magnetic fields and atomic Zeeman splitting]] | Rewritten | high | yes | no | [[#N2102\|View]] |
+| N2103 | [[Unitary rotations of spinors and Pauli matrices\|Unitary rotations of spinors and Pauli matrices]] | Rewritten | high | no | yes | [[#N2103\|View]] |
 
 ## Suggestions
 
@@ -127,6 +127,10 @@ The physics checked is correct (two-spin Hamiltonian matrix, gauge transformatio
 - [Graph] Plot the four eigenvalues of the $4\times4$ Hamiltonian versus $(b_1-b_2)/(A\hbar^2)$ with $b_1+b_2$ fixed, showing the level repulsion between $\lvert1,0\rangle$ and $\lvert0,0\rangle$.
 - [Example] Add a Landé example: $g_J=4/3$ for $^2P_{3/2}$ and $g_J=2/3$ for $^2P_{1/2}$, and plot the anomalous Zeeman splitting $\Delta E=g_Jm_j\mu_BB$ versus $B$ for both levels.
 
+**Rewrite applied:** reordered into single spin (Pauli equation, precession), two coupled spins (matrix, eigenvalues Eq. 1, level repulsion), gauge transformation, atomic Zeeman effect (weak-field condition, precession picture, Landé factor Eq. 2 with limit checks, 2P example g_J=4/3 and 2/3, anomalous Zeeman effect, Paschen-Back remark), and "Other review topics" (hydrogen radial, van der Waals, Boyle) with links to 12.03, thermo 09.02/09.03; added a units note (Gaussian for spin/gauge, SI for hydrogen/gases); removed final-exam topic list and source references ("preceding page", "homework", "handwritten result"); split two-unit table rows; renumbered image captions to 26, 27.  
+**Skipped:** moving hydrogen radial and gas sections to separate notes (batch-only edit rule); kept as a labelled section with links.  
+**New graphs:** 2 (Fig. 24: four eigenvalues vs (b1-b2)/(K hbar^2) with (b1+b2)/2 fixed, level repulsion of |1,0> and |0,0>; Fig. 25: anomalous Zeeman splitting of 2P3/2 and 2P1/2 vs B) · **New animations:** 0
+
 ### N2103
 
 Note: [[Unitary rotations of spinors and Pauli matrices|Unitary rotations of spinors and Pauli matrices]]  
@@ -139,3 +143,7 @@ The algebra checks out (CG states for $1\otimes1$, the passive rotation $g^\dagg
 - [Structure] Move the $\ell_1=\ell_2=1$ coupled states (quintet, triplet, singlet) and the occupation-number / photon paragraph out of the spinor section (they belong in the chapter 11 or 14 notes) and drop the meta remarks about the "handwritten" $\sigma_y$ sign, "the preceding page", and the upper-right entry "reduced to one too early".
 - [Intuition] After $e^{-i\phi\sigma_z/2}=\cos(\phi/2)I-i\sin(\phi/2)\sigma_z$, state explicitly that $\phi=2\pi$ gives $-I$ and $\phi=4\pi$ gives $+I$, and that this sign is observable only in interference (neutron interferometry), to make the $SU(2)\to SO(3)$ double cover concrete.
 - [Manim] Animate a spin-up Bloch vector rotating about $\hat z$ by $\phi$ from $0$ to $4\pi$ while a side panel shows the spinor phase $e^{-i\phi/2}$ on a unit circle, so the viewer sees the vector return at $2\pi$ while the spinor phase only returns at $4\pi$.
+
+**Rewrite applied:** new storyline (SU(2) and Pauli matrices, rotation about z with explicit 2pi -> -I and 4pi -> +I, neutron-interferometry observability, double cover, vector-as-matrix showing why g and -g give the same rotation, operators); moved the l1=l2=1 coupled states and the occupation-number/photon paragraph into a final "Related material" section with links to 11.04 and 14.03; removed meta remarks on the handwritten sigma_y sign, "preceding page", and the "reduced too early" entry (S_+ derivation now shown cleanly); updated the heading link into the rotations note; expanded the table.  
+**Skipped:** physically moving the 1⊗1 and occupation-number material into chapter 11/14 notes (batch-only edit rule).  
+**New graphs:** 0 · **New animations:** 1 (Fig. 1: spin along +x rotated about z from 0 to 4pi; Bloch vector returns at 2pi while the spinor factor e^{-i phi/2} returns only at 4pi. Uses +x instead of spin-up because a +z spin does not move under a z rotation; render-checked headless)

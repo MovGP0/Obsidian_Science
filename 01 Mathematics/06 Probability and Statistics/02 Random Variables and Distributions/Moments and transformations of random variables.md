@@ -106,9 +106,34 @@ $$
 H[X]=-(1-p)\ln(1-p)-p\ln p.
 $$
 
-The entropy is greatest at $p=1/2$, where the outcome is most uncertain. The notes refer to an upcoming worksheet showing that the uniform distribution maximizes entropy among distributions on a fixed finite set.
+The entropy is greatest at $p=1/2$, where the outcome is most uncertain. There, $H[X]=\ln2\approx0.693$. At $p=0$ or $p=1$ the outcome is certain, so $H[X]=0$ (use the limit $p\ln p\to0$ as $p\to0$). The notes refer to an upcoming worksheet showing that the uniform distribution maximizes entropy among distributions on a fixed finite set.
 
 ![[Kyle Kabasares - Probability and Statistics - Bernoulli entropy peaks at one half.png|**Fig. 32** The entropy of a Bernoulli outcome has a maximum at $p=1/2$.]]
+
+```graph
+bounds: [-0.1, 0.86, 1.1, -0.12]
+height: 340
+width: 620
+drag: false
+showNavigation: false
+keepAspectRatio: false
+defaultAxes:
+  x:
+    withLabel: false
+  y:
+    withLabel: false
+elements: [
+  {type: functiongraph, def: [f:-x*log(x)-(1-x)*log(1-x), 0.0001, 0.9999], att: {strokeColor: '#2455e6', strokeWidth: 3}},
+  {type: line, def: [[0.5, 0], [0.5, 0.6931]], att: {straightFirst: false, straightLast: false, dash: 2, strokeColor: '#777777', strokeWidth: 1.5, fixed: true}},
+  {type: line, def: [[0, 0.6931], [0.5, 0.6931]], att: {straightFirst: false, straightLast: false, dash: 2, strokeColor: '#777777', strokeWidth: 1.5, fixed: true}},
+  {type: point, def: [0.5, 0.6931], att: {size: 3, fixed: true, withLabel: false, fillColor: '#d1495b', strokeColor: '#d1495b'}},
+  {type: text, def: [0.53, 0.75, 'maximum ln 2 ≈ 0.693 at p = 1/2'], att: {fixed: true, fontSize: 14, anchorX: 'left', anchorY: 'middle'}},
+  {type: text, def: [1.06, -0.06, 'p'], att: {fixed: true, fontSize: 16, anchorX: 'middle', anchorY: 'middle'}},
+  {type: text, def: [0.02, 0.82, 'H[X]'], att: {fixed: true, fontSize: 16, anchorX: 'left', anchorY: 'middle'}}
+]
+```
+
+**Fig. 32a** Computed Bernoulli entropy $H[X]=-p\ln p-(1-p)\ln(1-p)$. The curve is symmetric about $p=1/2$ and is zero at both ends.
 
 ##### Linearity of expectation
 
@@ -286,7 +311,7 @@ The density is $f(x)=\alpha/x^{\alpha+1}$ for $x\geq1$. Its mean is $\alpha/(\al
 
 ![[Kyle Kabasares - Probability and Statistics - Second Pareto balance point sketch.png|**Fig. 38** A second sketch marks the expected value farther along the tail.]]
 
-The mean formula shows that the mean increases as $\alpha$ decreases toward 1. The “$\alpha$ small” label appears beside the near-end balance point in the handwriting.
+The mean formula $E[X]=\alpha/(\alpha-1)$ shows that a smaller $\alpha$ moves the mean farther out along the tail. For example, $\alpha=3$ gives $E[X]=1.5$, and $\alpha=1.5$ gives $E[X]=3$. A small $\alpha$ gives a heavy tail, and the rare large values pull the balance point to the right. Thus Fig. 37 corresponds to a large $\alpha$ and Fig. 38 to a small $\alpha$. The handwriting puts the label “$\alpha$ small” beside the near-end balance point; this label is reversed.
 
 ##### Laplace
 
@@ -362,6 +387,38 @@ For the minimum of independent $U(0,1)$ variables, differentiating the CDF gives
 
 ![[Kyle Kabasares - Probability and Statistics - Density of the minimum of unit uniform variables.png|**Fig. 45** The minimum density starts at height $n$ and decreases for $n>1$.]]
 
+The two densities are mirror images about $x=1/2$, because $1-X_i$ is also $U(0,1)$ and $\min_i X_i=1-\max_i(1-X_i)$. As $n$ increases, the maximum moves toward 1 and the minimum moves toward 0. The means show this: $E[\max_i X_i]=\int_0^1 x\,nx^{n-1}\,dx=n/(n+1)$ and $E[\min_i X_i]=1/(n+1)$. For $n=1$ both densities are the uniform density.
+
+```graph
+bounds: [-0.1, 5.7, 1.12, -0.55]
+height: 400
+width: 640
+drag: false
+showNavigation: false
+keepAspectRatio: false
+defaultAxes:
+  x:
+    withLabel: false
+  y:
+    withLabel: false
+elements: [
+  {type: functiongraph, def: [f:1, 0, 1], att: {strokeColor: '#555555', strokeWidth: 3}},
+  {type: functiongraph, def: [f:2*x, 0, 1], att: {strokeColor: '#2455e6', strokeWidth: 3}},
+  {type: functiongraph, def: [f:5*x**4, 0, 1], att: {strokeColor: '#d1495b', strokeWidth: 3}},
+  {type: functiongraph, def: [f:2*(1-x), 0, 1], att: {strokeColor: '#2455e6', strokeWidth: 3, dash: 2}},
+  {type: functiongraph, def: [f:5*(1-x)**4, 0, 1], att: {strokeColor: '#d1495b', strokeWidth: 3, dash: 2}},
+  {type: text, def: [0.03, 1.15, 'n = 1 (max and min)'], att: {fixed: true, fontSize: 14, anchorX: 'left', anchorY: 'middle', strokeColor: '#555555'}},
+  {type: text, def: [0.97, 2.15, 'max, n = 2'], att: {fixed: true, fontSize: 14, anchorX: 'right', anchorY: 'bottom', strokeColor: '#2455e6'}},
+  {type: text, def: [0.95, 5.2, 'max, n = 5'], att: {fixed: true, fontSize: 14, anchorX: 'right', anchorY: 'middle', strokeColor: '#d1495b'}},
+  {type: text, def: [0.03, 2.15, 'min, n = 2'], att: {fixed: true, fontSize: 14, anchorX: 'left', anchorY: 'bottom', strokeColor: '#2455e6'}},
+  {type: text, def: [0.05, 5.2, 'min, n = 5'], att: {fixed: true, fontSize: 14, anchorX: 'left', anchorY: 'middle', strokeColor: '#d1495b'}},
+  {type: text, def: [1.08, -0.3, 'x'], att: {fixed: true, fontSize: 16, anchorX: 'middle', anchorY: 'middle'}},
+  {type: text, def: [0.02, 5.55, 'density'], att: {fixed: true, fontSize: 15, anchorX: 'left', anchorY: 'middle'}}
+]
+```
+
+**Fig. 45a** Computed densities of the maximum, $nx^{n-1}$ (solid), and of the minimum, $n(1-x)^{n-1}$ (dashed), of $n$ independent $U(0,1)$ variables for $n=1,2,5$.
+
 ##### Jensen's inequality
 
 If $g(x)=rx+s$ with real $r,s$, then $E[g(X)]=g(E[X])$. For a nonlinear function these two expressions can differ.
@@ -376,13 +433,15 @@ $$
 g(E[X])\leq E[g(X)].
 $$
 
+The chip example agrees with this result. The function $g(x)=1/x$ is convex for $x>0$, so $1/E[X]=4\leq E[1/X]=13/3$. Averaging the daily factors overstates the factor that the average production needs. Intuitively, a convex curve bends upward, so the average of points on the curve lies above the curve at the average input.
+
 ![[Kyle Kabasares - Probability and Statistics - Convex curve and the expectation balance point.png|**Fig. 46** The balance point of observations on the curve lies on or above the curve at the mean input.]]
 
 For example, $g(x)=e^{-x}$ is convex because $g''(x)=e^{-x}>0$.
 
 ![[Kyle Kabasares - Probability and Statistics - Decreasing convex exponential sketch.png|**Fig. 47** The exponential $e^{-x}$ is decreasing and convex.]]
 
-For the convex exponential example, Jensen's inequality gives $e^{-E[X]}\leq E[e^{-X}]$. The negative sign follows the function $g(x)=e^{-x}$ on [[#Jensen's inequality|the section on Jensen's inequality]].
+For the convex exponential example, Jensen's inequality gives $e^{-E[X]}\leq E[e^{-X}]$. The negative sign in the exponent comes from the function $g(x)=e^{-x}$.
 
 ##### Transforming a discrete random variable
 
@@ -509,6 +568,68 @@ $$
 The cutoff $e^{-y}$ lies in $(0,1]$ for $y\geq0$, so $F_Y(y)=1-e^{-y}$ there and zero for $y<0$. Differentiating gives $f_Y(y)=e^{-y}$ on the nonnegative half-line. Thus $Y\sim\operatorname{Exp}(1)$.
 
 ![[Kyle Kabasares - Probability and Statistics - Exponential density from a logarithm.png|**Fig. 53** The negative logarithm of a unit uniform variable has a unit-rate exponential density.]]
+
+Intuitively, the map $y=-\ln x$ stretches the values of $X$ near 0 over a long range of $y$, and it compresses the values near 1 into a short range near $y=0$. Equal-width strips of $X$ near $x=1$ all land close to $y=0$, so the density of $Y$ is highest there and decays toward large $y$. The animation below shows this mechanism with sample points.
+
+```manim
+const { Axes, Dot, Line, Rectangle, Text, VGroup, FadeIn, FadeOut, Create, Transform } = manim;
+
+// Left: the map y = -ln x. Right: histogram of Y with bins along the same vertical scale.
+const axes = new Axes({
+  xRange: [0, 1, 0.25], yRange: [0, 5, 1], xLength: 4.5, yLength: 5.5,
+  axisConfig: { includeNumbers: true, decimalPlaces: 2 },
+  yAxisConfig: { decimalPlaces: 0 },
+}).shift([-3.4, 0.1, 0]);
+const curve = axes.plot((x) => -Math.log(x), { xRange: [Math.exp(-5), 1], numSamples: 300, color: '#58c4dd', strokeWidth: 4 });
+const xLab = new Text({ text: 'x (uniform)', fontSize: 24 }).moveTo(axes.c2p(0.5, -0.75));
+const yLab = new Text({ text: 'y = -ln x', fontSize: 24, color: '#58c4dd' }).moveTo(axes.c2p(0.62, 3.2));
+scene.add(axes);
+await scene.play(new Create(curve), new FadeIn(xLab), new FadeIn(yLab));
+
+// Histogram geometry (screen units).
+const x0 = 0.4, perCount = 0.11, binW = 0.5, nBins = 10;
+const yScreen = (y) => axes.c2p(0, y)[1];
+const base = new Line({ start: [x0, yScreen(0), 0], end: [x0, yScreen(5), 0], color: '#ffffff', strokeWidth: 2 });
+const hLab = new Text({ text: 'histogram of Y', fontSize: 24 }).moveTo([x0 + 1.8, yScreen(5) + 0.35, 0]);
+scene.add(base, hLab);
+const counts = new Array(nBins).fill(0);
+const makeBar = (i) => {
+  const w = Math.max(counts[i] * perCount, 0.001);
+  const h = yScreen(binW) - yScreen(0);
+  return new Rectangle({ width: w, height: h * 0.96, color: '#fc6255', fillOpacity: 0.6, strokeWidth: 1 })
+    .moveTo([x0 + w / 2, yScreen((i + 0.5) * binW), 0]);
+};
+const bars = counts.map((_, i) => makeBar(i));
+scene.add(...bars);
+
+// Sixty values of X, evenly spread over (0, 1) and shuffled.
+const N = 60;
+const us = Array.from({ length: N }, (_, k) => (k + 0.5) / N);
+let seed = 7;
+const rnd = () => { seed = (seed * 16807) % 2147483647; return seed / 2147483647; };
+for (let k = N - 1; k > 0; k--) { const j = Math.floor(rnd() * (k + 1)); [us[k], us[j]] = [us[j], us[k]]; }
+
+const batch = 12;
+for (let b = 0; b < N; b += batch) {
+  const part = us.slice(b, b + batch);
+  const dots = part.map((u) => new Dot({ point: axes.c2p(u, 0), radius: 0.06, color: '#ffff00' }));
+  await scene.play(...dots.map((d) => new FadeIn(d, { duration: 0.3 })));
+  await scene.play(...dots.map((d, k) => d.animate.moveTo(axes.c2p(part[k], -Math.log(part[k]))).withDuration(0.6)));
+  await scene.play(...dots.map((d, k) => d.animate.moveTo([x0, yScreen(-Math.log(part[k])), 0]).withDuration(0.6)));
+  const changed = new Set();
+  part.forEach((u) => { const i = Math.min(nBins - 1, Math.floor(-Math.log(u) / binW)); counts[i] += 1; changed.add(i); });
+  await scene.play(...dots.map((d) => new FadeOut(d, { duration: 0.4 })), ...[...changed].map((i) => new Transform(bars[i], makeBar(i), { duration: 0.4 })));
+}
+
+// Overlay the Exp(1) prediction: expected count per bin = N * binW * e^{-y}.
+const pts = Array.from({ length: 51 }, (_, k) => { const y = 5 * k / 50; return [x0 + perCount * N * binW * Math.exp(-y), yScreen(y), 0]; });
+const dens = new VGroup(...pts.slice(1).map((p, k) => new Line({ start: pts[k], end: p, color: '#83c167', strokeWidth: 4 })));
+const dLab = new Text({ text: 'Exp(1) density', fontSize: 24, color: '#83c167' }).moveTo([x0 + 2.4, yScreen(2.2), 0]);
+await scene.play(new Create(dens, { duration: 1.2 }), new FadeIn(dLab, { duration: 1.2 }));
+await scene.wait(1.5);
+```
+
+**Fig. 53a** Sixty values of $X$, spread evenly over $(0,1)$, move up to the curve $y=-\ln x$ and then across to a histogram of $Y$. The histogram follows the predicted $\operatorname{Exp}(1)$ shape $e^{-y}$ (green).
 
 ##### Exponential to Pareto transformation
 

@@ -25,7 +25,7 @@ The review found 11 possible errors or notation conflicts. 11 of them are verifi
 
 ## Tracking table
 
-Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
+Legend: **Status** is Rewritten when the suggestions were applied to the note. **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
 
 | ID | Note | Status | Priority | Graph | Manim | Suggestions |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -35,9 +35,9 @@ Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and *
 | N3490 | [[01.02 What Is the Theory of Cosmic Relativity\|01.02 What Is the Theory of Cosmic Relativity]] | Analyzed | low | no | no | [[#N3490\|View]] |
 | N3491 | [[01.03 Why Is Cosmic Relativity Necessary\|01.03 Why Is Cosmic Relativity Necessary]] | Analyzed | low | no | no | [[#N3491\|View]] |
 | N3492 | [[01.04 The Gravity of Our Universe\|01.04 The Gravity of Our Universe]] | Analyzed | medium | yes | no | [[#N3492\|View]] |
-| N3493 | [[01.05 The Cosmic Gravitational Metric and the Potentials\|01.05 The Cosmic Gravitational Metric and the Potentials]] | Analyzed | high | no | yes | [[#N3493\|View]] |
+| N3493 | [[01.05 The Cosmic Gravitational Metric and the Potentials\|01.05 The Cosmic Gravitational Metric and the Potentials]] | Rewritten | high | no | yes | [[#N3493\|View]] |
 | N3494 | [[01.06 A Phenomenological Assertion\|01.06 A Phenomenological Assertion]] | Analyzed | medium | no | no | [[#N3494\|View]] |
-| N3495 | [[01.07 Summary of the Primary Results of Cosmic Relativity\|01.07 Summary of the Primary Results of Cosmic Relativity]] | Analyzed | high | no | no | [[#N3495\|View]] |
+| N3495 | [[01.07 Summary of the Primary Results of Cosmic Relativity\|01.07 Summary of the Primary Results of Cosmic Relativity]] | Rewritten | high | no | no | [[#N3495\|View]] |
 | N3496 | [[01.08 The Universal Clock of Cosmic Relativity\|01.08 The Universal Clock of Cosmic Relativity]] | Analyzed | low | yes | no | [[#N3496\|View]] |
 | N3497 | [[01.09 Cosmic Relativity and Its Experimental Tests\|01.09 Cosmic Relativity and Its Experimental Tests]] | Analyzed | low | no | no | [[#N3497\|View]] |
 | N3498 | [[01.10 Cosmic Relativity and General Relativity\|01.10 Cosmic Relativity and General Relativity]] | Analyzed | low | no | no | [[#N3498\|View]] |
@@ -118,6 +118,10 @@ The callouts flag several normalization problems, but the central Galilean-trans
 - [Intuition] State plainly in the interpretation that a Galilean relabelling of flat spacetime leaves the curvature zero and reproduces exactly the special-relativistic dilation relative to the original frame. Eq. (1.7) therefore encodes a choice of simultaneity ($t'=t$), not new physics.
 - [Manim] Animate the Galilean shear of a $(t,x)$ grid with the light cone and a moving clock's worldline: the coordinate light speeds become $c\mp v$ while the proper time along the worldline stays the same.
 
+**Rewrite applied:** plain-language paragraph in "Interpretation and checks": a Galilean relabelling keeps curvature zero, reproduces exactly the special-relativistic dilation relative to the original frame, and Eq. (1.7) encodes a choice of simultaneity (t' = t), not new physics; one-way light speed noted as the experimental question; the primed/unprimed derivation error was already flagged in the existing source-conventions callout, so source text kept  
+**Skipped:** none  
+**New graphs:** 0 · **New animations:** 1 (Fig. 1.3a, Galilean shear of the (t, x) grid with light cone, clock worldline and proper-time ticks; numbered 1.3a because Fig. 1.4 is already used in 01.07)
+
 ### N3494
 
 Note: [[01.06 A Phenomenological Assertion|01.06 A Phenomenological Assertion]]  
@@ -141,6 +145,10 @@ A long catalogue of source claims with several sign and arithmetic errors that t
 - [Correctness] "The farthest 1/3 of the Universe has 4 times the amount of matter than the nearer 2/3" is wrong: the volume ratio is $(1-8/27)/(8/27)=19/8\approx2.4$. Only the potential share of the outer third, $1-(2/3)^2=5/9$, matches "more than half".
 - [Correctness] Eq. (1.19) closes the spinless orbit phase at $2\pi n$, but the quoted levels $(i+\tfrac12)\hbar\omega$ imply the semiclassical condition $\Phi/\Phi_0=n+\tfrac12$ (Maslov phase $\pi$). The supposedly missing $\pi$ is this omitted term, and the Zeeman $\pi$ for $g\approx2$ gives the standard spin-split levels; the interpretation section should state this standard resolution.
 - [Structure] Split the fourteen numbered results into callouts or separate subsections, each with a one-line "shared with standard physics / distinctive claim" tag, and shorten the 47-row quantity table to the symbols that are actually used.
+
+**Rewrite applied:** TLDR updated; "how to read" guide added; the fourteen results moved to ### subsections under "Lecture account", each with a one-line status callout (shared with standard physics / distinctive claim); Eq. (1.16) clarified (T, T' as clock readings); source-equation callout extended with the sign error in the middle form of Eq. (1.11) (reactive vs applied force, the two sign changes cancel in Eq. 1.12); spin callout extended (phase per orbit is pi, independent of n, so the printed "pi n" does not follow); physical-quantities table cut from 47 to 36 rows by merging related symbols and dropping the unused local potential phi  
+**Skipped:** separate callouts for each result instead of subsections (subsections with status callouts keep the existing headings and links)  
+**New graphs:** 0 · **New animations:** 0
 
 ### N3496
 

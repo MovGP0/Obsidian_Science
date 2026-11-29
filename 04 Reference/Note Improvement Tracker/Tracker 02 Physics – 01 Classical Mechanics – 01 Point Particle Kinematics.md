@@ -18,7 +18,7 @@ The review found 4 possible errors or notation conflicts. 4 of them are verified
 
 ## Tracking table
 
-Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
+Legend: **Status** is Rewritten when the suggestions were applied to the note. **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
 
 | ID | Note | Status | Priority | Graph | Manim | Suggestions |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -27,15 +27,15 @@ Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and *
 | N0833 | [[01.02 Reference Frames and Coordinates\|01.02 Reference Frames and Coordinates]] | Analyzed | medium | yes | no | [[#N0833\|View]] |
 | N0834 | [[01.03 Position, Velocity, and Acceleration\|01.03 Position, Velocity, and Acceleration]] | Analyzed | medium | yes | yes | [[#N0834\|View]] |
 | N0835 | [[01.04 Motion with Constant Acceleration in One Dimension\|01.04 Motion with Constant Acceleration in One Dimension]] | Analyzed | medium | yes | no | [[#N0835\|View]] |
-| N0836 | [[01.05 Motion in Two and Three Dimensions\|01.05 Motion in Two and Three Dimensions]] | Analyzed | high | yes | yes | [[#N0836\|View]] |
+| N0836 | [[01.05 Motion in Two and Three Dimensions\|01.05 Motion in Two and Three Dimensions]] | Rewritten | high | yes | yes | [[#N0836\|View]] |
 | N0837 | [[01.06 Circular Motion\|01.06 Circular Motion]] | Analyzed | medium | no | yes | [[#N0837\|View]] |
 | N0838 | [[01.07 Tangential and Normal Acceleration\|01.07 Tangential and Normal Acceleration]] | Analyzed | medium | yes | yes | [[#N0838\|View]] |
-| N0839 | [[01.08 Motion in Polar Coordinates\|01.08 Motion in Polar Coordinates]] | Analyzed | high | yes | yes | [[#N0839\|View]] |
+| N0839 | [[01.08 Motion in Polar Coordinates\|01.08 Motion in Polar Coordinates]] | Rewritten | high | yes | yes | [[#N0839\|View]] |
 | N0840 | [[01.09 Relative Motion and Addition of Velocities\|01.09 Relative Motion and Addition of Velocities]] | Analyzed | medium | yes | no | [[#N0840\|View]] |
-| N0841 | [[01.10 Kinematics in Rotating Reference Frames\|01.10 Kinematics in Rotating Reference Frames]] | Analyzed | high | no | yes | [[#N0841\|View]] |
+| N0841 | [[01.10 Kinematics in Rotating Reference Frames\|01.10 Kinematics in Rotating Reference Frames]] | Rewritten | high | no | yes | [[#N0841\|View]] |
 | N0842 | [[01.11 Kinematics Exercises\|01.11 Kinematics Exercises]] | Analyzed | low | no | no | [[#N0842\|View]] |
-| N0843 | [[Kinematics, projectiles, and circular motion problems\|Kinematics, projectiles, and circular motion problems]] | Analyzed | high | yes | no | [[#N0843\|View]] |
-| N0844 | [[Vector kinematics and moving polar bases\|Vector kinematics and moving polar bases]] | Analyzed | high | yes | yes | [[#N0844\|View]] |
+| N0843 | [[Kinematics, projectiles, and circular motion problems\|Kinematics, projectiles, and circular motion problems]] | Rewritten | high | yes | no | [[#N0843\|View]] |
+| N0844 | [[Vector kinematics and moving polar bases\|Vector kinematics and moving polar bases]] | Rewritten | high | yes | yes | [[#N0844\|View]] |
 
 ## Suggestions
 
@@ -108,6 +108,10 @@ Correct results, but the parabola is asserted rather than derived and there is n
 - [Manim] Animate a projectile tracing its parabola while its velocity vector and the separate $\mechanical{v}_x$ (constant) and $\mechanical{v}_y$ (linearly decreasing) component arrows update, showing independence of horizontal and vertical motion.
 - [Correctness] State the validity limits: uniform $\mechanical{g}$ and no drag; link to the drag note ("Projectile motion with linear and quadratic drag") to show how real ranges fall short.
 
+**Rewrite applied:** component equations x(t), y(t); trajectory derived by removing t (justifies the parabola); flight-time versus horizontal-speed explanation of the 45° optimum, complementary angles, limiting cases α→0 and α→90°; symmetry remark for t_h; extra sentence on simultaneous landing in the horizontal-launch example; link to 01.04; TLDR and quantities table updated (x, v_x, v_y)  
+**Skipped:** none  
+**New graphs:** 1 (Fig. 1.2, trajectories for 15°–75°) · **New animations:** 1 (Fig. 1.3, projectile with total, constant v_x, and linearly changing v_y arrows)
+
 ### N0837
 
 Note: [[01.06 Circular Motion|01.06 Circular Motion]]  
@@ -145,6 +149,10 @@ Correct but dense; the basis-vector derivatives and the second differentiation a
 - [Graph] Plot the spiral $\mechanical{r}=\mechanical{c}\mechanical{\theta}$ for $\mechanical{\theta}\in[0,4\pi]$ (curve type polar/parametric $x=c\theta\cos\theta$, $y=c\theta\sin\theta$) with velocity vectors at a few points.
 - [Example] Add a limiting-case check: $\mechanical{r}=\mathrm{const}$ recovers the circular-motion result of 1.6 ($-\mechanical{R}\mechanical{\omega}^2\hat e_r+\mechanical{R}\mechanical{\alpha}\hat e_\theta$).
 
+**Rewrite applied:** motivation for moving basis; derivation of the unit-vector derivatives from Cartesian components plus geometric picture; product-rule step with all five terms before collecting; physical explanation of the two halves of 2ṙθ̇ (merry-go-round), with link to 01.10; circular-motion limiting case linked to 01.06; spiral example notes ṙ, r̈, θ̈ and interprets the terms; TLDR and table updated (R, α)  
+**Skipped:** none  
+**New graphs:** 1 (Fig. 1.4, Archimedean spiral with velocity vectors) · **New animations:** 1 (Fig. 1.5, point on the spiral with rotating e_r, e_θ and acceleration split into components)
+
 ### N0840
 
 Note: [[01.09 Relative Motion and Addition of Velocities|01.09 Relative Motion and Addition of Velocities]]  
@@ -168,6 +176,10 @@ Correct formulas, but the transport theorem is stated without derivation and the
 - [Manim] Animate a ball rolling straight outward on a rotating turntable: in the inertial view its path is straight, in the co-rotating view it curves; show both side by side with the Coriolis acceleration arrow in the rotating view.
 - [Intuition] Give a number for the Coriolis acceleration at Earth's surface (e.g. $2\mechanical{\omega}_T\mechanical{v}\approx\quantity{1.5\times10^{-3}}{m\,s^{-2}}$ for $\mechanical{v}=\quantity{10}{m\,s^{-1}}$) to complement the centrifugal estimate.
 - [Simplify] Fold the "Source wording" callout into the example: say directly that rotation accounts for about $\quantity{0.034}{m\,s^{-2}}$ of the $\approx\quantity{0.05}{m\,s^{-2}}$ equator–pole difference and Earth's oblateness for the rest.
+
+**Rewrite applied:** motivation paragraph; transport theorem derived from A = Σ A_i' e_i' with ė_i' = ω × e_i'; acceleration derived step by step with the origin of the factor 2; "Source wording" callout folded into the example (0.034 of the ≈0.05 m/s² equator–pole difference from rotation, rest from oblateness); Coriolis estimate 2ω_T v ≈ 1.5e-3 m/s² for 10 m/s; new turntable subsection; TLDR and table updated  
+**Skipped:** none  
+**New graphs:** 0 · **New animations:** 1 (Fig. 1.6, turntable seen side by side in inertial and rotating frames with Coriolis arrow)
 
 ### N0842
 
@@ -193,6 +205,10 @@ A faithful transcription of handwritten course notes; arithmetic is mostly corre
 - [Graph] Replace or supplement the scanned figures for the window problem with a native plot of $y(x)=\sqrt3x-0.049x^2$ for $x\in[0,36]$ m and the horizontal line $y=5$ m, marking the two intersections.
 - [Simplify] Use consistent units notation ($\unit{m\,s^{-1}}$ as in the numbered chapters instead of $\unit{m/s}$) and apply semantic macros to symbols that are currently plain ($v_0$, $a$, $t$ in the derivation of $v^2=v_0^2+2a\Delta x$ and in 4.40, 4.44).
 
+**Rewrite applied:** removed course-admin paragraph (instructor name, email, grading) and the scientific-notation arithmetic fragment; regrouped into sections Units, 1D kinematics, Free fall, Vectors, Projectile motion, General 2D kinematics, Circular motion, with method before problems; renumbered figures 1–36 in the new reading order; completed problem 4.44 (h ≈ 30 m, Δx = 54 m, impact speed ≈ 17.6 m/s) and added small interpretive sentences (2.3, 2.42c, 3.34 vertical component); units changed from m/s style to m\,s^{-1} style throughout; semantic macros on v_0, a, t-derivation symbols, 4.12–4.14, 4.38, 4.40, 4.44 and the window equation; removed transcription-only remarks; TLDR and quantities table updated  
+**Skipped:** moving the unit-conversion homework to a separate units note (creating or editing another note is outside this batch, so it is kept as a short first section); moving 4.44 parts (a)–(c) back from the Newton note (they are no longer present there, so the solution was completed here instead); the window graph replaces the scanned window sketch (old Fig. 24) to keep the global figure sequence (next note starts at Fig. 37), the image file is untouched  
+**New graphs:** 1 (Fig. 24, window trajectory y = √3x − 0.049x² with y = 5 m and both intersections) · **New animations:** 0
+
 ### N0844
 
 Note: [[Vector kinematics and moving polar bases|Vector kinematics and moving polar bases]]  
@@ -206,3 +222,7 @@ Correct mathematics (cross-product example and polar acceleration verified), but
 - [Manim] Animate the polar basis: a point moves on a curve, $\hat r$ and $\hat\phi$ rotate with it, and the small change $\Delta\hat r\approx\Delta\phi\,\hat\phi$ is drawn as the angle advances, illustrating $d\hat r/dt=\dot\phi\,\hat\phi$ and $d\hat\phi/dt=-\dot\phi\,\hat r$.
 - [Graph] Add a graph3d figure for the cross-product example $\vec A=(1,2,3)$, $\vec B=(4,5,6)$, $\vec A\times\vec B=(-3,6,-3)$ showing that the result is perpendicular to both.
 - [Structure] Angles $\theta,\phi,\psi$ and $\dot\phi$ are left uncolored here while the numbered notes write $\mechanical{\theta}$ and $\mechanical{\dot\theta}$; apply the macros consistently.
+
+**Rewrite applied:** reordered to vector algebra → vector derivatives → planar polar coordinates; merged the three repeated dot/cross-product sections into "Dot product" and "Cross product"; explicit orthogonality proof and numeric check for (1,2,3)×(4,5,6); triple products grouped (scalar triple product value −15 added); deleted or rewrote all sentences that describe unseen sketches or handwriting; removed the midterm course-admin line; applied mechanical macros to φ, φ̇, φ̈ and to physical angles θ (incline, force–path); work, energy, Newton's law, incline, and momentum fragments collected in a final "Related dynamics fragments" section; link to 01.08; TLDR and table updated (unused T, α, ω-vector, θ̇ entries removed)  
+**Skipped:** moving the work-energy, incline, and momentum fragments to the Chapter 2/3 problem notes (outside this batch; collected at the end of this note instead)  
+**New graphs:** 1 (Fig. 2, graph3d of A, B, A × B; rotatable) · **New animations:** 1 (Fig. 3, polar basis turning with the particle, unit-vector picture, Δr̂ ≈ Δφ φ̂)

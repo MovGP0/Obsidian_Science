@@ -21,7 +21,7 @@ The review found 7 possible errors or notation conflicts. 7 of them are verified
 
 ## Tracking table
 
-Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
+Legend: **Status** is Rewritten when the suggestions were applied to the note. **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
 
 | ID | Note | Status | Priority | Graph | Manim | Suggestions |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -36,12 +36,12 @@ Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and *
 | N0870 | [[03.08 Energy Diagrams and Qualitative Analysis of Motion\|03.08 Energy Diagrams and Qualitative Analysis of Motion]] | Analyzed | medium | no | yes | [[#N0870\|View]] |
 | N0871 | [[03.09 Work Along Closed Paths and Potential Energy\|03.09 Work Along Closed Paths and Potential Energy]] | Analyzed | medium | yes | no | [[#N0871\|View]] |
 | N0872 | [[03.10 Work Done by Nonconservative Forces\|03.10 Work Done by Nonconservative Forces]] | Analyzed | medium | no | no | [[#N0872\|View]] |
-| N0873 | [[03.11 Central Forces and Effective Potential\|03.11 Central Forces and Effective Potential]] | Analyzed | high | yes | yes | [[#N0873\|View]] |
+| N0873 | [[03.11 Central Forces and Effective Potential\|03.11 Central Forces and Effective Potential]] | Rewritten | high | yes | yes | [[#N0873\|View]] |
 | N0874 | [[03.12 Nonmechanical Forms of Energy\|03.12 Nonmechanical Forms of Energy]] | Analyzed | medium | no | no | [[#N0874\|View]] |
 | N0875 | [[03.13 Gravitational Forces and Potential\|03.13 Gravitational Forces and Potential]] | Analyzed | medium | yes | no | [[#N0875\|View]] |
 | N0876 | [[03.14 Work and Energy Exercises\|03.14 Work and Energy Exercises]] | Analyzed | low | no | no | [[#N0876\|View]] |
-| N0877 | [[Conservative forces, work integrals, and potential\|Conservative forces, work integrals, and potential]] | Analyzed | high | yes | yes | [[#N0877\|View]] |
-| N0878 | [[Work, energy, and mechanical power problems\|Work, energy, and mechanical power problems]] | Analyzed | high | yes | no | [[#N0878\|View]] |
+| N0877 | [[Conservative forces, work integrals, and potential\|Conservative forces, work integrals, and potential]] | Rewritten | high | yes | yes | [[#N0877\|View]] |
+| N0878 | [[Work, energy, and mechanical power problems\|Work, energy, and mechanical power problems]] | Rewritten | high | yes | no | [[#N0878\|View]] |
 
 ## Suggestions
 
@@ -180,6 +180,10 @@ Correct but very compressed; the effective potential is introduced without deriv
 - [Correctness] The sentence "If the central potential diverges to $-\infty$ more slowly than $1/\mechanical{r}^2$, the barrier still prevents the particle from reaching the origin" is correct, but add the converse (for $\energy{U}\propto-1/\mechanical{r}^n$ with $n>2$ the particle can fall in), so the condition is understood as a threshold.
 - [Intuition] Explain the barrier physically: as $\mechanical{r}$ shrinks at fixed $\mechanical{L}$, the angular speed and hence the tangential kinetic energy grow like $1/\mechanical{r}^2$, which is why it acts as a repulsive potential in the radial equation.
 
+**Rewrite applied:** added the assumptions; derived U_eff from the polar energy with φ̇ = L/(m r²); explained the centrifugal barrier physically; added rules for reading the diagram (turning points, circular, bound, unbound); Kepler worked example in scaled units (minimum at r = 1, turning points 0.613 and 2.72 for E = −0.3, 0.458 for E = 0.2); new TLDR; extended the quantities table  
+**Skipped:** none  
+**New graphs:** 1 (Fig. 3.2 Kepler U, barrier, U_eff, and bound/circular/unbound energy levels with turning points) · **New animations:** 1 (Fig. 3.3 elliptical orbit with Kepler-equation timing beside a dot oscillating between the turning points in the U_eff well)
+
 ### N0874
 
 Note: [[03.12 Nonmechanical Forms of Energy|03.12 Nonmechanical Forms of Energy]]  
@@ -229,6 +233,10 @@ An accurate but scattered lecture transcription that mixes summation notation, v
 - [Graph] Add a native 2D vector-field plot of $\vec F=(y,2x)$ on $[0,1.2]^2$, with path a (through $Q=(1,0)$), path b (diagonal) and path c ($y=x^2$) overlaid. Label each path with its work: 2, 3/2, and $\int_0^1(x^2+4x^2)\,dx=5/3$.
 - [Manim] Move a particle along paths a, b and c in turn, drawing the local $\vec F\cdot\mathrm d\vec r$ arrow and a running work counter, so the reader sees the three totals diverge.
 
+**Rewrite applied:** reordered the main part as work-energy theorem → parameterized work → paths a, b, new path c (5/3) → path-dependence payoff (curl = 1, Stokes check W_a − W_b = 1/2, W_a − W_c = 1/3) → potential → local work → F = −∇U → closed paths and curl → curl of a conservative force (with back-reference to the example) → curl-free example → explicit time dependence → 1D potentials, spring, pair potential, elapsed time; moved summation, multiparticle force, series, BAC-CAB, triple products, Levi-Civita, rocket and polar-velocity sections into a labelled "Appendix"; merged the duplicate "Work and change in kinetic energy" section into "Parameterizing the work integral"; removed transcription asides and the broken links to the rocket note's scratch-work section; renumbered the pair-potential figure to Fig. 6; new TLDR; removed table rows for quantities that do not occur  
+**Skipped:** moving the appendix sections into the vector-math and rocket notes (outside the batch)  
+**New graphs:** 1 (Fig. 4 vector field (y, 2x) on [0, 1.2]² with paths a, b, c and their work) · **New animations:** 1 (Fig. 5 particle along paths a, b, c with force and tangential-component arrows and running work counters)
+
 ### N0878
 
 Note: [[Work, energy, and mechanical power problems|Work, energy, and mechanical power problems]]  
@@ -242,3 +250,7 @@ Numerically sound worked problems, but the note is a long chronological dump wit
 - [Graph] Replace the "Work as area under force curve" image with a native plot of the spring force $F=kx$ for $x\in[0,0.03]\unit{m}$ with $k=500\unit{N/m}$, shading the triangle whose area is $0.225\unit{J}$, to tie together the area picture and the next example.
 - [Intuition] In "Work by a nonconservative force", add one sentence explaining why $W_{\mathrm{nc}}=\Delta K+\Delta U$: the conservative work is already counted as $-\Delta U$. Then add a one-line flowchart: identify forces → conservative ones go into $U$ → the rest go into $W_{\mathrm{nc}}$.
 - [Example] The email problem should end with the explicit result $v_f=\sqrt{2g\Delta s(m_2\sin\theta-m_1-\mu_k m_2\cos\theta)/(m_1+m_2)}$ and a check that $v_f$ is real only when $m_2\sin\theta>m_1+\mu_k m_2\cos\theta$.
+
+**Rewrite applied:** fixed the broken headings ("Hooke's law", "Frictionless incline", "Pulley with the incline mass sliding downhill"; the discussion block is now "Discussion problems: forces on blocks and inclines"); moved the discussion force problems, Week 2 worksheet, Chapter 4, Chapter 6 and Chapter 8 material into a labelled appendix with links to the Newton and kinematics notes; added the explanation of W_nc = ΔK + ΔU and a procedure callout; finished the email problem with v_f = sqrt(2gΔs(m2 sinθ − m1 − μk m2 cosθ)/(m1 + m2)) and the reality condition; completed the m1 force equation (= m1 a); verified the 2.03 m box result (v0 ≈ 5 m/s); applied \mechanical/\energy macros to all equations; unified kinetic friction as f_k; removed transcription asides; renumbered figures by order of appearance (range 87-127 unchanged); new TLDR; rewrote the quantities table (removed the unused torsion-constant row)  
+**Skipped:** moving the appendix material into the Newton and kinematics notes (outside the batch); "Motion down a frictionless 10° slope" stays in the main part because it leads into the incline energy example  
+**New graphs:** 1 (Fig. 91 spring force F = kx, k = 500 N/m, shaded triangle 0.225 J, replacing the "Work as area under force curve" image, which stays on disk) · **New animations:** 0

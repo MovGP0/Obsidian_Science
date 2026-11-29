@@ -3,7 +3,7 @@ title: "Square-well, oscillator, and tunneling problems"
 ---
 
 > [!TLDR]
-> Match wavefunctions and probability densities across boundaries and compare confined, evanescent, and oscillator solutions.
+> Match wavefunctions and probability densities across boundaries and compare confined, evanescent, and oscillator solutions. In the infinite well, $\energy{E}_n\propto n^2$, $\langle x\rangle=\mechanical{L}/2$, and the uncertainty product stays above $\hbar/2$.
 
 ## Worked lecture material
 
@@ -64,8 +64,6 @@ $$
 \energy{E}_n=\frac{\hbar^2\pi^2}{2\mechanical{m}\mechanical{L}^2}n^2.
 $$
 
-The handwritten box omits the square on $\hbar$, which appears in the preceding line.
-
 Normalize the infinite-well solution.
 
 $$
@@ -77,7 +75,7 @@ $$
 \end{aligned}
 $$
 
-The sine term vanishes at both endpoints because $\signal{k}\mechanical{L}=n\pi$. The handwritten antiderivative lacks the $\signal{k}$ in the denominator. Choose $A=\sqrt{2/\mechanical{L}}$. The wave function and energies are
+The sine term vanishes at both endpoints because $\signal{k}\mechanical{L}=n\pi$. Choose $A=\sqrt{2/\mechanical{L}}$. The wave function and energies are
 
 $$
 \psi_{\mathrm{II}}(x)=\sqrt{\frac2{\mechanical{L}}}\sin(\signal{k}x),
@@ -93,13 +91,56 @@ Identify the potential first. It vanishes for $0\le x\le\mechanical{L}$ and is i
 
 ![[Kyle Kabasares - Modern Physics - Infinite well regions.png|**Fig. 19** The potential is zero inside region II and rises to infinity at the boundaries with regions I and III.]]
 
-The general solution of the time-independent Schrödinger equation is mathematically valid. The boundary conditions select the quantized solutions, and normalization allows probabilities to be calculated. The notes caution against picturing the trapped particle as following a classical trajectory.
+The general solution of the time-independent Schrödinger equation is mathematically valid. The boundary conditions select the quantized solutions, and normalization allows probabilities to be calculated. Do not picture the trapped particle as following a classical trajectory. The wave function gives only the probability of each position.
 
 ![[Kyle Kabasares - Modern Physics - Infinite well wave function review.png|**Fig. 20** The two lowest infinite-well wave functions are sketched between the boundaries at $0$ and $\mechanical{L}$.]]
 
-![[Kyle Kabasares - Modern Physics - Position measurement and collapse.png|**Fig. 21** The notes illustrate wave-function collapse on position measurement with a narrow peak near $x=\mechanical{L}/4$.]]
+```graph
+bounds: [-0.2, 11.2, 2.75, -0.9]
+height: 480
+width: 700
+axis: false
+drag: false
+showNavigation: false
+keepAspectRatio: false
+elements: [
+  {type: line, def: [[0, 0], [0, 10.6]], att: {straightFirst: false, straightLast: false, fixed: true, strokeColor: '#444444', strokeWidth: 2.5}},
+  {type: line, def: [[1, 0], [1, 10.6]], att: {straightFirst: false, straightLast: false, fixed: true, strokeColor: '#444444', strokeWidth: 2.5}},
+  {type: line, def: [[0, 0], [1, 0]], att: {straightFirst: false, straightLast: false, fixed: true, strokeColor: '#444444', strokeWidth: 2.5}},
+  {type: line, def: [[1.5, 0], [1.5, 10.6]], att: {straightFirst: false, straightLast: false, fixed: true, strokeColor: '#444444', strokeWidth: 2.5}},
+  {type: line, def: [[2.5, 0], [2.5, 10.6]], att: {straightFirst: false, straightLast: false, fixed: true, strokeColor: '#444444', strokeWidth: 2.5}},
+  {type: line, def: [[1.5, 0], [2.5, 0]], att: {straightFirst: false, straightLast: false, fixed: true, strokeColor: '#444444', strokeWidth: 2.5}},
+  {type: line, def: [[0, 1], [1, 1]], att: {straightFirst: false, straightLast: false, dash: 2, fixed: true, strokeColor: '#999999', strokeWidth: 1}},
+  {type: line, def: [[0, 4], [1, 4]], att: {straightFirst: false, straightLast: false, dash: 2, fixed: true, strokeColor: '#999999', strokeWidth: 1}},
+  {type: line, def: [[0, 9], [1, 9]], att: {straightFirst: false, straightLast: false, dash: 2, fixed: true, strokeColor: '#999999', strokeWidth: 1}},
+  {type: line, def: [[1.5, 1], [2.5, 1]], att: {straightFirst: false, straightLast: false, dash: 2, fixed: true, strokeColor: '#999999', strokeWidth: 1}},
+  {type: line, def: [[1.5, 4], [2.5, 4]], att: {straightFirst: false, straightLast: false, dash: 2, fixed: true, strokeColor: '#999999', strokeWidth: 1}},
+  {type: line, def: [[1.5, 9], [2.5, 9]], att: {straightFirst: false, straightLast: false, dash: 2, fixed: true, strokeColor: '#999999', strokeWidth: 1}},
+  {type: functiongraph, def: [f:1+0.8*sin(PI*x), 0, 1], att: {strokeColor: '#1f4e8c', strokeWidth: 2.5, fixed: true}},
+  {type: functiongraph, def: [f:4+0.8*sin(2*PI*x), 0, 1], att: {strokeColor: '#6a3d9a', strokeWidth: 2.5, fixed: true}},
+  {type: functiongraph, def: [f:9+0.8*sin(3*PI*x), 0, 1], att: {strokeColor: '#b22222', strokeWidth: 2.5, fixed: true}},
+  {type: functiongraph, def: [f:1+0.8*sin(PI*(x-1.5))**2, 1.5, 2.5], att: {strokeColor: '#1f4e8c', strokeWidth: 2.5, fixed: true}},
+  {type: functiongraph, def: [f:4+0.8*sin(2*PI*(x-1.5))**2, 1.5, 2.5], att: {strokeColor: '#6a3d9a', strokeWidth: 2.5, fixed: true}},
+  {type: functiongraph, def: [f:9+0.8*sin(3*PI*(x-1.5))**2, 1.5, 2.5], att: {strokeColor: '#b22222', strokeWidth: 2.5, fixed: true}},
+  {type: text, def: [1.25, 1, 'n = 1, E₁'], att: {fixed: true, fontSize: 14, anchorX: 'middle', anchorY: 'middle'}},
+  {type: text, def: [1.25, 4, 'n = 2, 4E₁'], att: {fixed: true, fontSize: 14, anchorX: 'middle', anchorY: 'middle'}},
+  {type: text, def: [1.25, 9, 'n = 3, 9E₁'], att: {fixed: true, fontSize: 14, anchorX: 'middle', anchorY: 'middle'}},
+  {type: text, def: [0.5, 10.9, 'ψₙ(x)'], att: {fixed: true, fontSize: 16, anchorX: 'middle', anchorY: 'middle'}},
+  {type: text, def: [2.0, 10.9, '|ψₙ(x)|²'], att: {fixed: true, fontSize: 16, anchorX: 'middle', anchorY: 'middle'}},
+  {type: text, def: [0, -0.4, '0'], att: {fixed: true, fontSize: 14, anchorX: 'middle', anchorY: 'middle'}},
+  {type: text, def: [1, -0.4, 'L'], att: {fixed: true, fontSize: 14, anchorX: 'middle', anchorY: 'middle'}},
+  {type: text, def: [0.5, -0.4, 'L/2'], att: {fixed: true, fontSize: 14, anchorX: 'middle', anchorY: 'middle'}},
+  {type: text, def: [1.5, -0.4, '0'], att: {fixed: true, fontSize: 14, anchorX: 'middle', anchorY: 'middle'}},
+  {type: text, def: [2.0, -0.4, 'L/2'], att: {fixed: true, fontSize: 14, anchorX: 'middle', anchorY: 'middle'}},
+  {type: text, def: [2.5, -0.4, 'L'], att: {fixed: true, fontSize: 14, anchorX: 'middle', anchorY: 'middle'}}
+]
+```
 
-The same-axis position and momentum obey $\Delta x\,\Delta\mechanical{p}_x\ge\hbar/2$. For $x$ and the perpendicular momentum component $\mechanical{p}_y$, the bound shown is $\Delta x\,\Delta\mechanical{p}_y\ge0$. The notes link simultaneous measurement in different directions to orthogonality and give $\hat{\mathbf x}\cdot\hat{\mathbf y}=\cos90^\circ=0$.
+**Fig. 20a** The three lowest infinite-well states $\psi_n(x)=\sqrt{2/\mechanical{L}}\sin(n\pi x/\mechanical{L})$ (left) and their probability densities $\lvert\psi_n\rvert^2$ (right). Each curve is drawn on its own energy level (dashed) at $\energy{E}_n=n^2\energy{E}_1$, so the level spacing grows as $n^2$. State $n$ has $n-1$ interior nodes. Every density is symmetric about $\mechanical{L}/2$, which gives $\langle x\rangle=\mechanical{L}/2$.
+
+![[Kyle Kabasares - Modern Physics - Position measurement and collapse.png|**Fig. 21** Wave-function collapse on position measurement with a narrow peak near $x=\mechanical{L}/4$.]]
+
+The same-axis position and momentum obey $\Delta x\,\Delta\mechanical{p}_x\ge\hbar/2$, because $[\hat x,\hat p_x]=i\hbar$. For $x$ and the perpendicular momentum component $\mechanical{p}_y$, the commutator is zero, $[\hat x,\hat p_y]=0$. The uncertainty relation then gives only $\Delta x\,\Delta\mechanical{p}_y\ge0$, which is no lower bound: $x$ and $\mechanical{p}_y$ can both be sharp in the same state.
 
 The roman numeral in $\psi_{\mathrm I}$ denotes region I. A state label such as $\psi_1$ refers to the $n=1$ solution, here considered in region II. Orthogonality of distinct states gives
 
@@ -125,9 +166,7 @@ $$
 \end{aligned}
 $$
 
-The cross terms vanish because the two states are orthogonal. The diagonal terms give one in total for normalized component states.
-
-Each diagonal integral in the cat example is one, so the combined norm is $1/2+1/2=1$.
+The cross terms vanish because the two states are orthogonal. Each diagonal integral is one for normalized component states, so the combined norm is $1/2+1/2=1$.
 
 For a particle in an infinite square well with only three states in the expansion, write $\psi_{\mathrm{particle}}=A(c_1\psi_1+c_2\psi_2+c_3\psi_3)$. The component wave functions can be chosen real, so $\psi_i^*=\psi_i$. Orthogonality removes the cross terms on integration. For real coefficients and normalized components,
 
@@ -146,7 +185,7 @@ $$
 \eta=\frac1\kappa=\frac{\hbar}{\sqrt{2\mechanical{m}(\energy{V}-\energy{E})}}.
 $$
 
-The handwritten exponent places $\eta$ in the numerator. The displayed definition makes $\eta$ a length and therefore puts it in the denominator. At the finite wall, $\psi_{\mathrm{II}}(\mechanical{L})=\psi_{\mathrm{III}}(\mechanical{L})$ and $\psi'_{\mathrm{II}}(\mechanical{L})=\psi'_{\mathrm{III}}(\mechanical{L})$. At an infinitely high wall, $\psi$ goes to zero at the boundary, and its derivative can jump there.
+The penetration depth $\eta$ is a length, so it divides $x-\mechanical{L}$ in the exponent. At the finite wall, $\psi_{\mathrm{II}}(\mechanical{L})=\psi_{\mathrm{III}}(\mechanical{L})$ and $\psi'_{\mathrm{II}}(\mechanical{L})=\psi'_{\mathrm{III}}(\mechanical{L})$. At an infinitely high wall, $\psi$ goes to zero at the boundary, and its derivative can jump there.
 
 ![[Kyle Kabasares - Modern Physics - Infinite wall matching.png|**Fig. 22** The ground-state wave function vanishes at the infinitely high walls. Its slope at the boundary can differ from the slope of the exterior zero solution.]]
 
@@ -184,7 +223,7 @@ $$
 \psi_2=A_2(1-2q^2)e^{-q^2/2}.
 $$
 
-The scale factors and overall signs can be absorbed into the constants. The lecture of October 20, 2014, repeats the three oscillator functions.
+The scale factors and overall signs can be absorbed into the constants.
 
 ##### Barrier boundary conditions
 
@@ -201,11 +240,11 @@ $$
 \end{aligned}
 $$
 
-The free-particle solution for $x<0$ is $\psi_{\mathrm I}=Ae^{i\signal{k}_1x}+Be^{-i\signal{k}_1x}$. Euler's identity gives $e^{i\theta}=\cos\theta+i\sin\theta$. With the usual time factor, the positive exponent describes a wave traveling right and the negative exponent describes one traveling left. The incident amplitude $A$ is nonzero because a particle was sent toward the barrier. The amplitude $B$ accounts for reflection. The red note says to keep the crossed-out $B$ term.
+The free-particle solution for $x<0$ is $\psi_{\mathrm I}=Ae^{i\signal{k}_1x}+Be^{-i\signal{k}_1x}$. Euler's identity gives $e^{i\theta}=\cos\theta+i\sin\theta$. With the usual time factor, the positive exponent describes a wave traveling right and the negative exponent describes one traveling left. The incident amplitude $A$ is nonzero because a particle was sent toward the barrier. The amplitude $B$ accounts for reflection. Keep the $B$ term: without it, the matching conditions have no solution in general.
 
 Rearrange the stationary Schrödinger equation to read $\psi''=2\mechanical{m}(\energy{V}-\energy{E})\psi/\hbar^2$. In regions I and III, $\energy{V}=0$ and the coefficient is negative for $\energy{E}>0$. The wave numbers $\signal{k}_1$ and $\signal{k}_3$ are real and the solutions oscillate. In region II with $\energy{V}>\energy{E}$ the coefficient is positive, and $\signal{k}_2=i\kappa$ is imaginary, with $\kappa=\sqrt{2\mechanical{m}(\energy{V}-\energy{E})}/\hbar$.
 
-The term $Ce^{i\signal{k}_2 x}=Ce^{-\kappa x}$ decays. The source keeps only this term in the barrier. The general solution for matching a barrier of finite width includes both $e^{-\kappa x}$ and $e^{+\kappa x}$. In region III write $\psi_{\mathrm{III}}=Fe^{i\signal{k}_3 x}+Ge^{-i\signal{k}_3 x}$. Here $G=0$ because no particle is incident from the right.
+The term $Ce^{i\signal{k}_2 x}=Ce^{-\kappa x}$ decays. For a very wide barrier this term dominates. For a barrier of finite width, the general solution includes both $e^{-\kappa x}$ and $e^{+\kappa x}$, because the growing term stays bounded inside $0\le x\le\mechanical{L}$. In region III write $\psi_{\mathrm{III}}=Fe^{i\signal{k}_3 x}+Ge^{-i\signal{k}_3 x}$. Here $G=0$ because no particle is incident from the right.
 
 ##### Tunneling and expectation values
 
@@ -249,7 +288,40 @@ $$
 
 ##### Expectation values
 
-If you do an experiment to measure some characteristic of a quantum particle, what do you expect to find?
+If you do an experiment to measure some characteristic of a quantum particle, what do you expect to find? A single measurement gives one random result. The average of many measurements on identically prepared particles is the expectation value
+
+$$
+\langle x\rangle=\int_{-\infty}^{\infty}x\,\lvert\psi(x)\rvert^2\,dx,
+\qquad
+\langle x^2\rangle=\int_{-\infty}^{\infty}x^2\lvert\psi(x)\rvert^2\,dx,
+\qquad
+\Delta x=\sqrt{\langle x^2\rangle-\langle x\rangle^2}.
+$$
+
+**Example — Infinite square well.** Use $\psi_n(x)=\sqrt{2/\mechanical{L}}\sin(n\pi x/\mechanical{L})$ on $0\le x\le\mechanical{L}$. The density $\lvert\psi_n\rvert^2$ is symmetric about the center of the well (Fig. 20a), so
+
+$$
+\langle x\rangle=\frac{2}{\mechanical{L}}\int_0^{\mechanical{L}}x\sin^2\!\left(\frac{n\pi x}{\mechanical{L}}\right)dx=\frac{\mechanical{L}}{2}
+$$
+
+for every $n$. With $\sin^2u=\tfrac12(1-\cos2u)$ and integration by parts,
+
+$$
+\langle x^2\rangle=\frac{2}{\mechanical{L}}\int_0^{\mechanical{L}}x^2\sin^2\!\left(\frac{n\pi x}{\mechanical{L}}\right)dx
+=\mechanical{L}^2\left(\frac13-\frac{1}{2n^2\pi^2}\right),
+\qquad
+\Delta x=\mechanical{L}\sqrt{\frac{1}{12}-\frac{1}{2n^2\pi^2}}.
+$$
+
+For $n=1$, $\Delta x\simeq0.18\mechanical{L}$. For large $n$, $\Delta x\to\mechanical{L}/\sqrt{12}\simeq0.29\mechanical{L}$, the value for a uniform distribution, as for a classical particle that bounces between the walls.
+
+For momentum, $\langle\mechanical{p}\rangle=0$ because the real standing wave contains $+\hbar\signal{k}$ and $-\hbar\signal{k}$ with equal weight. The kinetic energy gives $\langle\mechanical{p}^2\rangle=2\mechanical{m}\energy{E}_n=(n\pi\hbar/\mechanical{L})^2$, so $\Delta\mechanical{p}=n\pi\hbar/\mechanical{L}$. The product is
+
+$$
+\Delta x\,\Delta\mechanical{p}=\frac{\hbar}{2}\sqrt{\frac{n^2\pi^2}{3}-2},
+$$
+
+which is about $0.57\hbar$ for $n=1$ and grows with $n$. It is always larger than $\hbar/2$, as the uncertainty principle requires.
 
 ## Source
 
@@ -272,3 +344,6 @@ Kyle Kabasares, *Modern Physics (Physics 10, UC Merced 2014)*.
 | $\eta$ | $\unit{m}$ | Penetration depth | Decay length of the wave function in the forbidden region, $\eta=1/\kappa$. |
 | $R$ | $1$ | Reflection coefficient | Ratio of the reflected to the incident probability flux. |
 | $T$ | $1$ | Transmission coefficient | Ratio of the transmitted to the incident probability flux. |
+| $\mechanical{p}$, $\Delta\mechanical{p}$ | $\unit{kg\,m/s}$ | Momentum and its uncertainty | Momentum of the particle and its standard deviation. |
+| $\Delta x$ | $\unit{m}$ | Position uncertainty | Standard deviation of the position. |
+| $\hbar$ | $\unit{J\,s}$ | Reduced Planck constant | Planck constant divided by $2\pi$. |

@@ -3,11 +3,11 @@ title: "Superposition, electric flux, and Gauss’s law problems"
 ---
 
 > [!TLDR]
-> Build electric fields from point charges and continuous distributions, then apply Gauss’s law when symmetry fixes the field.
+> Electric fields add as vectors, so the field of any charge distribution is a sum or integral of point-charge fields. When symmetry fixes the direction and magnitude of the field on a closed surface, Gauss’s law gives the field from the enclosed charge alone.
 
 ## Worked lecture material
 
-The schedule entry reads Tuesday, 2:30–4:30 p.m.
+The lecture first reviews Coulomb's law and the superposition of point-charge fields. It then integrates over continuous distributions and finally uses Gauss's law, which replaces the integral by a symmetry argument.
 
 ##### Order of material
 
@@ -21,7 +21,7 @@ The schedule entry reads Tuesday, 2:30–4:30 p.m.
 
 ##### Electrostatics
 
-The opening diagram places force and potential energy above electric field and electric potential, respectively. The arrows link the four quantities. For point charges, the notes give
+Four quantities describe electrostatics. Force and potential energy belong to a pair of charges. Field and potential belong to one source charge and are the force and the energy per unit test charge. For point charges,
 
 $$
 \begin{aligned}
@@ -53,12 +53,11 @@ $$
 -\frac{\partial\energy{U}}{\partial\mechanical{z}}\hat{k}.
 $$
 
-> [!note]
-> The handwritten vector expression omits the minus signs. The one-dimensional relation above shows that they are necessary.
+The minus signs are necessary: the force pushes the charge toward lower potential energy, as the one-dimensional relation above shows.
 
 The charge of an electron is $-1.60\times10^{-19}\,\unit{C}$ and the charge of a proton is $+1.60\times10^{-19}\,\unit{C}$. The electron mass is $9.11\times10^{-31}\,\unit{kg}$.
 
-The two-charge sketch shows $\mechanical{\vec F}_{2,1}$ pointing left from charge $\electric{q}_1$ and $\mechanical{\vec F}_{1,2}$ pointing right from charge $\electric{q}_2$. The vector $\hat r_{1,2}$ points from charge 1 toward charge 2.
+For two charges of the same sign, $\mechanical{\vec F}_{2,1}$ on charge $\electric{q}_1$ points away from charge 2, and $\mechanical{\vec F}_{1,2}$ on charge $\electric{q}_2$ points away from charge 1. The two forces are equal and opposite, as Newton's third law requires. The unit vector $\hat r_{1,2}$ points from charge 1 toward charge 2.
 
 $$
 \mechanical{\vec F}_{1,2}
@@ -68,11 +67,11 @@ $$
 =\frac1{4\pi\electric{\varepsilon}_0}.
 $$
 
-The notes identify $\electric{\varepsilon}_0$ as the permittivity of free space and point out the parallel with gravity.
+Here $\electric{\varepsilon}_0$ is the permittivity of free space. Coulomb's law has the same inverse-square form as Newton's law of gravity, but charge can have either sign, so the electric force can attract or repel.
 
 ##### Electric and gravitational forces between protons
 
-For two protons separated by $\mechanical{d}$, the notes compare
+For two protons separated by $\mechanical{d}$, compare
 
 $$
 \begin{aligned}
@@ -86,10 +85,7 @@ $$
 \end{aligned}
 $$
 
-The ratio $\mechanical{F}_{\mathrm{el}}/\mechanical{F}_g$ is of order $10^{36}$. The corresponding proton accelerations are $\mechanical{a}_{pe}=\mechanical{F}_{\mathrm{el}}/\mechanical{m}_p$ and $\mechanical{a}_{pg}=\mechanical{F}_g/\mechanical{m}_p$.
-
-> [!note]
-> The handwritten acceleration ratio appears to say $10^{26}$. The proton mass cancels, so the acceleration ratio equals the force ratio.
+Both forces fall off as $1/\mechanical{d}^2$, so their ratio does not depend on the separation. The ratio $\mechanical{F}_{\mathrm{el}}/\mechanical{F}_g$ is about $1.2\times10^{36}$. The corresponding proton accelerations are $\mechanical{a}_{pe}=\mechanical{F}_{\mathrm{el}}/\mechanical{m}_p$ and $\mechanical{a}_{pg}=\mechanical{F}_g/\mechanical{m}_p$. The proton mass cancels, so the acceleration ratio equals the force ratio. Gravity is negligible for charged particles at atomic scales.
 
 ##### Force on charge 2 due to charge 1
 
@@ -118,9 +114,9 @@ $$
 =3.11\times10^{-4}\,\unit{N}\,\hat{\jmath}.
 $$
 
-The result uses $\electric{k}=8.99\times10^9\,\unit{N\,m^2\,C^{-2}}$. The numerical substitution appears to have a stray minus sign in the exponent on $\electric{k}$.
+The result uses $\electric{k}=8.99\times10^9\,\unit{N\,m^2\,C^{-2}}$. Each force has magnitude $\electric{k}(2.0\,\unit{nC})(1.0\,\unit{nC})/(0.01\,\unit{m})^2=1.80\times10^{-4}\,\unit{N}$.
 
-The net vertical electric force from the triangle example is $3.11\times10^{-4}\,\unit{N}$ upward. The note “$\mechanical{F}_g=$ ? $=$ the same” leads to the question of how much mass the force can support.
+How much mass could this upward force support against gravity? Set the weight equal to the electric force:
 
 $$
 3.11\times10^{-4}\,\unit{N}-\mechanical{m}\mechanical{g}=0,
@@ -130,9 +126,9 @@ $$
 =3.17\times10^{-5}\,\unit{kg}.
 $$
 
-The notes compare $\quantity{1.0}{nC}=10^{-9}\,\unit{C}$ with the electron charge $-\electric{e}=-1.60\times10^{-19}\,\unit{C}$. They mark the difference as ten orders of magnitude.
+A charge of $\quantity{1.0}{nC}=10^{-9}\,\unit{C}$ is still about $6\times10^{9}$ elementary charges, ten orders of magnitude above the electron charge $-\electric{e}=-1.60\times10^{-19}\,\unit{C}$.
 
-Two objects, each of mass $\quantity{0.120}{kg}$, hang from a common point on $\quantity{30}{cm}$ strings. The first sketch shows the neutral objects hanging together. After charging, the strings each make $10^\circ$ with the vertical. Each horizontal displacement is $0.30\cos80^\circ\,\unit{m}\simeq0.052\,\unit{m}$, and the separation is $\mechanical{r}=\quantity{10.4}{cm}$.
+Two objects, each of mass $\quantity{0.120}{kg}$, hang from a common point on $\quantity{30}{cm}$ strings. When they are neutral, they hang together. After charging, the strings each make $10^\circ$ with the vertical. Each horizontal displacement is $0.30\cos80^\circ\,\unit{m}\simeq0.052\,\unit{m}$, and the separation is $\mechanical{r}=\quantity{10.4}{cm}$.
 
 The two repulsive forces have equal magnitude and point away from one another. On the left object, the tension points along the string at $80^\circ$ above the horizontal, the electric force points left, and gravity points down.
 
@@ -155,7 +151,7 @@ $$
 \qquad \electric{q}_1=\electric{q}_2=\electric{q}.
 $$
 
-The suspended-charge example continues with
+Solve for the charge:
 
 $$
 \electric{q}=\sqrt{\frac{\mechanical{T}\cos80^\circ\,\mechanical{r}^2}{\electric{k}}},
@@ -163,13 +159,13 @@ $$
 2\electric{q}=2\sqrt{\frac{\mechanical{T}\cos80^\circ\,\mechanical{r}^2}{\electric{k}}}.
 $$
 
-The faint numerical entry reads about $5.00\times10^{-7}\,\unit{C}$. The preceding data give this value for each charge, so the pair has about $1.00\times10^{-6}\,\unit{C}$.
+With $\mechanical{T}\cos80^\circ=0.207\,\unit{N}$ and $\mechanical{r}=0.104\,\unit{m}$, each object has $\electric{q}\simeq5.0\times10^{-7}\,\unit{C}$, and the pair has about $1.0\times10^{-6}\,\unit{C}$. Note that $\mechanical{F}_{21}=\mechanical{m}\mechanical{g}\cot80^\circ$: the electric force is only about $18\,\%$ of the weight, which is why the strings stay close to vertical.
 
 **Problem 2**
 
-The sketch marks a $15^\circ$ incline, radius $\mechanical{r}=\quantity{0.1}{m}$, mass $\mechanical{m}=\quantity{0.025}{kg}$, and charge $\electric{q}=\quantity{800}{\mu C}=8\times10^{-4}\,\unit{C}$. The force diagram resolves the normal force and the weight into components using $15^\circ$.
+The problem gives a $15^\circ$ incline, radius $\mechanical{r}=\quantity{0.1}{m}$, mass $\mechanical{m}=\quantity{0.025}{kg}$, and charge $\electric{q}=\quantity{800}{\mu C}=8\times10^{-4}\,\unit{C}$. The force diagram resolves the normal force and the weight into components along and perpendicular to the $15^\circ$ incline.
 
-A second sketch shows the contributions from two slices of a semicircular charge distribution. With total arc charge $\electric{Q}$,
+The field at the center of a semicircular arc is a sum of contributions from small slices. Slices at $\theta$ and $\pi-\theta$ have equal and opposite $x$ components, so only the $y$ components add. With total arc charge $\electric{Q}$,
 
 $$
 \electric{\lambda}=\frac{\electric{Q}}{\pi\mechanical{r}},
@@ -193,7 +189,7 @@ $$
 \end{aligned}
 $$
 
-The intermediate handwriting uses $\electric{k}\electric{Q}/\mechanical{r}^2$ as the coefficient in both integrals. The slice relation gives $\electric{k}\electric{\lambda}/\mechanical{r}$, consistent with the checked result. The final instruction begins “multiply” and “and set.”
+In terms of the total charge, $\electric{E}_y=2\electric{k}\electric{Q}/(\pi\mechanical{r}^2)$. This is $2/\pi\approx0.64$ times the field of the same charge concentrated at one point on the arc, because the slices near the ends point partly sideways and their $x$ components cancel.
 
 The example places charge $\electric{Q}_1=-2\electric{e}$ at the origin and $\electric{Q}_2=+2\electric{e}$ to its right. The unit vector $\hat r_{21}$ points from charge 2 to charge 1, so $\hat r_{21}=-\hat{\imath}$.
 
@@ -203,7 +199,7 @@ $$
        {\mechanical{r}_{21}^2}(-\hat{\imath}).
 $$
 
-The negative signs cancel. The force on charge 1 points toward charge 2. The sketch labels the separation $\quantity{4}{cm}$, although the written substitution uses $(0.4\,\unit{m})^2$.
+The two negative signs cancel, so $\mechanical{\vec F}_{21}$ points along $+\hat{\imath}$. The force on charge 1 points toward charge 2, as expected for opposite charges. For a separation of $\quantity{4}{cm}=0.04\,\unit{m}$, the magnitude is $\electric{k}(2\electric{e})^2/(0.04\,\unit{m})^2\simeq5.8\times10^{-25}\,\unit{N}$.
 
 If the direction is clear from the charge signs, calculate the magnitude from $\mechanical{F}=|\electric{k}\electric{q}_1\electric{q}_2/\mechanical{r}^2|$ and state the direction separately.
 
@@ -214,20 +210,20 @@ $$
 =\frac{1}{4\pi\electric{\varepsilon}_0}\frac{\electric{q}}{\mechanical{r}^2}\hat r.
 $$
 
-For a charge of magnitude $1.6\times10^{-19}\,\unit{C}$ at $\mechanical{r}=\quantity{10}{m}$, the field is of order $10^{-11}\,\unit{N\,C^{-1}}$. The handwritten numerator appears to use $10^{-9}$, while the reported result agrees with $10^{-19}$.
+For a charge of magnitude $1.6\times10^{-19}\,\unit{C}$ at $\mechanical{r}=\quantity{10}{m}$, the field is $(9\times10^9)(1.6\times10^{-19})/10^2\simeq1.4\times10^{-11}\,\unit{N\,C^{-1}}$.
 
-The field is radially inward for a negative source and outward for a positive source. To find the direction, ask which way the force on a proton would point. The sketches show lines radiating from positive charges. Field lines do not cross. Use superposition to combine fields.
+The field is radially inward for a negative source and outward for a positive source. To find the direction, ask which way the force on a proton would point. Field lines start on positive charges and end on negative charges. Field lines do not cross, because the field has only one direction at each point. Use superposition to combine fields.
 
 $$
 \electric{\vec E}_{\mathrm{net}}
 =\electric{\vec E}_1+\electric{\vec E}_2+\cdots.
 $$
 
-The field-line sketch shows a positive charge above a negative charge. The arrows leave the upper charge and curve downward toward the lower part of the drawing.
+For a positive charge above a negative charge, the lines leave the upper charge and curve downward to the lower charge.
 
 Excess charge on a conductor is on the surface. A positive charge has $\mechanical{\vec F}=+\electric{q}\electric{\vec E}$, along the field. A negative charge has $\mechanical{\vec F}=-\electric{q}\electric{\vec E}$, opposite the field.
 
-The projectile-motion sketch shows $\mathrm{Na}^+$ and $\mathrm{K}^+$ curving downward in a uniform downward electric field. Both ions have the same charge. Potassium has more mass and therefore less acceleration in the field.
+Ions $\mathrm{Na}^+$ and $\mathrm{K}^+$ that enter a uniform downward electric field curve downward like projectiles. Both ions have the same charge. Potassium has more mass and therefore less acceleration in the field.
 
 $$
 \mechanical{F}=\mechanical{m}\mechanical{a},
@@ -235,7 +231,7 @@ $$
 \mechanical{a}=\frac{\mechanical{F}}{\mechanical{m}}.
 $$
 
-The notes compare $\mechanical{m}\mechanical{g}=\mechanical{m}\mechanical{a}$ for gravity with $\electric{q}\electric{E}=\mechanical{m}\mechanical{a}$ for an electric field.
+Compare $\mechanical{m}\mechanical{g}=\mechanical{m}\mechanical{a}$ for gravity with $\electric{q}\electric{E}=\mechanical{m}\mechanical{a}$ for an electric field. In gravity the mass cancels and all bodies fall alike. In an electric field the acceleration $\electric{q}\electric{E}/\mechanical{m}$ depends on the charge-to-mass ratio.
 
 ##### Calculating the electric field
 
@@ -253,6 +249,17 @@ $$
 \end{aligned}
 $$
 
+With $\electric{k}=8.99\times10^9\,\unit{N\,m^2\,C^{-2}}$, the three magnitudes are $4.99\times10^4$, $5.62\times10^4$, and $3.60\times10^4\,\unit{N\,C^{-1}}$. The field $\electric{\vec E}_1$ points down toward the negative charge, $\electric{\vec E}_2$ points left away from $\electric{q}_2$, and $\electric{\vec E}_3$ points up and to the left away from $\electric{q}_3$. Add the components:
+
+$$
+\electric{\vec E}_{\mathrm{net}}
+\simeq\left(-8.50\,\hat{\imath}-2.84\,\hat{\jmath}\right)\times10^4\,\unit{N\,C^{-1}},
+\qquad
+|\electric{\vec E}_{\mathrm{net}}|\simeq8.96\times10^4\,\unit{N\,C^{-1}}.
+$$
+
+The net field points about $18^\circ$ below the $-\hat{\imath}$ direction.
+
 The electric field is tangent to its field lines. Fig. 1 shows a $+3.0\,\unit{nC}$ charge above a $-3.0\,\unit{nC}$ charge, each $\quantity{5}{cm}$ from the midpoint. The arrow at the marked point is tangent to the curved line. Fig. 2 shows two positive charges with a rightward net field at a point on the perpendicular bisector.
 
 ![[Kyle Kabasares - Electricity and Magnetism - opposite charges and field tangent.png|**Fig. 1** Field lines of opposite charges and the tangent field direction at a marked point]]
@@ -263,7 +270,7 @@ A dipole consists of equal and opposite charges separated by a distance $\mechan
 
 ##### Electric field of a dipole
 
-The sketch puts the charges at $y=\pm s/2$, with the positive charge above the origin. For a point on the positive axis above both charges,
+Put the charges at $\mechanical{y}=\pm\mechanical{s}/2$, with the positive charge above the origin. For a point on the positive axis above both charges,
 
 $$
 \begin{aligned}
@@ -285,7 +292,7 @@ $$
 =\frac{2\electric{k}\electric{\vec p}}{\mechanical{y}^3}.
 $$
 
-The handwritten line omits $\electric{k}$ in the first form of the final approximation and includes it in the dipole-moment form. A second observation point on the perpendicular bisector has opposing horizontal components and a downward net field. The page ends by recalling $\electric{\vec E}=\electric{k}\electric{q}\hat r/\mechanical{r}^2$ for a point charge.
+The dipole field falls off as $1/\mechanical{y}^3$, one power faster than a point-charge field. Far away, the two opposite charges almost cancel, and only their small separation leaves a net field.
 
 At a point on the perpendicular bisector of the dipole, the two vertical field components add and point down. For one component,
 
@@ -296,16 +303,18 @@ $$
  \frac{\mechanical{s}/2}{\sqrt{\mechanical{x}^2+(\mechanical{s}/2)^2}}.
 $$
 
-Multiplying by two gives the net magnitude. With $\mechanical{x}\gg\mechanical{s}$, the notes box
+Multiplying by two gives the net magnitude $\electric{k}\electric{q}\mechanical{s}/(\mechanical{x}^2+\mechanical{s}^2/4)^{3/2}$. With $\mechanical{x}\gg\mechanical{s}$,
 
 $$
 \boxed{\electric{\vec E}_{\mathrm{net}}\simeq
 -\frac{\electric{k}\electric{\vec p}}{\mechanical{x}^3}}.
 $$
 
+At the same distance, the field on the axis is twice as strong as the field on the bisector and points the other way relative to $\electric{\vec p}$.
+
 ##### Dipole in an electric field
 
-The notes state that an electric field exerts a torque on a dipole. The sketch shows the aligned orientation, with the negative charge on the left, the positive charge on the right, and both $\electric{\vec p}$ and $\electric{\vec E}$ pointing right.
+In a uniform field, the forces on the two charges of a dipole are equal and opposite, so the net force is zero. They do exert a torque $\mechanical{\vec\tau}=\electric{\vec p}\times\electric{\vec E}$, which turns the dipole toward alignment with the field. In the aligned orientation, the negative charge is on the left, the positive charge is on the right, and both $\electric{\vec p}$ and $\electric{\vec E}$ point right.
 
 ##### Electric fields of charge distributions
 
@@ -326,7 +335,7 @@ $$
 | Surface | $\electric{\eta}=\electric{Q}/\mechanical{A}=\mathrm{d}\electric{Q}/\mathrm{d}\mechanical{A}$ | $\mathrm{d}\mechanical{A}=\mathrm{d}\mechanical{x}\,\mathrm{d}\mechanical{y}$ in Cartesian coordinates |
 | Volume | $\electric{\rho}=\electric{Q}/\mechanical{V}=\mathrm{d}\electric{q}/\mathrm{d}\mechanical{V}$ | $\mathrm{d}\mechanical{V}=\mathrm{d}\mechanical{x}\,\mathrm{d}\mechanical{y}\,\mathrm{d}\mechanical{z}$ |
 
-The ratios using total charge apply to uniform distributions. The volume sketch labels the three sides of a small rectangular element.
+The ratios using total charge apply only to uniform distributions.
 
 A line of length $\mechanical{L}$ and total charge $\electric{Q}$ lies along the $y$ axis from $-\mechanical{L}/2$ to $+\mechanical{L}/2$. The field is evaluated at a point a fixed distance $\mechanical{x}$ to the right of its midpoint. For a line element at $\mechanical{y}$,
 
@@ -337,7 +346,7 @@ $$
 \mathrm{d}\mechanical{L}=\mathrm{d}\mechanical{y}.
 $$
 
-The $y$ components cancel by symmetry. The notes box
+The $y$ components cancel by symmetry. Thus
 
 $$
 \electric{E}_x
@@ -376,11 +385,13 @@ $$
 \end{aligned}
 $$
 
-The boxed form is shown for $\mechanical{x}>0$. Choose the direction according to the sign of the line charge and the side of the line.
+The magnitude holds on both sides of the line. Choose the direction according to the sign of the line charge and the side of the line.
+
+Two limits check the result. Far away, $|\mechanical{x}|\gg\mechanical{L}$, it becomes $\electric{k}\electric{Q}/\mechanical{x}^2$: the line looks like a point charge. Close to a long line, $|\mechanical{x}|\ll\mechanical{L}$, it becomes $2\electric{k}\electric{\lambda}/|\mechanical{x}|$, the field of an infinite line that Gauss's law gives below.
 
 ##### A plane of charge
 
-The perspective and edge views show arrows normal to a positively charged plane and pointing away on both sides.
+For a positively charged infinite plane, the field is normal to the plane and points away from it on both sides. Its magnitude does not depend on the distance.
 
 $$
 (\electric{E}_{\mathrm{plane}})_z=
@@ -390,7 +401,7 @@ $$
 \end{cases}
 $$
 
-The parallel-plate capacitor sketch shows field arrows from the positive plate to the negative plate.
+In a parallel-plate capacitor, the fields of the two plates add between the plates to $\electric{\eta}/\electric{\varepsilon}_0$, from the positive plate to the negative plate, and cancel outside.
 
 ##### Gauss's law
 
@@ -412,7 +423,7 @@ $$
 =\frac{\electric{Q}_{\mathrm{inside}}}{\electric{\varepsilon}_0}.
 $$
 
-The notes list the area of a cube as $6\mechanical{L}^2$, of a sphere as $4\pi\mechanical{r}^2$, and of the curved side of a cylinder as $2\pi\mechanical{r}\mechanical{H}$.
+Useful closed-surface areas: a cube has $6\mechanical{L}^2$, of a sphere as $4\pi\mechanical{r}^2$, and of the curved side of a cylinder as $2\pi\mechanical{r}\mechanical{H}$.
 
 Gauss's law uses a closed imaginary surface called a Gaussian surface. Choose a surface on which the normal field component is constant, if the symmetry permits.
 
@@ -427,7 +438,7 @@ The last equality assumes the same normal component on the part under considerat
 
 ##### Infinite line of charge
 
-Use a cylinder of radius $\mechanical{r}$ and length $\mechanical{H}$ around the line. The end view shows radial field arrows crossing the curved surface at right angles. The flux through the ends is zero because the field is parallel to those surfaces.
+Use a cylinder of radius $\mechanical{r}$ and length $\mechanical{H}$ around the line. By symmetry, the field is radial, so it crosses the curved surface at right angles. The flux through the ends is zero because the field is parallel to those surfaces.
 
 $$
 \oint\electric{\vec E}\cdot\mathrm{d}\mechanical{\vec A}
@@ -446,7 +457,7 @@ $$
 
 ##### Uniformly charged sphere
 
-The sphere has radius $\mechanical{R}$ and total charge $\electric{Q}$. The sketch shows a concentric Gaussian surface of radius $\mechanical{r}<\mechanical{R}$. For a uniform volume charge density, the enclosed charge is the fraction of total charge given by the ratio of volumes.
+The sphere has radius $\mechanical{R}$ and total charge $\electric{Q}$. Use a concentric Gaussian surface of radius $\mechanical{r}<\mechanical{R}$. For a uniform volume charge density, the enclosed charge is the fraction of total charge given by the ratio of volumes.
 
 $$
 \electric{Q}_{\mathrm{enc}}
@@ -472,9 +483,39 @@ $$
 \qquad \mechanical{r}<\mechanical{R}.
 $$
 
-The sketch rises linearly from the origin to $\mechanical{R}$ with slope $\electric{k}\electric{Q}_{\mathrm{tot}}/\mechanical{R}^3$. The falling part outside the sphere is labeled “$\electric{E}$ of a point charge.” The plotted fall is schematic.
+Outside the sphere, $\mechanical{r}>\mechanical{R}$, the Gaussian surface encloses all of the charge, so $\electric{E}=\electric{k}\electric{Q}_{\mathrm{tot}}/\mechanical{r}^2$, the field of a point charge at the center. The two results agree at $\mechanical{r}=\mechanical{R}$, where the field has its maximum $\electric{k}\electric{Q}_{\mathrm{tot}}/\mechanical{R}^2$. Inside, the field grows linearly because the enclosed charge grows as $\mechanical{r}^3$ while the area grows only as $\mechanical{r}^2$.
 
-The electric field points perpendicular to the surface in the spherical example. The notes recall Coulomb's force and potential energy.
+```graph
+bounds: [-0.35, 1.25, 4.2, -0.2]
+height: 330
+width: 660
+drag: false
+showNavigation: false
+keepAspectRatio: false
+defaultAxes:
+  x:
+    withLabel: false
+  y:
+    withLabel: false
+elements: [
+  {type: polygon, def: [[0, 0], [1, 0], [1, 1.12], [0, 1.12]], att: {fixed: true, fillColor: '#fecaca', fillOpacity: 0.25, borders: {strokeWidth: 0}, vertices: {visible: false}}},
+  {type: functiongraph, def: ['f:1/x**2', 0.86, 1], att: {fixed: true, dash: 2, strokeColor: '#9ca3af', strokeWidth: 2}},
+  {type: functiongraph, def: ['f:x', 1, 1.12], att: {fixed: true, dash: 2, strokeColor: '#9ca3af', strokeWidth: 2}},
+  {type: functiongraph, def: ['f:x', 0, 1], att: {fixed: true, strokeColor: '#dc2626', strokeWidth: 3}},
+  {type: functiongraph, def: ['f:1/x**2', 1, 4], att: {fixed: true, strokeColor: '#dc2626', strokeWidth: 3}},
+  {type: line, def: [[1, 0], [1, 1]], att: {straightFirst: false, straightLast: false, fixed: true, dash: 1, strokeColor: '#6b7280', strokeWidth: 1}},
+  {type: point, def: [1, 1], att: {size: 3, fixed: true, withLabel: false, fillColor: '#dc2626', strokeColor: '#dc2626'}},
+  {type: text, def: [0.5, 0.25, 'E ∝ r'], att: {fixed: true, fontSize: 14, anchorX: 'left', anchorY: 'middle', strokeColor: '#b91c1c'}},
+  {type: text, def: [1.7, 0.55, 'E = kQ/r² (outside, like a point charge)'], att: {fixed: true, fontSize: 14, anchorX: 'left', anchorY: 'middle', strokeColor: '#b91c1c'}},
+  {type: text, def: [1.2, 1.0, 'maximum kQ/R² at r = R'], att: {fixed: true, fontSize: 13, anchorX: 'left', anchorY: 'middle', strokeColor: '#374151'}},
+  {type: text, def: [4.15, -0.14, 'r / R'], att: {fixed: true, fontSize: 15, anchorX: 'right', anchorY: 'middle'}},
+  {type: text, def: [-0.3, 1.18, 'E / (kQ/R²)'], att: {fixed: true, fontSize: 15, anchorX: 'left', anchorY: 'middle'}}
+]
+```
+
+**Fig. 2a** Field magnitude of a uniformly charged sphere of radius $\mechanical{R}$ and charge $\electric{Q}$. Inside (shaded) it rises linearly; outside it falls as $1/\mechanical{r}^2$. The gray dashed curves continue each formula past $\mechanical{r}=\mechanical{R}$, where it no longer applies.
+
+The electric field points perpendicular to the surface in the spherical example. Recall Coulomb's force and potential energy.
 
 $$
 \mechanical{\vec F}
@@ -490,7 +531,7 @@ $$
 =\int \mechanical{\vec F}\cdot\mathrm{d}\mechanical{\vec r}.
 $$
 
-For constant force and angle, the dot product gives $\mechanical{F}\,\Delta\mechanical{r}\cos\theta$. Gravity does positive work when $\theta=0^\circ$ and negative work when $\theta=180^\circ$. The sketch with points A and B shows two different paths with the same work. The notes say that energy put into the system can be recovered without loss in this conservative case.
+For constant force and angle, the dot product gives $\mechanical{F}\,\Delta\mechanical{r}\cos\theta$. Gravity does positive work when $\theta=0^\circ$ and negative work when $\theta=180^\circ$. For a conservative force, two different paths between the same points A and B give the same work. Energy put into the system can therefore be recovered without loss.
 
 $$
 \mechanical{F}_x=-\frac{\partial\energy{U}}{\partial\mechanical{x}},
@@ -500,7 +541,7 @@ $$
 
 For point charges, the reference at which the electric potential energy is zero is infinity.
 
-The opening diagram connects three charges by the distances $\mechanical{r}_1$, $\mechanical{r}_2$, and $\mechanical{r}_{12}$. The total force and field are vector sums. The total potential energy is a sum over distinct pairs.
+For three charges separated by the distances $\mechanical{r}_1$, $\mechanical{r}_2$, and $\mechanical{r}_{12}$, the total force and field are vector sums. The total potential energy is a sum over distinct pairs.
 
 $$
 \mechanical{\vec F}_{\mathrm{net}}=\sum_i\mechanical{\vec F}_i,\qquad
@@ -532,11 +573,11 @@ $$
 \end{aligned}
 $$
 
-The handwritten first loop line has an equals sign where the loop sum uses a minus sign after $\electric{V}_0$. The handwritten third junction relation, $\electric{I}_3=\electric{I}_4+\electric{I}_6$, uses $\electric{I}_4$ as an outgoing current at both ends of the same branch.
+Each current must enter one node and leave another. For this reason $\electric{I}_4$ leaves the node between $\circuit{R}_2$ and $\circuit{R}_5$ and enters the node between $\circuit{R}_3$ and $\circuit{R}_6$. Six unknown currents need six independent equations: the three junction relations and the three loop relations above.
 
 ##### Hollow sphere
 
-The exercise gives inner and outer radii of $\quantity{6}{cm}$ and $\quantity{10}{cm}$. It prescribes surface charge densities of $-100\,\unit{nC\,m^{-2}}$ on the inner sphere and $+100\,\unit{nC\,m^{-2}}$ on the outer sphere. Point A lies inside the cavity, B between the two surfaces, and C outside. The page labels the surface density with $\electric{\rho}$ here, although it gives units per area.
+The exercise gives inner and outer radii of $\quantity{6}{cm}$ and $\quantity{10}{cm}$. It prescribes surface charge densities of $-100\,\unit{nC\,m^{-2}}$ on the inner sphere and $+100\,\unit{nC\,m^{-2}}$ on the outer sphere. Point A lies inside the cavity, B between the two surfaces, and C outside. The given quantities are surface charge densities, so they have units per area.
 
 The inner surface charge is
 
@@ -546,14 +587,21 @@ $$
 =-4.52\,\unit{nC}.
 $$
 
-The first attempt uses that whole charge at point A, at $\mechanical{r}=\quantity{4}{cm}$, and obtains the magnitude
+and the outer surface charge is
 
 $$
-\frac{4.52\,\unit{nC}}{\electric{\varepsilon}_0\,4\pi(0.04\,\unit{m})^2}
-=2.54\times10^4\,\unit{N\,C^{-1}}.
+\electric{Q}_{\mathrm{outer}}
+=(+100\,\unit{nC\,m^{-2}})\,4\pi(0.10\,\unit{m})^2
+=+12.57\,\unit{nC}.
 $$
 
-The inner surface lies outside the Gaussian surface for A. This calculation does not give the field in the cavity.
+Apply Gauss's law with a concentric sphere through each point. Each answer depends only on the charge inside that sphere.
+
+- **Point A** ($\mechanical{r}<6\,\unit{cm}$): the Gaussian sphere encloses no charge, so $\electric{E}_A=0$.
+- **Point B** ($6<\mechanical{r}<10\,\unit{cm}$): the sphere encloses only the inner surface, $-4.52\,\unit{nC}$. Thus $\electric{E}_B=\electric{k}(4.52\,\unit{nC})/\mechanical{r}^2$, pointing inward.
+- **Point C** ($\mechanical{r}>10\,\unit{cm}$): the sphere encloses $12.57-4.52=8.04\,\unit{nC}$. Thus $\electric{E}_C=\electric{k}(8.04\,\unit{nC})/\mechanical{r}^2$, pointing outward.
+
+A common mistake is to put the whole inner charge into the field at A, for example at $\mechanical{r}=\quantity{4}{cm}$. That gives $\electric{k}(4.52\,\unit{nC})/(0.04\,\unit{m})^2=2.54\times10^4\,\unit{N\,C^{-1}}$, which is wrong: the inner surface lies outside the Gaussian surface for A, and a uniform spherical shell produces no field inside itself.
 
 ## Source
 
@@ -596,7 +644,10 @@ Kyle Kabasares, *Electricity and Magnetism (Physics 9H, UC Merced 2014)*.
 | $\electric{\Phi}$, $\electric{\Phi}_{E,\mathrm{net}}$ | $\unit{N\,m^2\,C^{-1}}$ | Electric flux | The surface integral of the normal electric field. |
 | $\mechanical{\vec A}$ | $\unit{m^2}$ | Area vector | A vector normal to the surface with magnitude equal to the area. |
 | $\electric{Q}_{\mathrm{inside}}$, $\electric{Q}_{\mathrm{enc}}$ | $\unit{C}$ | Enclosed charge | The net charge within the closed surface. |
-| $\electric{Q}_{\mathrm{inner}}$ | $\unit{C}$ | Inner surface charge | The total charge on the inner surface of the hollow sphere. |
+| $\electric{Q}_{\mathrm{inner}}$, $\electric{Q}_{\mathrm{outer}}$ | $\unit{C}$ | Shell surface charges | The total charges on the inner and outer surfaces of the hollow sphere. |
+| $\electric{E}_A$, $\electric{E}_B$, $\electric{E}_C$ | $\unit{N\,C^{-1}}$ | Hollow-sphere fields | The field magnitudes in the cavity, between the surfaces, and outside the hollow sphere. |
+| $\electric{\vec E}_1$, $\electric{\vec E}_2$, $\electric{\vec E}_3$, $\electric{\vec E}_{\mathrm{net}}$ | $\unit{N\,C^{-1}}$ | Superposed fields | The fields of the individual charges and their vector sum. |
+| $\mechanical{\vec\tau}$ | $\unit{N\,m}$ | Torque | The torque of a uniform field on a dipole. |
 | $\mechanical{H}$ | $\unit{m}$ | Cylinder height | The axial length in the formula for the curved surface area. |
 | $\mechanical{R}$ | $\unit{m}$ | Sphere radius | The radius of the uniformly charged sphere. |
 | $\energy{W}$ | $\unit{J}$ | Work | The integral of force along the displacement. |

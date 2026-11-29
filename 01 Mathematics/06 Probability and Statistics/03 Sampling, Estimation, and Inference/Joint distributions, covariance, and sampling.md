@@ -32,18 +32,7 @@ $$
 p_X(x)=\sum_y p(x,y),\qquad p_Y(y)=\sum_x p(x,y).
 $$
 
-##### Joint continuous distributions
-
-A joint density $f(x,y)$ is nonnegative and integrates to one over the plane. The joint cumulative distribution function is
-
-$$
-F(x,y)=P(X\leq x,Y\leq y)
-=\int_{-\infty}^x\int_{-\infty}^y f(a,b)\,db\,da.
-$$
-
-**Joint distributions and independence ·**
-
-The survey compares whether lecture examples or discussions help students learn. The marginal distributions on [[#Joint distributions and independence|the section on Joint distributions and independence]] give
+The survey compares whether lecture examples or discussions help students learn. The marginal distributions in the table give
 
 $$
 E[X]=\sum_{k=1}^5 kP(X=k)\simeq3.68,\qquad
@@ -100,9 +89,9 @@ $$
 \operatorname{Cov}(X,Y)=E[XY]-E[X]E[Y].
 $$
 
-**Joint continuous distributions**
+##### Joint continuous distributions
 
-If $X$ and $Y$ have a joint probability density function $f(x,y)$, then $f(x,y)\ge 0$ and
+A joint density is the two-variable counterpart of a density: the probability that $(X,Y)$ falls in a region is the volume under the surface $z=f(x,y)$ over that region. If $X$ and $Y$ have a joint probability density function $f(x,y)$, then $f(x,y)\ge 0$ and
 
 $$
 \int_{-\infty}^{\infty}\int_{-\infty}^{\infty}f(x,y)\,dx\,dy=1.
@@ -132,6 +121,45 @@ x+y & 0\le x\le 1,\ 0\le y\le 1,\\
 \end{cases}
 $$
 
+The total volume under this surface is $\int_0^1\int_0^1(x+y)\,dx\,dy=\tfrac12+\tfrac12=1$, so $f$ is a valid density. The surface is a tilted plane: the density is $0$ at the corner $(0,0)$ and $2$ at the corner $(1,1)$.
+
+```graph3d
+bounds: [-3.4, 4.6, 4.4, -2.6]
+bounds3d: [[-0.5, 1.6], [-0.5, 1.6], [-0.3, 2.7]]
+height: 440
+width: 600
+axis: false
+drag: false
+showNavigation: false
+keepAspectRatio: false
+att3d:
+  projection: parallel
+  axesPosition: none
+  xPlaneRear: {visible: false}
+  yPlaneRear: {visible: false}
+  zPlaneRear: {visible: false}
+  az: {slider: {start: 0.9, visible: false}}
+  el: {slider: {start: 0.35, visible: false}}
+elements: [
+  {type: functiongraph3d, def: ['x+y', [0, 1], [0, 1]], att: {strokeColor: '#2455e6', strokeWidth: 1, stepsU: 10, stepsV: 10, fixed: true}},
+  {type: line3d, def: [[0, 0, 0], [1.2, 0, 0]], att: {strokeColor: '#555555', strokeWidth: 1.5, lastArrow: true, fixed: true}},
+  {type: line3d, def: [[0, 0, 0], [0, 1.2, 0]], att: {strokeColor: '#555555', strokeWidth: 1.5, lastArrow: true, fixed: true}},
+  {type: line3d, def: [[0, 0, 0], [0, 0, 2.25]], att: {strokeColor: '#555555', strokeWidth: 1.5, lastArrow: true, fixed: true}},
+  {type: line3d, def: [[1, 0, 0], [1, 0, 1]], att: {strokeColor: '#999999', strokeWidth: 1, dash: 2, fixed: true}},
+  {type: line3d, def: [[0, 1, 0], [0, 1, 1]], att: {strokeColor: '#999999', strokeWidth: 1, dash: 2, fixed: true}},
+  {type: line3d, def: [[1, 1, 0], [1, 1, 2]], att: {strokeColor: '#999999', strokeWidth: 1, dash: 2, fixed: true}},
+  {type: line3d, def: [[1, 0, 0], [1, 1, 0]], att: {strokeColor: '#999999', strokeWidth: 1, dash: 2, fixed: true}},
+  {type: line3d, def: [[0, 1, 0], [1, 1, 0]], att: {strokeColor: '#999999', strokeWidth: 1, dash: 2, fixed: true}},
+  {type: text3d, def: [[1.28, 0, 0], 'x'], att: {fontSize: 15, fixed: true, anchorX: 'middle'}},
+  {type: text3d, def: [[0, 1.28, 0], 'y'], att: {fontSize: 15, fixed: true, anchorX: 'middle'}},
+  {type: text3d, def: [[0, 0, 2.4], 'f(x, y)'], att: {fontSize: 15, fixed: true, anchorX: 'middle'}},
+  {type: text3d, def: [[1, 1, 2.1], '2'], att: {fontSize: 14, fixed: true, anchorX: 'left'}},
+  {type: text3d, def: [[1, 0, 1.08], '1'], att: {fontSize: 14, fixed: true, anchorX: 'left'}}
+]
+```
+
+**Fig. 55a** Computed joint density $f(x,y)=x+y$ on the unit square. The surface is a plane that rises from height $0$ at $(0,0)$ to height $2$ at $(1,1)$, and the volume under it is one.
+
 For $0\le x\le 1$,
 
 $$
@@ -143,6 +171,36 @@ Similarly, $f_Y(y)=y+\tfrac12$ for $0\le y\le 1$. Each marginal density is zero 
 
 ![[Kyle Kabasares - Probability and Statistics - Linear marginal density.png|**Fig. 56** The marginal density rises from $1/2$ at $0$ to $3/2$ at $1$.]]
 
+The marginal $f_X(x)$ is the area of the slice of the surface at a fixed $x$. Slices near $x=1$ lie under the high side of the plane, so $f_X$ increases with $x$.
+
+```graph
+bounds: [-0.25, 1.85, 1.3, -0.25]
+height: 340
+width: 560
+drag: false
+showNavigation: false
+keepAspectRatio: false
+defaultAxes:
+  x:
+    withLabel: false
+  y:
+    withLabel: false
+elements: [
+  {type: functiongraph, def: [f:x+0.5, 0, 1], att: {strokeColor: '#2455e6', strokeWidth: 3}},
+  {type: polygon, def: [[0, 0], [1, 0], [1, 1.5], [0, 0.5]], att: {fillColor: '#2455e6', fillOpacity: 0.12, borders: {strokeWidth: 0}, vertices: {visible: false}, fixed: true}},
+  {type: line, def: [[1, 0], [1, 1.5]], att: {straightFirst: false, straightLast: false, dash: 2, strokeColor: '#777777', strokeWidth: 1.5, fixed: true}},
+  {type: point, def: [0, 0.5], att: {size: 3, fixed: true, withLabel: false, fillColor: '#d1495b', strokeColor: '#d1495b'}},
+  {type: point, def: [1, 1.5], att: {size: 3, fixed: true, withLabel: false, fillColor: '#d1495b', strokeColor: '#d1495b'}},
+  {type: text, def: [0.05, 0.62, '1/2'], att: {fixed: true, fontSize: 14, anchorX: 'left', anchorY: 'bottom'}},
+  {type: text, def: [1.04, 1.5, '3/2'], att: {fixed: true, fontSize: 14, anchorX: 'left', anchorY: 'middle'}},
+  {type: text, def: [0.5, 0.45, 'area = 1'], att: {fixed: true, fontSize: 14, anchorX: 'middle', anchorY: 'middle'}},
+  {type: text, def: [1.25, -0.13, 'x'], att: {fixed: true, fontSize: 16, anchorX: 'middle', anchorY: 'middle'}},
+  {type: text, def: [0.04, 1.75, 'fₓ(x) = x + 1/2'], att: {fixed: true, fontSize: 15, anchorX: 'left', anchorY: 'middle'}}
+]
+```
+
+**Fig. 56a** Computed marginal density $f_X(x)=x+\tfrac12$ on $[0,1]$. It is zero outside the interval, and the shaded area under it is one.
+
 To compute $\operatorname{Cov}(X,Y)=E[XY]-E[X]E[Y]$, start with
 
 $$
@@ -152,11 +210,27 @@ E[XY]
 &=\int_0^1\int_0^1 xy(x+y)\,dx\,dy
 =\int_0^1\int_0^1(x^2y+xy^2)\,dx\,dy \\
 &=\int_0^1\left[\frac{x^3y}{3}+\frac{x^2y^2}{2}\right]_{x=0}^{x=1}dy
-=\int_0^1\left(\frac y3+\frac{y^2}{2}\right)dy.
+=\int_0^1\left(\frac y3+\frac{y^2}{2}\right)dy
+=\frac16+\frac16=\frac13.
 \end{aligned}
 $$
 
-##### )
+The marginal densities give the means.
+
+$$
+E[X]=\int_0^1x\left(x+\frac12\right)dx=\frac13+\frac14=\frac7{12},
+\qquad E[Y]=\frac7{12}\ \text{(by symmetry)}.
+$$
+
+Therefore
+
+$$
+\operatorname{Cov}(X,Y)=\frac13-\left(\frac7{12}\right)^2=\frac{48}{144}-\frac{49}{144}=-\frac1{144}.
+$$
+
+The covariance is small and negative. The variables are dependent, because $f(x,y)=x+y$ is not the product $(x+\tfrac12)(y+\tfrac12)$. Given a large $X$, the conditional density $f(x,y)/f_X(x)=(x+y)/(x+\tfrac12)$ is flatter in $y$, so a large value of $Y$ is slightly less likely.
+
+##### Normalizing a radially symmetric density
 
 Consider the joint density proportional to $e^{-\sqrt{x^2+y^2}/\tau}$, where $\tau>0$ is a parameter. To find the normalization constant, switch to polar coordinates and then substitute $w=r/\tau$, so that $r=\tau w$ and $dr=\tau\,dw$.
 
@@ -307,7 +381,9 @@ $$
 
 or about $9\%$.
 
-**)**
+##### Transformation exercises
+
+The exercises below find the distribution of a transformed exponential or Pareto variable with the CDF method. The numbering follows the notes, which skip from exercise 2 to exercise 4.
 
 **1a.** Let $X\sim\operatorname{Exp}(1)$, so $f_X(x)=e^{-x}$ and $F_X(x)=1-e^{-x}$ for $x\ge 0$. For $Y=X/2$ and $y\ge 0$,
 
@@ -335,6 +411,8 @@ F_W(w)&=P(W\le w)=P(X^{1/\alpha}\le \lambda w)\\
 &=P(X\le (\lambda w)^\alpha)=1-e^{-(\lambda w)^\alpha}.
 \end{aligned}
 $$
+
+This CDF is zero for $w<0$. It is the Weibull CDF $1-e^{-(w/a)^k}$ with shape $k=\alpha$ and scale $a=1/\lambda$; see [[Continuous probability models#Weibull distribution]]. For $\alpha=1$, $W=X/\lambda\sim\operatorname{Exp}(\lambda)$, which agrees with exercise 1.
 
 **4.** Let $X\sim\operatorname{Par}(\alpha)$ with density $\alpha/x^{\alpha+1}$ for $x\ge 1$. The corrected Pareto CDF written in the margin is $F_X(x)=1-x^{-\alpha}$ for $x\ge 1$. Using this CDF for $Y=\ln(X)$ gives
 
@@ -451,11 +529,11 @@ $$
 
 A phone call lasts an exponentially distributed number of minutes, with rate $\lambda=1/10$ per minute. Someone starts a call just before you arrive. Find the probabilities of waiting less than five minutes, more than five minutes, and between five and ten minutes. Also find the expected waiting time and its variance.
 
-##### A
+##### A. Wait under five minutes
 
 The probability of a wait under five minutes is $P(X\le 5)=1-e^{-5/10}\approx 0.3935$.
 
-##### B
+##### B. Wait over five or ten minutes
 
 The question asks about five minutes, while the handwritten calculation uses ten. The survival formula gives both values.
 
@@ -465,7 +543,7 @@ P(X>5)=e^{-5/10}\approx 0.6065,
 P(X\ge 10)=1-P(X\le 10)=e^{-10/10}=\frac1e\approx 0.3679.
 $$
 
-##### C
+##### C. Wait between five and ten minutes
 
 The event of being inside the interval is the complement of being below or above it. The two outside events are disjoint.
 
@@ -515,3 +593,12 @@ Squaring gives $n/n^*=1/4$, so $n^*=4n$.
 ## Source
 
 Kyle Kabasares, *Probability and Statistics (Math 32, UC Merced 2015)*.
+
+## Physical quantities
+
+| Symbol | Unit | Quantity | Description |
+| --- | --- | --- | --- |
+| $T$ | $\unit{min}$ | Waiting time | Time until the call is answered in the call-center example. |
+| $X$ | $\unit{min}$ | Waiting time | Length of the call, and so the wait, in the phone-booth and exponential-duration examples. |
+| $\mu$ | $\unit{min}$ | Mean duration | Expected waiting time of an exponential duration, $\mu=1/\lambda$. |
+| $\lambda$ | $\unit{min^{-1}}$ | Rate | Event rate of an exponential waiting time, for example $\lambda=1/10\ \unit{min^{-1}}$ in the phone-booth example. |

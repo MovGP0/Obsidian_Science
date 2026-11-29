@@ -17,7 +17,7 @@ The review found 3 possible errors or notation conflicts. 3 of them are verified
 
 ## Tracking table
 
-Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
+Legend: **Status** is Rewritten when the suggestions were applied to the note. **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
 
 | ID | Note | Status | Priority | Graph | Manim | Suggestions |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -36,7 +36,7 @@ Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and *
 | N0569 | [[Algebra and discrete mathematics - Catalogue Guide\|03 Groups, Rings, Fields, and Representations/Algebra and discrete mathematics - Catalogue Guide]] | Analyzed | low | no | no | [[#N0569\|View]] |
 | N0570 | [[Algebras and compatible quotients\|03 Groups, Rings, Fields, and Representations/Algebras and compatible quotients]] | Analyzed | low | no | no | [[#N0570\|View]] |
 | N0571 | [[Group representations and decomposition\|03 Groups, Rings, Fields, and Representations/Group representations and decomposition]] | Analyzed | medium | no | no | [[#N0571\|View]] |
-| N0572 | [[Group\|03 Groups, Rings, Fields, and Representations/Group]] | Analyzed | high | no | no | [[#N0572\|View]] |
+| N0572 | [[Group\|03 Groups, Rings, Fields, and Representations/Group]] | Rewritten | high | no | no | [[#N0572\|View]] |
 | N0573 | [[Identities and free constructions\|03 Groups, Rings, Fields, and Representations/Identities and free constructions]] | Analyzed | low | no | no | [[#N0573\|View]] |
 | N0574 | [[Operations semigroups and groups\|03 Groups, Rings, Fields, and Representations/Operations semigroups and groups]] | Analyzed | low | no | yes | [[#N0574\|View]] |
 | N0575 | [[Rings ideals and finite fields\|03 Groups, Rings, Fields, and Representations/Rings ideals and finite fields]] | Analyzed | low | no | yes | [[#N0575\|View]] |
@@ -241,6 +241,10 @@ Unformatted stub without frontmatter or TLDR that duplicates 25.01 and misstates
 - [Correctness] The axiom list omits closure and never says that $\cdot$ is a binary operation $G\times G\to G$, so "a special set with additional rules" does not define a group; add closure or define the operation as a map into $G$.
 - [Structure] Add a quoted `title` frontmatter and a TLDR callout, or better replace the stub with a short redirect to \[\[25.01 Group axioms\]\] and \[\[25.02 Subgroups and homomorphisms\]\]; keep the file name because \[\[Group\]\] is linked from the Category Theory note "Functor".
 - [Structure] The file uses CRLF line endings; save with LF.
+
+**Rewrite applied:** added quoted title "Group" and TLDR; restructured the stub into a short definition note (closure, associativity, identity, inverse; abelian remark; examples and a non-example), kept and clarified the homomorphism definition (identity and inverses are preserved, e^x example), and linked \[\[25.01 Group axioms\]\] and \[\[25.02 Subgroups and homomorphisms\]\]; kept the filename because \[\[Group\]\] is linked from "Functor"; converted CRLF to LF  
+**Skipped:** redirect-only option not used, because a short definition with links serves the \[\[Group\]\] link from "Functor" better  
+**New graphs:** 0 · **New animations:** 0
 
 ### N0573
 

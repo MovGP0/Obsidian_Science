@@ -3,7 +3,7 @@ title: "8.1 Gyroscopic Precession"
 ---
 
 > [!TLDR]
-> A torque perpendicular to the spin angular momentum changes its direction and can produce precession.
+> A torque perpendicular to the spin angular momentum changes its direction, not its size, and makes the axle precess. For fast spin the precession speed is $\mechanical\omega_P=\mechanical\tau/\mechanical L=\mechanical m\mechanical g\mechanical r/(\mechanical I\mechanical\omega)$.
 
 The earlier chapters focused on point masses and rigid bodies rotating about fixed axes. This chapter uses those ideas to introduce gyroscopic precession, angular momentum about a point, and rotation matrices.
 
@@ -147,14 +147,14 @@ elements: [
 
 ## The linear momentum analogy
 
-Imagine a mass moving along $+y$ with momentum $\mechanical{\vec p}_i$. Apply a force along $-x$ for a short interval $dt$. The external impulse $\mechanical{\vec{\mathcal I}}_{\mathrm{ext}}$ changes the momentum according to the linear impulse–momentum theorem.
+Imagine a mass moving along $+y$ with momentum $\mechanical{\vec p}_i$. Apply a force along $-x$ for a short interval $dt$. The external impulse $\mechanical{\vec{\mathcal I}}_{\mathrm{ext}}$ changes the momentum according to the linear impulse–momentum theorem ([[07 Conservation of Angular Momentum|Eq. 5.33]]).
 
 $$
 \mechanical{\vec p}_i+\mechanical{\vec{\mathcal I}}_{\mathrm{ext}}=\mechanical{\vec p}_f .
 \tag{8.1}
 $$
 
-The vector sum turns the momentum away from $+y$ and toward $-x$. If a force of constant magnitude keeps turning to stay perpendicular to the velocity in the same plane, it acts as the centripetal force. Its power is zero, so the speed stays constant while the direction changes.
+The vector sum turns the momentum away from $+y$ and toward $-x$. If a force of constant magnitude keeps turning to stay perpendicular to the velocity in the same plane, it acts as the centripetal force of [[01.06 Circular Motion|uniform circular motion]]. Its power is zero, so the speed stays constant while the direction changes.
 
 ```graph3d
 bounds: [-1.74, 0.61, 1.74, -0.61]
@@ -209,28 +209,180 @@ elements: [
 
 ## Angular impulse and precession
 
-For the spinning wheel, $\mechanical{\vec L}_i$ initially points along $+y$. Gravity produces a torque $\mechanical{\vec\tau}_{F_g}=\mechanical{\vec r}\times\mechanical{\vec F}_g$ about $O$. Over a short interval, the angular impulse $\mechanical{\vec{\mathcal I}}_{\mathrm{ext},r}$ lies along the torque. The angular impulse–momentum theorem gives
+For the spinning wheel, $\mechanical{\vec L}_i$ initially points along $+y$. Gravity produces a torque $\mechanical{\vec\tau}_{F_g}=\mechanical{\vec r}\times\mechanical{\vec F}_g$ about $O$. Over a short interval, the angular impulse $\mechanical{\vec{\mathcal I}}_{\mathrm{ext},r}$ lies along the torque. The angular impulse–momentum theorem ([[07 Conservation of Angular Momentum|Eq. 5.39]]) gives
 
 $$
 \mechanical{\vec L}_i+\mechanical{\vec{\mathcal I}}_{\mathrm{ext},r}=\mechanical{\vec L}_f .
 \tag{8.2}
 $$
 
-The small impulse changes the direction of the spin angular momentum. As the wheel precesses, the torque continues to turn with the axle. In the idealized nearly horizontal motion, the torque stays perpendicular to the spin angular momentum and changes its direction while leaving its magnitude approximately constant. The center of mass also moves around the rope and has orbital angular momentum along $+z$. The gravitational torque has no $z$ component, and the wheel starts with $\mechanical L_z=0$. The axle therefore dips slightly below the horizontal, so that the $-z$ component of the spin angular momentum balances the orbital part. This initial dip starts the nutation described below.
+The small impulse changes the direction of the spin angular momentum. As the wheel precesses, the torque continues to turn with the axle. In the idealized nearly horizontal motion, the torque stays perpendicular to the spin angular momentum and changes its direction while leaving its magnitude approximately constant. This is the same situation as the centripetal force in Fig. 8.3: $\mechanical{\vec L}$ takes the role of $\mechanical{\vec p}$, and $\mechanical{\vec\tau}$ takes the role of $\mechanical{\vec F}$.
 
-In the fast-spin regime, the precession speed $\mechanical\omega_P$ is much smaller than the spin speed $\mechanical\omega$. For the same wheel and setup, $\mechanical\omega_P$ is then inversely proportional to $\mechanical\omega$. The axle can also bob as it precesses, especially when spin is slower or the initial conditions differ from steady precession. This wobble is called *nutation*. A spinning top also precesses under the torque of its weight about the support point.
+## The precession speed
+
+Eq. (8.2) also gives the rate of the precession. Assume fast spin, so that the angular momentum is almost only spin angular momentum along the axle, with magnitude $\mechanical L=\mechanical I\mechanical\omega$. Here $\mechanical I$ is the moment of inertia about the axle.
+
+- In a short time $dt$, the change of the angular momentum has the magnitude $|d\mechanical{\vec L}|=\mechanical\tau\,dt$. With the axle horizontal, $\mechanical\tau=\mechanical m\mechanical g\mechanical r$.
+- The change is perpendicular to $\mechanical{\vec L}$. Thus $\mechanical{\vec L}$ keeps its length and turns through a small horizontal angle $d\mechanical\phi$, with $|d\mechanical{\vec L}|=\mechanical L\,d\mechanical\phi$.
+
+Set the two expressions equal and divide by $dt$. The precession speed $\mechanical\omega_P=d\mechanical\phi/dt$ is
+
+$$
+\mechanical\omega_P=\frac{\mechanical\tau}{\mechanical L}=\frac{\mechanical m\mechanical g\mechanical r}{\mechanical I\mechanical\omega}.
+\tag{8.3}
+$$
+
+Eq. (8.3) shows the result stated earlier: for the same wheel and setup, $\mechanical\omega_P$ is inversely proportional to $\mechanical\omega$. A faster spin gives a larger $\mechanical L$, so the same torque turns it more slowly. The derivation ignores the angular momentum of the precession itself. Thus it is valid only in the fast-spin regime $\mechanical\omega_P\ll\mechanical\omega$.
+
+> [!example] Example: bicycle wheel
+> A bicycle wheel has $\mechanical m=\quantity{2}{kg}$, $\mechanical I=\quantity{0.1}{kg\,m^2}$ and spins at $\mechanical\omega=\quantity{40}{rad\,s^{-1}}$. Its center of mass is $\mechanical r=\quantity{0.15}{m}$ from the rope.
+>
+> - Torque: $\mechanical\tau=\mechanical m\mechanical g\mechanical r=\quantity{2}{kg}\times\quantity{9.81}{m\,s^{-2}}\times\quantity{0.15}{m}\approx\quantity{2.94}{N\,m}$.
+> - Spin angular momentum: $\mechanical L=\mechanical I\mechanical\omega=\quantity{4.0}{kg\,m^2\,s^{-1}}$.
+> - Precession speed: $\mechanical\omega_P=\mechanical\tau/\mechanical L\approx\quantity{0.74}{rad\,s^{-1}}$. One full turn of the axle takes $2\pi/\mechanical\omega_P\approx\quantity{8.5}{s}$.
+>
+> Check: $\mechanical\omega_P/\mechanical\omega\approx0.018$. Thus $\mechanical\omega_P\ll\mechanical\omega$, and Eq. (8.3) applies.
+
+```graph
+bounds: [-9, 10.8, 106, -1.5]
+height: 400
+width: 640
+drag: false
+showNavigation: false
+keepAspectRatio: false
+defaultAxes:
+  x:
+    withLabel: false
+  y:
+    withLabel: false
+elements: [
+  {type: functiongraph, def: [f:x, 0, 10], att: {strokeColor: '#888888', strokeWidth: 2, dash: 2, fixed: true, highlight: false}},
+  {type: functiongraph, def: [f:0.1*x, 0, 100], att: {strokeColor: '#aaaaaa', strokeWidth: 1.5, dash: 1, fixed: true, highlight: false}},
+  {type: functiongraph, def: [f:29.43/x, 2.8, 100], att: {strokeColor: '#1f4e8c', strokeWidth: 3, fixed: true, highlight: false}},
+  {type: point, def: [40, 0.7358], att: {size: 4, fixed: true, withLabel: false, fillColor: '#c0392b', strokeColor: '#c0392b'}},
+  {type: point, def: [5.425, 5.425], att: {size: 3, fixed: true, withLabel: false, fillColor: '#888888', strokeColor: '#888888'}},
+  {type: text, def: [8.5, 4.6, 'ω_P = mgr/(Iω)'], att: {fixed: true, fontSize: 14, strokeColor: '#1f4e8c', anchorX: 'left', anchorY: 'middle', useMathJax: false}},
+  {type: text, def: [10.5, 9.7, 'ω_P = ω: approximation fails'], att: {fixed: true, fontSize: 14, strokeColor: '#666666', anchorX: 'left', anchorY: 'middle', useMathJax: false}},
+  {type: text, def: [78, 8.7, 'ω_P = 0.1 ω'], att: {fixed: true, fontSize: 14, strokeColor: '#888888', anchorX: 'right', anchorY: 'middle', useMathJax: false}},
+  {type: text, def: [42, 1.5, 'example wheel: ω = 40 rad/s, ω_P ≈ 0.74 rad/s'], att: {fixed: true, fontSize: 14, strokeColor: '#c0392b', anchorX: 'left', anchorY: 'middle', useMathJax: false}},
+  {type: text, def: [104, -0.8, 'ω (rad/s)'], att: {fixed: true, fontSize: 15, anchorX: 'right', anchorY: 'middle', useMathJax: false}},
+  {type: text, def: [1.5, 10.4, 'ω_P (rad/s)'], att: {fixed: true, fontSize: 15, anchorX: 'left', anchorY: 'middle', useMathJax: false}}
+]
+```
+
+**Fig. 8.4** Precession speed of the example wheel as a function of the spin speed, from Eq. (8.3). The dashed line $\mechanical\omega_P=\mechanical\omega$ crosses the curve near $\mechanical\omega\approx\quantity{5.4}{rad\,s^{-1}}$. Near and left of this point the fast-spin approximation fails. The dotted line $\mechanical\omega_P=0.1\,\mechanical\omega$ crosses the curve near $\quantity{17}{rad\,s^{-1}}$; to the right of it, $\mechanical\omega_P$ is less than 10 % of $\mechanical\omega$.
+
+```manim
+const { Arrow, Line, Dot, Circle, DashedLine, Text, ValueTracker, FadeIn, Create, GrowArrow, linear, smooth } = manim;
+
+// Left: top view (x to the right, y up, z out of the screen). L starts along +y, torque along -x.
+// Each step adds dL = tau dt, perpendicular to L, so L turns counterclockwise and keeps its length.
+const O = [-3.2, -0.6, 0], R = 2.2, RW = 1.25, TAU = 1.1;
+const dirL = (p) => [-Math.sin(p), Math.cos(p), 0];
+const dirT = (p) => [-Math.cos(p), -Math.sin(p), 0];
+const at = (base, d, s) => [base[0] + s * d[0], base[1] + s * d[1], 0];
+
+const titleL = new Text({ text: 'spinning wheel: top view', fontSize: 22 }).moveTo([-3.2, 3.4, 0]);
+const titleR = new Text({ text: 'no spin: side view', fontSize: 22 }).moveTo([3.6, 3.4, 0]);
+const pivotL = new Dot({ point: O, color: '#ffffff', radius: 0.07 });
+const path = new Circle({ radius: R, color: '#555555', strokeWidth: 1.5 }).moveTo(O);
+scene.add(titleL, titleR, pivotL);
+
+const phi = new ValueTracker(0);
+let parts = [];
+const drawTop = () => {
+  const p = phi.getValue();
+  if (parts.length) scene.remove(...parts);
+  const axle = new Line({ start: O, end: at(O, dirL(p), RW), color: '#999999', strokeWidth: 6 });
+  const wc = at(O, dirL(p), RW);
+  const wheel = new Line({ start: at(wc, dirT(p), 0.7), end: at(wc, dirT(p), -0.7), color: '#999999', strokeWidth: 8 });
+  const L = new Arrow({ start: O, end: at(O, dirL(p), R), color: '#58c4dd', strokeWidth: 5 });
+  const T = new Arrow({ start: O, end: at(O, dirT(p), TAU), color: '#83c167', strokeWidth: 5 });
+  const lL = new Text({ text: 'L', fontSize: 26, color: '#58c4dd' }).moveTo(at(O, dirL(p), R + 0.35));
+  const lT = new Text({ text: 'τ', fontSize: 26, color: '#83c167' }).moveTo(at(O, dirT(p), TAU + 0.35));
+  parts = [axle, wheel, L, T, lL, lT];
+  scene.add(...parts);
+};
+
+// Right: the same wheel without spin swings down about the pivot.
+const P = [2.4, 1.6, 0], RA = 2.0;
+const th = new ValueTracker(0);
+let side = [];
+const drawSide = () => {
+  const a = th.getValue();
+  if (side.length) scene.remove(...side);
+  const d = [Math.cos(a), -Math.sin(a), 0], n = [Math.sin(a), Math.cos(a), 0];
+  const c = at(P, d, RA);
+  const rod = new Line({ start: P, end: c, color: '#999999', strokeWidth: 6 });
+  const wheel = new Line({ start: at(c, n, 0.7), end: at(c, n, -0.7), color: '#999999', strokeWidth: 8 });
+  const w = new Arrow({ start: c, end: [c[0], c[1] - 0.9, 0], color: '#fc6255', strokeWidth: 4 });
+  const wl = new Text({ text: 'weight', fontSize: 20, color: '#fc6255' }).moveTo([c[0] + 0.75, c[1] - 0.6, 0]);
+  side = [rod, wheel, w, wl];
+  scene.add(...side);
+};
+const pivotR = new Dot({ point: P, color: '#ffffff', radius: 0.07 });
+const rope = new Line({ start: [P[0], 3.0, 0], end: P, color: '#bbbbbb', strokeWidth: 2 });
+scene.add(rope, pivotR);
+drawTop();
+drawSide();
+const driver = new Dot({ point: [0, -10, 0], radius: 0.01 });
+driver.addUpdater(() => { drawTop(); drawSide(); });
+scene.add(driver);
+await scene.wait(0.8);
+
+// Discrete steps: show dL = tau dt added head to tail.
+const ghosts = [];
+const dphi = Math.PI / 8;
+for (let k = 0; k < 3; k++) {
+  const p = phi.getValue();
+  const tip = at(O, dirL(p), R);
+  const dL = new Arrow({ start: tip, end: at(tip, dirT(p), R * dphi), color: '#ffff00', strokeWidth: 4 });
+  const lab = new Text({ text: 'ΔL = τ Δt', fontSize: 20, color: '#ffff00' }).moveTo(at(at(tip, dirT(p), R * dphi / 2), dirL(p), 0.35));
+  await scene.play(new GrowArrow(dL, { duration: 0.7 }), new FadeIn(lab, { duration: 0.7 }));
+  const ghost = new Line({ start: O, end: tip, color: '#2a5f70', strokeWidth: 2 });
+  ghosts.push(ghost);
+  scene.add(ghost);
+  await scene.play(phi.animateTo(p + dphi, { duration: 0.7, rateFunc: smooth }));
+  scene.remove(dL, lab);
+}
+
+// Continuous precession on the left; the non-spinning wheel swings down on the right.
+await scene.play(new Create(path, { duration: 0.6 }));
+await scene.play(
+  phi.animateTo(2 * Math.PI, { duration: 7, rateFunc: linear }),
+  th.animateTo(Math.PI / 2, { duration: 2.0, rateFunc: smooth })
+);
+driver.clearUpdaters();
+const note = new Text({ text: 'τ ⊥ L: L turns, its length stays the same', fontSize: 20, color: '#ffff00' }).moveTo([-3.2, -3.4, 0]);
+await scene.play(new FadeIn(note));
+await scene.wait(1.5);
+```
+
+**Fig. 8.5** Animation. Left: top view of the spinning wheel, seen from $+z$. Each small angular impulse $\Delta\mechanical{\vec L}=\mechanical{\vec\tau}\,\Delta t$ is perpendicular to $\mechanical{\vec L}$. Added head to tail, these impulses turn $\mechanical{\vec L}$ and the axle counterclockwise around a horizontal circle, and the torque turns with them. Right: the same wheel without spin simply swings down about the pivot.
+
+## Angular momentum about the vertical axis
+
+About the vertical axis through $O$, neither force has a torque: the tension acts at $O$, and the torque of the vertical weight $\mechanical{\vec r}\times\mechanical{\vec F}_g$ is horizontal. Thus the $z$ component of the total angular momentum about $O$ keeps its initial value, $\mechanical L_z=0$.
+
+During the precession, the center of mass moves on a horizontal circle around the rope. This motion gives an orbital angular momentum $\mechanical m\mechanical r^2\mechanical\omega_P$ along $+z$. To keep $\mechanical L_z=0$, the spin angular momentum must get an equal component along $-z$. Thus the axle dips slightly below the horizontal. This initial dip starts the nutation described below. For the example wheel, $\mechanical m\mechanical r^2\mechanical\omega_P/(\mechanical I\mechanical\omega)\approx0.008$, so the dip is only about $0.5^\circ$.
+
+In the fast-spin regime, the precession speed $\mechanical\omega_P$ is much smaller than the spin speed $\mechanical\omega$. For the same wheel and setup, $\mechanical\omega_P$ is then inversely proportional to $\mechanical\omega$, as Eq. (8.3) shows. The axle can also bob as it precesses, especially when spin is slower or the initial conditions differ from steady precession. This wobble is called *nutation*. A spinning top also precesses under the torque of its weight about the support point.
 
 ## Physical quantities
 
 | Symbol | Unit | Quantity | Description |
 | --- | --- | --- | --- |
 | $\mechanical{\vec F}_T,\mechanical{\vec F}_g$ | $\unit N$ | Tension and weight | Forces from the rope and gravity. |
-| $\mechanical{\vec\tau}_{F_g}$ | $\unit{N\,m}$ | Gravitational torque | Moment of the weight about the suspension point. |
-| $\mechanical{\vec r}$ | $\unit m$ | Position relative to the pivot | Displacement from the pivot to the center of mass. |
+| $\mechanical{\vec\tau}_{F_g},\mechanical\tau$ | $\unit{N\,m}$ | Gravitational torque | Moment of the weight about the suspension point, and its magnitude. |
+| $\mechanical{\vec r},\mechanical r$ | $\unit m$ | Position relative to the pivot | Displacement from the pivot to the center of mass, and its length. |
+| $\mechanical m$ | $\unit{kg}$ | Mass | Mass of the wheel. |
+| $\mechanical g$ | $\unit{m\,s^{-2}}$ | Gravitational acceleration | Acceleration of free fall. |
+| $\mechanical I$ | $\unit{kg\,m^2}$ | Moment of inertia | Moment of inertia of the wheel about its axle. |
 | $\mechanical{\vec p}$ | $\unit{kg\,m\,s^{-1}}$ | Linear momentum | Mass times velocity. |
-| $\mechanical{\vec L}$ | $\unit{kg\,m^2\,s^{-1}}$ | Angular momentum | Spin or orbital angular momentum as indicated. |
+| $\mechanical{\vec L},\mechanical L,\mechanical L_z$ | $\unit{kg\,m^2\,s^{-1}}$ | Angular momentum | Spin or orbital angular momentum as indicated, its magnitude, and its vertical component. |
 | $\mechanical{\vec{\mathcal I}}_{\mathrm{ext}}$ | $\unit{N\,s}$ | Linear impulse | Change in linear momentum over the interval. |
 | $\mechanical{\vec{\mathcal I}}_{\mathrm{ext},r}$ | $\unit{N\,m\,s}$ | Angular impulse | Change in angular momentum over the interval. |
 | $\mechanical\omega,\mechanical\omega_P$ | $\unit{rad\,s^{-1}}$ | Spin and precession speeds | Rates about the axle and about the vertical axis. |
+| $\mechanical\phi$ | $\unit{rad}$ | Precession angle | Horizontal angle through which the axle turns. |
 | $\mechanical{\vec v}_{\mathrm{cm}}$ | $\unit{m\,s^{-1}}$ | Center-of-mass velocity | Velocity along the orbital path. |
 | $t$ | $\unit s$ | Time | Time during motion. |

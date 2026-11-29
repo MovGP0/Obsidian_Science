@@ -18,7 +18,7 @@ The review found 4 possible errors or notation conflicts. 4 of them are verified
 
 ## Tracking table
 
-Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
+Legend: **Status** is Rewritten when the suggestions were applied to the note. **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
 
 | ID | Note | Status | Priority | Graph | Manim | Suggestions |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -31,7 +31,7 @@ Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and *
 | N2032 | [[03.06 A Structural Example – the Angular Momentum Components\|03.06 A Structural Example – the Angular Momentum Components]] | Analyzed | low | no | yes | [[#N2032\|View]] |
 | N2033 | [[03.07 Ideal and Real Measurements\|03.07 Ideal and Real Measurements]] | Analyzed | medium | no | no | [[#N2033\|View]] |
 | N2034 | [[03.08 Measurement, Observables, and Uncertainty Exercises\|03.08 Measurement, Observables, and Uncertainty Exercises]] | Analyzed | low | no | no | [[#N2034\|View]] |
-| N2035 | [[Dirac notation, representations, and quantum uncertainty\|Dirac notation, representations, and quantum uncertainty]] | Analyzed | high | no | no | [[#N2035\|View]] |
+| N2035 | [[Dirac notation, representations, and quantum uncertainty\|Dirac notation, representations, and quantum uncertainty]] | Rewritten | high | no | no | [[#N2035\|View]] |
 | N2036 | [[Hermitian operators and uncertainty derivations\|Hermitian operators and uncertainty derivations]] | Analyzed | medium | no | no | [[#N2036\|View]] |
 
 ## Suggestions
@@ -147,6 +147,10 @@ A transcription of lecture notes with correct matrix results (AB, BA, $[A,B]$, $
 - [Simplify] Remove the editorial remarks about the handwritten notes ("The handwritten line reverses the order…", "The handwritten boxed zero has been corrected", "conflates the coefficient…") and state the correct result directly.
 - [Simplify] Either finish the cofactor computation for $B^{-1}$ (give $B^{-1}$ and verify $BB^{-1}=I$ as the exercise asks) or drop the partial column; the sentence deriving $I\psi=\hat H^{-1}\energy{E}\psi$ adds nothing and can be removed.
 - [Structure] Apply semantic macros consistently: $\mechanical{p}$ is colored but $x$, $\hat x$, $\hat p_x$ are not; use $\mechanical{x}$, $\mechanical{\hat x}$, $\mechanical{\hat p}_x$ as in sibling notes 03.01–03.03.
+
+**Rewrite applied:** reordered to complex numbers -> kets/bras -> inner products -> matrices/transpose/adjoint/inverse -> matrix exercise -> eigenvalue problems -> discrete expansion -> continuous spectrum -> momentum space -> expectation values -> standard deviation -> uncertainty principle; merged the three uncertainty headings into one proof in five steps; removed all handwritten-line remarks and stated correct results; finished the exercise with A^T, the full cofactor matrix, B⁻¹ = C^T/3 and a BB⁻¹ = I check (verified with sympy); removed the I ψ = H⁻¹Eψ sentence; applied mechanical macros to x, x̂, p̂_x, σ_x, σ_px; renumbered Figs. 41/42 to match the new order  
+**Skipped:** none  
+**New graphs:** 0 · **New animations:** 0
 
 ### N2036
 

@@ -61,15 +61,15 @@ The review found 47 possible errors or notation conflicts. 47 of them are verifi
 
 ## Tracking table
 
-Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
+Legend: **Status** is Rewritten when the suggestions were applied to the note. **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
 
 | ID | Note | Status | Priority | Graph | Manim | Suggestions |
 | --- | --- | --- | --- | --- | --- | --- |
 | N3749 | [[AC impedance, Maxwell waves, and energy flux\|AC impedance, Maxwell waves, and energy flux]] | Analyzed | medium | yes | yes | [[#N3749\|View]] |
-| N3750 | [[Acoustic Doppler shift and wave optics practice\|Acoustic Doppler shift and wave optics practice]] | Analyzed | high | yes | yes | [[#N3750\|View]] |
+| N3750 | [[Acoustic Doppler shift and wave optics practice\|Acoustic Doppler shift and wave optics practice]] | Rewritten | high | yes | yes | [[#N3750\|View]] |
 | N3751 | [[Conducting boundaries, image charges, and Green functions\|Conducting boundaries, image charges, and Green functions]] | Analyzed | medium | yes | no | [[#N3751\|View]] |
 | N3752 | [[Electric potential on the axis of a charged disk\|Electric potential on the axis of a charged disk]] | Analyzed | low | yes | no | [[#N3752\|View]] |
-| N3753 | [[Electric potential, capacitors, and Kirchhoff calculations\|Electric potential, capacitors, and Kirchhoff calculations]] | Analyzed | high | yes | no | [[#N3753\|View]] |
+| N3753 | [[Electric potential, capacitors, and Kirchhoff calculations\|Electric potential, capacitors, and Kirchhoff calculations]] | Rewritten | high | yes | no | [[#N3753\|View]] |
 | N3754 | [[Electromagnetic plane waves and planar interfaces\|Electromagnetic plane waves and planar interfaces]] | Analyzed | medium | yes | yes | [[#N3754\|View]] |
 | N3755 | [[Electrostatic multipoles and matching at charge sources\|Electrostatic multipoles and matching at charge sources]] | Analyzed | medium | yes | no | [[#N3755\|View]] |
 | N3756 | [[Electrostatic sources, potentials, and field energy\|Electrostatic sources, potentials, and field energy]] | Analyzed | medium | yes | no | [[#N3756\|View]] |
@@ -78,9 +78,9 @@ Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and *
 | N3759 | [[Induction, circuit transients, and filter measurements\|Induction, circuit transients, and filter measurements]] | Analyzed | medium | yes | yes | [[#N3759\|View]] |
 | N3760 | [[Laplace equation in Cartesian and spherical geometries\|Laplace equation in Cartesian and spherical geometries]] | Analyzed | medium | yes | no | [[#N3760\|View]] |
 | N3761 | [[Magnetic forces and fields of wires and loops\|Magnetic forces and fields of wires and loops]] | Analyzed | medium | yes | yes | [[#N3761\|View]] |
-| N3762 | [[Magnetic materials, bound currents, and interface problems\|Magnetic materials, bound currents, and interface problems]] | Analyzed | high | yes | no | [[#N3762\|View]] |
+| N3762 | [[Magnetic materials, bound currents, and interface problems\|Magnetic materials, bound currents, and interface problems]] | Rewritten | high | yes | no | [[#N3762\|View]] |
 | N3763 | [[Maxwell equations, retarded potentials, and conservation\|Maxwell equations, retarded potentials, and conservation]] | Analyzed | medium | yes | yes | [[#N3763\|View]] |
-| N3764 | [[Mechanical oscillation and traveling-wave problems\|Mechanical oscillation and traveling-wave problems]] | Analyzed | high | yes | yes | [[#N3764\|View]] |
+| N3764 | [[Mechanical oscillation and traveling-wave problems\|Mechanical oscillation and traveling-wave problems]] | Rewritten | high | yes | yes | [[#N3764\|View]] |
 | N3765 | [[Moving sources and electrodynamics review problems\|Moving sources and electrodynamics review problems]] | Analyzed | medium | yes | no | [[#N3765\|View]] |
 | N3766 | [[Oscillator and wave-mode review calculations\|Oscillator and wave-mode review calculations]] | Analyzed | medium | yes | yes | [[#N3766\|View]] |
 | N3767 | [[Polarization and dielectric boundary-value problems\|Polarization and dielectric boundary-value problems]] | Analyzed | medium | yes | yes | [[#N3767\|View]] |
@@ -89,10 +89,10 @@ Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and *
 | N3770 | [[RC and RL response in time and frequency\|RC and RL response in time and frequency]] | Analyzed | low | yes | no | [[#N3770\|View]] |
 | N3771 | [[Radiation from antennas and electromagnetic multipoles\|Radiation from antennas and electromagnetic multipoles]] | Analyzed | medium | yes | yes | [[#N3771\|View]] |
 | N3772 | [[Resonance, coupled modes, and Fourier practice\|Resonance, coupled modes, and Fourier practice]] | Analyzed | medium | yes | yes | [[#N3772\|View]] |
-| N3773 | [[Spherical harmonics and magnetic dipole boundary problems\|Spherical harmonics and magnetic dipole boundary problems]] | Analyzed | high | yes | no | [[#N3773\|View]] |
+| N3773 | [[Spherical harmonics and magnetic dipole boundary problems\|Spherical harmonics and magnetic dipole boundary problems]] | Rewritten | high | yes | no | [[#N3773\|View]] |
 | N3774 | [[Steady currents, vector potentials, and magnetic multipoles\|Steady currents, vector potentials, and magnetic multipoles]] | Analyzed | medium | yes | no | [[#N3774\|View]] |
 | N3775 | [[String modes, reflection, and dispersion\|String modes, reflection, and dispersion]] | Analyzed | low | yes | no | [[#N3775\|View]] |
-| N3776 | [[Superposition, electric flux, and Gauss’s law problems\|Superposition, electric flux, and Gauss’s law problems]] | Analyzed | high | yes | no | [[#N3776\|View]] |
+| N3776 | [[Superposition, electric flux, and Gauss’s law problems\|Superposition, electric flux, and Gauss’s law problems]] | Rewritten | high | yes | no | [[#N3776\|View]] |
 | N3777 | [[Vacuum electromagnetic waves and optical boundaries\|Vacuum electromagnetic waves and optical boundaries]] | Analyzed | low | yes | yes | [[#N3777\|View]] |
 | N3778 | [[Wave pulses, interfaces, and dispersive propagation\|Wave pulses, interfaces, and dispersive propagation]] | Analyzed | medium | yes | yes | [[#N3778\|View]] |
 
@@ -126,6 +126,10 @@ The worked numbers check out, but the note is a loose collection of unrelated ex
 - [Simplify] The paragraph "Equating the two shifts gives ... $\mechanical{v}=\mechanical{v}_o\mechanical{v}_s/(\mechanical{v}_o-\mechanical{v}_s)$" has no stated problem and remarks on "the final handwritten expression"; state the question (which speeds give the same shift) or remove it, and drop the handwriting commentary such as "resolving the interchanged expressions in the working".
 - [Graph] Plot $f_o/f_s=1/(1-M\cos\theta)$ versus $\theta\in[0,\pi]$ for Mach numbers $M=0.2,0.5,0.8$ to show the forward-backward asymmetry of the moving-source result.
 - [Manim] Animate expanding circular wavefronts from a source moving at $M=0.5$, $1$ and $1.5$ to show bunching ahead, the Mach-1 pile-up and the Mach cone of Fig. 61.
+
+**Rewrite applied:** new TLDR and short roadmap; moved Quiz 1 (polar form), Quiz 2 (mass between springs), Quiz 4 (midpoint mass) and Exercise 78 (wire elongation) into a new final section "Practice items on oscillators and wires" with a link to the oscillation note; renumbered the image figures 60-95 in document order (count unchanged, family sequence kept); stated the question for the equal-shift paragraph (u_o = v u_s/(v-u_s), numeric example) and removed the handwriting remark; added limits and asymmetry discussion for f_o(θ); removed handwriting/box commentary (car-truck, Exercise 8-8 now uses 26.8 m/s -> 1851 Hz, Exercise 36, slab offset now derived 0.51 cm); added Ma and Mach-cone half-angle to the quantity table  
+**Skipped:** [Structure] moving the quiz items to other notes - target notes are outside the batch, so they were grouped in a separate section of this note instead  
+**New graphs:** 1 (Fig. 62a, f_o/f_s versus θ for Ma = 0.2, 0.5, 0.8) · **New animations:** 1 (Fig. 61a, expanding fronts for Ma = 0.5, 1, 1.5 with Mach cone)
 
 ### N3751
 
@@ -165,6 +169,10 @@ The Kirchhoff and RC derivations are correct, but the note contains a wrong line
 - [Structure] The heading "Current and conductivity. Example problem" covers a parallel-capacitor energy example and its $\electric{K}_E=2.50$ is never used; rename the heading and either use the dielectric constant or drop it. Link the disk subsection to \[\[Electric potential on the axis of a charged disk\]\] instead of repeating it.
 - [Simplify] Remove transcription remarks that carry no physics ("decorative STEM lettering", "The year is written as 2013", "It's so beautiful", "tuck & roll", the faint substitution bounds $-1$ and $1$), and rename the oscillation constant $C$ in $f''=-Cf$ to $\omega^2$ so it does not clash with capacitance.
 - [Graph] Plot $Q(t)/Q_{\max}=e^{-t/\tau}$ for discharging and $Q(t)/C\mathcal E=1-e^{-t/\tau}$ for charging, $t/\tau\in[0,5]$, marking $t=\tau$ (37% and 63%).
+
+**Rewrite applied:** new TLDR; removed transcription remarks (STEM lettering, 2013 date, "will result in", "tuck & roll", "It's so beautiful", faint bounds, handwriting/sketch commentary in several sections); renamed oscillation constant C to ω² and added the solution; linked the disk subsection to \[\[Electric potential on the axis of a charged disk\]\] and added far-field/center limits; renamed "Current and conductivity. Example problem" to "Energy in two parallel capacitors" and used K_E = 2.50 in a labelled extension (5 µF, 60 µC, 504 µJ); explained dielectric energy U_now = U_0/K with C_0; added parallel-resistor equation, loop sign rule, exact Kirchhoff currents with junction check; breakdown field stated as 3e6 V/m; new "Time constant" subsection; table rows for ω and C_0  
+**Skipped:** none  
+**New graphs:** 1 (Fig. 4a, normalized charge for discharging and charging with 37 %/63 % markers) · **New animations:** 0
 
 ### N3754
 
@@ -289,6 +297,10 @@ The scalar-potential results for the uniformly magnetized sphere and the volume 
 - [Structure] Remove study logistics (the Jackson chapter reading list and "being around the average is fine") and merge the duplicated "Magnetostatics review" and "Magnetic scalar potential for a hard magnet" material; extend the quantity table with $\electric{\rho}$, $\electric{\phi}$, $\electric{\varepsilon}_0$, $\electric{q}_{\ell m}$, $\magnetic{M}_0$, $\magnetic{B}_0$, $\circuit{I}$, $\mechanical{R}$, and $G$.
 - [Graph] Plot $\magnetic{B}_z$ along the $\mechanical{z}$ axis for the uniformly magnetized sphere ($\magnetic{B}=2\magnetic{\mu}_0\magnetic{M}_0/3$ inside, $2\magnetic{\mu}_0\magnetic{M}_0\mechanical{R}^3/(3\mechanical{z}^3)$ outside) together with $\magnetic{H}_z$ (jumping from $-\magnetic{M}_0/3$ to the outside dipole value) for $0\le\mechanical{z}\le3\mechanical{R}$, showing that $\magnetic{B}_\perp$ is continuous while $\magnetic{H}_\perp$ jumps.
 
+**Rewrite applied:** new TLDR; fixed link to \[\[#Bound currents in a hard magnet\]\]; removed Jackson reading list, "around the average" remark and handwriting remarks; merged the duplicated "Magnetostatics review" into a short recap with links; added magnetic-charge interpretation of the surface term; finished transversely magnetized cylinder (φ_in = M0 x/2, H_in = -M0 x̂/2, B_in = µ0 M0 x̂/2, interface check, demagnetizing factors 0, 1/2, 1/3); added B_out of the uniform sphere as dipole field; finished the r²-magnetized sphere (surface term, totals M0 r³cosθ/5 and M0 R⁵cosθ/(5r²), moment 4πM0R⁵/5 check, H_in and B_in, B_perp continuity check); completed sphere in uniform field (second condition, a_in, b_out, B_in = 3µB0/(µ+2µ0), limits, dielectric analogy); clarified shell result; extended quantity table (A, H0, M0 two meanings, m, B0, µ1, µ2, I, R, positions, d, y2, ρ, φ, V0, ε0, εr, E, D, q_lm, G, W_int)  
+**Skipped:** none  
+**New graphs:** 1 (Fig. 96a, B_z and H_z on the axis of the uniformly magnetized sphere) · **New animations:** 0
+
 ### N3763
 
 Note: [[Maxwell equations, retarded potentials, and conservation|Maxwell equations, retarded potentials, and conservation]]  
@@ -316,6 +328,10 @@ The mechanics is correct and all numbers recompute (3L/4, 11/10 ML², 22 m/s, 2.
 - [Simplify] Delete the confusing remark under the energy section that "The last handwritten expression uses $\omega$ instead of $\omega^2$ inside the root", since the displayed $v=\pm\omega\sqrt{A^2-x^2}$ is already correct, and likewise trim the exchanged-label commentary in the hearing-range paragraph.
 - [Graph] Plot $x$, $v$, $a$ for $x=A\cos\omega t$ over two periods on shared time axes (replacing the sketch in Fig. 190), and the three damping regimes $x(t)$ for $\zeta=b/(2\sqrt{mk})=0.1,1,2$ with $x(0)=1$, $\dot x(0)=0$, including the $\mathrm{e}^{-bt/2m}$ envelope and the $1/\mathrm{e}$ time $2m/b$.
 - [Manim] Doppler shift: animate circular wavefronts emitted by a source moving at $v_s=0.5v$, showing compressed spacing ahead and stretched spacing behind, next to a stationary source; optionally a second scene showing $f(x-vt)+f(x+vt)$ pulses passing through each other.
+
+**Rewrite applied:** full rewrite with semantic macros throughout; fixed the three broken headings; moved exam-review items 2 (pulley) and 3 (rod CM) to a final section "Exam-review items from the same lecture" and renumbered image figures 185-201 in document order; renamed rod density coefficient b -> c and torsion amplitude A -> θ0 to remove clashes; added A = v_i/ω, d = mg/k with gravity-cancellation argument, ω_d definition, damping-regime list and damping ratio ζ; removed handwriting remarks (ω vs ω², hearing-range labels); added intuition sentences (stiffness/mass, sphere period, pulses passing through each other, inverse-square intensity, Doppler wavelength picture with v_s = 0.5v example); quantity table updated (signal k, ω0, ζ, c, θ0, r)  
+**Skipped:** optional second manim scene (pulses passing through each other) - described in prose instead to keep one animation  
+**New graphs:** 2 (Fig. 188, x/v/a over two periods; Fig. 194a, damping regimes ζ = 0.1, 1, 2 with envelope and 1/e time) · **New animations:** 1 (Fig. 199a, wavefronts of a source at rest and of a source at v_s = 0.5v with wavelength marks)
 
 ### N3765
 
@@ -439,6 +455,10 @@ A fragmentary homework-review note: the divergence and kernel-expansion steps ar
 - [Structure] Problem 6-2 mixes a magnetization problem with a polarization profile under one heading. Split these into separate subsections, finish the polarization potential (interior and exterior radial integrals), and add a physical-quantities table ($\phi_m$, $\mathbf M$, $\mathbf P$, $P_0$, $R$, $\mu$, $\mathbf m_0$, $A$–$D$).
 - [Graph] For the finished Problem 6-3, plot $B_r$ on the axis versus $r/R\in[0,3]$ for $\mu/\mu_0=1,10,100$, showing the interior uniform term $-C$ added to the dipole term and the enhanced exterior dipole $B$.
 
+**Rewrite applied:** new TLDR and intro (replaced exam logistics); Problem 1 interpretation; split Problem 6-2 into (a) radially magnetized sphere (B = 0, H = -M0 r̂ inside, Gauss check) and (b) polarization profile, finished with φ_in = (P0 cosθ/ε0)(2r³/5 - R²r/3), φ_out = P0R⁵cosθ/(15ε0r²) and three checks; removed broken self-link and handwriting remarks; Problem 6-3 completed: interior is the permeable region, D = (µ0/µ)(m0/4π)√(4π/3), C = 2(µ-µ0)/(µ+2µ0) D/R³, B = 3µD/(µ+2µ0), interpretation, limits, axis B_r formulas; added a physical-quantities table  
+**Skipped:** none; correction to the review: with the physically consistent screened D the exterior dipole is reduced, m_eff = 3µ0 m0/(µ+2µ0), not enhanced (it is enhanced only if D is held fixed); the graph shows the consistent case  
+**New graphs:** 1 (Fig. 119a, axial B_r versus r/R for µ/µ0 = 1, 10, 100) · **New animations:** 0
+
 ### N3774
 
 Note: [[Steady currents, vector potentials, and magnetic multipoles|Steady currents, vector potentials, and magnetic multipoles]]  
@@ -478,6 +498,10 @@ A faithful but cluttered lecture transcription in which correct worked examples 
 - [Correctness] "The electron mass is of order $10^{-31}\,\unit{kg}$" understates it: $m_e=9.11\times10^{-31}\,\unit{kg}$, i.e. of order $10^{-30}\,\unit{kg}$; state the value.
 - [Example] "Hollow sphere": the note says the first attempt is wrong but never gives the answers; add $E_A=0$ (no enclosed charge), $E_B=\electric{k}(4.52\,\unit{nC})/r^2$ inward for $6<r<10\,\unit{cm}$, and $E_C=\electric{k}(8.04\,\unit{nC})/r^2$ outward using $Q_{\mathrm{outer}}=+12.57\,\unit{nC}$; similarly finish "Calculating the electric field" with $\electric{\vec E}_{\mathrm{net}}\approx(-8.50\,\hat\imath-2.84\,\hat\jmath)\times10^4\,\unit{N\,C^{-1}}$, $|\electric{E}|\approx8.96\times10^4\,\unit{N\,C^{-1}}$.
 - [Graph] Plot $E(r)$ for a uniformly charged sphere ($\electric{k}\electric{Q}r/R^3$ inside, $\electric{k}\electric{Q}/r^2$ outside) with $R=1$, $\electric{k}\electric{Q}=1$, $r\in[0,4]$, replacing the "schematic" handwritten sketch; optionally overlay the finite-line field $\electric{k}\electric{Q}/(x\sqrt{x^2+L^2/4})$ against the infinite-line $2\electric{k}\electric{\lambda}/x$ and point-charge $\electric{k}\electric{Q}/x^2$ limits for $L=1$, $x\in[0.05,5]$ on log–log axes.
+
+**Rewrite applied:** new TLDR and intro (removed schedule line); removed handwriting/transcription notes throughout and replaced them with physics statements; hollow sphere finished (Q_outer = 12.57 nC, E_A = 0, E_B inward with 4.52 nC, E_C outward with 8.04 nC, common-mistake note); rectangle field finished (-8.50 î - 2.84 ĵ) × 10⁴ N/C, 8.96 × 10⁴ N/C, 18°; added limits of the finite-line field, arc result in terms of Q, dipole torque, 1/r³ intuition, axis-vs-bisector comparison, separation 0.04 m force value; table rows for Q_outer, E_A-E_C, superposed fields, torque  
+**Skipped:** optional log-log overlay of finite line versus infinite line and point charge - the limits are stated in prose; log axes are not set up in the vault graph examples  
+**New graphs:** 1 (Fig. 2a, E(r) of a uniformly charged sphere, replacing the schematic description) · **New animations:** 0
 
 ### N3777
 

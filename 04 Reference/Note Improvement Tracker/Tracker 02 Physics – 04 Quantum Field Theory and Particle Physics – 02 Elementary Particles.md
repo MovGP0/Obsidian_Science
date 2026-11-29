@@ -143,7 +143,7 @@ The review found 129 possible errors or notation conflicts. 129 of them are veri
 
 ## Tracking table
 
-Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
+Legend: **Status** is Rewritten when the suggestions were applied to the note. **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
 
 | ID | Note | Status | Priority | Graph | Manim | Suggestions |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -160,10 +160,10 @@ Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and *
 | N3006 | [[1.2 The Photon (1900-1924)\|01 Historical Introduction to the Elementary Particles/1.2 The Photon (1900-1924)]] | Analyzed | medium | yes | no | [[#N3006\|View]] |
 | N3007 | [[1.3 Mesons (1934-1947)\|01 Historical Introduction to the Elementary Particles/1.3 Mesons (1934-1947)]] | Analyzed | medium | yes | no | [[#N3007\|View]] |
 | N3008 | [[1.4 Antiparticles (1930-1956)\|01 Historical Introduction to the Elementary Particles/1.4 Antiparticles (1930-1956)]] | Analyzed | medium | yes | yes | [[#N3008\|View]] |
-| N3009 | [[1.5 Neutrinos (1930-1962)\|01 Historical Introduction to the Elementary Particles/1.5 Neutrinos (1930-1962)]] | Analyzed | high | yes | no | [[#N3009\|View]] |
+| N3009 | [[1.5 Neutrinos (1930-1962)\|01 Historical Introduction to the Elementary Particles/1.5 Neutrinos (1930-1962)]] | Rewritten | high | yes | no | [[#N3009\|View]] |
 | N3010 | [[1.6 Strange Particles (1947-1960)\|01 Historical Introduction to the Elementary Particles/1.6 Strange Particles (1947-1960)]] | Analyzed | medium | no | no | [[#N3010\|View]] |
-| N3011 | [[1.7 The Eightfold Way (1961-1964)\|01 Historical Introduction to the Elementary Particles/1.7 The Eightfold Way (1961-1964)]] | Analyzed | high | yes | no | [[#N3011\|View]] |
-| N3012 | [[1.8 The Quark Model (1964)\|01 Historical Introduction to the Elementary Particles/1.8 The Quark Model (1964)]] | Analyzed | high | no | yes | [[#N3012\|View]] |
+| N3011 | [[1.7 The Eightfold Way (1961-1964)\|01 Historical Introduction to the Elementary Particles/1.7 The Eightfold Way (1961-1964)]] | Rewritten | high | yes | no | [[#N3011\|View]] |
+| N3012 | [[1.8 The Quark Model (1964)\|01 Historical Introduction to the Elementary Particles/1.8 The Quark Model (1964)]] | Rewritten | high | no | yes | [[#N3012\|View]] |
 | N3013 | [[1.9 The November Revolution and Its Aftermath (1974-1983)\|01 Historical Introduction to the Elementary Particles/1.9 The November Revolution and Its Aftermath (1974-1983)]] | Analyzed | medium | no | no | [[#N3013\|View]] |
 | N3014 | [[1.B References and Notes\|01 Historical Introduction to the Elementary Particles/1.B References and Notes]] | Analyzed | low | no | no | [[#N3014\|View]] |
 | N3015 | [[02 Physics/04 Quantum Field Theory and Particle Physics/02 Elementary Particles/01 Historical Introduction to the Elementary Particles/1.P Problems\|01 Historical Introduction to the Elementary Particles/1.P Problems]] | Analyzed | low | no | no | [[#N3015\|View]] |
@@ -190,18 +190,18 @@ Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and *
 | N3036 | [[4.3 Addition of Angular Momenta\|04 Symmetries/4.3 Addition of Angular Momenta]] | Analyzed | low | no | no | [[#N3036\|View]] |
 | N3037 | [[4.4 Spin 1-2\|04 Symmetries/4.4 Spin 1-2]] | Analyzed | low | no | yes | [[#N3037\|View]] |
 | N3038 | [[4.5 Flavor Symmetries\|04 Symmetries/4.5 Flavor Symmetries]] | Analyzed | medium | yes | no | [[#N3038\|View]] |
-| N3039 | [[4.6 Parity\|04 Symmetries/4.6 Parity]] | Analyzed | high | no | yes | [[#N3039\|View]] |
+| N3039 | [[4.6 Parity\|04 Symmetries/4.6 Parity]] | Rewritten | high | no | yes | [[#N3039\|View]] |
 | N3040 | [[4.7 Charge Conjugation\|04 Symmetries/4.7 Charge Conjugation]] | Analyzed | low | no | no | [[#N3040\|View]] |
 | N3041 | [[4.8 CP Violation\|04 Symmetries/4.8 CP Violation]] | Analyzed | medium | yes | yes | [[#N3041\|View]] |
 | N3042 | [[4.9 Time Reversal and the TCP Theorem\|04 Symmetries/4.9 Time Reversal and the TCP Theorem]] | Analyzed | medium | no | no | [[#N3042\|View]] |
 | N3043 | [[4.B References and Notes\|04 Symmetries/4.B References and Notes]] | Analyzed | low | no | no | [[#N3043\|View]] |
 | N3044 | [[02 Physics/04 Quantum Field Theory and Particle Physics/02 Elementary Particles/04 Symmetries/4.P Problems\|04 Symmetries/4.P Problems]] | Analyzed | low | no | no | [[#N3044\|View]] |
 | N3045 | [[5.1 The Schrödinger Equation for a Central Potential\|05 Bound States/5.1 The Schrödinger Equation for a Central Potential]] | Analyzed | medium | yes | no | [[#N3045\|View]] |
-| N3046 | [[5.10 Baryon Masses and Magnetic Moments\|05 Bound States/5.10 Baryon Masses and Magnetic Moments]] | Analyzed | high | yes | no | [[#N3046\|View]] |
-| N3047 | [[5.2 The Hydrogen Atom\|05 Bound States/5.2 The Hydrogen Atom]] | Analyzed | high | yes | no | [[#N3047\|View]] |
+| N3046 | [[5.10 Baryon Masses and Magnetic Moments\|05 Bound States/5.10 Baryon Masses and Magnetic Moments]] | Rewritten | high | yes | no | [[#N3046\|View]] |
+| N3047 | [[5.2 The Hydrogen Atom\|05 Bound States/5.2 The Hydrogen Atom]] | Rewritten | high | yes | no | [[#N3047\|View]] |
 | N3048 | [[5.3 Fine Structure\|05 Bound States/5.3 Fine Structure]] | Analyzed | low | no | no | [[#N3048\|View]] |
-| N3049 | [[5.3.1 The Relativistic Correction\|05 Bound States/5.3.1 The Relativistic Correction]] | Analyzed | high | no | no | [[#N3049\|View]] |
-| N3050 | [[5.3.2 Spin-Orbit Coupling\|05 Bound States/5.3.2 Spin-Orbit Coupling]] | Analyzed | high | yes | no | [[#N3050\|View]] |
+| N3049 | [[5.3.1 The Relativistic Correction\|05 Bound States/5.3.1 The Relativistic Correction]] | Rewritten | high | no | no | [[#N3049\|View]] |
+| N3050 | [[5.3.2 Spin-Orbit Coupling\|05 Bound States/5.3.2 Spin-Orbit Coupling]] | Rewritten | high | yes | no | [[#N3050\|View]] |
 | N3051 | [[5.4 The Lamb Shift\|05 Bound States/5.4 The Lamb Shift]] | Analyzed | medium | yes | no | [[#N3051\|View]] |
 | N3052 | [[5.5 Hyperfine Structure\|05 Bound States/5.5 Hyperfine Structure]] | Analyzed | medium | no | no | [[#N3052\|View]] |
 | N3053 | [[5.6 Positronium\|05 Bound States/5.6 Positronium]] | Analyzed | medium | yes | no | [[#N3053\|View]] |
@@ -226,7 +226,7 @@ Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and *
 | N3072 | [[7.6 Examples\|07 Quantum Electrodynamics/7.6 Examples]] | Analyzed | medium | no | no | [[#N3072\|View]] |
 | N3073 | [[7.7 Casimir's Trick and the Trace Theorems\|07 Quantum Electrodynamics/7.7 Casimir's Trick and the Trace Theorems]] | Analyzed | medium | no | no | [[#N3073\|View]] |
 | N3074 | [[7.8 Cross Sections and Lifetimes\|07 Quantum Electrodynamics/7.8 Cross Sections and Lifetimes]] | Analyzed | medium | yes | no | [[#N3074\|View]] |
-| N3075 | [[7.9 Renormalization\|07 Quantum Electrodynamics/7.9 Renormalization]] | Analyzed | high | yes | no | [[#N3075\|View]] |
+| N3075 | [[7.9 Renormalization\|07 Quantum Electrodynamics/7.9 Renormalization]] | Rewritten | high | yes | no | [[#N3075\|View]] |
 | N3076 | [[7.B References and Notes\|07 Quantum Electrodynamics/7.B References and Notes]] | Analyzed | low | no | no | [[#N3076\|View]] |
 | N3077 | [[02 Physics/04 Quantum Field Theory and Particle Physics/02 Elementary Particles/07 Quantum Electrodynamics/7.P Problems\|07 Quantum Electrodynamics/7.P Problems]] | Analyzed | low | no | no | [[#N3077\|View]] |
 | N3078 | [[8.1 Electron-Quark Interactions\|08 Electrodynamics of Quarks and Hadrons/8.1 Electron-Quark Interactions]] | Analyzed | low | no | no | [[#N3078\|View]] |
@@ -249,7 +249,7 @@ Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and *
 | N3095 | [[10.3 Decay of the Neutron\|10 Weak Interactions/10.3 Decay of the Neutron]] | Analyzed | medium | yes | no | [[#N3095\|View]] |
 | N3096 | [[10.4 Decay of the Pion\|10 Weak Interactions/10.4 Decay of the Pion]] | Analyzed | medium | yes | no | [[#N3096\|View]] |
 | N3097 | [[10.5 Charged Weak Interactions of Quarks\|10 Weak Interactions/10.5 Charged Weak Interactions of Quarks]] | Analyzed | medium | no | no | [[#N3097\|View]] |
-| N3098 | [[10.6 Neutral Weak Interactions\|10 Weak Interactions/10.6 Neutral Weak Interactions]] | Analyzed | high | yes | no | [[#N3098\|View]] |
+| N3098 | [[10.6 Neutral Weak Interactions\|10 Weak Interactions/10.6 Neutral Weak Interactions]] | Rewritten | high | yes | no | [[#N3098\|View]] |
 | N3099 | [[10.7 Electroweak Unification\|10 Weak Interactions/10.7 Electroweak Unification]] | Analyzed | low | no | no | [[#N3099\|View]] |
 | N3100 | [[10.7.1 Chiral Fermion States\|10 Weak Interactions/10.7.1 Chiral Fermion States]] | Analyzed | medium | yes | no | [[#N3100\|View]] |
 | N3101 | [[10.7.2 Weak Isospin and Hypercharge\|10 Weak Interactions/10.7.2 Weak Isospin and Hypercharge]] | Analyzed | low | yes | no | [[#N3101\|View]] |
@@ -264,7 +264,7 @@ Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and *
 | N3110 | [[11.6 Feynman Rules\|11 Gauge Theories/11.6 Feynman Rules]] | Analyzed | low | no | no | [[#N3110\|View]] |
 | N3111 | [[11.7 The Mass Term\|11 Gauge Theories/11.7 The Mass Term]] | Analyzed | medium | yes | yes | [[#N3111\|View]] |
 | N3112 | [[11.8 Spontaneous Symmetry-Breaking\|11 Gauge Theories/11.8 Spontaneous Symmetry-Breaking]] | Analyzed | medium | no | yes | [[#N3112\|View]] |
-| N3113 | [[11.9 The Higgs Mechanism\|11 Gauge Theories/11.9 The Higgs Mechanism]] | Analyzed | high | no | no | [[#N3113\|View]] |
+| N3113 | [[11.9 The Higgs Mechanism\|11 Gauge Theories/11.9 The Higgs Mechanism]] | Rewritten | high | no | no | [[#N3113\|View]] |
 | N3114 | [[11.B References and Notes\|11 Gauge Theories/11.B References and Notes]] | Analyzed | low | no | no | [[#N3114\|View]] |
 | N3115 | [[11.P Problems\|11 Gauge Theories/11.P Problems]] | Analyzed | low | no | no | [[#N3115\|View]] |
 | N3116 | [[Appendix A.0 The Dirac Delta Function\|91 Appendix A The Dirac Delta Function/Appendix A.0 The Dirac Delta Function]] | Analyzed | low | yes | yes | [[#N3116\|View]] |
@@ -452,6 +452,10 @@ Long and well narrated, but several physics claims are now wrong or outdated and
 - [Example] Evaluate (1.7) for free neutron decay: $E=(m_n^2-m_p^2+m_e^2)c^2/2m_n=1.293\,\unit{MeV}$, so $T_{\max}=0.782\,\unit{MeV}$; for tritium the endpoint is $18.6\,\unit{keV}$.
 - [Graph] Plot the allowed beta spectrum $N(T)\propto pE(T_0-T)^2$ for tritium ($T_0=18.6\,\unit{keV}$, ignoring the Fermi function) against the single spike that a two-body decay would give at $T_0$. Remove the BOM and convert CRLF to LF.
 
+**Rewrite applied:** editorial example callout evaluating (1.7) for neutron decay (E = 1.293 MeV, T_max = 0.782 MeV, proton recoil about 0.75 keV) and the tritium endpoint 18.6 keV; explanatory paragraph for the new figure; BOM check (none) and CRLF -> LF; TLDR updated; quantities table: m_n, m_p, T/T_0/T_max, p, N added, the symbol-less keV row replaced. Existing modern-status footnotes kept unchanged.  
+**Skipped:** none  
+**New graphs:** 1 (Fig. 1.6a, allowed tritium spectrum p E (T0-T)^2 normalized to its maximum near 3.8 keV versus the two-body line at 18.6 keV; Fermi function ignored; label moved after the harness check) · **New animations:** 0
+
 ### N3010
 
 Note: [[1.6 Strange Particles (1947-1960)|1.6 Strange Particles (1947-1960)]]  
@@ -477,6 +481,10 @@ The native octet and decuplet diagrams are a strong addition, but the decuplet h
 - [Graph] Plot decuplet mass (MeV) against strangeness $S=0,-1,-2,-3$ with the PDG points and a straight-line fit through the first three, extrapolated to $S=-3$ to show the $\Omega^-$ prediction.
 - [Structure] The Fig. 1.11 caption is a bold paragraph below the graph block; mark it as the graph's caption in the skill's caption format. Make the physical-quantities $c$ unit consistent with the other chapter notes (cm/s versus m/s). Remove the BOM and convert CRLF to LF.
 
+**Rewrite applied:** editorial example callout with the equal-spacing rule (PDG table, steps 152.6 and 148.8 MeV, predictions 1682/1684/1685 MeV versus measured 1672.45 +- 0.29 MeV, lifetime 0.821e-10 s and why the decay is weak); c unit changed to cm s^-1 to match 1.2, 1.4, 1.5 and 1.P; lifetime row added; TLDR updated; CRLF -> LF (no BOM present). Decuplet labels checked: all correct now (fixed in the earlier pass).  
+**Skipped:** [Structure] Fig. 1.11 caption reformatting: it is already a "**Fig. 1.11** ..." paragraph directly below the graph fence, which is the skill's caption format for Graphs blocks.  
+**New graphs:** 1 (Fig. 1.11a, decuplet mass versus strangeness with PDG points, least-squares line through S = 0, -1, -2 extrapolated (dashed) to 1685 MeV and the measured Omega- point; labels moved after the harness check) · **New animations:** 0
+
 ### N3012
 
 Note: [[1.8 The Quark Model (1964)|1.8 The Quark Model (1964)]]  
@@ -489,6 +497,10 @@ Quark diagrams and the decuplet and nonet tables are correct, but the claims abo
 - [Correctness] The nonet table pairs $u\bar u\to\pi^0$ and $d\bar d\to\eta$, which is wrong even with the later caveat; give the physical states $\pi^0=(u\bar u-d\bar d)/\sqrt2$, $\eta\approx(u\bar u+d\bar d-2s\bar s)/\sqrt6$, $\eta'\approx(u\bar u+d\bar d+s\bar s)/\sqrt3$, or write "mixtures" in the meson column.
 - [Correctness] The confinement paragraph ("crucial theoretical problem for the eighties ... solution may be at hand") and the DIS "not conclusive" remark are dated; add a callout that QCD is established, that lattice QCD shows a linearly rising quark potential, and that free-quark searches set tight limits.
 - [Manim] Animate a meson as a $q\bar q$ pair joined by a colour flux tube: pulling the quarks apart stretches the tube until it breaks into two $q\bar q$ pairs instead of freeing a quark, making confinement intuitive. Remove the BOM and convert CRLF to LF.
+
+**Rewrite applied:** paragraph on the flux-tube picture (string tension about 1 GeV/fm, breaking near 1 fm) after the confinement update note; manim animation of string breaking; sigma added to the table; TLDR updated; CRLF -> LF (no BOM present).  
+**Skipped:** none  
+**New graphs:** 0 · **New animations:** 1 (Fig. 1.12a, q-qbar pair with flux tube is pulled apart, the tube breaks into a new qbar-q pair, two mesons relax; about 12 s; ran to completion without errors in the manim-web 0.3.24 harness, final frame shows the two mesons)
 
 ### N3013
 
@@ -784,6 +796,10 @@ Good conceptual treatment of parity, helicity and intrinsic parity, but the cent
 - [Manim] Animate the cobalt nucleus with spin arrow and emitted electrons, then reflect it in a mirror: the spin (axial vector) flips while the electron momenta (polar vectors) do not, showing why an asymmetric emission pattern violates parity.
 - [Simplify] In the pion-decay paragraph, add a small sketch or sentence with explicit arrows: $\pi^-$ at rest, $\mu^-$ to the left with spin left, $\bar\nu_\mu$ to the right with spin right, so "opposite spins + opposite momenta = equal helicity" is visible.
 
+**Rewrite applied:** short paragraph after the Wu mirror argument that explains why the mirror flips the spin (axial, from rotation) but not the electron momentum (polar); explicit-arrow sentence in the pion-decay paragraph (mu- left with spin left, anti-nu right with spin right, so equal helicity); manim Fig. 4.8a; nuclear spin J added to the physical-quantities table  
+**Skipped:** none (electron direction in the Wu statement and the meson names were already corrected in the earlier pass)  
+**New graphs:** 0 · **New animations:** 1 (Fig. 4.8a, Co-60 nucleus with flattened rotation arrow, spin J and mostly downward electrons, dashed mirror, mirrored rotation, J flips from up to down while the electron arrows keep their direction, final text that the mirror process is not observed; ran to completion in the manim-web 0.3.24 harness, about 14 s)
+
 ### N3040
 
 Note: [[4.7 Charge Conjugation|4.7 Charge Conjugation]]  
@@ -866,6 +882,10 @@ The derivations are clear, but the note contains a swapped table row, a wrong pr
 - [Correctness] Experimental moments are 1981 values: current PDG gives $\Sigma^+=2.458\pm0.010$, $\Sigma^-=-1.160\pm0.025$, $\Xi^0=-1.250\pm0.014$, $\Xi^-=-0.6507\pm0.0025$, $\Lambda=-0.613$; also footnote "No decuplet moments have been measured" is outdated ($\mu_{\Omega^-}=-2.02\pm0.05\,\mu_N$).
 - [Graph] Dot plot of predicted versus measured values per baryon (Table 5.5 moments in $\mu_N$, $y\in[-2,3]$; Table 5.6 masses, $y\in[900,1700]$ MeV) to show the quality of the fit.
 
+**Rewrite applied:** dot plot of predicted versus current measured octet magnetic moments (y from -2 to 3 nuclear magnetons); dot plot of calculated versus observed octet and decuplet masses (y from 900 to 1700 MeV/c^2) with octet/decuplet divider; short lead-in sentences and captions that state the size of the deviations  
+**Skipped:** none  
+**New graphs:** 2 (Fig. 5.13a moments, Fig. 5.13b masses; checked in the JSXGraph harness) · **New animations:** 0
+
 ### N3047
 
 Note: [[5.2 The Hydrogen Atom|5.2 The Hydrogen Atom]]  
@@ -878,6 +898,10 @@ Clear overview of the hydrogen spectrum, but the Rydberg constant formula is dim
 - [Graph] Plot radial probability densities $r^2\lvert R_{nl}\rvert^2$ for $1s,2s,2p,3s,3p,3d$ versus $r/a\in[0,25]$ to make (5.28) concrete.
 - [Example] Add a worked Balmer-alpha line: $1/\lambda=R(1/4-1/9)$ gives $\lambda=656$ nm.
 - [Simplify] Note that (5.28) uses the old Laguerre convention $L^p_{q-p}$ of (5.30), which differs from the modern one in normalization, so readers comparing with current texts are not confused.
+
+**Rewrite applied:** note callout on the old Laguerre convention of (5.30) with the relation L(5.30) = q! L(modern) and the modern normalization factor; split the long paragraph after (5.30); to-scale energy-level graph with Lyman, Balmer and Paschen arrows and the H-alpha line; worked Balmer-alpha example (1/lambda = 5R/36, lambda = 656 nm, with the reduced-mass remark); radial-density graph r^2|R_nl|^2 for 1s to 3d with explanatory paragraph; R_nl added to the physical-quantities table  
+**Skipped:** none  
+**New graphs:** 2 (Fig. 5.1a energy levels and series, Fig. 5.1b radial densities for r/a in [0, 25]; normalization of all six densities checked numerically; checked in the JSXGraph harness) · **New animations:** 0
 
 ### N3048
 
@@ -900,6 +924,10 @@ Short, clear derivation, but the final result has the wrong power of $n$.
 - [Example] Show the intermediate step $E_n^2-2E_n\langle V\rangle+\langle V^2\rangle=\alpha^4m^2c^4\left[\frac{1}{(l+1/2)n^3}-\frac{3}{4n^4}\right]$ so readers can verify (5.42).
 - [Structure] The note lacks the source_pdf/source_page frontmatter that sibling notes carry; add it for consistency.
 
+**Rewrite applied:** source_pdf, source_page 152, pdf_page 160 frontmatter; short motivating paragraph (v about alpha c, first-order perturbation theory); intermediate step with E_n^2, <V>, <V^2> and the bracket alpha^4 m^2 c^4 [1/((l+1/2) n^3) - 3/(4 n^4)] before (5.42) (verified by hand); more specific TLDR  
+**Skipped:** none  
+**New graphs:** 0 · **New animations:** 0
+
 ### N3050
 
 Note: [[5.3.2 Spin-Orbit Coupling|5.3.2 Spin-Orbit Coupling]]  
@@ -912,6 +940,10 @@ Good physical explanation with a native level diagram, but the combined fine-str
 - [Graph] Redraw Fig. 5.2 to scale for $n=2,3$ using (5.52) (shifts in units of $\alpha^4mc^2$), or add a small plot of $\Delta E_{\mathrm{fs}}$ versus $j$ for $n=1\ldots4$; the current diagram is admittedly not to scale (the n=4 shift is drawn larger than the n=2 shift).
 - [Example] Add the numerical $n=2$ splitting: $E(2P_{3/2})-E(2P_{1/2})=\alpha^4mc^2/32=4.5\times10^{-5}$ eV (10.9 GHz).
 - [Intuition] Explain in one sentence why the Thomas factor 1/2 appears (rotating rest frame of the accelerated electron) before quoting (5.47).
+
+**Rewrite applied:** one-sentence physical explanation of the Thomas factor 1/2 (non-collinear boosts contain a rotation; the electron rest frame rotates and cancels half the precession); worked n = 2 example (-5/128 and -1/128 alpha^4 mc^2, splitting alpha^4 mc^2/32 = 4.53e-5 eV, 10.9 GHz); log-scale plot of -Delta E_fs versus j for n = 1..4 from (5.52); also added source_pdf/source_page 153/pdf_page 161 frontmatter for consistency with 5.3.1; E, Delta E and h added to the physical-quantities table  
+**Skipped:** redraw of Fig. 5.2 to scale (chose the suggested alternative plot of Delta E_fs versus j instead; the existing native level diagram is kept unchanged)  
+**New graphs:** 1 (Fig. 5.2a; checked in the JSXGraph harness) · **New animations:** 0
 
 ### N3051
 
@@ -1223,6 +1255,10 @@ The renormalization argument and the numbers ((7.181), (7.186), (7.188), the $6\
 - [Intuition] Point 2: add the physical picture: virtual pairs act as a polarizable dielectric, so at large distance (small $|q^2|$) the charge is screened and $\alpha(0)\approx1/137.036$, while probing closer (large $|q^2|$) sees more of the bare charge, hence $\alpha$ grows.
 - [Links] Dead superscripts `<sup>7</sup>` and `<sup>8</sup>` should link to \[\[7.B References and Notes\]\]; "Chapter 2" and "Chapter 6" should link to the corresponding notes; "Section 7.6" should link to \[\[7.6 Examples\]\].
 
+**Rewrite applied:** replaced the raster Fig. 7.11 embed with a native log-x plot of f(x) (closed form checked against numerical integration), x/5, ln x and the true asymptote ln x - 5/3; new running-coupling plot 1/alpha(q^2) for -q^2/m^2c^2 from 1e-2 to 1e11 with the Problem 7.41 point (6e-6) and the electron-loop-only value at the Z mass, plus the remark that the measured 1/alpha about 128 includes muon, tau and quark loops; dummy variable x in (7.178)-(7.179) renamed to kappa^2 with a note on the suppressed c factors and the meaning of x in (7.180); dielectric-screening intuition in point 2; links for superscripts 7 and 8 to \[\[7.B References and Notes\]\], Chapter 2 (both mentions) to \[\[2.3 Quantum Chromodynamics (QCD)\]\], Chapter 6 to \[\[6.6 Higher-Order Diagrams\]\], Section 7.6 to \[\[7.6 Examples\]\]; kappa^2 added to the table; TLDR updated  
+**Skipped:** none (the Dirac-equation line was already correct)  
+**New graphs:** 2 (Fig. 7.11 native replacement, Fig. 7.11a running coupling; checked in the JSXGraph harness). The PNG elementary-particles-fig-7-11-source-plot.png stays on disk in Attachements but is no longer embedded. · **New animations:** 0
+
 ### N3076
 
 Note: [[7.B References and Notes|7.B References and Notes]]  
@@ -1504,6 +1540,10 @@ The long derivations are well transcribed and mostly correct (10.100–10.117 ve
 - [Simplify] Between (10.109) and (10.110), give the CM dot products $p_1\cdot p_3=(E/c)^2(1-\cos\theta)$ and $p_1\cdot p_4=(E/c)^2(1+\cos\theta)$, which produce $(1+\cos^2\theta)$ and $-8\cos\theta$.
 - [Correctness] The Fig. 10.6 caption says "The neutrino enters from the left", but the reaction is $\bar\nu_\mu+e^-$; write "antineutrino".
 
+**Rewrite applied:** CM dot products p1.p3 = p2.p4 = (E/c)^2(1 - cos theta), p1.p4 = p2.p3 = (E/c)^2(1 + cos theta) between (10.109) and (10.110), with the two combinations that give (1 + cos^2 theta) and -8 cos theta and a remark on the forward-backward asymmetry; log-scale plot of the ratio (10.116) for 2E from 10 to 150 GeV with the (10.117) approximation; corrected two numbers: at 2E = M_Z c^2/2 the full ratio (10.116) is 1/72 = 1.4 % (the "less than 1 %" came from the rough form (10.117)), and (10.118) with M_Z c^2 = 91.19 GeV and 2.5 GeV gives about 170, not 200; three-momenta row added to the table  
+**Skipped:** optional angular-distribution plot of (10.111) (the dot-product step now explains the asymmetry term; another figure would add little); other outdated experimental statements were not in the suggestions  
+**New graphs:** 1 (Fig. 10.10a; checked in the JSXGraph harness, the Z peak renders at about 166) · **New animations:** 0
+
 ### N3099
 
 Note: [[10.7 Electroweak Unification|10.7 Electroweak Unification]]  
@@ -1669,6 +1709,10 @@ The narrative is clear and the mass (11.132) is correct, but the key bilinear te
 - [Correctness] Outdated statements: "the Higgs particle has never been seen" (discovered at the LHC in 2012, $m_H\approx125$ GeV); the SSC footnote (the project was cancelled in 1993); and the Yukawa footnote "only when the Higgs is found" (its couplings to $t$, $b$, $\tau$, and $\mu$ are now measured). Add a modern note.
 - [Intuition] Add a degree-of-freedom count before and after the gauge choice: $2+2$ (complex scalar plus massless vector) equals $1+3$ (Higgs plus massive vector).
 - [Simplify] After (11.131), group the terms by role (free fields, mass terms, bilinear mixing, interactions) and point out that the $\frac12(q\mu/\lambda\hbar c)^2A^2$ term comes from $|iqA\,v/\hbar c|^2$ with $v=\mu/\lambda$.
+
+**Rewrite applied:** added a note callout after the mass discussion that groups the terms of (11.131) by role (free fields, mass terms, bilinear mixing, interactions, constant) and derives the A² mass term from ½|iqA v/ħc|² with v = μ/λ, matches it to the Proca term to recover (11.132), and shows that the mixing term (11.133) is real; added a degree-of-freedom table (2+2 = 1+3) after the "ate the Goldstone boson" paragraph; fixed "the field μ/λ picks up a constant [(eq. (11.130)]" to "φ₁ picks up the constant μ/λ [eq. (11.130)]"; added v to the physical-quantities table (the bilinear term was already real and the experimental-status note was already present)  
+**Skipped:** none  
+**New graphs:** 0 · **New animations:** 0
 
 ### N3114
 

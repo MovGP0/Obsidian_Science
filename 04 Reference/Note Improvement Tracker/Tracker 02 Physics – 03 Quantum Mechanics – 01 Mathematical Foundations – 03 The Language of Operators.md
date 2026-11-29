@@ -16,7 +16,7 @@ The review found 2 possible errors or notation conflicts. 2 of them are verified
 
 ## Tracking table
 
-Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
+Legend: **Status** is Rewritten when the suggestions were applied to the note. **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
 
 | ID | Note | Status | Priority | Graph | Manim | Suggestions |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -44,7 +44,7 @@ Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and *
 | N1882 | [[02 The Canonical Commutation Relation\|10 Commutators and Operator Algebra/02 The Canonical Commutation Relation]] | Analyzed | low | no | no | [[#N1882\|View]] |
 | N1883 | [[03 Compatible Operators\|10 Commutators and Operator Algebra/03 Compatible Operators]] | Analyzed | low | no | no | [[#N1883\|View]] |
 | N1884 | [[02 Physics/03 Quantum Mechanics/01 Mathematical Foundations/03 The Language of Operators/10 Commutators and Operator Algebra/04 The Uncertainty Principle\|10 Commutators and Operator Algebra/04 The Uncertainty Principle]] | Analyzed | low | no | no | [[#N1884\|View]] |
-| N1885 | [[05 Creation and Annihilation Operators\|10 Commutators and Operator Algebra/05 Creation and Annihilation Operators]] | Analyzed | high | yes | yes | [[#N1885\|View]] |
+| N1885 | [[05 Creation and Annihilation Operators\|10 Commutators and Operator Algebra/05 Creation and Annihilation Operators]] | Rewritten | high | yes | yes | [[#N1885\|View]] |
 | N1886 | [[02 Physics/03 Quantum Mechanics/01 Mathematical Foundations/03 The Language of Operators/10 Commutators and Operator Algebra/06 Common Errors\|10 Commutators and Operator Algebra/06 Common Errors]] | Analyzed | low | no | no | [[#N1886\|View]] |
 | N1887 | [[02 Physics/03 Quantum Mechanics/01 Mathematical Foundations/03 The Language of Operators/10 Commutators and Operator Algebra/07 Chapter Summary\|10 Commutators and Operator Algebra/07 Chapter Summary]] | Analyzed | low | no | no | [[#N1887\|View]] |
 | N1888 | [[02 Physics/03 Quantum Mechanics/01 Mathematical Foundations/03 The Language of Operators/10 Commutators and Operator Algebra/08 Exercises\|10 Commutators and Operator Algebra/08 Exercises]] | Analyzed | low | no | no | [[#N1888\|View]] |
@@ -326,6 +326,10 @@ The commutator calculation is correct, but the Hamiltonian factorization and the
 - [Graph] Plot $V(x)=\tfrac12x^2$ in units of $\hbar\omega$ and $\sqrt{\hbar/(m\omega)}$ for $x\in[-3,3]$ with horizontal lines at $E_n=n+\tfrac12$, $n=0,\dots,4$, and $\hat a^\dagger$/$\hat a$ arrows between neighbouring levels.
 - [Manim] Animate a marker stepping up and down the equally spaced ladder as $\hat a^\dagger$ and $\hat a$ are applied, stopping at $n=0$ where $\hat a|0\rangle=0$, to show termination and the zero-point energy.
 - [Simplify] Replace the two "The source..." notes with direct statements; readers cannot see the source.
+
+**Rewrite applied:** added Strategy and Assumptions sections; inverse relations for x and p; full derivation of a†a = H/(ħω) − 1/2 showing where the −1/2 comes from; number operator; [N,a] = −a and [N,a†] = a†; ladder action, norm ||a|n>||² = n ≥ 0, termination at a|0> = 0, integer n; normalized ladder action a|n> = √n|n−1>, a†|n> = √(n+1)|n+1>; replaced both "The source..." notes with direct statements; updated TLDR and quantity table (V)  
+**Skipped:** none  
+**New graphs:** 1 (Fig. 10.2, potential with levels n = 0..4 and a/a† arrows) · **New animations:** 1 (Fig. 10.3, marker going up and down the ladder, stopping at a|0> = 0, with zero-point energy)
 
 ### N1886
 

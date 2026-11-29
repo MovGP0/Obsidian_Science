@@ -3,9 +3,16 @@ title: "Advanced stellar burning, polytropes, and compact stars"
 ---
 
 > [!TLDR]
-> Follow helium and later burning stages, then use polytropic structure and degeneracy pressure to describe compact stars.
+> After hydrogen, a star burns helium, carbon, neon, oxygen and silicon at increasing temperatures until neutrino losses dominate. Electron degeneracy pressure then supports the core as a polytrope, and the relativistic limit gives the Chandrasekhar mass of about $1.46\,(2/\mu_e)^2\,\mechanical{M}_\odot$.
 
 ## Worked lecture material
+
+This note follows one line of argument:
+
+1. Each burning stage needs a higher temperature, because heavier nuclei have higher Coulomb barriers. Each stage releases less energy per unit mass and lasts a shorter time.
+2. At high temperatures, neutrinos carry away energy faster than photons. This makes the late stages very short.
+3. When the core cannot burn further, it contracts until electron degeneracy pressure supports it.
+4. Degenerate matter has a polytropic equation of state $\mechanical{P}=K\mechanical{\rho}^{\thermal{\gamma}}$. The Lane–Emden equation then gives the structure, and the relativistic case gives a maximum mass, the Chandrasekhar mass.
 
 The boxed reaction gives oxygen-15 as the product of proton capture on nitrogen-14. It supplies the corrected product for the last line on [[Thermonuclear rates and hydrogen-burning chains#CNO cycles|the section on CNO cycles]].
 
@@ -51,8 +58,6 @@ $$
 The prefactor is reproduced as written. Its dimensions do not give the number density on the left.
 
 The opening line gives $\energy{Q}=\quantity{7.4}{MeV}$.
-
-The handwritten year is 2018, although nearby lectures are dated 2019. The opening aside mentions a paper with Tajima and “frustrating conservation.”
 
 Two alpha particles form beryllium-8. Further captures give carbon-12 and oxygen-16. The beryllium-8 state is labeled excited, with an arrow pointing back toward the two-alpha state and a lifetime of about $\quantity{10^{-16}}{s}$. Forming beryllium-8 is endothermic and takes about $\quantity{92}{keV}$.
 
@@ -127,11 +132,15 @@ $$
 \gamma+e^-\longrightarrow e^-+\bar{\nu}_e+\nu_e+\gamma.
 $$
 
+> [!note]
+> Neutrino bremsstrahlung is usually written $e^-+(Z,A)\to e^-+(Z,A)+\nu_e+\bar{\nu}_e$. An electron scatters in the Coulomb field of a nucleus and emits a neutrino pair instead of a photon. The line in the notes has a photon in the initial and final state, which does not describe this process.
+
+Why do neutrino losses matter? Photons diffuse out of a star in about $10^4$–$10^5$ years. Neutrinos leave directly. In the late burning stages, the neutrino luminosity is much larger than the photon luminosity. The star must burn its fuel faster to replace this loss.
 The notes give a neutrino luminosity $\energy{L}_\nu\simeq5\times10^{12}\energy{L}_\odot$ and point from it to an underlined duration of two days.
 
 ##### Polytropes and compact objects
 
-The notes connect loss of heat with contraction. Electron capture is written
+When the core runs out of fuel, what supports it? The notes connect loss of heat with contraction. Electron capture is written
 
 $$
 e^-+{}^{56}\mathrm{Fe}\longrightarrow{}^{56}Y+\nu_e,
@@ -139,7 +148,7 @@ $$
 
 where the underlined $Y$ stands for the product nucleus. The notes give $\mechanical{M}\leq10.5\mechanical{M}_\odot$ and compare this value with $9\mechanical{M}_\odot$ in Hansen.
 
-The page gives the Heisenberg uncertainty relation, with an aside marked “Joke,” and then uses an order-of-magnitude estimate.
+The page gives the Heisenberg uncertainty relation and then uses an order-of-magnitude estimate. Idea: an electron confined in a box of size $\Delta\mechanical{x}$ has a momentum of at least $\hbar/\Delta\mechanical{x}$. When this quantum momentum is larger than the thermal momentum, the gas is degenerate, and its pressure does not depend on temperature.
 
 $$
 \Delta\mechanical{x}\,\Delta\mechanical{p}\geq\frac{\hbar}{2},
@@ -208,7 +217,7 @@ $$
 > [!note]
 > The intermediate line in the source omits $\mechanical{\rho}$ from $a^{-3}=\mechanical{\rho}/\mechanical{m}_p$. The preceding pressure expression gives $3\mechanical{m}_e$ in the denominator, while the box gives $2\mechanical{m}_e$.
 
-The margin reads “Worst time of year…” The notes then express the density in terms of particle, nucleus, and electron counts.
+The notes then express the density in terms of particle, nucleus, and electron counts.
 
 $$
 \mechanical{\rho}
@@ -225,7 +234,7 @@ The notes give $\mu_e$ as the mean mass in atomic mass units per free electron. 
 | --- | --- | --- | --- |
 | Ionized hydrogen | $0.5$ | $1$ | $1$ |
 | Ionized helium | $1.33$ | $4$ | $2$ |
-| Fully ionized iron-56 | $56/27pprox2.07$ | $56$ | $56/26pprox2.15$ |
+| Fully ionized iron-56 | $56/27\approx2.07$ | $56$ | $56/26\approx2.15$ |
 
 The first Fermi–Dirac pressure line is written
 
@@ -378,6 +387,42 @@ The sketch compares $n=3/2$ and $n=3$. It gives $z_{3/2}=3.7$ for the first zero
 
 ![[Kyle Kabasares - Stellar Astrophysics - Lane-Emden solutions.png|**Fig. 24** Lane–Emden solution sketches for polytropic indices 3/2 and 3]]
 
+Fig. 25 shows numerical and analytic solutions. All start at $\omega=1$ with zero slope at the center. A larger index $n$ gives a softer equation of state and a more centrally concentrated star, so $\omega$ falls more slowly in the outer part and reaches zero farther out. The exact first zeros are $z_{3/2}=3.654$ and $z_3=6.897$. The analytic cases are $\omega=1-z^2/6$ for $n=0$ (zero at $\sqrt6\approx2.449$), $\omega=\sin z/z$ for $n=1$ (zero at $\pi$) and $\omega=(1+z^2/3)^{-1/2}$ for $n=5$, which never reaches zero.
+
+```graph
+bounds: [-0.9, 1.13, 10.4, -0.17]
+height: 420
+width: 700
+drag: false
+showNavigation: false
+keepAspectRatio: false
+defaultAxes:
+  x:
+    withLabel: false
+  y:
+    withLabel: false
+elements: [
+  {type: functiongraph, def: [f:1-x**2/6, 0, 2.449], att: {strokeColor: '#9ca3af', strokeWidth: 3}},
+  {type: functiongraph, def: [f:sin(x)/x, 0.0001, 3.1416], att: {strokeColor: '#0f766e', strokeWidth: 3}},
+  {type: curve, def: [[0.000, 0.091, 0.183, 0.274, 0.365, 0.457, 0.548, 0.639, 0.731, 0.822, 0.913, 1.005, 1.096, 1.187, 1.279, 1.370, 1.462, 1.553, 1.644, 1.736, 1.827, 1.918, 2.010, 2.101, 2.192, 2.284, 2.375, 2.466, 2.558, 2.649, 2.740, 2.832, 2.923, 3.014, 3.106, 3.197, 3.288, 3.380, 3.471, 3.562, 3.654], [1.0000, 0.9986, 0.9945, 0.9876, 0.9780, 0.9658, 0.9510, 0.9339, 0.9145, 0.8929, 0.8693, 0.8438, 0.8167, 0.7880, 0.7580, 0.7269, 0.6949, 0.6620, 0.6286, 0.5948, 0.5607, 0.5265, 0.4924, 0.4585, 0.4249, 0.3918, 0.3593, 0.3275, 0.2964, 0.2662, 0.2368, 0.2085, 0.1811, 0.1548, 0.1295, 0.1053, 0.0822, 0.0601, 0.0391, 0.0190, 0.0000]], att: {strokeColor: '#b45309', strokeWidth: 3}},
+  {type: curve, def: [[0.000, 0.172, 0.345, 0.517, 0.690, 0.862, 1.035, 1.207, 1.379, 1.552, 1.724, 1.897, 2.069, 2.241, 2.414, 2.586, 2.759, 2.931, 3.104, 3.276, 3.448, 3.621, 3.793, 3.966, 4.138, 4.311, 4.483, 4.655, 4.828, 5.000, 5.173, 5.345, 5.517, 5.690, 5.862, 6.035, 6.207, 6.380, 6.552, 6.724, 6.897], [1.0000, 0.9951, 0.9805, 0.9571, 0.9260, 0.8885, 0.8463, 0.8007, 0.7532, 0.7050, 0.6571, 0.6102, 0.5649, 0.5217, 0.4807, 0.4421, 0.4059, 0.3721, 0.3406, 0.3113, 0.2840, 0.2587, 0.2352, 0.2134, 0.1932, 0.1743, 0.1567, 0.1404, 0.1251, 0.1108, 0.0974, 0.0849, 0.0731, 0.0621, 0.0516, 0.0418, 0.0325, 0.0237, 0.0154, 0.0075, 0.0000]], att: {strokeColor: '#1f4e8c', strokeWidth: 3}},
+  {type: functiongraph, def: [f:1/sqrt(1+x**2/3), 0, 10], att: {strokeColor: '#6a3d9a', strokeWidth: 3}},
+  {type: point, def: [3.654, 0], att: {size: 3, fixed: true, withLabel: false, fillColor: '#b45309', strokeColor: '#b45309'}},
+  {type: point, def: [6.897, 0], att: {size: 3, fixed: true, withLabel: false, fillColor: '#1f4e8c', strokeColor: '#1f4e8c'}},
+  {type: text, def: [3.75, 0.07, 'z = 3.65'], att: {fixed: true, fontSize: 14, anchorX: 'left', anchorY: 'middle', strokeColor: '#b45309'}},
+  {type: text, def: [6.95, 0.07, 'z = 6.90'], att: {fixed: true, fontSize: 14, anchorX: 'left', anchorY: 'middle', strokeColor: '#1f4e8c'}},
+  {type: text, def: [7.6, 0.98, 'n = 0'], att: {fixed: true, fontSize: 15, anchorX: 'left', anchorY: 'middle', strokeColor: '#6b7280'}},
+  {type: text, def: [7.6, 0.89, 'n = 1'], att: {fixed: true, fontSize: 15, anchorX: 'left', anchorY: 'middle', strokeColor: '#0f766e'}},
+  {type: text, def: [7.6, 0.80, 'n = 3/2'], att: {fixed: true, fontSize: 15, anchorX: 'left', anchorY: 'middle', strokeColor: '#b45309'}},
+  {type: text, def: [7.6, 0.71, 'n = 3'], att: {fixed: true, fontSize: 15, anchorX: 'left', anchorY: 'middle', strokeColor: '#1f4e8c'}},
+  {type: text, def: [7.6, 0.62, 'n = 5'], att: {fixed: true, fontSize: 15, anchorX: 'left', anchorY: 'middle', strokeColor: '#6a3d9a'}},
+  {type: text, def: [5.2, -0.11, 'z'], att: {fixed: true, fontSize: 16, anchorX: 'middle', anchorY: 'middle'}},
+  {type: text, def: [-0.8, 1.08, 'ω'], att: {fixed: true, fontSize: 16, anchorX: 'left', anchorY: 'middle'}}
+]
+```
+
+**Fig. 25** Lane–Emden solutions $\omega(z)$ for $n=0$, $1$, $3/2$, $3$ and $5$ on $0\le z\le10$. The marked first zeros $z_{3/2}=3.65$ and $z_3=6.90$ give the stellar surface for the nonrelativistic and the relativistic degenerate gas. The $n=5$ solution has no zero.
+
 The central density scales as
 
 $$
@@ -404,7 +449,7 @@ $$
 \propto\mechanical{R}^{(3-n)/(1-n)}.
 $$
 
-Thus $\mechanical{M}\propto\mechanical{R}^{-3}$ for $n=3/2$. For $n=3$, the mass is constant. The notes write the limiting mass as follows.
+Thus $\mechanical{M}\propto\mechanical{R}^{-3}$ for $n=3/2$: a more massive white dwarf is smaller. For $n=3$, the exponent is zero, so the mass does not depend on the radius. Only one mass is possible. Physically, a white dwarf moves from the $n=3/2$ case to the $n=3$ case as its mass increases, because the electrons become relativistic at high density. The radius then decreases to zero at a finite mass, the Chandrasekhar mass. The notes write the limiting mass as follows.
 
 $$
 \mechanical{M}
@@ -416,6 +461,34 @@ $$
 
 > [!note]
 > The denominator under $\hbar c$ resembles $a$ in the handwriting. It is read as $\mechanical{G}$ from the mass dimensions. The source writes the coefficient as $(3\pi)^{3/2}/2$ and the composition factor without the square. The correct coefficient is $\sqrt{3\pi}/2$, and the mass scales as $\mu_e^{-2}$.
+
+Fig. 26 shows the mass–radius relation of cold white dwarfs with $\mu_e=2$. It uses the approximation of Nauenberg (1972), $\mechanical{R}\approx0.0112\,\mechanical{R}_\odot\left[(\mechanical{M}/\mechanical{M}_{\mathrm{Ch}})^{-2/3}-(\mechanical{M}/\mechanical{M}_{\mathrm{Ch}})^{2/3}\right]^{1/2}$, which joins the two limits. At low mass, it follows the nonrelativistic law $\mechanical{R}\propto\mechanical{M}^{-1/3}$. Near $\mechanical{M}_{\mathrm{Ch}}$, the radius goes to zero.
+
+```graph
+bounds: [-0.2, 3.25, 1.68, -0.38]
+height: 400
+width: 640
+drag: false
+showNavigation: false
+keepAspectRatio: false
+defaultAxes:
+  x:
+    withLabel: false
+  y:
+    withLabel: false
+elements: [
+  {type: functiongraph, def: [f:1.12*(x/1.44)**(-1/3), 0.1, 1.6], att: {strokeColor: '#9ca3af', strokeWidth: 2, dash: 2}},
+  {type: functiongraph, def: [f:1.12*sqrt((x/1.44)**(-2/3)-(x/1.44)**(2/3)), 0.1, 1.44], att: {strokeColor: '#1f4e8c', strokeWidth: 3}},
+  {type: line, def: [[1.44, 0], [1.44, 3.0]], att: {straightFirst: false, straightLast: false, dash: 2, strokeColor: '#b22222', strokeWidth: 1.5, fixed: true}},
+  {type: text, def: [1.42, 2.75, 'Chandrasekhar mass 1.44 M☉'], att: {fixed: true, fontSize: 14, anchorX: 'right', anchorY: 'middle', strokeColor: '#b22222'}},
+  {type: text, def: [0.55, 1.95, 'nonrelativistic: R ∝ M^{−1/3}'], att: {fixed: true, fontSize: 14, anchorX: 'left', anchorY: 'middle', strokeColor: '#6b7280'}},
+  {type: text, def: [0.3, 0.55, 'full relation'], att: {fixed: true, fontSize: 14, anchorX: 'left', anchorY: 'middle', strokeColor: '#1f4e8c'}},
+  {type: text, def: [0.8, -0.25, 'M / M☉'], att: {fixed: true, fontSize: 16, anchorX: 'middle', anchorY: 'middle'}},
+  {type: text, def: [0.03, 3.13, 'R (10⁻² R☉)'], att: {fixed: true, fontSize: 16, anchorX: 'left', anchorY: 'middle'}}
+]
+```
+
+**Fig. 26** Radius of a cold white dwarf with $\mu_e=2$ against its mass, in the approximation of Nauenberg (1972) (solid line). The dashed curve is the nonrelativistic polytrope law $\mechanical{R}\propto\mechanical{M}^{-1/3}$, normalized to the same low-mass limit. The radius goes to zero at the Chandrasekhar mass $\mechanical{M}_{\mathrm{Ch}}\approx\quantity{1.44}{M_\odot}$.
 
 The page labels C, O, and He with $\mu_e=2$ and remarks that something happens if the mass exceeds the limit. It gives $\mechanical{M}=5.73\mechanical{M}_\odot$ for $\mu_e=1$ and adds “GR is needed.” The corrected formula gives $\mechanical{M}\approx5.83\mechanical{M}_\odot$ for $\mu_e=1$.
 
@@ -430,6 +503,8 @@ $$
 
 > [!note]
 > With the mass and radius written on the page, $\mechanical{G}\mechanical{M}/(\mechanical{R}c^2)\approx0.15$. The expression with the factor of two is approximately $0.30$.
+
+A compactness of this size means that Newtonian gravity is no longer accurate. This is why neutron stars need general relativity.
 
 ## Source
 
@@ -493,4 +568,6 @@ Kyle Kabasares, *Stellar Astrophysics (Physics 241B, UC Irvine 2019)*.
 | $\omega$ | 1 | Lane–Emden variable | The dimensionless function with $\mechanical{\rho}=\mechanical{\rho}_c\omega^n$. |
 | $\mechanical{\ell}$ | $\unit{m}$ | Polytropic length scale | The factor that converts the Lane–Emden coordinate to radius. |
 | $z$, $z_n$ | 1 | Lane–Emden coordinate | The dimensionless radius and its value at the first zero of $\omega$. |
-| $\mechanical{R}$ | $\unit{m}$ | Stellar radius | The radius of the star. |
+| $\mechanical{R}$ | $\unit{m}$ | Stellar radius | The radius of the star or of the white dwarf. |
+| $\mechanical{R}_\odot$ | $\unit{m}$ | Solar radius | The radius of the Sun, used as the unit in the white dwarf mass–radius relation. |
+| $\mechanical{M}_{\mathrm{Ch}}$ | $\unit{kg}$ | Chandrasekhar mass | The maximum mass of a white dwarf supported by electron degeneracy pressure. |

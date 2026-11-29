@@ -83,7 +83,7 @@ $$
 
 Each input at time $s$ evolves for the remaining time $t-s$. Diagonalization computes the exponential when there is an eigenbasis. The formula also applies to a defective matrix because its exponential is defined by the power series. In the scalar test case $A=-1$, $g(t)=1$, and $x(0)=0$, the integral gives $1-e^{-t}$, which satisfies the equation and the initial value.
 
-Source material from Kyle Kabasares’s UC Merced notes. [[Higher-order equations and initial-value data#Variation of parameters formula|Math 125]], [[Linearization, phase portraits, and nonlinear maps#Linearize the predator–prey equations|Math 150]].
+Source material from Kyle Kabasares’s UC Merced notes. [[Higher-order equations and initial-value data#Variation of parameters|Math 125]], [[Linearization, phase portraits, and nonlinear maps#Linearization near an equilibrium|Math 150]].
 
 ## Practice
 

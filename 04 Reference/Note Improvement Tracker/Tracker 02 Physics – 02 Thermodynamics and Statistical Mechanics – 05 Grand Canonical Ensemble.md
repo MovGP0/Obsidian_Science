@@ -21,7 +21,7 @@ The review found 7 possible errors or notation conflicts. 7 of them are verified
 
 ## Tracking table
 
-Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
+Legend: **Status** is Rewritten when the suggestions were applied to the note. **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
 
 | ID | Note | Status | Priority | Graph | Manim | Suggestions |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -59,7 +59,7 @@ Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and *
 | N1365 | [[05.02 Langmuir Heat Capacity at Fixed Chemical Potential\|99 Exercises/05.02 Langmuir Heat Capacity at Fixed Chemical Potential]] | Analyzed | low | yes | no | [[#N1365\|View]] |
 | N1366 | [[05.03 Particle Fluctuations in a Dilute van der Waals Gas\|99 Exercises/05.03 Particle Fluctuations in a Dilute van der Waals Gas]] | Analyzed | low | yes | no | [[#N1366\|View]] |
 | N1367 | [[05.04 BET Multilayer Adsorption\|99 Exercises/05.04 BET Multilayer Adsorption]] | Analyzed | low | yes | no | [[#N1367\|View]] |
-| N1368 | [[Grand potentials, exchange symmetry, and occupation numbers\|Grand potentials, exchange symmetry, and occupation numbers]] | Analyzed | high | yes | no | [[#N1368\|View]] |
+| N1368 | [[Grand potentials, exchange symmetry, and occupation numbers\|Grand potentials, exchange symmetry, and occupation numbers]] | Rewritten | high | yes | no | [[#N1368\|View]] |
 
 ## Suggestions
 
@@ -424,3 +424,7 @@ Lecture transcription with correct grand-canonical derivations and a correct dil
 - [Structure] Split or reorder: the rotor exercise and the repeated spin-½ material belong with \[\[Classical canonical gases and spin magnetization\]\]; keep this note focused on grand potential, ideal gas, Bose/Fermi occupations, and exchange symmetry.
 - [Links] Link the Bose and Fermi derivations to \[\[06.06.01 Derivation\]\] and \[\[06.07.01 Derivation\]\], and the exchange-symmetry section to \[\[06.01.02 Consequences for the Wavefunction\]\].
 - [Graph] Replace or supplement the two occupation images with a native plot of $[e^{x}+1]^{-1}$, $[e^{x}-1]^{-1}$ and $e^{-x}$ against $x=\beta(E-\mu)\in[-3,5]$ (BE only for $x>0$).
+
+**Rewrite applied:** reordered so the note opens with a motivation paragraph and runs grand ensemble -> grand potential -> classical ideal gas -> dilute estimate -> Bose/Fermi occupations -> exchange symmetry; moved the rotor exercise and the repeated spin-½ material to a final "Canonical examples from the same lecture" section linked to \[\[Classical canonical gases and spin magnetization\]\] (content kept and corrected: rotor low/high-T limits stated, χ = Nμ²/(kT cosh²x) and Curie law, transcription remarks removed); linked Bose derivation to \[\[06.07.01 Derivation\]\], Fermi derivation to \[\[06.06.01 Derivation\]\] (the review listed them in swapped order), exchange symmetry to \[\[06.01.02 Consequences for the Wavefunction\]\]; fixed history (Fermi and Dirac 1926, Pauli 1940); removed sketch/page/notebook remarks; added intuition (why occupation numbers and the grand ensemble, Pauli exclusion from antisymmetry, BE divergence and condensation, ideal gas law from ln Ξ = <N>, dilute estimate interpreted); c now \signal{c}; updated TLDR and quantity table  
+**Skipped:** physically splitting the rotor/spin material into the other note (outside the batch; moved to an appendix section of this note instead)  
+**New graphs:** 1 (Fig. 9a, Fermi–Dirac, Bose–Einstein (x > 0.34) and Boltzmann occupations against x = β(E − μ) on [−3, 5]; the two scanned images are kept) · **New animations:** 0

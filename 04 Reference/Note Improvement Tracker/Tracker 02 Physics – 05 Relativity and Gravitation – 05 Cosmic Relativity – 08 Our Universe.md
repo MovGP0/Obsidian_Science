@@ -52,22 +52,22 @@ The review found 38 possible errors or notation conflicts. 38 of them are verifi
 
 ## Tracking table
 
-Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
+Legend: **Status** is Rewritten when the suggestions were applied to the note. **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
 
 | ID | Note | Status | Priority | Graph | Manim | Suggestions |
 | --- | --- | --- | --- | --- | --- | --- |
 | N3584 | [[08 References\|08 References]] | Analyzed | low | no | no | [[#N3584\|View]] |
 | N3585 | [[08.00 Our Universe\|08.00 Our Universe]] | Analyzed | low | no | no | [[#N3585\|View]] |
-| N3586 | [[08.01 Our Physical Universe Before 1930\|08.01 Our Physical Universe Before 1930]] | Analyzed | high | yes | no | [[#N3586\|View]] |
+| N3586 | [[08.01 Our Physical Universe Before 1930\|08.01 Our Physical Universe Before 1930]] | Rewritten | high | yes | no | [[#N3586\|View]] |
 | N3587 | [[08.02 The Universe as Observed\|08.02 The Universe as Observed]] | Analyzed | low | no | no | [[#N3587\|View]] |
 | N3588 | [[08.02.01 The Large Scale Distribution of Matter\|08.02.01 The Large Scale Distribution of Matter]] | Analyzed | low | yes | no | [[#N3588\|View]] |
 | N3589 | [[08.02.02 The Expansion of the Universe\|08.02.02 The Expansion of the Universe]] | Analyzed | medium | no | yes | [[#N3589\|View]] |
 | N3590 | [[08.02.03 The Velocity-Distance Relation from Observations\|08.02.03 The Velocity-Distance Relation from Observations]] | Analyzed | medium | yes | no | [[#N3590\|View]] |
 | N3591 | [[08.03 Einstein's Cosmological Constant\|08.03 Einstein's Cosmological Constant]] | Analyzed | medium | yes | no | [[#N3591\|View]] |
-| N3592 | [[08.03.01 The Cosmological Principle and the Expansion\|08.03.01 The Cosmological Principle and the Expansion]] | Analyzed | high | yes | yes | [[#N3592\|View]] |
+| N3592 | [[08.03.01 The Cosmological Principle and the Expansion\|08.03.01 The Cosmological Principle and the Expansion]] | Rewritten | high | yes | yes | [[#N3592\|View]] |
 | N3593 | [[08.03.02 The Concept of a Critical Density\|08.03.02 The Concept of a Critical Density]] | Analyzed | medium | no | no | [[#N3593\|View]] |
 | N3594 | [[08.03.03 The Measurements of the Deceleration Parameter\|08.03.03 The Measurements of the Deceleration Parameter]] | Analyzed | medium | yes | no | [[#N3594\|View]] |
-| N3595 | [[08.04 The Reason Behind the Expansion of the Universe\|08.04 The Reason Behind the Expansion of the Universe]] | Analyzed | high | no | no | [[#N3595\|View]] |
+| N3595 | [[08.04 The Reason Behind the Expansion of the Universe\|08.04 The Reason Behind the Expansion of the Universe]] | Rewritten | high | no | no | [[#N3595\|View]] |
 | N3596 | [[08.05 The Cosmic Microwave Background Radiation\|08.05 The Cosmic Microwave Background Radiation]] | Analyzed | medium | yes | no | [[#N3596\|View]] |
 | N3597 | [[08.06 The Large Scale Distribution of Matter\|08.06 The Large Scale Distribution of Matter]] | Analyzed | low | no | no | [[#N3597\|View]] |
 | N3598 | [[08.06.01 The Dark Matter\|08.06.01 The Dark Matter]] | Analyzed | medium | yes | no | [[#N3598\|View]] |
@@ -112,6 +112,10 @@ Engaging historical overview, but it contains several factual errors about teles
 - [Correctness] "$\Lambda=\kappa\rho/2=1/R^2$" with $\kappa=8\pi G/c^4$ and mass density needs $\kappa\rho c^2/2$ for units of $\mathrm{m^{-2}}$.
 - [Simplify] Update "present theoretical age 14 billion" to $13.8\times10^9$ yr (Planck 2018) and give the size ratio concretely (about $1\,\mathrm{Mpc}$ against a comoving horizon radius of about $14\,\mathrm{Gpc}$).
 - [Graph] Plot $a(t)$ for the three Friedmann cases $k=+1,0,-1$ with matter only (parametric cycloid for $k=+1$, $t^{2/3}$ for $k=0$, open solution for $k=-1$), on common axes normalised to the same present $H_0$, to illustrate the finite and infinite Universes mentioned.
+
+**Rewrite applied:** age updated to 13.8×10⁹ yr (Planck 2018) in text and table; concrete size comparison (about 1 Mpc against a comoving horizon radius of about 14 Gpc, ratio about 1/14 000 in size and below 10⁻¹² in volume); short explanation of the three matter-only Friedmann solutions (cycloid for k = +1 with Ω₀ = 2, t^(2/3) for k = 0, open parametric solution for k = −1 with Ω₀ = 0.3) and their ages 0.57, 0.67, 0.81 H₀⁻¹; quantities table gains H₀ and Ω₀  
+**Skipped:** none  
+**New graphs:** 1 (Fig. 8.1a, a(t) of the k = +1, 0, −1 matter-only models normalised to the same H₀ and a(t₀) = 1, plotted against (t − t₀)H₀) · **New animations:** 0
 
 ### N3587
 
@@ -183,6 +187,10 @@ The derivation (8.12)–(8.14) of the Friedmann equation is correct and nicely c
 - [Graph] Plot $H(t)$ or $a(t)$ for the Milne model ($a\propto t$), Einstein–de Sitter ($a\propto t^{2/3}$) and $\Lambda$CDM, all normalised to the same $H_0$, over $t=0$–$30\,\mathrm{Gyr}$, to show how the age $T_0=1/H_0$ of the Milne model compares with $\tfrac23H_0^{-1}$ and $0.95H_0^{-1}$.
 - [Manim] Animate Fig. 8.3: a uniform grid of galaxies scaling by $a(t)$, with velocity arrows proportional to distance drawn from two different chosen galaxies, showing that $v=Hd$ holds from every point.
 
+**Rewrite applied:** added the two-line comoving-coordinate derivation that v = Hd holds for every galaxy (index of the observer drops out); added an age comparison for H₀ = 67.7 km/s/Mpc: Milne 1/H₀ ≈ 14.4 Gyr, Einstein–de Sitter 2/3 H₀⁻¹ ≈ 9.6 Gyr, ΛCDM (Ωm = 0.31, ΩΛ = 0.69) 0.955 H₀⁻¹ ≈ 13.8 Gyr; TLDR updated; quantities table gains Ωm, ΩΛ and the grid positions; checked (8.9)–(8.16), Λ term present in (8.15)  
+**Skipped:** none (the printed-equation callouts and the Milne statement were already corrected in the earlier pass)  
+**New graphs:** 1 (Fig. 8.4a, a(t) for Milne, Einstein–de Sitter and ΛCDM with the same H₀, t = 0–30 Gyr, model ages marked) · **New animations:** 1 (Fig. 8.3a, uniform grid of galaxies scaled by a(t) with velocity arrows proportional to distance, seen first from galaxy A and then from galaxy B; about 15 s)
+
 ### N3593
 
 Note: [[08.03.02 The Concept of a Critical Density|08.03.02 The Concept of a Critical Density]]  
@@ -217,6 +225,10 @@ The author's scalar-potential model of expansion is presented clearly, but the d
 - [Correctness] Eq. (8.24) uses $\ddot a/a=\ddot\phi/\phi$, which is not derived anywhere (no relation between $a$ and $\phi$ is given), and writes $-\Lambda/(\sqrt\Lambda)^2$ although (8.23) gives $\ddot\phi/\phi=-\Lambda c^2$ and $H^2=-\Lambda c^2$; state the assumed relation $a\propto\phi$ or drop the equation.
 - [Correctness] Fix the printed expressions in the text instead of retaining them with callouts: the caption relations need $G$ ($F/m=-(4\pi G/3)\rho a$, $\ddot a/a=-4\pi G\rho/3$) and the static potential is $\phi=-4\pi G\rho/\Lambda$.
 - [Intuition] Present the standard Newtonian explanation next to the author's view: for any comoving sphere of radius $r$, Birkhoff's theorem makes exterior matter irrelevant and gives $\ddot r=-GM(r)/r^2=-(4\pi G/3)\rho r$, which reproduces (8.16) for $p=0$; then state where the author disagrees, so readers can judge the claim "this is incorrect".
+
+**Rewrite applied:** added a note callout with the standard Newtonian account (comoving sphere, shell/Birkhoff theorem, r'' = -GM(r)/r^2 = -(4piG/3) rho r, which gives (8.16) for p = 0 and Lambda = 0, with a link to Section 8.3.1), and a short statement of where the author disagrees, so readers can compare the two views  
+**Skipped:** none (the de Sitter sign/factor problem named in the summary was already explained in the existing text)  
+**New graphs:** 0 · **New animations:** 0
 
 ### N3596
 

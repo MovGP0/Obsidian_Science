@@ -21,7 +21,7 @@ The review found 7 possible errors or notation conflicts. 7 of them are verified
 
 ## Tracking table
 
-Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
+Legend: **Status** is Rewritten when the suggestions were applied to the note. **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
 
 | ID | Note | Status | Priority | Graph | Manim | Suggestions |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -44,7 +44,7 @@ Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and *
 | N2542 | [[06.06 LSZ Reduction Formula\|06.06 LSZ Reduction Formula]] | Analyzed | low | no | no | [[#N2542\|View]] |
 | N2543 | [[06.06.01 Asymptotic States\|06.06.01 Asymptotic States]] | Analyzed | low | no | no | [[#N2543\|View]] |
 | N2544 | [[06.06.02 Renormalization Constant Z\|06.06.02 Renormalization Constant Z]] | Analyzed | low | yes | no | [[#N2544\|View]] |
-| N2545 | [[06.06.03 Formula for Scalar Fields\|06.06.03 Formula for Scalar Fields]] | Analyzed | high | no | no | [[#N2545\|View]] |
+| N2545 | [[06.06.03 Formula for Scalar Fields\|06.06.03 Formula for Scalar Fields]] | Rewritten | high | no | no | [[#N2545\|View]] |
 | N2546 | [[06.06.04 Dirac and Vector Fields\|06.06.04 Dirac and Vector Fields]] | Analyzed | low | no | no | [[#N2546\|View]] |
 | N2547 | [[06.06.05 Physical Interpretation\|06.06.05 Physical Interpretation]] | Analyzed | low | no | no | [[#N2547\|View]] |
 | N2548 | [[06.07 Connected Diagrams and Vacuum Bubbles\|06.07 Connected Diagrams and Vacuum Bubbles]] | Analyzed | low | no | no | [[#N2548\|View]] |
@@ -265,6 +265,10 @@ The main coordinate-space formula is displayed with phases that the note itself 
 - [Correctness] Display the LSZ formula in the chapter convention as the main equation: incoming weight $\int d^4x_j\,e^{-ip_j\cdot x_j}(\Box+m_{\mathrm{ph}}^2)$ and outgoing weight $\int d^4y_k\,e^{+ip'_k\cdot y_k}(\Box+m_{\mathrm{ph}}^2)$; keep the source phases only in a callout.
 - [Correctness] In the momentum-space form, replace the full $\tilde G^{(n+m)}$ by the connected Green function when writing $i\mathcal M$, as the callout already states, rather than displaying the uncorrected source expression.
 - [Example] Apply the practical formula once to tree-level $\phi^4$ ($Z=1$, $\tilde G_{\mathrm{amp}}=-i\lambda$) to recover $i\mathcal M=-i\lambda$ from 06.05.04.
+
+**Rewrite applied:** one-line per-leg derivation of the √Z factor; worked example of tree-level φ⁴ (Z=1, G_amp=−iλ, giving iM=−iλ) linked to 06.05.04; added λ and L_int to the quantities table  
+**Skipped:** none  
+**New graphs:** 0 · **New animations:** 0
 
 ### N2546
 

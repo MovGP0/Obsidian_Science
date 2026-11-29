@@ -21,18 +21,18 @@ The review found 7 possible errors or notation conflicts. 7 of them are verified
 
 ## Tracking table
 
-Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
+Legend: **Status** is Rewritten when the suggestions were applied to the note. **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
 
 | ID | Note | Status | Priority | Graph | Manim | Suggestions |
 | --- | --- | --- | --- | --- | --- | --- |
 | N0999 | [[11.00 Hamilton's Principle and Symmetries\|11.00 Hamilton's Principle and Symmetries]] | Analyzed | low | no | no | [[#N0999\|View]] |
 | N1000 | [[11.01 History of the Principle of Least Action\|11.01 History of the Principle of Least Action]] | Analyzed | low | yes | no | [[#N1000\|View]] |
 | N1001 | [[11.02 Action Functional\|11.02 Action Functional]] | Analyzed | medium | yes | yes | [[#N1001\|View]] |
-| N1002 | [[11.03 Detailed Example of the Brachistochrone\|11.03 Detailed Example of the Brachistochrone]] | Analyzed | high | yes | yes | [[#N1002\|View]] |
+| N1002 | [[11.03 Detailed Example of the Brachistochrone\|11.03 Detailed Example of the Brachistochrone]] | Rewritten | high | yes | yes | [[#N1002\|View]] |
 | N1003 | [[11.04 Stationary Action Principle\|11.04 Stationary Action Principle]] | Analyzed | medium | yes | no | [[#N1003\|View]] |
 | N1004 | [[11.05 Variational Equations and Calculus of Variations\|11.05 Variational Equations and Calculus of Variations]] | Analyzed | medium | yes | no | [[#N1004\|View]] |
 | N1005 | [[11.06 Symmetry Transformations\|11.06 Symmetry Transformations]] | Analyzed | medium | no | no | [[#N1005\|View]] |
-| N1006 | [[11.07 Noether's Theorem\|11.07 Noether's Theorem]] | Analyzed | high | no | no | [[#N1006\|View]] |
+| N1006 | [[11.07 Noether's Theorem\|11.07 Noether's Theorem]] | Rewritten | high | no | no | [[#N1006\|View]] |
 | N1007 | [[11.08 Energy, Momentum, and Angular Momentum as Conserved Charges\|11.08 Energy, Momentum, and Angular Momentum as Conserved Charges]] | Analyzed | medium | no | no | [[#N1007\|View]] |
 | N1008 | [[11.09 Equivalent Lagrangians from Symmetry\|11.09 Equivalent Lagrangians from Symmetry]] | Analyzed | medium | yes | no | [[#N1008\|View]] |
 | N1009 | [[11.10 Energy Function and Jacobi Function\|11.10 Energy Function and Jacobi Function]] | Analyzed | medium | yes | yes | [[#N1009\|View]] |
@@ -41,7 +41,7 @@ Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and *
 | N1012 | [[11.13 Variations with Free Endpoints\|11.13 Variations with Free Endpoints]] | Analyzed | medium | yes | yes | [[#N1012\|View]] |
 | N1013 | [[11.14 Representative Examples of Noether's Theorem\|11.14 Representative Examples of Noether's Theorem]] | Analyzed | medium | no | no | [[#N1013\|View]] |
 | N1014 | [[11.15 Hamilton's Principle and Symmetries Exercises\|11.15 Hamilton's Principle and Symmetries Exercises]] | Analyzed | low | no | no | [[#N1014\|View]] |
-| N1015 | [[Variational paths and the brachistochrone\|Variational paths and the brachistochrone]] | Analyzed | high | yes | yes | [[#N1015\|View]] |
+| N1015 | [[Variational paths and the brachistochrone\|Variational paths and the brachistochrone]] | Rewritten | high | yes | yes | [[#N1015\|View]] |
 
 ## Suggestions
 
@@ -89,6 +89,10 @@ The cycloid result and slope parametrization are correct, but the key step from 
 - [Manim] Animate three beads released together on a straight ramp, a circular arc and a cycloid between the same endpoints. The cycloid bead arrives first. Then show the tautochrone: beads released at different heights on the cycloid arrive at the bottom simultaneously.
 - [Structure] The section "Fixed endpoints and the choice of coordinate" is abstract. Either give the depth-as-independent-variable calculation explicitly or shorten it to one sentence with the link.
 
+**Rewrite applied:** TLDR updated; intuition why the straight line is not fastest; explicit Beltrami step with depth h=y_A-y giving h(1+h'²)=2R, then substitution h=R(1-cosθ) in three steps to the parametric cycloid; comparison section with analytic cycloid and line times and numerical arc time (line 3.724, arc 3.221, cycloid π in units of sqrt(R/g); verified with scipy); tautochrone explained (s̈ = -(g/4R)s, quarter period π sqrt(R/g); verified numerically for three release heights); shortened "Fixed endpoints and the choice of coordinate" (heading kept because two notes link to it) and linked it to the lecture-note calculation; quantity table extended (h, s0, L, t, ω)  
+**Skipped:** none  
+**New graphs:** 1 (Fig. 1, line, vertical-start circular arc and cycloid from A=(0,0) to B=(π,-2) m with descent times in the legend; checked in the JSXGraph harness) · **New animations:** 1 (Fig. 2, three-bead race (cycloid first) then tautochrone with beads released from three heights arriving together; slowed 5x; ran to completion in the manim-web 0.3.24 harness, about 19 s)
+
 ### N1003
 
 Note: [[11.04 Stationary Action Principle|11.04 Stationary Action Principle]]  
@@ -132,6 +136,10 @@ The statement is correct, but the proof sketch is hard to follow without equatio
 - [Simplify] Write the proof in equations: $\delta L=\sum_k(\partial_{q_k}L\,\eta_k+\partial_{\dot q_k}L\,\dot\eta_k)\varepsilon$. Use the Euler–Lagrange equations to rewrite this as $\varepsilon\tfrac{d}{dt}\sum_kp_k\eta_k$, then set it equal to $\varepsilon\dot f$ to get $\dot Q=0$.
 - [Example] Add one short example inline, such as a free particle under translation $\eta=\hat n$ with $f=0$, giving $Q=\vec p\cdot\hat n$. Point to 11.08 for the others.
 - [Intuition] Add a one-sentence takeaway: "If shifting the system along a direction costs nothing, the momentum along that direction never changes". Note also that the theorem needs a continuous symmetry; a discrete one like parity gives no conserved charge of this kind.
+
+**Rewrite applied:** TLDR extended with the takeaway; takeaway paragraph incl. continuous vs discrete symmetry with link to 11.11; proof written in three equation steps (direct delta L, Euler–Lagrange to get ε d/dt Σ p_k η_k, compare with ε df/dt); free-particle translation example Q = p.n; short boost example with f ≠ 0 (Q = (p t - m r).n) linking 10.14; pointer to 11.08; quantity table extended  
+**Skipped:** none  
+**New graphs:** 0 · **New animations:** 0
 
 ### N1007
 
@@ -242,3 +250,7 @@ A careful transcription of lecture notes with correct derivations, but it reads 
 - [Graph] 2D plot comparing a straight line, a quarter circle and the cycloid $\mechanical{x}=\mechanical{a}(1-\cos\theta)$, $\mechanical{y}=\mechanical{a}(\theta-\sin\theta)$ for $\theta\in[0,\pi]$ between the same endpoints ($\mechanical{a}=1$, downward $\mechanical{x}$ axis), with the computed travel times in the legend.
 - [Manim] Release three beads at once on the line, circle and cycloid tracks and animate them under gravity, showing that the cycloid bead arrives first. Then trace the cycloid as a point on a rolling circle.
 - [Example] For the polar shortest-path section, finish the integral: $\theta-\theta_0=\arccos(\mechanical{k}/\mechanical{r})$, so $\mechanical{r}\cos(\theta-\theta_0)=\mechanical{k}$ is a straight line. Without this step the section never confirms the expected answer.
+
+**Rewrite applied:** removed "sketch shows", "handwritten", "birthday lecture" and sign-slip remarks from the text and collected them in one source-note callout at the top; new section "Why the straight line is not the fastest descent" with prediction and a descent-time table (line, vertical-start circular arc, cycloid); rolling-circle interpretation of the cycloid; finished the polar shortest-path integral (substitution r=b/cos u, θ-θ0=arccos(b/r), r cos(θ-θ0)=b is a straight line; kept the note's constant b instead of k); spring result of Hamilton's principle stated; \mathcal L changed to \energy{L}; quantity table cleaned (removed r vector duplicates, z, r_i, φ, ψ, Δt, K; added θ0, t1, t2) and descriptions made specific; kept the linked headings "Variational problems" and "Integrating the brachistochrone equation"  
+**Skipped:** "quarter circle" in the graph suggestion: a quarter circle cannot join endpoints 2a down and πa across, so the circular arc that starts vertically (same as in 11.03) is used  
+**New graphs:** 1 (Fig. 1, line, circular arc and cycloid with a=1 and the downward x axis shown as -x, times in the legend; checked in the JSXGraph harness) · **New animations:** 1 (Fig. 2, three-bead race on line, arc and cycloid, then a circle rolling under the line x=0 tracing the cycloid; ran to completion in the manim-web 0.3.24 harness, about 19 s)

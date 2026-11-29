@@ -19,14 +19,14 @@ The review found 5 possible errors or notation conflicts. 5 of them are verified
 
 ## Tracking table
 
-Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
+Legend: **Status** is Rewritten when the suggestions were applied to the note. **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
 
 | ID | Note | Status | Priority | Graph | Manim | Suggestions |
 | --- | --- | --- | --- | --- | --- | --- |
 | N1714 | [[00 Introduction\|00 Introduction]] | Analyzed | medium | no | no | [[#N1714\|View]] |
 | N1997 | [[08 Exercise Solutions\|08 Exercise Solutions]] | Analyzed | low | no | no | [[#N1997\|View]] |
 | N1998 | [[09 Glossary of Terms\|09 Glossary of Terms]] | Analyzed | low | no | no | [[#N1998\|View]] |
-| N1999 | [[Functions of operators, continuous bases, and Gaussian packets\|Functions of operators, continuous bases, and Gaussian packets]] | Analyzed | high | yes | no | [[#N1999\|View]] |
+| N1999 | [[Functions of operators, continuous bases, and Gaussian packets\|Functions of operators, continuous bases, and Gaussian packets]] | Rewritten | high | yes | no | [[#N1999\|View]] |
 
 ## Suggestions
 
@@ -75,3 +75,7 @@ Mathematically sound transcription of lecture notes (all checked derivations, ei
 - [Example] The TLDR promises Gaussian wave-packet uncertainty and Fig. 64 shows the momentum amplitude, but the note stops at $\Delta X=\Delta/\sqrt2$; add $\psi(p)=(\Delta^2/(\pi\hbar^2))^{1/4}e^{-ipa/\hbar}e^{-p^2\Delta^2/(2\hbar^2)}$, $\langle P\rangle=0$, $\Delta P=\hbar/(\sqrt2\Delta)$ and the product $\Delta X\Delta P=\hbar/2$.
 - [Intuition] In "Eigenvalues and normalized eigenvectors", note that because $\Omega$ is non-Hermitian its eigenvectors $(1,0,0)$, $(-5,-2,1)/\sqrt{30}$, $(1,0,3)/\sqrt{10}$ are not orthogonal (e.g. $\langle V_1|V_3\rangle=1/\sqrt{10}$), contrasting directly with the preceding Hermitian diagonalization theorem; also replace "using Mathematica" with the one-line hand calculation.
 - [Graph] Plot $|\psi(x)|^2$ and $|\psi(p)|^2$ for the Gaussian packet with $a=2$ and $\Delta=0.5,1,2$ (units $\hbar=1$) side by side, marking $\pm\Delta X$ and $\pm\Delta P$, to replace or complement the scanned Fig. 64 and show the reciprocal widths.
+
+**Rewrite applied:** reordered to §1.8 -> §1.9 -> §1.10 -> Gaussian packet with H2/H3 headings and an order overview; replaced "using Mathematica" with hand row reduction for the ω = 2 and ω = 4 eigenvectors; added non-orthogonality of the eigenvectors (<V1|V3> = 1/√10 etc.) and how this differs from the Hermitian theorem; Pauli traces now from Tr(σjσk) = 2δjk; removed handwriting and "the notes" remarks; added momentum amplitude ψ(p), <P> = 0, ΔP = ħ/(√2Δ), ΔXΔP = ħ/2; updated TLDR and quantity table (p, ΔP, ψ(p), ħ)  
+**Skipped:** moving the Sakurai Pauli expansion to the Pauli notes (outside the batch; kept here as an H3 example under §1.8)  
+**New graphs:** 1 (Fig. 65, |ψ(x)|² and |ψ(p)|² for a = 2, Δ = 0.5, 1, 2 with ±ΔX and ±ΔP marks; kept scanned Fig. 64) · **New animations:** 0

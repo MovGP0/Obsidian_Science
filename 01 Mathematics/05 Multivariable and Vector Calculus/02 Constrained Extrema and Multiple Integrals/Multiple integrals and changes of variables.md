@@ -7,27 +7,9 @@ title: "Multiple integrals and changes of variables"
 
 ## Worked lecture material
 
-##### Checking the boundary of the study-time region
+The study-time optimization problem, including its boundary check, is complete in [[Partial derivatives and constrained extrema#Constrained optimization]].
 
-On $x=0$, $f(0,y)=(y-2)^2+100$ has its minimum at $y=2$, where $f(0,2)=100$.
-
-On $y=24$, write $g(x)=f(x,24)=x^3/3-5x^2/2+4x+584$. Its critical points are $x=1,4$. Because $g''(x)=2x-5$, the first is a local maximum along the edge and the second is a local minimum. Their values are
-
-$$
-f(1,24)=584+\frac{11}{6},\qquad f(4,24)=584-\frac83.
-$$
-
-On $y=x$, write $g(x)=f(x,x)=x^3/3-5x^2/2+4x+100+(x-2)^2$. Then $g'(x)=x^2-3x$ vanishes at $0$ and $3$. Since $g''(x)=2x-3$, the endpoint $0$ is a local maximum on this edge and $3$ is a local minimum. The values are $f(0,0)=104$ and $f(3,3)=9-45/2+12+100+1=99.5$.
-
-The corner values are $f(0,0)=104$, $f(0,24)=584$, and
-
-$$
-f(24,24)=\frac{24^3}{3}-\frac{5\cdot24^2}{2}+4\cdot24+100+484=3848.
-$$
-
-The handwritten result $6152$ uses $24^3/2$ in this line. The original polynomial has $x^3/3$. The maximum still occurs at $(24,24)$, and comparing all candidates gives the minimum at $(3,3)$.
-
-##### Double integrals
+### Double integrals
 
 Recall how a Riemann sum approximates area under a nonnegative function on $[a,b]$. For $x_i^*\in[x_{i-1},x_i]$,
 
@@ -52,7 +34,48 @@ $$
 
 ![[Kyle Kabasares - Calculus III - Vector Calculus - Riemann sum volume columns.png|**Fig. 102** A column in the double Riemann sum has a rectangular base and a height given by the sampled function value.]]
 
-When $f\geq0$, the integral gives the volume below $z=f(x,y)$ and above $R$. The midpoint rule samples each subrectangle at $\bigl((x_{i-1}+x_i)/2,(y_{j-1}+y_j)/2\bigr)$. The average value on an interval is $\overline f=(b-a)^{-1}\int_a^b f(x)\,dx$. On a rectangle it is
+```manim
+const { Axes, Square, Text, DashedLine, Line, FadeIn, FadeOut, Create } = manim;
+
+// f(x, y) = x + 2y + 3 on [0,2] x [1,3]; lower-left Riemann sums S_n = 32 - 12/n.
+const f = (x, y) => x + 2 * y + 3;
+const hex = (a, b, s) => Math.round(a + (b - a) * s).toString(16).padStart(2, '0');
+const color = (v) => { const s = (v - 5) / 6; return '#' + hex(40, 250, s) + hex(90, 210, s) + hex(200, 40, s); };
+const side = 4.6, x0 = -6.2, y0 = -2.6;   // scene square for the rectangle R
+const title = new Text({ text: 'top view of R = [0,2] × [1,3]', fontSize: 22 }).moveTo([x0 + side / 2, y0 + side + 0.45, 0]);
+const plot = new Axes({ xRange: [0, 17, 2], yRange: [24, 33, 2], xLength: 5.4, yLength: 4.4,
+  axisConfig: { includeNumbers: true, decimalPlaces: 0 } }).shift([3.2, -0.3, 0]);
+const nLab = new Text({ text: 'n', fontSize: 22 }).moveTo(plot.c2p(17, 24)).shift([0.3, -0.3, 0]);
+const sLab = new Text({ text: 'Riemann sum S', fontSize: 22 }).moveTo(plot.c2p(3, 33)).shift([0, 0.4, 0]);
+const exact = new DashedLine({ start: plot.c2p(0, 32), end: plot.c2p(17, 32), color: '#83c167', strokeWidth: 2 });
+const exLab = new Text({ text: 'exact value 32', fontSize: 20, color: '#83c167' }).moveTo(plot.c2p(12, 32.6));
+scene.add(title, plot, nLab, sLab);
+await scene.play(new Create(exact), new FadeIn(exLab));
+
+let cells = null, info = null;
+for (const n of [2, 4, 8, 16]) {
+  const d = side / n, h = 2 / n, next = [];
+  for (let i = 0; i < n; i++) for (let j = 0; j < n; j++) {
+    const v = f(i * h, 1 + j * h);   // sample at the lower-left corner of each cell
+    next.push(new Square({ sideLength: d, color: color(v), fillOpacity: 0.9, strokeWidth: n > 8 ? 0.5 : 1.5 })
+      .moveTo([x0 + (i + 0.5) * d, y0 + (j + 0.5) * d, 0]));
+  }
+  const S = 32 - 12 / n;
+  const nextInfo = new Text({ text: n + ' × ' + n + ' cells:  S = ' + S.toFixed(2), fontSize: 24 }).moveTo([x0 + side / 2, y0 - 0.45, 0]);
+  const anims = next.map((c) => new FadeIn(c, { duration: 0.9 }));
+  if (cells) anims.push(...cells.map((c) => new FadeOut(c, { duration: 0.9 })), new FadeOut(info, { duration: 0.9 }));
+  const bar = new Line({ start: plot.c2p(n, 24), end: plot.c2p(n, S), color: '#ffff00', strokeWidth: 8 });
+  const tick = new Text({ text: String(n), fontSize: 20 }).moveTo(plot.c2p(n, 24)).shift([0, -0.3, 0]);
+  await scene.play(...anims, new FadeIn(nextInfo, { duration: 0.9 }), new Create(bar, { duration: 0.9 }), new FadeIn(tick, { duration: 0.9 }));
+  cells = next; info = nextInfo;
+  await scene.wait(1.2);
+}
+await scene.wait(1.5);
+```
+
+**Fig. 102b** Lower-left Riemann sums of $f(x,y)=x+2y+3$ on $[0,2]\times[1,3]$. Each cell color shows the column height $f$ at the lower-left corner of the cell (blue is low, yellow is high). The sums $S=32-12/n$ for $2\times2$ to $16\times16$ cells approach the exact volume $32$.
+
+When $f\geq0$, the integral gives the volume below $z=f(x,y)$ and above $R$. Fig. 102b uses the function and rectangle of the example in [[#15.2 Iterated integrals]]. The midpoint rule samples each subrectangle at $\bigl((x_{i-1}+x_i)/2,(y_{j-1}+y_j)/2\bigr)$. The average value on an interval is $\overline f=(b-a)^{-1}\int_a^b f(x)\,dx$. On a rectangle it is
 $$
 \overline f
 =\frac{\int_a^b\int_c^d f(x,y)\,dy\,dx}{\int_a^b\int_c^d 1\,dy\,dx}
@@ -69,7 +92,7 @@ $$
 $$
 The area of $D$ is $\iint_D1\,dA$. If $f\geq 0$, the volume below the graph of $f$ is $V=\iint_Df\,dA$.
 
-##### 15.2 Iterated integrals
+### 15.2 Iterated integrals
 
 Over $[a,b]\times[c,d]$, first fix $x$ and find the area of the vertical cross-section under the curve $y\mapsto f(x,y)$. The volume of a thin slice is approximately that cross-sectional area times its thickness $\Delta x$. Adding the slices yields
 $$
@@ -92,7 +115,9 @@ $$
 \end{aligned}
 $$
 
-##### Fubini's theorem
+As a check, $f$ is linear, so the volume equals the value at the center $(1,2)$ times the area: $f(1,2)\cdot4=8\cdot4=32$.
+
+### Fubini's theorem
 
 For continuous $f$ on a rectangle, the iterated integrals can be evaluated in either order. A convenient order can simplify the calculation. For example,
 $$
@@ -108,7 +133,7 @@ $$
 $$
 The result is a number. The inner bounds may depend on the outer variable, and the outer bounds must be constants.
 
-##### 15.3 Integrating over general domains
+### 15.3 Integrating over general domains
 
 Integrate $h(x,y)=x$ over the right half of the disk $x^2+y^2\leq 9$. Vertical slices are bounded by $y=\pm\sqrt{9-x^2}$ for $0\leq x\leq3$. Horizontal slices run from $x=0$ to $x=\sqrt{9-y^2}$ for $-3\leq y\leq3$.
 
@@ -131,7 +156,7 @@ For the next region, add the integrals of $h(x,y)$ over four pieces $D_1,D_2,D_3
 
 ![[Kyle Kabasares - Calculus III - Vector Calculus - Four piece integration region.png|**Fig. 105** Two triangular pieces and two semicircular pieces partition the integration domain.]]
 
-Using the four pieces from the previous page, integrate with vertical slices on $D_1,D_3,D_4$ and horizontal slices on $D_2$:
+Using the four pieces, integrate with vertical slices on $D_1,D_3,D_4$ and horizontal slices on $D_2$:
 $$
 \begin{aligned}
 \iint_D h\,dA
@@ -142,7 +167,7 @@ $$
 \end{aligned}
 $$
 
-##### 15.4 Integrals in polar coordinates
+### 15.4 Integrals in polar coordinates
 
 The volume between $z=0$ and $z=f(x,y)$ over $D$ is $\iint_D f\,dA$ for $f\geq0$. The area is $\iint_D1\,dA$ and the average of $f$ is $\iint_Df\,dA/\operatorname{area}(D)$. Double integrals obey linearity,
 $$
@@ -201,7 +226,36 @@ A=\int_{-\pi/4}^{\pi/4}\int_0^{\cos(2\theta)} r\,dr\,d\theta
 =\frac{\pi}{8}.
 $$
 
-##### Triple integrals
+The bounds come from the condition $r\ge0$: $\cos2\theta\ge0$ holds for $-\pi/4\le\theta\le\pi/4$. The full rose $r=|\cos2\theta|$ has four such petals, with total area $\pi/2$.
+
+```graph
+bounds: [-1.25, 1.0, 1.45, -1.0]
+height: 420
+width: 560
+drag: false
+showNavigation: false
+keepAspectRatio: true
+defaultAxes:
+  x:
+    withLabel: false
+  y:
+    withLabel: false
+elements: [
+  {type: curve, def: [[1.0, 0.9983, 0.9932, 0.9846, 0.9728, 0.9577, 0.9393, 0.9179, 0.8936, 0.8664, 0.8365, 0.8041, 0.7694, 0.7326, 0.6938, 0.6533, 0.6113, 0.568, 0.5237, 0.4786, 0.433, 0.3871, 0.3411, 0.2953, 0.25, 0.2053, 0.1616, 0.119, 0.0777, 0.038, 0.0, 0.036, 0.0699, 0.1016, 0.1308, 0.1576, 0.1816, 0.203, 0.2215, 0.2372, 0.25, 0.2599, 0.2668, 0.2709, 0.2722, 0.2706, 0.2663, 0.2594, 0.25, 0.2382, 0.2241, 0.208, 0.1899, 0.1701, 0.1488, 0.1261, 0.1022, 0.0775, 0.052, 0.0261, 0.0, -0.0261, -0.052, -0.0775, -0.1022, -0.1261, -0.1488, -0.1701, -0.1899, -0.208, -0.2241, -0.2382, -0.25, -0.2594, -0.2663, -0.2706, -0.2722, -0.2709, -0.2668, -0.2599, -0.25, -0.2372, -0.2215, -0.203, -0.1816, -0.1576, -0.1308, -0.1016, -0.0699, -0.036, -0.0, -0.038, -0.0777, -0.119, -0.1616, -0.2053, -0.25, -0.2953, -0.3411, -0.3871, -0.433, -0.4786, -0.5237, -0.568, -0.6113, -0.6533, -0.6938, -0.7326, -0.7694, -0.8041, -0.8365, -0.8664, -0.8936, -0.9179, -0.9393, -0.9577, -0.9728, -0.9846, -0.9932, -0.9983, -1.0, -0.9983, -0.9932, -0.9846, -0.9728, -0.9577, -0.9393, -0.9179, -0.8936, -0.8664, -0.8365, -0.8041, -0.7694, -0.7326, -0.6938, -0.6533, -0.6113, -0.568, -0.5237, -0.4786, -0.433, -0.3871, -0.3411, -0.2953, -0.25, -0.2053, -0.1616, -0.119, -0.0777, -0.038, -0.0, -0.036, -0.0699, -0.1016, -0.1308, -0.1576, -0.1816, -0.203, -0.2215, -0.2372, -0.25, -0.2599, -0.2668, -0.2709, -0.2722, -0.2706, -0.2663, -0.2594, -0.25, -0.2382, -0.2241, -0.208, -0.1899, -0.1701, -0.1488, -0.1261, -0.1022, -0.0775, -0.052, -0.0261, -0.0, 0.0261, 0.052, 0.0775, 0.1022, 0.1261, 0.1488, 0.1701, 0.1899, 0.208, 0.2241, 0.2382, 0.25, 0.2594, 0.2663, 0.2706, 0.2722, 0.2709, 0.2668, 0.2599, 0.25, 0.2372, 0.2215, 0.203, 0.1816, 0.1576, 0.1308, 0.1016, 0.0699, 0.036, 0.0, 0.038, 0.0777, 0.119, 0.1616, 0.2053, 0.25, 0.2953, 0.3411, 0.3871, 0.433, 0.4786, 0.5237, 0.568, 0.6113, 0.6533, 0.6938, 0.7326, 0.7694, 0.8041, 0.8365, 0.8664, 0.8936, 0.9179, 0.9393, 0.9577, 0.9728, 0.9846, 0.9932, 0.9983, 1.0], [0.0, 0.0261, 0.052, 0.0775, 0.1022, 0.1261, 0.1488, 0.1701, 0.1899, 0.208, 0.2241, 0.2382, 0.25, 0.2594, 0.2663, 0.2706, 0.2722, 0.2709, 0.2668, 0.2599, 0.25, 0.2372, 0.2215, 0.203, 0.1816, 0.1576, 0.1308, 0.1016, 0.0699, 0.036, 0.0, 0.038, 0.0777, 0.119, 0.1616, 0.2053, 0.25, 0.2953, 0.3411, 0.3871, 0.433, 0.4786, 0.5237, 0.568, 0.6113, 0.6533, 0.6938, 0.7326, 0.7694, 0.8041, 0.8365, 0.8664, 0.8936, 0.9179, 0.9393, 0.9577, 0.9728, 0.9846, 0.9932, 0.9983, 1.0, 0.9983, 0.9932, 0.9846, 0.9728, 0.9577, 0.9393, 0.9179, 0.8936, 0.8664, 0.8365, 0.8041, 0.7694, 0.7326, 0.6938, 0.6533, 0.6113, 0.568, 0.5237, 0.4786, 0.433, 0.3871, 0.3411, 0.2953, 0.25, 0.2053, 0.1616, 0.119, 0.0777, 0.038, 0.0, 0.036, 0.0699, 0.1016, 0.1308, 0.1576, 0.1816, 0.203, 0.2215, 0.2372, 0.25, 0.2599, 0.2668, 0.2709, 0.2722, 0.2706, 0.2663, 0.2594, 0.25, 0.2382, 0.2241, 0.208, 0.1899, 0.1701, 0.1488, 0.1261, 0.1022, 0.0775, 0.052, 0.0261, 0.0, -0.0261, -0.052, -0.0775, -0.1022, -0.1261, -0.1488, -0.1701, -0.1899, -0.208, -0.2241, -0.2382, -0.25, -0.2594, -0.2663, -0.2706, -0.2722, -0.2709, -0.2668, -0.2599, -0.25, -0.2372, -0.2215, -0.203, -0.1816, -0.1576, -0.1308, -0.1016, -0.0699, -0.036, -0.0, -0.038, -0.0777, -0.119, -0.1616, -0.2053, -0.25, -0.2953, -0.3411, -0.3871, -0.433, -0.4786, -0.5237, -0.568, -0.6113, -0.6533, -0.6938, -0.7326, -0.7694, -0.8041, -0.8365, -0.8664, -0.8936, -0.9179, -0.9393, -0.9577, -0.9728, -0.9846, -0.9932, -0.9983, -1.0, -0.9983, -0.9932, -0.9846, -0.9728, -0.9577, -0.9393, -0.9179, -0.8936, -0.8664, -0.8365, -0.8041, -0.7694, -0.7326, -0.6938, -0.6533, -0.6113, -0.568, -0.5237, -0.4786, -0.433, -0.3871, -0.3411, -0.2953, -0.25, -0.2053, -0.1616, -0.119, -0.0777, -0.038, -0.0, -0.036, -0.0699, -0.1016, -0.1308, -0.1576, -0.1816, -0.203, -0.2215, -0.2372, -0.25, -0.2599, -0.2668, -0.2709, -0.2722, -0.2706, -0.2663, -0.2594, -0.25, -0.2382, -0.2241, -0.208, -0.1899, -0.1701, -0.1488, -0.1261, -0.1022, -0.0775, -0.052, -0.0261, -0.0]], att: {strokeColor: '#9ca3af', strokeWidth: 1.5, dash: 2, fixed: true}},
+  {type: polygon, def: [[0.0, -0.0], [0.038, -0.036], [0.0777, -0.0699], [0.119, -0.1016], [0.1616, -0.1308], [0.2053, -0.1576], [0.25, -0.1816], [0.2953, -0.203], [0.3411, -0.2215], [0.3871, -0.2372], [0.433, -0.25], [0.4786, -0.2599], [0.5237, -0.2668], [0.568, -0.2709], [0.6113, -0.2722], [0.6533, -0.2706], [0.6938, -0.2663], [0.7326, -0.2594], [0.7694, -0.25], [0.8041, -0.2382], [0.8365, -0.2241], [0.8664, -0.208], [0.8936, -0.1899], [0.9179, -0.1701], [0.9393, -0.1488], [0.9577, -0.1261], [0.9728, -0.1022], [0.9846, -0.0775], [0.9932, -0.052], [0.9983, -0.0261], [1.0, -0.0], [0.9983, 0.0261], [0.9932, 0.052], [0.9846, 0.0775], [0.9728, 0.1022], [0.9577, 0.1261], [0.9393, 0.1488], [0.9179, 0.1701], [0.8936, 0.1899], [0.8664, 0.208], [0.8365, 0.2241], [0.8041, 0.2382], [0.7694, 0.25], [0.7326, 0.2594], [0.6938, 0.2663], [0.6533, 0.2706], [0.6113, 0.2722], [0.568, 0.2709], [0.5237, 0.2668], [0.4786, 0.2599], [0.433, 0.25], [0.3871, 0.2372], [0.3411, 0.2215], [0.2953, 0.203], [0.25, 0.1816], [0.2053, 0.1576], [0.1616, 0.1308], [0.119, 0.1016], [0.0777, 0.0699], [0.038, 0.036], [0.0, 0.0]], att: {fillColor: '#2455e6', fillOpacity: 0.3, borders: {strokeColor: '#2455e6', strokeWidth: 3}, vertices: {visible: false}, fixed: true}},
+  {type: line, def: [[0, 0], [0.9, 0.9]], att: {straightFirst: false, straightLast: false, dash: 2, strokeColor: '#555555', strokeWidth: 1.5, fixed: true}},
+  {type: line, def: [[0, 0], [0.9, -0.9]], att: {straightFirst: false, straightLast: false, dash: 2, strokeColor: '#555555', strokeWidth: 1.5, fixed: true}},
+  {type: text, def: [0.92, 0.88, 'θ = π/4'], att: {fixed: true, fontSize: 15, anchorX: 'left', anchorY: 'middle'}},
+  {type: text, def: [0.92, -0.88, 'θ = −π/4'], att: {fixed: true, fontSize: 15, anchorX: 'left', anchorY: 'middle'}},
+  {type: text, def: [0.56, 0.11, 'A = π/8'], att: {fixed: true, fontSize: 15, anchorX: 'middle', anchorY: 'middle', strokeColor: '#1e3a8a'}},
+  {type: text, def: [1.05, 0.22, 'r = cos 2θ'], att: {fixed: true, fontSize: 16, anchorX: 'left', anchorY: 'middle', strokeColor: '#2455e6'}},
+  {type: text, def: [1.38, -0.08, 'x'], att: {fixed: true, fontSize: 16, anchorX: 'middle', anchorY: 'top'}}
+]
+```
+
+**Fig. 108b** The petal of $r=\cos2\theta$ between the rays $\theta=\pm\pi/4$ (shaded) has area $\pi/8$. The dashed curve shows the other three petals of the rose.
+
+### Triple integrals
 
 For a three-dimensional box partitioned into smaller boxes of equal volume $\Delta V$, the integral is the limit of the three-index Riemann sum
 $$
@@ -214,7 +268,7 @@ $$
 
 Integrating $1$ gives the volume. If the solid lies between $z=0$ and a nonnegative graph $z=f(x,y)$ over $D$, that volume is also $\iint_D f(x,y)\,dA$. Integrating a mass density $\mechanical{\delta}(x,y,z)$ gives the mass $\mechanical{M}=\iiint_V\mechanical{\delta}(x,y,z)\,dV$.
 
-##### 15.7 Triple integrals
+### 15.7 Triple integrals
 
 For the brownie example, the box has $-1\leq x\leq1$, $0\leq y\leq2$, and $0\leq z\leq1$. Integrate the model calorie density:
 $$
@@ -246,7 +300,7 @@ $$
 
 ![[Kyle Kabasares - Calculus III - Vector Calculus - Triple integral xz projection.png|**Fig. 112** The $xz$ projection is bounded by the axes and $z=1-\sqrt{x}$.]]
 
-When integrating $x$ first for the solid on the preceding page, the bounds are $0\leq x\leq y^2$. The triangular $yz$ projection can be sliced in either direction:
+When integrating $x$ first for the same solid, the bounds are $0\leq x\leq y^2$. The triangular $yz$ projection can be sliced in either direction:
 $$
 I_5=\int_0^1\int_0^{1-z}\int_0^{y^2} dx\,dy\,dz,\qquad
 I_6=\int_0^1\int_0^{1-y}\int_0^{y^2} dx\,dz\,dy.
@@ -254,7 +308,7 @@ $$
 
 ![[Kyle Kabasares - Calculus III - Vector Calculus - Triple integral yz projection.png|**Fig. 113** The $yz$ projection lies in the first quadrant below $y+z=1$.]]
 
-##### 15.8 Triple integrals in cylindrical coordinates
+### 15.8 Triple integrals in cylindrical coordinates
 
 Cylindrical coordinates $(r,\theta,z)$ use polar coordinates in the horizontal plane and retain the Cartesian height $z$. The radius $r$ is the distance from the $z$-axis, and $\theta$ is the azimuth measured from the positive $x$ direction. A fixed $z=k$ gives a horizontal plane, fixed $r=2$ gives a cylinder, and fixed $\theta=\pi/6$ gives a vertical half-plane.
 
@@ -283,7 +337,58 @@ V
 =\frac{\pi H^3}{12}.
 \end{aligned}
 $$
-With base radius $R=H/2$, this is $V=\pi R^2H/3$.
+With base radius $R=H/2$, this is $V=\pi R^2H/3$, the known volume of a cone.
+
+```graph3d
+bounds: [-1.6, 1.2, 1.6, -1.0]
+bounds3d: [[-1.5, 1.5], [-1.5, 1.5], [-0.2, 2.8]]
+height: 420
+width: 560
+axis: false
+drag: true
+showNavigation: false
+keepAspectRatio: false
+att3d:
+  projection: parallel
+  axesPosition: none
+  xPlaneRear: {visible: false}
+  yPlaneRear: {visible: false}
+  zPlaneRear: {visible: false}
+  az: {slider: {start: 0.9, visible: false}, pointer: {enabled: true}}
+  el: {slider: {start: 0.35, visible: false}, pointer: {enabled: true}}
+elements: [
+  {"type": "line3d", "def": [[0, 0, 0], [1.6, 0, 0]], "att": {"strokeColor": "#555555", "strokeWidth": 1.5, "lastArrow": true, "fixed": true}},
+  {"type": "line3d", "def": [[0, 0, 0], [0, 1.6, 0]], "att": {"strokeColor": "#555555", "strokeWidth": 1.5, "lastArrow": true, "fixed": true}},
+  {"type": "line3d", "def": [[0, 0, 0], [0, 0, 2.7]], "att": {"strokeColor": "#555555", "strokeWidth": 1.5, "lastArrow": true, "fixed": true}},
+  {"type": "curve3d", "def": [[1.0, 0.9914, 0.9659, 0.9239, 0.866, 0.7934, 0.7071, 0.6088, 0.5, 0.3827, 0.2588, 0.1305, 0.0, -0.1305, -0.2588, -0.3827, -0.5, -0.6088, -0.7071, -0.7934, -0.866, -0.9239, -0.9659, -0.9914, -1.0, -0.9914, -0.9659, -0.9239, -0.866, -0.7934, -0.7071, -0.6088, -0.5, -0.3827, -0.2588, -0.1305, -0.0, 0.1305, 0.2588, 0.3827, 0.5, 0.6088, 0.7071, 0.7934, 0.866, 0.9239, 0.9659, 0.9914, 1.0], [0.0, 0.1305, 0.2588, 0.3827, 0.5, 0.6088, 0.7071, 0.7934, 0.866, 0.9239, 0.9659, 0.9914, 1.0, 0.9914, 0.9659, 0.9239, 0.866, 0.7934, 0.7071, 0.6088, 0.5, 0.3827, 0.2588, 0.1305, 0.0, -0.1305, -0.2588, -0.3827, -0.5, -0.6088, -0.7071, -0.7934, -0.866, -0.9239, -0.9659, -0.9914, -1.0, -0.9914, -0.9659, -0.9239, -0.866, -0.7934, -0.7071, -0.6088, -0.5, -0.3827, -0.2588, -0.1305, -0.0], [2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0]], "att": {"strokeColor": "#2455e6", "strokeWidth": 2.5, "fillColor": "#93c5fd", "fillOpacity": 0.4, "fixed": true}},
+  {"type": "curve3d", "def": [[1.0, 0.9914, 0.9659, 0.9239, 0.866, 0.7934, 0.7071, 0.6088, 0.5, 0.3827, 0.2588, 0.1305, 0.0, -0.1305, -0.2588, -0.3827, -0.5, -0.6088, -0.7071, -0.7934, -0.866, -0.9239, -0.9659, -0.9914, -1.0, -0.9914, -0.9659, -0.9239, -0.866, -0.7934, -0.7071, -0.6088, -0.5, -0.3827, -0.2588, -0.1305, -0.0, 0.1305, 0.2588, 0.3827, 0.5, 0.6088, 0.7071, 0.7934, 0.866, 0.9239, 0.9659, 0.9914, 1.0], [0.0, 0.1305, 0.2588, 0.3827, 0.5, 0.6088, 0.7071, 0.7934, 0.866, 0.9239, 0.9659, 0.9914, 1.0, 0.9914, 0.9659, 0.9239, 0.866, 0.7934, 0.7071, 0.6088, 0.5, 0.3827, 0.2588, 0.1305, 0.0, -0.1305, -0.2588, -0.3827, -0.5, -0.6088, -0.7071, -0.7934, -0.866, -0.9239, -0.9659, -0.9914, -1.0, -0.9914, -0.9659, -0.9239, -0.866, -0.7934, -0.7071, -0.6088, -0.5, -0.3827, -0.2588, -0.1305, -0.0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]], "att": {"strokeColor": "#9ca3af", "strokeWidth": 1.2, "dash": 2, "fixed": true}},
+  {"type": "line3d", "def": [[0, 0, 0], [1.0, 0.0, 2.0]], "att": {"strokeColor": "#2455e6", "strokeWidth": 1.4, "fixed": true}},
+  {"type": "line3d", "def": [[0, 0, 0], [0.866, 0.5, 2.0]], "att": {"strokeColor": "#2455e6", "strokeWidth": 1.4, "fixed": true}},
+  {"type": "line3d", "def": [[0, 0, 0], [0.5, 0.866, 2.0]], "att": {"strokeColor": "#2455e6", "strokeWidth": 1.4, "fixed": true}},
+  {"type": "line3d", "def": [[0, 0, 0], [0.0, 1.0, 2.0]], "att": {"strokeColor": "#2455e6", "strokeWidth": 1.4, "fixed": true}},
+  {"type": "line3d", "def": [[0, 0, 0], [-0.5, 0.866, 2.0]], "att": {"strokeColor": "#2455e6", "strokeWidth": 1.4, "fixed": true}},
+  {"type": "line3d", "def": [[0, 0, 0], [-0.866, 0.5, 2.0]], "att": {"strokeColor": "#2455e6", "strokeWidth": 1.4, "fixed": true}},
+  {"type": "line3d", "def": [[0, 0, 0], [-1.0, 0.0, 2.0]], "att": {"strokeColor": "#2455e6", "strokeWidth": 1.4, "fixed": true}},
+  {"type": "line3d", "def": [[0, 0, 0], [-0.866, -0.5, 2.0]], "att": {"strokeColor": "#2455e6", "strokeWidth": 1.4, "fixed": true}},
+  {"type": "line3d", "def": [[0, 0, 0], [-0.5, -0.866, 2.0]], "att": {"strokeColor": "#2455e6", "strokeWidth": 1.4, "fixed": true}},
+  {"type": "line3d", "def": [[0, 0, 0], [-0.0, -1.0, 2.0]], "att": {"strokeColor": "#2455e6", "strokeWidth": 1.4, "fixed": true}},
+  {"type": "line3d", "def": [[0, 0, 0], [0.5, -0.866, 2.0]], "att": {"strokeColor": "#2455e6", "strokeWidth": 1.4, "fixed": true}},
+  {"type": "line3d", "def": [[0, 0, 0], [0.866, -0.5, 2.0]], "att": {"strokeColor": "#2455e6", "strokeWidth": 1.4, "fixed": true}},
+  {"type": "line3d", "def": [[0.7071, 0.7071, 0], [0.7071, 0.7071, 2.0]], "att": {"strokeColor": "#9ca3af", "strokeWidth": 1, "dash": 2, "fixed": true}},
+  {"type": "line3d", "def": [[-0.7071, 0.7071, 0], [-0.7071, 0.7071, 2.0]], "att": {"strokeColor": "#9ca3af", "strokeWidth": 1, "dash": 2, "fixed": true}},
+  {"type": "line3d", "def": [[-0.7071, -0.7071, 0], [-0.7071, -0.7071, 2.0]], "att": {"strokeColor": "#9ca3af", "strokeWidth": 1, "dash": 2, "fixed": true}},
+  {"type": "line3d", "def": [[0.7071, -0.7071, 0], [0.7071, -0.7071, 2.0]], "att": {"strokeColor": "#9ca3af", "strokeWidth": 1, "dash": 2, "fixed": true}},
+  {"type": "line3d", "def": [[0, 0, 2.0], [1.0, 0, 2.0]], "att": {"strokeColor": "#dc2626", "strokeWidth": 2.5, "fixed": true}},
+  {"type": "text3d", "def": [[0.5, -0.3, 2.0], "R = H/2"], "att": {"fontSize": 15, "fixed": true, "anchorX": "right", "strokeColor": "#dc2626"}},
+  {"type": "text3d", "def": [[0, 1.2, 2.0], "z = H"], "att": {"fontSize": 15, "fixed": true, "anchorX": "left"}},
+  {"type": "text3d", "def": [[0.3, -1.3, 1.2], "z = 2r"], "att": {"fontSize": 15, "fixed": true, "anchorX": "left", "strokeColor": "#2455e6"}},
+  {"type": "text3d", "def": [[1.7, 0, 0], "x"], "att": {"fontSize": 15, "fixed": true}},
+  {"type": "text3d", "def": [[0, 1.7, 0], "y"], "att": {"fontSize": 15, "fixed": true}},
+  {"type": "text3d", "def": [[0, 0, 2.8], "z"], "att": {"fontSize": 15, "fixed": true}}
+]
+```
+
+**Fig. 117b** The cone $z=2r$ capped by the plane $z=H$ (drawn with $H=2$). At height $z$ the cross-section is a disk of radius $z/2$, so the rim has radius $H/2$. Drag to rotate the plot.
 
 Find the average height $\overline z$ of the solid upper half of a sphere of radius $R$. The spherical boundary $x^2+y^2+z^2=R^2$ becomes $r^2+z^2=R^2$ in cylindrical coordinates. Above the equatorial plane it gives $z=\sqrt{R^2-r^2}$.
 
@@ -301,7 +406,7 @@ $$
 $$
 The denominator $\int_0^R\int_0^{2\pi}\int_0^{\sqrt{R^2-r^2}}r\,dz\,d\theta\,dr$ is half the volume of the sphere, $2\pi R^3/3$. The average height is $\overline z=3R/8$.
 
-##### 15.9 Triple integrals in spherical coordinates
+### 15.9 Triple integrals in spherical coordinates
 
 Spherical coordinates $(\rho,\theta,\phi)$ use $\rho\geq0$ for distance from the origin, $0\leq\theta<2\pi$ for azimuth in the $xy$-plane, and $0\leq\phi\leq\pi$ for inclination from the positive $z$-axis.
 
@@ -323,23 +428,23 @@ $$
 
 To integrate in spherical coordinates, convert the integrand, express the solid in $(\rho,\theta,\phi)$, and use $dV=\rho^2\sin\phi\,d\rho\,d\phi\,d\theta$.
 
-##### Mass inside a cone and a sphere
+### Mass inside a cone and a sphere
 
-The cone $z=\sqrt{3}\sqrt{x^2+y^2}=\sqrt3\,r$ has inclination $\phi=\pi/6$. The written calculation uses the sphere
+The cone $z=\sqrt{3}\sqrt{x^2+y^2}=\sqrt3\,r$ has inclination $\phi=\pi/6$ because $\tan\phi=r/z=1/\sqrt3$. The solid is closed at the top by the sphere
 $$
 x^2+y^2+\left(z-\frac H{\sqrt3}\right)^2=\left(\frac H{\sqrt3}\right)^2.
 $$
-Expanding gives $\rho^2=(2H/\sqrt3)\rho\cos\phi$. Along each ray within the cone, the sphere is reached at $\rho=2H\cos\phi/\sqrt3$. For the density $\mechanical{\delta}=3-\rho^2/5$ in the notes, the mass integral is
+Expanding gives $\rho^2=(2H/\sqrt3)\rho\cos\phi$. Along each ray within the cone, the sphere is reached at $\rho=2H\cos\phi/\sqrt3$. For the density $\mechanical{\delta}=3-\rho^2/5$, the mass integral is
 $$
 \mechanical{M}
 =\int_0^{2\pi}\int_0^{\pi/6}\int_0^{2H\cos\phi/\sqrt3}
 \left(3-\frac{\rho^2}{5}\right)\rho^2\sin\phi\,d\rho\,d\phi\,d\theta.
 $$
-The upper radial bound follows the expanded sphere equation. The sketch labels $H$ at the cone's circular rim, which does not agree with the position of the rim for the written sphere.
+The upper radial bound follows from the expanded sphere equation. With this sphere, the cone meets the sphere at height $z=\rho\cos\phi=2H\cos^2(\pi/6)/\sqrt3=\sqrt3H/2$, not at $z=H$.
 
-![[Kyle Kabasares - Calculus III - Vector Calculus - Cone with spherical cap.png|**Fig. 122** The handwritten sketch shows the conical side and a rounded cap.]]
+![[Kyle Kabasares - Calculus III - Vector Calculus - Cone with spherical cap.png|**Fig. 122** The sketch shows the conical side and the rounded spherical cap.]]
 
-Midterm 2 review material includes quizzes, homework, worksheets, problems 5 and 6 on practice midterm 1, and problems 1, 2, and 5 on practice midterm 2. The listed sections are 14.3–14.7, 15.1–15.4, and 15.7–15.9.
+### Change of variables
 
 A change of variables uses invertible relations $u=u(x,y)$ and $v=v(x,y)$ with inverses $x=x(u,v)$ and $y=y(u,v)$. The aim is to describe a region more simply in the new variables.
 
@@ -347,7 +452,13 @@ A change of variables uses invertible relations $u=u(x,y)$ and $v=v(x,y)$ with i
 
 Cartesian coordinates use $(x,y,z)$, polar use $(r,\theta)$, cylindrical use $(r,\theta,z)$, and spherical use $(\rho,\theta,\phi)$. In Cartesian coordinates $dA=dx\,dy$ and $dV=dx\,dy\,dz$. Under $x=r\cos\theta$, $y=r\sin\theta$, the area element is $dA=r\,dr\,d\theta$.
 
-For the one-dimensional example $\int x^2e^{x^2}\,dx$ on $x\geq0$, the substitution $u=x^2$ gives $x=\sqrt u$ and $dx=du/(2\sqrt u)$ for $u>0$. In two variables, choose the new coordinates, compute the new area element, and convert the integrand.
+A one-dimensional substitution already shows the idea. For $\int_0^1 xe^{x^2}\,dx$, put $u=x^2$, so $x=\sqrt u$ and $dx=du/(2\sqrt u)$ for $u>0$. The factor $dx/du=1/(2\sqrt u)$ tells us how much a small interval $du$ is stretched or compressed:
+
+$$
+\int_0^1 xe^{x^2}\,dx=\int_0^1\sqrt u\,e^u\,\frac{du}{2\sqrt u}=\frac12\int_0^1e^u\,du=\frac{e-1}{2}.
+$$
+
+In two variables, choose the new coordinates, compute the new area element, and convert the integrand. The area element takes over the role of the factor $dx/du$.
 
 The parallelogram is bounded by $y=x-1$, $y=x+2$, $y=-x/2+3$, and $y=-x/2+4$. Choose variables that are constant on these lines:
 $$
@@ -373,7 +484,7 @@ y=\sqrt{\frac vu},\qquad
 x=u\sqrt{\frac vu}=\sqrt{uv}.
 $$
 
-Small changes $du$ and $dv$ in the new variables produce changes in $x$ and $y$. The image of a small rectangle is approximately a parallelogram.
+Small changes $du$ and $dv$ in the new variables produce changes in $x$ and $y$. The image of a small rectangle is approximately a parallelogram spanned by the vectors $\langle x_u,y_u\rangle\,du$ and $\langle x_v,y_v\rangle\,dv$. Its area is the absolute value of the determinant of these two vectors.
 
 ![[Kyle Kabasares - Calculus III - Vector Calculus - Local parallelogram approximation.png|**Fig. 127** A small coordinate rectangle maps locally to a parallelogram.]]
 
@@ -395,8 +506,15 @@ J=\begin{vmatrix}-2/3&2/3\\1/3&2/3\end{vmatrix}
 $$
 Thus $dA=(2/3)\,du\,dv$ and the transformed integral is
 $$
-\iint_D(x+y)\,dA=\frac23\int_{-1}^2\int_3^4\frac{4v-u}{3}\,dv\,du.
+\begin{aligned}
+\iint_D(x+y)\,dA&=\frac23\int_{-1}^2\int_3^4\frac{4v-u}{3}\,dv\,du
+=\frac29\int_{-1}^2\Bigl[2v^2-uv\Bigr]_{v=3}^{4}du\\
+&=\frac29\int_{-1}^2(14-u)\,du
+=\frac29\left(42-\frac32\right)=9.
+\end{aligned}
 $$
+
+The rectangle in the $uv$-plane has area $3$, so the parallelogram has area $\tfrac23\cdot3=2$.
 
 For polar coordinates, $x_r=\cos\theta$, $x_\theta=-r\sin\theta$, $y_r=\sin\theta$, and $y_\theta=r\cos\theta$. The Jacobian is
 $$
@@ -415,7 +533,30 @@ $$
 $$
 For $u=y-x$ and $v=y+x/2$, the determinant is $-1-1/2=-3/2$, giving $|J|=2/3$.
 
-Review problems 5 and 6 from midterm 1. In the tangent-plane exercise, the surface $S$ is given through two curves rather than by an equation:
+Return to the region between the rays and the hyperbolas, with $x=\sqrt{uv}$ and $y=\sqrt{v/u}$. The partial derivatives are
+
+$$
+x_u=\frac12\sqrt{\frac vu},\qquad x_v=\frac12\sqrt{\frac uv},\qquad
+y_u=-\frac{\sqrt v}{2u^{3/2}},\qquad y_v=\frac1{2\sqrt{uv}}.
+$$
+
+Thus
+
+$$
+J=x_uy_v-x_vy_u=\frac1{4u}+\frac1{4u}=\frac1{2u}.
+$$
+
+The region is the rectangle $3/4\le u\le2$, $1\le v\le2$, so its area is
+
+$$
+\iint_D dA=\int_{3/4}^{2}\int_1^2\frac1{2u}\,dv\,du=\frac12\ln\frac{2}{3/4}=\frac12\ln\frac83\approx0.490.
+$$
+
+The reciprocal rule gives the same result: $\partial(u,v)/\partial(x,y)=(1/y)(x)-(-x/y^2)(y)=2x/y=2u$, so $J=1/(2u)$.
+
+### Midterm 1 review problems
+
+In the tangent-plane exercise, the surface $S$ is given through two curves rather than by an equation:
 $$
 \mathbf r_1(t)=\langle1+5t,\ 3-t^2,\ 2+t-t^3\rangle,\qquad
 \mathbf r_2(s)=\langle3s-2s^2,\ s+s^3+s^4,\ s-s^2+2s^3\rangle.
@@ -445,7 +586,7 @@ $$
 z-\pi^2=\pi^2x+2\pi(y-\pi).
 $$
 
-**Midterm 2 review**
+### Midterm 2 review problems
 
 The first region has right boundary $x=y-y^3$. The lower portion $D_1$ extends from $y=-1$ to $y=0$ and has left boundary $x=-1$. The upper portion $D_2$ extends from $y=0$ to $y=1$ and has left boundary $y=(x+1)^2$, or $x=\sqrt y-1$ on the indicated branch. Its total area is
 $$

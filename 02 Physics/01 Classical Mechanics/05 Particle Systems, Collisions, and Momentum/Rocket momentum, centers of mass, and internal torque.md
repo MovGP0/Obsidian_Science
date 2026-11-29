@@ -7,6 +7,8 @@ title: "Rocket momentum, centers of mass, and internal torque"
 
 ## Worked lecture material
 
+A rocket and a cloud of particles have the same main difficulty: many bodies push on each other, but only external forces change the total momentum. This note uses that idea in three steps. First, it follows the momentum of a rocket and its exhaust. Second, it defines the center of mass, which moves as if the total mass felt the net external force, and computes it for a rod, a wire, and a cone. Third, it does the same for angular momentum and shows when internal torques cancel.
+
 ##### Collisions
 
 In an isolated elastic collision, both total momentum and kinetic energy are conserved. In an isolated inelastic collision, total momentum is conserved and kinetic energy can change. In a perfectly inelastic collision the bodies move together after impact.
@@ -62,6 +64,30 @@ $$
 \mechanical{v}-\mechanical{v}_0
 =\mechanical{v}_{\mathrm{ex}}\ln\frac{\mechanical{m}_0}{\mechanical{m}}.
 $$
+
+##### Rocket in gravity
+
+Assume negligible air resistance, constant gravitational acceleration with height, and a constant fuel burn rate $\mathrm d\mechanical{m}/\mathrm dt=-\mechanical{\alpha}$. The force sketch shows thrust upward and weight $\mechanical{m}\mechanical{g}$ downward. The handwritten expression above the semicircle appears to give the changing weight, $(\mechanical{m}_0-\mechanical{\alpha}t)\mechanical{g}$.
+
+The discussion proposes evaluating the impulse over $\mathrm dt$ by comparing momentum at $t+\mathrm dt$ and $t$. In the handwritten working, the product rule is applied to the rocket momentum alone, giving $\mathrm d(\mechanical{m}\mechanical{v})/\mathrm dt=\mechanical{m}\mechanical{\dot v}-\mechanical{\alpha}\mechanical{v}$. The sketch’s thrust already accounts for the exhaust momentum. To use that thrust, include the momentum of expelled fuel in the balance as on [[#Rocket momentum balance|the section on Rocket momentum balance]], with external impulse $-\mechanical{m}\mechanical{g}\,\mathrm dt$.
+
+$$
+\mechanical{m}\mechanical{\dot v}
+=-\mechanical{v}_{\mathrm{ex}}\mechanical{\dot m}-\mechanical{m}\mechanical{g}
+=\mechanical{F}_{\mathrm{thrust}}-\mechanical{m}\mechanical{g}.
+$$
+
+With $\mechanical{\dot m}=-\mechanical{\alpha}$, divide by $\mechanical{m}=\mechanical{m}_0-\mechanical{\alpha}t$ and integrate from launch at speed $\mechanical{v}_0$:
+
+$$
+\mechanical{v}(t)=\mechanical{v}_0+\mechanical{v}_{\mathrm{ex}}\ln\frac{\mechanical{m}_0}{\mechanical{m}_0-\mechanical{\alpha}t}-\mechanical{g}t.
+$$
+
+Gravity subtracts $\mechanical{g}t$ from the free-space result, so a fast burn wastes less speed than a slow one. The rocket lifts off only if the initial thrust is larger than the initial weight, $\mechanical{\alpha}\mechanical{v}_{\mathrm{ex}}>\mechanical{m}_0\mechanical{g}$.
+
+##### Momentum carried by rocket exhaust
+
+The handwritten attempt equates $\mathrm d(\mechanical{m}\mechanical{v})/\mathrm dt$ for the rocket alone to $-\mechanical{m}\mechanical{g}$. Applying the product rule with $\mechanical{\dot m}=-\mechanical{\alpha}$ leads in the notes to $\mechanical{m}\mechanical{\dot v}=\mechanical{\alpha}\mechanical{v}-\mechanical{m}\mechanical{g}$, followed by an unfinished separation of variables. This attempt omits the momentum of the emitted mass. In the momentum balance for rocket and exhaust, the term $\mechanical{\alpha}\mechanical{v}$ is replaced by $\mechanical{\alpha}\mechanical{v}_{\mathrm{ex}}$ as on [[#Rocket momentum balance|the section on Rocket momentum balance]].
 
 ##### System of particles and total mass
 
@@ -131,27 +157,22 @@ $$
 &=\frac{\mechanical{\lambda}\mechanical{R}^2}{\mechanical{M}}
 \int_0^\pi\sin\theta\,\mathrm d\theta
 =\frac{2\mechanical{\lambda}\mechanical{R}^2}{\mechanical{M}}\\
-&=\frac{2\mechanical{R}}{\pi}\simeq\frac{2\mechanical{R}}{3},
+&=\frac{2\mechanical{R}}{\pi}\approx0.64\,\mechanical{R},
 \end{aligned}
 $$
 
-where $\mechanical{M}=\pi\mechanical{R}\mechanical{\lambda}$. The final approximation is the rough estimate written in the notes.
+where $\mechanical{M}=\pi\mechanical{R}\mechanical{\lambda}$. The notes also write a rough estimate of $2\mechanical{R}/3$. Do not use it; the exact value is $2\mechanical{R}/\pi$.
 
-##### Rocket in gravity
-
-Assume negligible air resistance, constant gravitational acceleration with height, and a constant fuel burn rate $\mathrm d\mechanical{m}/\mathrm dt=-\mechanical{\alpha}$. The force sketch shows thrust upward and weight $\mechanical{m}\mechanical{g}$ downward. The handwritten expression above the semicircle appears to give the changing weight, $(\mechanical{m}_0-\mechanical{\alpha}t)\mechanical{g}$.
-
-The discussion proposes evaluating the impulse over $\mathrm dt$ by comparing momentum at $t+\mathrm dt$ and $t$. In the handwritten working, the product rule is applied to the rocket momentum alone, giving $\mathrm d(\mechanical{m}\mechanical{v})/\mathrm dt=\mechanical{m}\mechanical{\dot v}-\mechanical{\alpha}\mechanical{v}$. The sketch’s thrust already accounts for the exhaust momentum. To use that thrust, include the momentum of expelled fuel in the balance as on [[#Rocket momentum balance|the section on Rocket momentum balance]], with external impulse $-\mechanical{m}\mechanical{g}\,\mathrm dt$.
+The sketch introduces the areal density $\mechanical{\sigma}$, which belongs to a different body: the semicircular *lamina* (a flat half disk). For the lamina, use horizontal strips of width $2\sqrt{\mechanical{R}^2-\mechanical{y}^2}$, so $\mathrm d\mechanical{m}=2\mechanical{\sigma}\sqrt{\mechanical{R}^2-\mechanical{y}^2}\,\mathrm d\mechanical{y}$ and $\mechanical{M}=\tfrac12\pi\mechanical{R}^2\mechanical{\sigma}$:
 
 $$
-\mechanical{m}\mechanical{\dot v}
-=-\mechanical{v}_{\mathrm{ex}}\mechanical{\dot m}-\mechanical{m}\mechanical{g}
-=\mechanical{F}_{\mathrm{thrust}}-\mechanical{m}\mechanical{g}.
+\mechanical{y}_{\mathrm{cm}}
+=\frac{2\mechanical{\sigma}}{\mechanical{M}}\int_0^{\mechanical{R}}\mechanical{y}\sqrt{\mechanical{R}^2-\mechanical{y}^2}\,\mathrm d\mechanical{y}
+=\frac{2\mechanical{\sigma}}{\mechanical{M}}\,\frac{\mechanical{R}^3}{3}
+=\frac{4\mechanical{R}}{3\pi}\approx0.42\,\mechanical{R}.
 $$
 
-##### Momentum carried by rocket exhaust
-
-The handwritten attempt equates $\mathrm d(\mechanical{m}\mechanical{v})/\mathrm dt$ for the rocket alone to $-\mechanical{m}\mechanical{g}$. Applying the product rule with $\mechanical{\dot m}=-\mechanical{\alpha}$ leads in the notes to $\mechanical{m}\mechanical{\dot v}=\mechanical{\alpha}\mechanical{v}-\mechanical{m}\mechanical{g}$, followed by an unfinished separation of variables. This attempt omits the momentum of the emitted mass. In the momentum balance for rocket and exhaust, the term $\mechanical{\alpha}\mechanical{v}$ is replaced by $\mechanical{\alpha}\mechanical{v}_{\mathrm{ex}}$ as on [[#Rocket momentum balance|the section on Rocket momentum balance]].
+The lamina has its center of mass lower than the wire. All the mass of the wire is at distance $\mechanical{R}$ from the center, but much of the mass of the lamina is near the straight edge.
 
 ##### Center of mass of a solid cone
 
@@ -204,6 +225,23 @@ $$
 
 because $\mechanical{\vec p}=\mechanical{m}\mechanical{\vec v}$. The wrench sketch resolves the applied force perpendicular to its handle. The moment magnitude can be written $\mechanical{r}\mechanical{F}\sin\alpha=\mechanical{r}\mechanical{F}_{\perp}$, with $\alpha$ the angle between the handle vector and the force.
 
+##### Angular momentum review
+
+The midterm reminder says to study summation notation, vectors, the textbook, and the derivations.
+
+The first sketch shows a position vector from the origin and the particle momentum at its tip. The derivative of $\mechanical{\vec\ell}=\mechanical{\vec r}\times\mechanical{\vec p}$ is
+
+$$
+\frac{\mathrm d\mechanical{\vec\ell}}{\mathrm dt}
+=\mechanical{\vec r}\times\mechanical{\dot{\vec p}}
++\mechanical{\dot{\vec r}}\times\mechanical{\vec p}
+=\mechanical{\vec\tau},
+$$
+
+since the second term is proportional to $\mechanical{\vec v}\times\mechanical{\vec v}=0$. When the torque vanishes, $\mechanical{\vec\ell}$ is constant and $\Delta\mechanical{\vec\ell}=0$.
+
+In the Sun–planet sketch the velocity need not be radial, but the gravitational force is $\mechanical{\vec F}=-\mechanical{G}\mechanical{m}_s\mechanical{m}_p\,\hat r/\mechanical{r}^2$. Therefore $\mathrm d\mechanical{\vec L}/\mathrm dt=\mechanical{\vec r}\times\mechanical{\dot{\vec p}}=0$.
+
 ##### Central gravity and equal areas
 
 In the Sun–planet sketch, $\mechanical{\vec r}$ extends from the Sun to the planet. The gravitational force on the planet is radial.
@@ -243,74 +281,6 @@ $$
 \end{aligned}
 $$
 
-##### Working for the weak-drag range
-
-The lower half returns to the projectile calculation. Expand the horizontal position through first order in $\mechanical{k}$ and substitute the approximate flight time from [[Projectile motion with linear and quadratic drag#Weak-drag approximation for the flight time|the section on Weak-drag approximation for the flight time]].
-
-$$
-\begin{aligned}
-\mechanical{x}(T)
-&=\frac{\mechanical{v}_{0x}}{\mechanical{k}}[1-\exp(-\mechanical{k}T)]
-\simeq\mechanical{v}_{0x}T(1-\tfrac12\mechanical{k}T),\\
-T&\simeq\frac{2\mechanical{v}_{0y}}{\mechanical{g}}
-\left(1-\frac{\mechanical{k}\mechanical{v}_{0y}}{3\mechanical{g}}\right).
-\end{aligned}
-$$
-
-In the second factor of the range, $\mechanical{k}T$ already contains one factor of $\mechanical{k}$, so only the drag-free part of $T$ contributes at first order. Thus the product reduces to the result given on [[Projectile motion with linear and quadratic drag#Range with weak linear drag|the section on Range with weak linear drag]]. The expansion at the bottom of the scan trails off and contains dropped factors of $\mechanical{g}$.
-
-##### Second attempt at the weak-drag range
-
-The page starts from the approximate flight time and the exact horizontal position for linear drag.
-
-$$
-T\simeq\frac{2\mechanical{v}_{0y}}{\mechanical{g}}
-\left(1-\frac{\mechanical{k}\mechanical{v}_{0y}}{3\mechanical{g}}\right),
-\qquad
-\mechanical{x}(T)=\frac{\mechanical{v}_{0x}}{\mechanical{k}}
-[1-\exp(-\mechanical{k}T)].
-$$
-
-The subsequent handwritten lines use $\mechanical{v}_{0x}T(1+\tfrac12\mechanical{k}T)$ for the range and repeatedly substitute the approximate $T$ into $\mechanical{R}/(1+\tfrac12\mechanical{k}T)$. The sign in that expansion conflicts with the Taylor series in the line above it. In fact,
-
-$$
-1-\exp(-\mechanical{k}T)=\mechanical{k}T-\tfrac12\mechanical{k}^2T^2+\cdots.
-$$
-
-Using the minus sign and keeping only first-order terms gives
-
-$$
-\begin{aligned}
-\mechanical{x}(T)
-&\simeq\mechanical{v}_{0x}\frac{2\mechanical{v}_{0y}}{\mechanical{g}}
-\left(1-\frac{\mechanical{k}\mechanical{v}_{0y}}{3\mechanical{g}}\right)
-\left(1-\frac{\mechanical{k}\mechanical{v}_{0y}}{\mechanical{g}}\right)\\
-&\simeq\frac{2\mechanical{v}_{0x}\mechanical{v}_{0y}}{\mechanical{g}}
-\left(1-\frac{4\mechanical{k}\mechanical{v}_{0y}}{3\mechanical{g}}\right),
-\end{aligned}
-$$
-
-in agreement with the lecture result on [[Projectile motion with linear and quadratic drag#Range with weak linear drag|the section on Range with weak linear drag]].
-
-The first three lines continue the alternate algebra on [[#Second attempt at the weak-drag range|the section on Second attempt at the weak-drag range]]. They carry the expression with the incorrect plus sign and combine terms of incompatible units, for example $3-2\mechanical{v}_{0y}$. The consistent first-order range is the one on [[Projectile motion with linear and quadratic drag#Range with weak linear drag|the section on Range with weak linear drag]].
-
-##### Angular momentum review
-
-The midterm reminder says to study summation notation, vectors, the textbook, and the derivations.
-
-The first sketch shows a position vector from the origin and the particle momentum at its tip. The derivative of $\mechanical{\vec\ell}=\mechanical{\vec r}\times\mechanical{\vec p}$ is
-
-$$
-\frac{\mathrm d\mechanical{\vec\ell}}{\mathrm dt}
-=\mechanical{\vec r}\times\mechanical{\dot{\vec p}}
-+\mechanical{\dot{\vec r}}\times\mechanical{\vec p}
-=\mechanical{\vec\tau},
-$$
-
-since the second term is proportional to $\mechanical{\vec v}\times\mechanical{\vec v}=0$. When the torque vanishes, $\mechanical{\vec\ell}$ is constant and $\Delta\mechanical{\vec\ell}=0$.
-
-In the Sun–planet sketch the velocity need not be radial, but the gravitational force is $\mechanical{\vec F}=-\mechanical{G}\mechanical{m}_s\mechanical{m}_p\,\hat r/\mechanical{r}^2$. Therefore $\mathrm d\mechanical{\vec L}/\mathrm dt=\mechanical{\vec r}\times\mechanical{\dot{\vec p}}=0$.
-
 ##### Cancellation of internal torques
 
 For $N$ particles, write $\mechanical{\vec\ell}_\alpha=\mechanical{\vec r}_\alpha\times\mechanical{\vec p}_\alpha$ and $\mechanical{\vec L}=\sum_\alpha\mechanical{\vec\ell}_\alpha$. The sketch connects the positions of particles $\alpha$ and $\beta$ by their separation $\mechanical{\vec r}_\alpha-\mechanical{\vec r}_\beta$. In the derivative of the total angular momentum, group the two torques from each internal force pair.
@@ -329,6 +299,8 @@ $$
 $$
 
 The second sum vanishes for central pair forces because each force lies along the corresponding separation. For those interactions the total angular momentum is conserved whenever the net external torque vanishes, including in the absence of external forces.
+
+This cancellation needs more than $\mechanical{\vec F}_{\beta\alpha}=-\mechanical{\vec F}_{\alpha\beta}$. It needs the *strong form* of the third law: the two forces must also act along the line that joins the particles. Gravity and the electrostatic force obey the strong form. Magnetic forces between moving charges can violate it. In that case the mechanical angular momentum of the particles alone is not conserved, and the electromagnetic field carries the difference.
 
 ##### Rotation about the z axis
 
@@ -387,6 +359,61 @@ $$
 =\mechanical{I}\mechanical{\dot\omega}.
 $$
 
+## Related material from the same lecture pages
+
+The same lecture pages also contain scratch work on the range of a projectile with weak linear drag. It does not belong to the rocket or center-of-mass topics, but it is kept here so that no worked step is lost. The full derivation is in [[Projectile motion with linear and quadratic drag]].
+
+##### Working for the weak-drag range
+
+The lower half returns to the projectile calculation. Expand the horizontal position through first order in $\mechanical{k}$ and substitute the approximate flight time from [[Projectile motion with linear and quadratic drag#Weak-drag approximation for the flight time|the section on Weak-drag approximation for the flight time]].
+
+$$
+\begin{aligned}
+\mechanical{x}(T)
+&=\frac{\mechanical{v}_{0x}}{\mechanical{k}}[1-\exp(-\mechanical{k}T)]
+\simeq\mechanical{v}_{0x}T(1-\tfrac12\mechanical{k}T),\\
+T&\simeq\frac{2\mechanical{v}_{0y}}{\mechanical{g}}
+\left(1-\frac{\mechanical{k}\mechanical{v}_{0y}}{3\mechanical{g}}\right).
+\end{aligned}
+$$
+
+In the second factor of the range, $\mechanical{k}T$ already contains one factor of $\mechanical{k}$, so only the drag-free part of $T$ contributes at first order. Thus the product reduces to the result given on [[Projectile motion with linear and quadratic drag#Range with weak linear drag|the section on Range with weak linear drag]]. The expansion at the bottom of the scan trails off and contains dropped factors of $\mechanical{g}$.
+
+##### Second attempt at the weak-drag range
+
+The page starts from the approximate flight time and the exact horizontal position for linear drag.
+
+$$
+T\simeq\frac{2\mechanical{v}_{0y}}{\mechanical{g}}
+\left(1-\frac{\mechanical{k}\mechanical{v}_{0y}}{3\mechanical{g}}\right),
+\qquad
+\mechanical{x}(T)=\frac{\mechanical{v}_{0x}}{\mechanical{k}}
+[1-\exp(-\mechanical{k}T)].
+$$
+
+The subsequent handwritten lines use $\mechanical{v}_{0x}T(1+\tfrac12\mechanical{k}T)$ for the range and repeatedly substitute the approximate $T$ into $\mechanical{R}/(1+\tfrac12\mechanical{k}T)$. The sign in that expansion conflicts with the Taylor series in the line above it. In fact,
+
+$$
+1-\exp(-\mechanical{k}T)=\mechanical{k}T-\tfrac12\mechanical{k}^2T^2+\cdots.
+$$
+
+Using the minus sign and keeping only first-order terms gives
+
+$$
+\begin{aligned}
+\mechanical{x}(T)
+&\simeq\mechanical{v}_{0x}\frac{2\mechanical{v}_{0y}}{\mechanical{g}}
+\left(1-\frac{\mechanical{k}\mechanical{v}_{0y}}{3\mechanical{g}}\right)
+\left(1-\frac{\mechanical{k}\mechanical{v}_{0y}}{\mechanical{g}}\right)\\
+&\simeq\frac{2\mechanical{v}_{0x}\mechanical{v}_{0y}}{\mechanical{g}}
+\left(1-\frac{4\mechanical{k}\mechanical{v}_{0y}}{3\mechanical{g}}\right),
+\end{aligned}
+$$
+
+in agreement with the lecture result on [[Projectile motion with linear and quadratic drag#Range with weak linear drag|the section on Range with weak linear drag]].
+
+The first three lines continue the alternate algebra on [[#Second attempt at the weak-drag range|the section on Second attempt at the weak-drag range]]. They carry the expression with the incorrect plus sign and combine terms of incompatible units, for example $3-2\mechanical{v}_{0y}$. The consistent first-order range is the one on [[Projectile motion with linear and quadratic drag#Range with weak linear drag|the section on Range with weak linear drag]].
+
 ##### Comparing the range formula with scratch work
 
 The second line restates the lecture result for the range,
@@ -409,42 +436,38 @@ Kyle Kabasares, *Classical Mechanics (Physics 105, UC Merced 2015)*.
 | Symbol | Unit | Quantity | Description |
 | --- | --- | --- | --- |
 | $\mechanical{\vec r}$, $\mechanical{r}$ | $\unit{m}$ | Position vector and radial distance | The displacement from the origin and its magnitude. |
-| $\mechanical{x}$, $\mechanical{y}$, $\mechanical{z}$, $\mechanical{r}_i$ | $\unit{m}$ | Cartesian position components | Projections of position onto the three coordinate axes. |
-| $\mechanical{\vec v}$, $\mechanical{v}_i$ | $\unit{m\,s^{-1}}$ | Velocity and components | The directed rate of change of position. |
-| $\theta$, $\phi$, $\psi$ | $\unit{rad}$ | Angles | Angles between vectors or angular coordinates. |
-| $\mechanical{\vec F}$, $\mechanical{\vec F}_{\mathrm{net}}$ | $\unit{N}$ | Force and net force | Individual forces and their vector sum on the body. |
-| $\mechanical{m}$ | $\unit{kg}$ | Mass | The inertia of the body in Newton’s second law. |
-| $\mechanical{\vec\tau}$ | $\unit{N\,m}$ | Torque | The moment of a force about the selected point. |
-| $\mechanical{g}$ | $\unit{m\,s^{-2}}$ | Gravitational acceleration | The acceleration that sets the weight of the body. |
-| $t$, $\Delta t$ | $\unit{s}$ | Time and elapsed time | The time coordinate and the interval used for the average velocity. |
-| $\mechanical{s}$ | $\unit{m}$ | Path length | Distance measured along the trajectory. |
+| $\mechanical{x}$, $\mechanical{y}$, $\mechanical{z}$ | $\unit{m}$ | Cartesian position components | Projections of position onto the three coordinate axes. |
+| $\mechanical{\vec v}$, $\mechanical{v}$, $\mechanical{v}_0$ | $\unit{m\,s^{-1}}$ | Velocity | The rate of change of position, its component along the rocket axis, and its initial value. |
+| $\theta$, $\phi$, $\alpha$ | $\unit{rad}$ | Angles | Angles between vectors or angular coordinates. |
+| $\mechanical{\vec F}$, $\mechanical{\vec F}_{\mathrm{net}}$, $\mechanical{F}_{\perp}$ | $\unit{N}$ | Force and net force | Individual forces, their vector sum on the body, and the component perpendicular to a lever arm. |
+| $\mechanical{m}$, $\mechanical{m}_0$ | $\unit{kg}$ | Mass | Mass of a particle or of the rocket, and the initial rocket mass. |
+| $\mechanical{m}_s$, $\mechanical{m}_p$ | $\unit{kg}$ | Sun and planet masses | Masses in the law of gravitation. |
+| $\mechanical{M}$ | $\unit{kg}$ | Total mass | Sum of the masses of the particles, or mass of the extended body. |
+| $\mechanical{P}$ | $\unit{kg\,m\,s^{-1}}$ | Total momentum | Momentum of the rocket and its exhaust together. |
 | $\mechanical{\vec p}$ | $\unit{kg\,m\,s^{-1}}$ | Linear momentum | Mass times velocity. |
-| $\mechanical{\vec\omega}$, $\mechanical{\omega}$, $\dot\phi$, $\dot\theta$ | $\unit{rad\,s^{-1}}$ | Angular velocity | Rate of rotation of the position vector in the plane. |
-| $\mechanical{R}$, $\mechanical{R}'$ | $\unit{m}$ | Horizontal range | Horizontal distance to the landing point, with a prime used for the weak-drag result. |
-| $\mechanical{k}$ | $\unit{s^{-1}}$ | Linear drag rate | Linear drag coefficient divided by the projectile mass. |
-| $T$ | $\unit{s}$ | Flight time | Positive time when the projectile returns to launch height. |
+| $\mechanical{\vec\tau}$, $\mechanical{\tau}_z$ | $\unit{N\,m}$ | Torque | The moment of a force about the selected point, and its component along the rotation axis. |
+| $\mechanical{g}$ | $\unit{m\,s^{-2}}$ | Gravitational acceleration | The acceleration that sets the weight of the body. |
+| $t$ | $\unit{s}$ | Time | The time coordinate. |
+| $\mechanical{s}$ | $\unit{m}$ | Path length | Distance measured along the circular path. |
 | $\mechanical{v}_{\mathrm{ex}}$ | $\unit{m\,s^{-1}}$ | Relative exhaust speed | Speed of the emitted material measured from the rocket. |
 | $\mechanical{F}_{\mathrm{thrust}}$ | $\unit{N}$ | Thrust | Forward force from ejecting exhaust backward. |
 | $\mechanical{\alpha}$ | $\unit{kg\,s^{-1}}$ | Mass loss rate | Positive rate at which rocket mass is expelled. |
-| $\mechanical{M}$ | $\unit{kg}$ | Total mass | Sum of the masses of the particles. |
 | $\mechanical{\vec R}_{\mathrm{cm}}$, $\mechanical{x}_{\mathrm{cm}}$, $\mechanical{y}_{\mathrm{cm}}$, $\mechanical{z}_{\mathrm{cm}}$ | $\unit{m}$ | Center-of-mass position and coordinates | Mass-weighted mean of the particle positions. |
-| $\mechanical{L}$ | $\unit{m}$ | Length | Length of the uniform rod or total length of a candidate path. |
-| $\mechanical{\lambda}$ | $\unit{kg\,m^{-1}}$ | Linear mass density | Mass per unit length of the rod. |
-| $\mechanical{\sigma}$ | $\unit{kg\,m^{-2}}$ | Areal mass density | Mass per unit area of a planar body. |
-| $\mechanical{A}$, $\mathrm d\mechanical{\vec A}$ | $\unit{m^2}$ | Area and directed area element | Area of a region, orbital sector, or section, and the normal area element in surface integrals. |
-| $\mechanical{R}$ | $\unit{m}$ | Radius | Radius of a wire arc or cone, or the perpendicular distance to a rotation axis. |
+| $\mechanical{L}$ | $\unit{m}$ | Rod length | Length of the uniform rod. |
+| $\mechanical{\lambda}$ | $\unit{kg\,m^{-1}}$ | Linear mass density | Mass per unit length of the rod or wire. |
+| $\mechanical{\sigma}$ | $\unit{kg\,m^{-2}}$ | Areal mass density | Mass per unit area of the semicircular lamina. |
+| $\mechanical{A}$ | $\unit{m^2}$ | Area | Area of a planar body, of a cone section, or swept by the position vector. |
+| $\mechanical{R}$, $\mechanical{R}_\alpha$ | $\unit{m}$ | Radius | Radius of the wire, lamina, or cone, or the perpendicular distance to a rotation axis. |
 | $\mechanical{\rho}$ | $\unit{kg\,m^{-3}}$ | Volume mass density | Mass per unit volume of the cone. |
 | $\mechanical{V}$ | $\unit{m^3}$ | Volume | Region occupied by the solid body. |
 | $\mechanical{H}$ | $\unit{m}$ | Cone height | Axial distance from the tip to the base. |
-| $\mechanical{\vec\ell}$, $\mechanical{\vec L}$ | $\unit{kg\,m^2\,s^{-1}}$ | Angular momentum | Moment of the linear momentum about the chosen origin. |
+| $\mechanical{\vec\ell}$, $\mechanical{\vec L}$, $\mechanical{L}_z$ | $\unit{kg\,m^2\,s^{-1}}$ | Angular momentum | Moment of the linear momentum about the chosen origin, and its axial component. |
 | $\mechanical{G}$ | $\unit{N\,m^2\,kg^{-2}}$ | Gravitational constant | Coefficient in Newton’s inverse-square law of gravitation. |
+| $\mechanical{\vec\omega}$, $\mechanical{\omega}$, $\dot\phi$ | $\unit{rad\,s^{-1}}$ | Angular velocity | Rate of rotation about the axis. |
+| $\mechanical{\dot\omega}$ | $\unit{rad\,s^{-2}}$ | Angular acceleration | Rate of change of angular velocity about the rotation axis. |
+| $\mechanical{a}_{i,\mathrm{tan}}$ | $\unit{m\,s^{-2}}$ | Tangential acceleration | Acceleration of mass $i$ along its circular path. |
 | $\mechanical{I}$ | $\unit{kg\,m^2}$ | Moment of inertia | Sum or integral of mass weighted by squared distance from the rotation axis. |
-| $\mechanical{\dot\omega}$, $\ddot\phi$, $\ddot\theta$ | $\unit{rad\,s^{-2}}$ | Angular acceleration | Rate of change of angular velocity about the rotation axis. |
-| $\mechanical{k}$ | $\unit{N\,m^{-1}}$ | Spring constant | Force magnitude per unit extension or compression, or the local curvature of a position potential. |
-| $\mechanical{\sigma}$ | $\unit{m}$ | Particle diameter | Length scale for separation in the pair-potential sketch. |
-| $C$, $C_1$, $C_2$ | $\unit{m}$ | Complex displacement coefficients | Coefficients of the complex exponentials used to represent a real oscillation. |
-| $\mechanical{R}$ | $\unit{m}$ | Radial scale | Reference length in the radial potential. |
-| $\lambda$ | 1 | Radial potential parameter | Sets the equilibrium radius in multiples of the radial scale. |
-| $T$ | $\unit{s}$ | Travel time | Time along a candidate path in Fermat’s principle or the brachistochrone problem. |
-| $\mechanical{a}$ | $\unit{m}$ | Cycloid scale | Length parameter in the brachistochrone solution. |
-| $\mechanical{k}$ | $\unit{m}$ | Polar length integral constant | Constant from the absence of explicit azimuth dependence in the arc-length integrand. |
+| $\mechanical{R}'$ | $\unit{m}$ | Horizontal range | Horizontal distance to the landing point with weak drag. |
+| $\mechanical{v}_{0x}$, $\mechanical{v}_{0y}$ | $\unit{m\,s^{-1}}$ | Launch velocity components | Horizontal and vertical components of the projectile launch velocity. |
+| $\mechanical{k}$ | $\unit{s^{-1}}$ | Linear drag rate | Linear drag coefficient divided by the projectile mass. |
+| $T$ | $\unit{s}$ | Flight time | Positive time when the projectile returns to launch height. |

@@ -19,7 +19,7 @@ The review found 5 possible errors or notation conflicts. 5 of them are verified
 
 ## Tracking table
 
-Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
+Legend: **Status** is Rewritten when the suggestions were applied to the note. **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
 
 | ID | Note | Status | Priority | Graph | Manim | Suggestions |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -50,7 +50,7 @@ Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and *
 | N1564 | [[10.06.01 Critical Opalescence\|10.06.01 Critical Opalescence]] | Analyzed | medium | yes | no | [[#N1564\|View]] |
 | N1565 | [[10.06.02 Divergence of Response Functions\|10.06.02 Divergence of Response Functions]] | Analyzed | low | yes | no | [[#N1565\|View]] |
 | N1566 | [[10.06.03 Correlation Function\|10.06.03 Correlation Function]] | Analyzed | medium | yes | no | [[#N1566\|View]] |
-| N1567 | [[10.06.04 Specific Heat near the Lambda Transition\|10.06.04 Specific Heat near the Lambda Transition]] | Analyzed | high | yes | no | [[#N1567\|View]] |
+| N1567 | [[10.06.04 Specific Heat near the Lambda Transition\|10.06.04 Specific Heat near the Lambda Transition]] | Rewritten | high | yes | no | [[#N1567\|View]] |
 | N1568 | [[10.07 Critical Exponents\|10.07 Critical Exponents]] | Analyzed | low | no | no | [[#N1568\|View]] |
 | N1569 | [[10.07.01 Definition of Critical Exponents\|10.07.01 Definition of Critical Exponents]] | Analyzed | low | yes | no | [[#N1569\|View]] |
 | N1570 | [[10.07.02 Scaling Relations\|10.07.02 Scaling Relations]] | Analyzed | medium | no | no | [[#N1570\|View]] |
@@ -358,6 +358,10 @@ The text is correct, but the figure shows the wrong asymmetry for helium-4, is c
 - [Graph] With exponent 0.013, the linear-$T$ plot shows a nearly vertical drop within $10^{-14}$ of $T_\lambda$. Replace it with (or add) a plot of $C$ against $\log_{10}|t|$ for $10^{-9}\le|t|\le10^{-2}$, where the two branches appear as gently curving lines approaching the finite value $C_c$. This is how the orbital data are usually shown.
 - [Structure] Replace the two embedded 1001-point `curve` elements with `functiongraph` expressions (for example `f:3-1.2*abs(x-1)^0.013`). This cuts the note from about 85 kB to a few kB.
 - [Simplify] The note uses both $T_c$ (in $t$) and $T_\lambda$ (in the figure) for the same temperature; use $T_\lambda$ throughout, or state $T_c\equiv T_\lambda$ once.
+
+**Rewrite applied:** replaced the two embedded 1001-point curves with functiongraph expressions (note 85.7 kB -> about 14 kB, same parameters Cc=3, A-=1.2, A+=1.5); added Fig. 10.5 (C against log10|t| for 1e-9..1e-2); t now defined with T_lambda and T_c == T_lambda stated once; added intuition (|t|^|alpha| ~ 1+|alpha| ln|t|, so the cusp looks like a log divergence; slope ~ |t|^(|alpha|-1) unbounded) and a short numerical example; clarified Fig. 10.4 caption (branches stop below the dashed limit); TLDR extended; quantity table: added C_sing, C_c, t, alpha, T_c described as equal to T_lambda  
+**Skipped:** "wrong asymmetry" part of the summary - already fixed in the earlier pass (A+>A-, C larger below T_lambda); kept the linear figure next to the new log figure instead of removing it  
+**New graphs:** 1 new (Fig. 10.5); Fig. 10.4 rewritten with functiongraph · **New animations:** 0
 
 ### N1568
 

@@ -19,7 +19,7 @@ The review found 5 possible errors or notation conflicts. 5 of them are verified
 
 ## Tracking table
 
-Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
+Legend: **Status** is Rewritten when the suggestions were applied to the note. **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
 
 | ID | Note | Status | Priority | Graph | Manim | Suggestions |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -74,7 +74,7 @@ Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and *
 | N0135 | [[Evolutes involutes and envelopes\|04 Polar and Parametric Curves/Evolutes involutes and envelopes]] | Analyzed | low | yes | yes | [[#N0135\|View]] |
 | N0136 | [[Plane curves tangents and curvature\|04 Polar and Parametric Curves/Plane curves tangents and curvature]] | Analyzed | low | yes | no | [[#N0136\|View]] |
 | N0137 | [[Polar curves and their areas\|04 Polar and Parametric Curves/Polar curves and their areas]] | Analyzed | medium | yes | no | [[#N0137\|View]] |
-| N0138 | [[Quadrics and motion along space curves\|04 Polar and Parametric Curves/Quadrics and motion along space curves]] | Analyzed | high | yes | yes | [[#N0138\|View]] |
+| N0138 | [[Quadrics and motion along space curves\|04 Polar and Parametric Curves/Quadrics and motion along space curves]] | Rewritten | high | yes | yes | [[#N0138\|View]] |
 | N0139 | [[Space curves and moving frames\|04 Polar and Parametric Curves/Space curves and moving frames]] | Analyzed | low | yes | yes | [[#N0139\|View]] |
 | N0140 | [[Spirals and involutes\|04 Polar and Parametric Curves/Spirals and involutes]] | Analyzed | low | yes | yes | [[#N0140\|View]] |
 
@@ -633,6 +633,10 @@ A long, loosely structured lecture transcription mixing quadric traces, vector c
 - [Structure] Split the note: the quadric-traces half duplicates \[\[Quadric surfaces and their classification\]\] and the space-curve/coordinates half duplicates \[\[Space curves and moving frames\]\] and \[\[04.08 Circular and cylindrical coordinates\]\]; move each part next to its counterpart, use an h2/h3 hierarchy instead of "##### ", and gather all handwriting remarks into one source callout.
 - [Graph] Replace the handwritten quadric sketches (Figs. 33–56) with native 3D plots: $z=x^2$, $x^2+z^2/4=1$, $x^2/4+y^2/9+z^2=1$, $z^2-x^2-y^2=\pm1$, $z^2=x^2+y^2$, $z=x^2+4y^2$, $z=x^2-4y^2$, each on $[-3,3]^2$; and plot the cone-plane intersection ellipse with the plane $z=(x-6)/3$.
 - [Manim] Animate the left-rolling circle with the marked point $P$, drawing its velocity vector (length $R\omega\sqrt{2(1+\sin\theta)}$) so the reader sees it vanish at the bottom contact and reach $2R\omega$ at the top.
+
+**Rewrite applied:** changed the run of "#####" headings to an h2/h3 structure (graphs, quadrics from traces, space curves, calculus of vector functions, cylindrical/spherical coordinates, cycloid); added an overview with links to \[\[Quadric surfaces and their classification\]\], \[\[Space curves and moving frames\]\], \[\[04.08 Circular and cylindrical coordinates\]\] and \[\[Cycloids and trochoids\]\]; added a 4-step trace method and a summary table of the 8 axis-aligned quadrics; added intuition and checks (cylinder = missing variable, cone as boundary case, cone-plane point checks, constant-length vector argument for v ⊥ a, helix arc length, rolling-without-slipping reasons for speeds 0 and 2Rω, acceleration of P points to the centre with magnitude Rω², arc length (4+2√2)R to the first contact and 8R per arch); gathered all handwriting remarks into one "Corrections to the handwritten source" note callout; replaced the hand-drawn full-surface sketches Figs. 33, 36, 40, 43, 44, 48, 52, 56 and the cone-plane sketch Fig. 62 by computed graph3d plots with the same figure numbers (the PNG files stay on disk in Attachements; the trace sketches Figs. 34-35, 37-39, 41-42, 45-47, 49-51, 53-55 are kept); added one manim animation of the rolling circle  
+**Skipped:** physical split of the note into its counterpart notes, because that needs edits to other notes outside this batch (proposal: move the quadric-traces part to \[\[Quadric surfaces and their classification\]\] and the space-curve/coordinates part to \[\[Space curves and moving frames\]\] / \[\[04.08 Circular and cylindrical coordinates\]\]); plot domains differ from the suggested [-3,3]² where that would make the surface too tall for a readable equal-scale view: z=x² and z=x²+4y² use z ≤ 4, the saddle uses |x| ≤ 1.5, |y| ≤ 0.75 (stated in the captions)  
+**New graphs:** 9 (graph3d, Figs. 33, 36, 40, 43, 44, 48, 52, 56, 62; replace hand-drawn sketches) · **New animations:** 1 (Fig. 77, rolling circle with point P, cycloid trace and velocity vector; pauses at the contact point where v = 0 and ends at the top where |v| = 2Rω; about 13 s)
 
 ### N0139
 

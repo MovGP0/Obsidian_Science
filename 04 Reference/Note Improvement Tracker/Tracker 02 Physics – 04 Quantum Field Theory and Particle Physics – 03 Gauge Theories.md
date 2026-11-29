@@ -149,7 +149,7 @@ The review found 135 possible errors or notation conflicts. 135 of them are veri
 
 ## Tracking table
 
-Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
+Legend: **Status** is Rewritten when the suggestions were applied to the note. **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
 
 | ID | Note | Status | Priority | Graph | Manim | Suggestions |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -166,7 +166,7 @@ Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and *
 | N3142 | [[02 Physics/04 Quantum Field Theory and Particle Physics/03 Gauge Theories/02 Lagrangian Formalism and Conservation Laws/2.0 Chapter introduction\|02 Lagrangian Formalism and Conservation Laws/2.0 Chapter introduction]] | Analyzed | low | no | no | [[#N3142\|View]] |
 | N3143 | [[2.1 Hamilton's Principle\|02 Lagrangian Formalism and Conservation Laws/2.1 Hamilton's Principle]] | Analyzed | medium | yes | yes | [[#N3143\|View]] |
 | N3144 | [[2.2 Free Field Theory Examples\|02 Lagrangian Formalism and Conservation Laws/2.2 Free Field Theory Examples]] | Analyzed | medium | yes | no | [[#N3144\|View]] |
-| N3145 | [[2.3 Symmetries and Conservation Laws\|02 Lagrangian Formalism and Conservation Laws/2.3 Symmetries and Conservation Laws]] | Analyzed | high | no | no | [[#N3145\|View]] |
+| N3145 | [[2.3 Symmetries and Conservation Laws\|02 Lagrangian Formalism and Conservation Laws/2.3 Symmetries and Conservation Laws]] | Rewritten | high | no | no | [[#N3145\|View]] |
 | N3146 | [[2.B References\|02 Lagrangian Formalism and Conservation Laws/2.B References]] | Analyzed | low | no | no | [[#N3146\|View]] |
 | N3147 | [[02 Physics/04 Quantum Field Theory and Particle Physics/03 Gauge Theories/02 Lagrangian Formalism and Conservation Laws/2.P Problems\|02 Lagrangian Formalism and Conservation Laws/2.P Problems]] | Analyzed | medium | yes | no | [[#N3147\|View]] |
 | N3148 | [[2.R For Further Reading\|02 Lagrangian Formalism and Conservation Laws/2.R For Further Reading]] | Analyzed | low | no | no | [[#N3148\|View]] |
@@ -174,7 +174,7 @@ Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and *
 | N3150 | [[3.2 Gauge Invariance in Classical Electrodynamics\|03 The Idea of Gauge Invariance/3.2 Gauge Invariance in Classical Electrodynamics]] | Analyzed | medium | no | yes | [[#N3150\|View]] |
 | N3151 | [[3.3 Phase Invariance in Quantum Mechanics\|03 The Idea of Gauge Invariance/3.3 Phase Invariance in Quantum Mechanics]] | Analyzed | low | no | yes | [[#N3151\|View]] |
 | N3152 | [[3.4 Significance of Potentials in Quantum Theory\|03 The Idea of Gauge Invariance/3.4 Significance of Potentials in Quantum Theory]] | Analyzed | medium | yes | yes | [[#N3152\|View]] |
-| N3153 | [[3.5 Phase Invariance in Field Theory\|03 The Idea of Gauge Invariance/3.5 Phase Invariance in Field Theory]] | Analyzed | high | yes | no | [[#N3153\|View]] |
+| N3153 | [[3.5 Phase Invariance in Field Theory\|03 The Idea of Gauge Invariance/3.5 Phase Invariance in Field Theory]] | Rewritten | high | yes | no | [[#N3153\|View]] |
 | N3154 | [[3.6 Feynman Rules for Electromagnetism\|03 The Idea of Gauge Invariance/3.6 Feynman Rules for Electromagnetism]] | Analyzed | medium | no | no | [[#N3154\|View]] |
 | N3155 | [[3.B References\|03 The Idea of Gauge Invariance/3.B References]] | Analyzed | low | no | no | [[#N3155\|View]] |
 | N3156 | [[02 Physics/04 Quantum Field Theory and Particle Physics/03 Gauge Theories/03 The Idea of Gauge Invariance/3.P Problems\|03 The Idea of Gauge Invariance/3.P Problems]] | Analyzed | low | no | no | [[#N3156\|View]] |
@@ -234,7 +234,7 @@ Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and *
 | N3210 | [[8.2 Charge Renormalization in Electrodynamics\|08 Strong Interactions among Quarks/8.2 Charge Renormalization in Electrodynamics]] | Analyzed | medium | yes | yes | [[#N3210\|View]] |
 | N3211 | [[8.3 The Running Coupling Constant in QCD\|08 Strong Interactions among Quarks/8.3 The Running Coupling Constant in QCD]] | Analyzed | medium | yes | yes | [[#N3211\|View]] |
 | N3212 | [[8.4 Perturbative QCD -  A First Example\|08 Strong Interactions among Quarks/8.4 Perturbative QCD -  A First Example]] | Analyzed | medium | yes | no | [[#N3212\|View]] |
-| N3213 | [[8.5 QCD Corrections to Deeply Inelastic Scattering\|08 Strong Interactions among Quarks/8.5 QCD Corrections to Deeply Inelastic Scattering]] | Analyzed | high | yes | yes | [[#N3213\|View]] |
+| N3213 | [[8.5 QCD Corrections to Deeply Inelastic Scattering\|08 Strong Interactions among Quarks/8.5 QCD Corrections to Deeply Inelastic Scattering]] | Rewritten | high | yes | yes | [[#N3213\|View]] |
 | N3214 | [[8.6 Jets in Hadron-Hadron Collisions\|08 Strong Interactions among Quarks/8.6 Jets in Hadron-Hadron Collisions]] | Analyzed | low | yes | no | [[#N3214\|View]] |
 | N3215 | [[8.7 Two-Photon Processes and the Photon-Structure Function\|08 Strong Interactions among Quarks/8.7 Two-Photon Processes and the Photon-Structure Function]] | Analyzed | medium | yes | no | [[#N3215\|View]] |
 | N3216 | [[8.8 Color Confinement\|08 Strong Interactions among Quarks/8.8 Color Confinement]] | Analyzed | medium | yes | yes | [[#N3216\|View]] |
@@ -426,6 +426,10 @@ Clear Noether examples, but the index placement of the stress tensor and the sig
 - [Example] Compute $\Theta^{00}$ for the Klein–Gordon Lagrangian (2.2.1): $\tfrac12(\dot\phi^2+|\nabla\phi|^2+m^2\phi^2)\ge0$. This shows that (2.3.10) is the familiar positive energy density.
 - [Structure] Fix the comma in "will, therefore change".
 
+**Rewrite applied:** added an example callout that computes Θ⁰⁰ = ½(φ̇² + |∇φ|² + m²φ²) ≥ 0 for the Klein–Gordon Lagrangian (2.2.1) and interprets it as the positive energy density; fixed the comma ("will, therefore, change"); index placement of (2.3.7)-(2.3.9) and the isospin-current sign remark were checked and are already consistent  
+**Skipped:** none  
+**New graphs:** 0 · **New animations:** 0
+
 ### N3146
 
 Note: [[2.B References|2.B References]]  
@@ -512,6 +516,10 @@ Central derivation of scalar and spinor QED, with a current that vanishes identi
 - [Correctness] Symbol clash: (3.5.19) uses $m$ for the photon mass, while $m$ is the scalar or fermion mass in (3.5.1) and (3.5.15). Use $M_\gamma$, as in (3.5.21).
 - [Structure] Fix the typos "section section 2.2" and "orbitcollected".
 - [Graph] Plot $rV(r)\propto e^{-r/r_0}$ against $r/r_0\in[0,3]$ together with the pure Coulomb value 1, to show what the photon-mass bound $r_0>2\times10^8\,\mathrm{km}$ constrains.
+
+**Rewrite applied:** fixed "section section 2.2" and "orbitcollected"; added a paragraph that computes r₀ = ħc/M_γ ≈ 2×10⁸ km (about 1.3 AU) from the 10⁻¹⁸ eV bound and explains what the bound constrains; added Fig. 3.2 (r V(r) for a massive versus massless photon) and an ħc row in the physical-quantities table; current (3.5.8) and (3.5.23) were re-derived and are correct  
+**Skipped:** none  
+**New graphs:** 1 (Fig. 3.2, r V(r) normalized: Coulomb constant 1 versus exp(-r/r₀) on 0 ≤ r/r₀ ≤ 3, 1/e point marked; checked in the JSXGraph harness) · **New animations:** 0
 
 ### N3154
 
@@ -1227,6 +1235,10 @@ An excellent intuitive structure (the QED prototype, then splitting functions an
 - [Correctness] Several typos: (8.5.53) the denominator should be $\ln(\Delta_k(\tau)/\Delta_k(0))$, not $\Delta_n(0)$; in (8.5.67) $F_2(x,Q^2)$ inside $\int_x^1du/u^3$ must be $F_2(u,Q^2)$; (8.5.10)–(8.5.11) write $(x,t)$ for $(x,\tau)$; "the beam prepared in (8.27)" should say figure 8.27. Also $y$ is both the parent momentum fraction in (8.5.5) and the inelasticity in (8.5.62), and the table lists it twice; rename one.
 - [Graph] Plot the nonsinglet moment ratios $\Delta_n(Q^2)/\Delta_n(Q_0^2)$ from (8.5.59) for $n=2,\dots,6$ with $n_f=4$, $\Lambda=0.2\,\mathrm{GeV}$, $Q_0^2=4\,\mathrm{GeV}^2$, and $Q^2$ from 4 to $10^4\,\mathrm{GeV}^2$ (log axis). Add a second panel with the $n=2$ singlet and gluon momentum fractions approaching $9/17$ and $8/17$, which shows how slow the approach to the asymptotic limit is.
 - [Manim] Animate the Gedankenexperiment of figures 8.27–8.30: as the resolution $\tau$ grows, the electron's $\delta(z-1)$ spike leaks into a continuum through $e\to e\gamma$ and then $\gamma\to e^+e^-$, with the histograms $e(x,\tau)$ and $\gamma(x,\tau)$ updating live. Motion makes the "PDFs depend on resolution" idea concrete.
+
+**Rewrite applied:** added an intuition paragraph after (8.5.12) (cascade picture, resolution not the beam changes) with the LO QED kernels P_ee, P_γe, P_eγ; added a manim animation of the Gedankenexperiment (Monte Carlo solution of (8.5.10)-(8.5.12), 40000 electrons, soft cutoff 1e-3, fixed coupling, momentum-share histograms for e⁻ and γ that update as η = ατ/2π goes 0 → 1; checked that the electron momentum at small η falls as exp(-4η/3) as A₂ = -4/3 predicts); added a paragraph and Fig. 8.32a evaluating (8.5.59) with the one-loop coupling; added the Σ₂(Q²) evolution formula, a paragraph, and Fig. 8.34a on the slow approach to 9/17 and 8/17; added η and Λ to the physical-quantities table; re-checked A_n values, r₅₃, (8.5.59), the eigenvalues/eigenvector (8.5.71)-(8.5.75): all correct  
+**Skipped:** second panel uses n_f = 6 (not 4 as in the suggestion) so the limits are the 9/17 and 8/17 the suggestion and the text name (with n_f = 4 they would be 3/7 and 4/7); it runs to 10¹⁶ GeV² to show how slow the approach is, and the starting fractions 0.58/0.42 are labelled illustrative  
+**New graphs:** 2 (Fig. 8.32a nonsinglet ratios n = 2..6, n_f = 4, Λ = 0.2 GeV, Q₀² = 4 GeV², log axis to 10⁴ GeV²; Fig. 8.34a Σ₂ and G₂ approaching 9/17 and 8/17; both checked in the JSXGraph harness) · **New animations:** 1 (Fig. 8.30a, electron and photon momentum histograms evolving with resolution; ran to completion in the manim-web 0.3.24 harness, about 14 s)
 
 ### N3214
 

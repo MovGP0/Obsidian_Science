@@ -15,7 +15,7 @@ The review found 1 possible errors or notation conflicts. 1 of them are verified
 
 ## Tracking table
 
-Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
+Legend: **Status** is Rewritten when the suggestions were applied to the note. **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
 
 | ID | Note | Status | Priority | Graph | Manim | Suggestions |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -25,16 +25,16 @@ Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and *
 | N1050 | [[14.03 Eigenvalue Problem\|14.03 Eigenvalue Problem]] | Analyzed | medium | no | no | [[#N1050\|View]] |
 | N1051 | [[14.04 Normal Modes\|14.04 Normal Modes]] | Analyzed | medium | no | yes | [[#N1051\|View]] |
 | N1052 | [[14.05 Example of Two Coupled Masses\|14.05 Example of Two Coupled Masses]] | Analyzed | medium | yes | yes | [[#N1052\|View]] |
-| N1053 | [[14.06 Small Oscillations of a Double Pendulum\|14.06 Small Oscillations of a Double Pendulum]] | Analyzed | high | yes | yes | [[#N1053\|View]] |
-| N1054 | [[14.07 Overview of Nonlinear Systems and Chaos\|14.07 Overview of Nonlinear Systems and Chaos]] | Analyzed | high | yes | yes | [[#N1054\|View]] |
+| N1053 | [[14.06 Small Oscillations of a Double Pendulum\|14.06 Small Oscillations of a Double Pendulum]] | Rewritten | high | yes | yes | [[#N1053\|View]] |
+| N1054 | [[14.07 Overview of Nonlinear Systems and Chaos\|14.07 Overview of Nonlinear Systems and Chaos]] | Rewritten | high | yes | yes | [[#N1054\|View]] |
 | N1055 | [[14.08 Worked Examples of Coupled Systems\|14.08 Worked Examples of Coupled Systems]] | Analyzed | medium | yes | yes | [[#N1055\|View]] |
-| N1056 | [[14.09 Oscillator Chains and Waves\|14.09 Oscillator Chains and Waves]] | Analyzed | high | yes | yes | [[#N1056\|View]] |
+| N1056 | [[14.09 Oscillator Chains and Waves\|14.09 Oscillator Chains and Waves]] | Rewritten | high | yes | yes | [[#N1056\|View]] |
 | N1057 | [[14.10 Simultaneous Diagonalization of M and V\|14.10 Simultaneous Diagonalization of M and V]] | Analyzed | medium | no | yes | [[#N1057\|View]] |
 | N1058 | [[14.11 Systems with Infinitely Many Degrees of Freedom\|14.11 Systems with Infinitely Many Degrees of Freedom]] | Analyzed | medium | yes | yes | [[#N1058\|View]] |
 | N1059 | [[14.12 Normal Modes in Constrained Systems\|14.12 Normal Modes in Constrained Systems]] | Analyzed | low | no | yes | [[#N1059\|View]] |
 | N1060 | [[14.13 Acoustic Spectrum of a Vibrating String\|14.13 Acoustic Spectrum of a Vibrating String]] | Analyzed | medium | yes | yes | [[#N1060\|View]] |
 | N1061 | [[14.14 Normal Modes of Rigid-Body Systems\|14.14 Normal Modes of Rigid-Body Systems]] | Analyzed | medium | no | yes | [[#N1061\|View]] |
-| N1062 | [[14.15 Resonance in Multimode Systems\|14.15 Resonance in Multimode Systems]] | Analyzed | high | yes | no | [[#N1062\|View]] |
+| N1062 | [[14.15 Resonance in Multimode Systems\|14.15 Resonance in Multimode Systems]] | Rewritten | high | yes | no | [[#N1062\|View]] |
 | N1063 | [[14.16 Small Oscillations and Normal Modes Exercises\|14.16 Small Oscillations and Normal Modes Exercises]] | Analyzed | low | no | no | [[#N1063\|View]] |
 
 ## Suggestions
@@ -116,6 +116,10 @@ Far too thin: it states only the frequency result, with no matrices, mode shapes
 - [Graph] Plot $\theta_1(t)$ and $\theta_2(t)$ for release from $\theta_1=0.1$, $\theta_2=0$ (a mix of both modes) over $t\in[0,40]$ with $\mechanical{g}/\mechanical{\ell}=1$.
 - [Manim] Animate the double pendulum in the slow mode, then the fast mode, then a mixed initial condition, showing that the linear superposition looks irregular but stays quasi-periodic. Optionally finish with a large-amplitude run that shows the onset of chaos.
 
+**Rewrite applied:** TLDR updated; links to 14.02 and 14.03; step 1 linearized T and V with M = m l^2 \[\[2,1],[1,1\]\] and V = m g l diag(2,1); step 2 determinant 2(1-lambda)^2 - lambda^2 = 0 -> omega_pm^2 = (2 pm sqrt2) g/l with numbers and comparison to the single pendulum; step 3 mode shapes theta2 = +sqrt2 theta1 (slow, in phase) and -sqrt2 theta1 (fast, opposite phase), M-orthogonality check; worked release theta1=0.1, theta2=0 -> c_- = c_+ = 0.05, irrational ratio 1+sqrt2 -> quasi-periodic; quantity table extended (omega0, T, V, M, lambda, c, t)  
+**Skipped:** optional large-amplitude chaos run in the animation (covered by the new animation in 14.07, linked from the caption)  
+**New graphs:** 1 (Fig. 1, theta1(t) and theta2(t) for t in [0, 40] with g/l = 1 on separate baselines; checked in the JSXGraph harness) · **New animations:** 1 (Fig. 2, linearized double pendulum in the slow mode, the fast mode, and a mixed start; ran to completion in the harness, about 20 s)
+
 ### N1054
 
 Note: [[14.07 Overview of Nonlinear Systems and Chaos|14.07 Overview of Nonlinear Systems and Chaos]]  
@@ -129,6 +133,10 @@ A correct but list-like survey that states results (elliptic period, KAM, Lyapun
 - [Graph] For "Logistic map", add a bifurcation diagram ($r\in[2.8,4]$, $x$ after transients) marking $r_1=3$, $r_2\simeq3.449$, $r_3\simeq3.544$ so the period-doubling cascade and $\delta$ have a visual referent.
 - [Manim] Animate two overlaid double pendulums started $10^{-3}\,\mathrm{rad}$ apart, with a live plot of $\ln\lvert\Delta\vec x(t)\rvert$ rising roughly linearly with slope $\lambda$ before saturating.
 - [Simplify] The KAM paragraph is too abstract for this level; add one plain sentence on what an invariant torus is (quasi-periodic motion on a doughnut-shaped surface in phase space) and link to exercise 9 in 14.16.
+
+**Rewrite applied:** TLDR updated; split into sections; intuition for the growing period (sin theta < theta, weaker torque, lingering at turning points); series T = T0(1 + theta0^2/16 + 11 theta0^4/3072 + ...), 1.7 % at 30 degrees, T -> infinity as theta0 -> pi; phase-portrait paragraph (libration vs rotation); KAM paragraph with a plain sentence on invariant tori, links to 12.09 and exercise 9 in 14.16; logarithmic reading of Lyapunov growth and prediction horizon ln(1e3)/lambda; double-pendulum link to 14.06; period-doubling cascade explained with r1, r2, r3, ratio 4.75, accumulation at r_inf = 3.570; quantity table extended (p_theta, H, E, m, T0, r_inf)  
+**Skipped:** none  
+**New graphs:** 3 (Fig. 1 T/T0 exact vs 1 + theta0^2/16 on [0, 0.95pi]; Fig. 2 pendulum phase portrait on [-2pi, 2pi] with bold separatrix; Fig. 4 logistic bifurcation diagram: stable cycles of period 1, 2, 4, 8 computed by iteration for 2.8 <= r < 3.565 with r1/r2/r3 marked, chaotic range drawn as the band between r/4 and r^2(4-r)/16 (inner structure and windows stated as not drawn, to keep the YAML small); checked in the JSXGraph harness) · **New animations:** 1 (Fig. 3, two nonlinear double pendulums started 1e-3 rad apart (RK4 in advance; energy conserved to 1e-10 in a Python cross-check) with a live plot of ln|dx| rising roughly linearly (dashed guide slope 0.5, the estimate from this run) and saturating after t ~ 18; ran to completion in the harness, about 18 s)
 
 ### N1055
 
@@ -156,6 +164,10 @@ A compact, correct derivation that omits the allowed wavenumbers, gives no pictu
 - [Intuition] Explain the zone-edge mode physically: at $\signal{q}=\pi/\mechanical{a}$ neighbors move in exact antiphase, every spring is maximally stretched, so the frequency is maximal and the group velocity $d\signal{\omega}/d\signal{q}$ vanishes (a standing wave).
 - [Simplify] In "Continuum limit", show the Taylor step $\eta_{n\pm1}\simeq\eta\pm\mechanical{a}\,\partial_x\eta+\tfrac12\mechanical{a}^2\partial_x^2\eta$ so the reader sees where $\mechanical{a}^2\mechanical{k}/\mechanical{m}$ comes from, and note that $\mechanical{k}\mechanical{a}$ and $\mechanical{m}/\mechanical{a}$ (linear density) stay finite.
 - [Manim] Animate a chain of about 16 masses carrying a long-wavelength travelling mode, then a mode near $\signal{q}=\pi/\mechanical{a}$, with a phase marker that slows to zero as the pattern becomes a standing antiphase wave.
+
+**Rewrite applied:** explained the force from both springs in the equation of motion; added "Normal modes" heading with the reason for the wave ansatz and the 1-cos = 2sin² step; added allowed wavenumbers q_j = 2πj/(Na), j = 0..N-1, why there are exactly N modes, first Brillouin zone, the j = 0 rigid translation, N = 4 example with links to \[\[14.16 Small Oscillations and Normal Modes Exercises\]\] (exercise 2) and \[\[16.12 Small Oscillations\]\]; physical intuition for the long-wave limit and for the zone-edge mode (antiphase neighbours, each spring stretched by 2|η|, force -4kη gives ω = 2√(k/m)); group velocity v_g = a√(k/m)cos(qa/2) → 0 and standing wave at the zone edge; in "Continuum limit" added the Taylor step, the cancellation, and why ka and μ = m/a stay finite (c² = ka/μ), plus c = c_s and the loss of dispersion; TLDR updated; table extended with q_j, v_g, μ  
+**Skipped:** none  
+**New graphs:** 1 (Fig. 1, dispersion curve on [-π, π] with dashed tangent |q|a, the 8 allowed points for N = 8, zone edges) · **New animations:** 1 (Fig. 2, ring of 16 masses drawn transversely: travelling mode qa = π/8 with a crest marker, then zone-edge mode qa = π, standing antiphase pattern, marker stops; about 15 s)
 
 ### N1057
 
@@ -231,6 +243,10 @@ Qualitatively correct but formula-free, so modal participation and per-mode reso
 - [Example] Work the two-mass, three-spring chain: drive mass 1 and both peaks appear; drive both masses equally and the antisymmetric peak disappears because $\vec u_2^T\vec F_0=0$.
 - [Graph] Plot $\lvert\eta_1(\signal{\Omega})\rvert$ for that chain over $\signal{\Omega}\in[0,2.5]\sqrt{\mechanical{k}/\mechanical{m}}$ for two damping values, showing peaks at $1$ and $\sqrt3$ with widths of about $2\signal{\gamma}$.
 - [Structure] Once formulas are added, extend the physical-quantities table, which lists only $\signal{\omega}_\alpha$, with $\signal{\gamma}_\alpha$, $\signal{\Omega}$, $\vec F_0$, and $Q_\alpha$.
+
+**Rewrite applied:** added "Modal equations" section (mass-normalized modes, modal damping assumption, Q̈ + 2γQ̇ + ω²Q = u^T F0 cos Ωt, steady-state amplitude, FWHM ≈ 2γ, overlap rule) with links to \[\[14.04 Normal Modes\]\], \[\[14.10 Simultaneous Diagonalization of M and V\]\]; worked two-mass, three-spring example (link \[\[14.05 Example of Two Coupled Masses\]\] with k' = k): drive mass 1 gives both peaks and an antiresonance at √(2k/m), equal drive (same total force) removes the √3 peak because u_2^T F0 = 0; added "Engineering systems" heading with the two design rules from the formula; TLDR updated; table extended with γ, Ω, F0/F, Q_α, u_α, η, m, k, M, t  
+**Skipped:** none  
+**New graphs:** 1 (Fig. 1, |η1|(Ω) for drive on mass 1 with γ = 0.1 and 0.25, and equal drive with γ = 0.1 dashed; peaks near 1 and √3, minimum near √2; checked numerically) · **New animations:** 0
 
 ### N1063
 

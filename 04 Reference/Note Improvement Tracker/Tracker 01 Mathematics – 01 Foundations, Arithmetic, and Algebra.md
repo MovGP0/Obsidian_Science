@@ -17,7 +17,7 @@ The review found 3 possible errors or notation conflicts. 3 of them are verified
 
 ## Tracking table
 
-Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
+Legend: **Status** is Rewritten when the suggestions were applied to the note. **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
 
 | ID | Note | Status | Priority | Graph | Manim | Suggestions |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -78,7 +78,7 @@ Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and *
 | N0055 | [[Linear and quadratic equations\|03 Algebra and Equations/Linear and quadratic equations]] | Analyzed | low | yes | no | [[#N0055\|View]] |
 | N0056 | [[Polynomial roots and higher degrees\|03 Algebra and Equations/Polynomial roots and higher degrees]] | Analyzed | low | yes | yes | [[#N0056\|View]] |
 | N0057 | [[Polynomials and identities\|03 Algebra and Equations/Polynomials and identities]] | Analyzed | low | no | no | [[#N0057\|View]] |
-| N0058 | [[Quadratic Formula\|03 Algebra and Equations/Quadratic Formula]] | Analyzed | high | no | no | [[#N0058\|View]] |
+| N0058 | [[Quadratic Formula\|03 Algebra and Equations/Quadratic Formula]] | Rewritten | high | no | no | [[#N0058\|View]] |
 | N0059 | [[Quartic equations\|03 Algebra and Equations/Quartic equations]] | Analyzed | medium | yes | no | [[#N0059\|View]] |
 | N0060 | [[Rational expressions and polynomial division\|03 Algebra and Equations/Rational expressions and polynomial division]] | Analyzed | low | no | yes | [[#N0060\|View]] |
 | N0061 | [[Solving linear and quadratic inequalities\|03 Algebra and Equations/Solving linear and quadratic inequalities]] | Analyzed | low | yes | no | [[#N0061\|View]] |
@@ -715,6 +715,10 @@ Raw two-line stub without frontmatter, TLDR or explanation, and both displayed f
 - [Correctness] The equation is written "$2\,a\,x^2+b^2\,x^1+c\,x^0 = 0$"; the quadratic whose roots are given by the formula is $ax^2+bx+c=0$ (no factor 2 on $a$, and $b$ not squared).
 - [Correctness] The alternative form "$\frac{2c}{-b \pm \sqrt{b^2-4ac}}$" pairs the signs wrongly: with the same choice of sign, $\frac{-b\pm\sqrt D}{2a}=\frac{2c}{-b\mp\sqrt D}$ (use $\mp$), and it requires $c\ne0$.
 - [Structure] Either add frontmatter (quoted title), TLDR and a short note on when the second form avoids cancellation (numerically stable choice of sign), or replace the file by a redirect to \[\[02.07 Completing the square\]\] / \[\[Linear and quadratic equations\]\].
+
+**Rewrite applied:** added quoted title "Quadratic formula" and TLDR; turned the two-line stub into a short note: formula with discriminant cases and a worked example, links to \[\[02.07 Completing the square\]\] and \[\[Linear and quadratic equations\]\], derivation of the second form 2c/(-b ∓ √D) and why it needs c ≠ 0, numerically stable sign choice (q = -(b + sgn(b)√D)/2, x1 = q/a, x2 = c/q) with a checked double-precision example (x² + 10⁸x + 1); the two displayed formulas were already correct and are kept as Eqs. (1) and (2)  
+**Skipped:** redirect-only option not used, because a short self-contained note with links is more useful; filename keeps capital "F" (title is in sentence case, no rename needed)  
+**New graphs:** 0 · **New animations:** 0
 
 ### N0059
 

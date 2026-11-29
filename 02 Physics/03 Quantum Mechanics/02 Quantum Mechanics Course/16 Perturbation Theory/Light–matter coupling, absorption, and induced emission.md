@@ -3,11 +3,11 @@ title: "Light–matter coupling, absorption, and induced emission"
 ---
 
 > [!TLDR]
-> Use the electromagnetic interaction Hamiltonian to relate matrix elements to absorption and emission rates.
+> Minimal coupling $\mechanical{\widehat{\mathbf p}}\to\mechanical{\widehat{\mathbf p}}-(\electric{q}/c)\magnetic{\mathbf A}$ gives a gauge-invariant interaction of charges with light. Its linear term, with the golden rule, gives absorption and induced emission rates that are proportional to the spectral intensity and to the squared current or dipole matrix element.
 
-## Worked lecture material
+## Second-order rate with slow switch-on
 
-Completing the second-order time integral with exponential switch-on gives
+This section completes the second-order calculation with exponential switch-on $e^{\eta\mechanical{t}}$ from [[Time-dependent transition rates and the golden rule]]. Completing the second-order time integral gives
 $$
 c_n^{(2)}
 =\frac{e^{(2\eta+i\signal{\omega}_{ni})\mechanical{t}}}{\energy{E}_i-\energy{E}_n+2i\hbar\eta}
@@ -24,7 +24,12 @@ When the intermediate sum becomes an energy integral, the pole as a function of 
 
 ![[Kyle Kabasares - Quantum Mechanics II - Pole in intermediate energy.png|**Fig. 14** The contour sketch marks the pole prescription for the intermediate energy integral.]]
 
-##### Interaction of matter with light
+## Interaction of matter with light
+
+> [!note] Units
+> The Maxwell equations and the four-vector definitions in this section use SI units. From the particle Hamiltonian onward, this note uses Gaussian units: the coupling is $\mechanical{\widehat{\mathbf p}}-(\electric{q}/c)\magnetic{\mathbf A}$, the four-potential is $A^\mu=(\electric{\phi},\magnetic{\mathbf A})$, and the plane-wave energy density is $\energy{u}=\signal{\omega}^2|A|^2/(2\pi c^2)$. The units in the physical-quantities table are SI units. To convert a Gaussian rate to SI, replace $\electric{q}^2$ with $\electric{q}^2/(4\pi\electric{\varepsilon}_0)$.
+
+### Potentials and gauge invariance
 
 Use the scalar potential $\electric{\phi}$ and vector potential $\magnetic{\mathbf A}$. In four-dimensional notation,
 $$
@@ -32,7 +37,7 @@ A^\mu=(\electric{\phi}/c,\magnetic{\mathbf A}),\qquad
 J^\mu=(c\electric{\rho}_q,\electric{\mathbf J}),\qquad
 x^0=c\mechanical{t}.
 $$
-With metric $g=\operatorname{diag}(1,-1,-1,-1)$, lower indices by $A_\mu=g_{\mu\nu}A^\nu$. The field tensor is $F_{\mu\nu}=\partial_\mu A_\nu-\partial_\nu A_\mu$, for $\mu,\nu=0,1,2,3$. With this metric and definition, its contravariant components in SI are $F^{0i}=-\electric{E}^i/c$ and $F^{ij}=-\varepsilon^{ijk}\magnetic{B}^k$ with $\varepsilon^{123}=1$. The handwritten component signs use a different convention.
+With metric $g=\operatorname{diag}(1,-1,-1,-1)$, lower indices by $A_\mu=g_{\mu\nu}A^\nu$. The field tensor is $F_{\mu\nu}=\partial_\mu A_\nu-\partial_\nu A_\mu$, for $\mu,\nu=0,1,2,3$. With this metric and definition, its contravariant components in SI are $F^{0i}=-\electric{E}^i/c$ and $F^{ij}=-\varepsilon^{ijk}\magnetic{B}^k$ with $\varepsilon^{123}=1$. Other texts use different sign conventions for these components.
 
 The sourced Maxwell equations are $\partial_\mu F^{\mu\nu}=\magnetic{\mu}_0 J^\nu$. In terms of the potentials they give
 $$
@@ -48,12 +53,12 @@ $$
 $$
 For four-vectors $C^\mu$ and $D^\mu$, the contraction $C_\mu D^\mu=g_{\mu\nu}C^\mu D^\nu=C^\mu D_\mu$ is invariant. A gauge transformation $A_\mu\mapsto A_\mu-\partial_\mu\alpha$ for a smooth scalar $\alpha$ also leaves $F_{\mu\nu}$ invariant. The extra terms are $-\partial_\mu\partial_\nu\alpha+\partial_\nu\partial_\mu\alpha=0$.
 
-The particle Hamiltonian on this page uses the Gaussian-unit coupling, with $\electric{q}$ the signed charge (written $e$ in the notes):
+The particle Hamiltonian below uses the Gaussian-unit coupling, with $\electric{q}$ the signed charge (written $e$ in the source):
 $$
 H=\frac{1}{2\mechanical{m}}\left(\mechanical{\widehat{\mathbf p}}-\frac{\electric{q}}{c}\magnetic{\mathbf A}\right)^2
 +\electric{q}\electric{\phi}+V(\mechanical{\mathbf r}).
 $$
-Here $V$ is any additional potential and $\mechanical{\widehat{\mathbf p}}=-i\hbar\nabla$. In this convention the four-potential components are $(\electric{\phi},\magnetic{\mathbf A})$. The SI normalization of the preceding page instead uses $\electric{\phi}/c$ in its time component and omits $1/c$ in the momentum coupling.
+Here $V$ is any additional potential and $\mechanical{\widehat{\mathbf p}}=-i\hbar\nabla$. In this convention the four-potential components are $(\electric{\phi},\magnetic{\mathbf A})$. The SI four-vector at the start of this section instead uses $\electric{\phi}/c$ in its time component, and the SI momentum coupling $\mechanical{\widehat{\mathbf p}}-\electric{q}\magnetic{\mathbf A}$ has no $1/c$.
 
 Under $A_\mu'=A_\mu-\partial_\mu\alpha$, the Gaussian-unit potentials and the state transform as
 $$
@@ -71,7 +76,7 @@ e^{i\electric{q}\alpha/(\hbar c)}
 $$
 The kinetic momentum includes the vector potential, and its matrix elements are invariant under the simultaneous transformations.
 
-##### Electromagnetic interactions
+### Kinetic momentum and the interaction Hamiltonian
 
 The gauge transformation of the wavefunction changes the canonical momentum matrix element because the derivative acts on the phase as well as on the state. With $\psi'_j=e^{i\electric{q}\alpha/(\hbar c)}\psi_j$, the matrix elements change by
 $$
@@ -96,7 +101,7 @@ H_{\mathrm{int}}
 $$
 The product rule gives $\mechanical{\widehat{\mathbf p}}\cdot\magnetic{\mathbf A}=\magnetic{\mathbf A}\cdot\mechanical{\widehat{\mathbf p}}-i\hbar\nabla\cdot\magnetic{\mathbf A}$. For the transverse radiation field, choose a gauge with $\nabla\cdot\magnetic{\mathbf A}'=0$ and $\electric{\phi}'=0$.
 
-##### Hamiltonian for multiple particles
+### Hamiltonian for multiple particles
 
 For particles at $\mechanical{\mathbf r}_j$ with masses $\mechanical{m}_j$ and charges $\electric{q}_j$, use
 $$
@@ -131,7 +136,9 @@ H_{\mathrm{int}}^{(1)}=\int d^3\mechanical{\mathbf r}\,
 $$
 Here the densities are operators on the particle coordinates. For the transverse field, $\electric{\phi}=0$. The term quadratic in $\magnetic{\mathbf A}$ is separate from the linear interaction used below.
 
-##### Absorption of light
+## Absorption of light
+
+### Mode expansion of the interaction
 
 Expand the vector potential in Fourier modes of polarization $\boldsymbol\epsilon_s$:
 $$
@@ -159,9 +166,11 @@ H_{\mathrm{int}}^{(1)}
 e^{-i\signal{\omega}\mechanical{t}}+\mathrm{h.c.}\right].
 $$
 
-For the midterm, review the interaction of matter and light in Sakurai chapter 5 or Baym chapter 12. Be prepared to write the Hamiltonian and derive gauge invariance.
+The term with $e^{-i\signal{\omega}\mechanical{t}}$ removes energy $\hbar\signal{\omega}$ from the field and gives absorption. Its Hermitian conjugate, with $e^{+i\signal{\omega}\mechanical{t}}$, gives induced emission.
 
-For Baym problem 12.1, find the ground-state wavefunction and the excited or continuum wavefunctions, then calculate the perturbation matrix elements. The binding potential is a spherical well of radius $\mechanical{R}$ and depth $\energy{V}_0$.
+### Example: particle in a spherical well (Baym problem 12.1)
+
+Find the ground-state wavefunction and the excited or continuum wavefunctions, then calculate the perturbation matrix elements. The binding potential is a spherical well of radius $\mechanical{R}$ and depth $\energy{V}_0$.
 
 ![[Kyle Kabasares - Quantum Mechanics II - Finite radial well.png|**Fig. 15** The radial well has potential $-\energy{V}_0$ inside $\mechanical{R}$ and zero outside.]]
 
@@ -204,6 +213,8 @@ $$
 $$
 where $\energy{V}_{k,0}^{(-)}$ is the coefficient of $e^{-i\signal{\omega}\mechanical{t}}$. In a radial basis normalized with respect to $d\signal{k}$, integrate this expression over $\signal{k}$. The delta contributes $1/|d\energy{E}/d\signal{k}|$ at $\energy{E}=\energy{E}_0+\hbar\signal{\omega}$ when this energy is in the continuum. The speed is $\mechanical{v}=\hbar\signal{k}/\mechanical{m}$. A region of size $\mechanical{d}$ has crossing time $\mechanical{d}/\mechanical{v}=\mechanical{m}\mechanical{d}/(\hbar\signal{k})$.
 
+### Example: two-body hydrogen model
+
 For a two-body hydrogen model, the Gaussian-unit Hamiltonian includes the proton and electron kinetic energies and the Coulomb attraction $-\electric{e}^2/\lVert\mechanical{\mathbf r}_e-\mechanical{\mathbf r}_p\rVert$, where $\electric{e}$ is the positive charge magnitude. In a uniform field the external term is $-\electric{q}_e\electric{\mathcal E}(\mechanical{z}_e-\mechanical{z}_p)\cos(\signal{\omega}\mechanical{t})$ for signed electron charge $\electric{q}_e$. The projection $\mechanical{z}_e-\mechanical{z}_p=\mechanical{r}\cos\theta$ uses the relative vector from proton to electron. Reversing the relative vector reverses the projection.
 
 Let the relative coordinate be $\mechanical{\mathbf r}=\mechanical{\mathbf r}_e-\mechanical{\mathbf r}_p$. Its vertical component is $\mechanical{\mathbf r}\cdot\widehat{\mathbf z}=\mechanical{r}\cos\theta$. The center-of-mass transformation separates the Hamiltonian as
@@ -224,6 +235,8 @@ $$
 +\frac{\hbar^2\signal{k}^2}{2\mechanical{m}_p}.
 $$
 
+### Absorption rate
+
 For absorption of light, the linear coupling is $-(\electric{q}/c)\int d^3\mechanical{\mathbf r}\,\mathbf j\cdot\magnetic{\mathbf A}$. The symmetrized current contains both orders of the momentum operator and the position delta function. Its Fourier coefficient has the same two orders with each delta replaced by $e^{-i\signal{\mathbf k}\cdot\mechanical{\mathbf r}_i}$. The real vector potential is expanded in polarized plane waves and their Hermitian conjugates. The Fourier coefficients and the polarization vectors can be complex even when the field is real.
 
 Multiplying the current and field expansions and integrating over position gives a delta proportional to $\delta^{(3)}(\signal{\mathbf k}+\signal{\mathbf k}')$. After evaluating one wave-vector integral, the absorption term is proportional to
@@ -234,41 +247,72 @@ e^{-i\signal{\omega}\mechanical{t}},
 $$
 with its Hermitian conjugate completing the Hamiltonian. The matrix element of this term determines the transition from state $i$ to state $n$ with absorption at wave vector $\signal{\mathbf k}$.
 
-For one incident mode, the absorption rate from $\lvert i\rangle$ to $\lvert n\rangle$ is proportional to
+For one incident plane-wave mode, write $\magnetic{\mathbf A}=A\boldsymbol\epsilon_s e^{i(\signal{\mathbf k}\cdot\mechanical{\mathbf r}-\signal{\omega}\mechanical{t})}+\mathrm{c.c.}$ with the discrete amplitude $A$. The coefficient of $e^{-i\signal{\omega}\mechanical{t}}$ in the interaction is $-(\electric{q}/c)A\,\boldsymbol\epsilon_s\cdot\mathbf j(-\signal{\mathbf k})$. The golden rule for a harmonic perturbation gives the absorption rate from $\lvert i\rangle$ to $\lvert n\rangle$:
 $$
-\frac{2\pi}{\hbar}\,
+\Gamma_{i\to n}
+=\frac{2\pi}{\hbar}\,
 \delta(\energy{E}_n-\energy{E}_i-\hbar\signal{\omega})\,
 \frac{\electric{q}^2}{c^2}
-|A(\signal{\mathbf k},s)|^2
+|A|^2
 |\langle n\vert\boldsymbol\epsilon_s\cdot\mathbf j(-\signal{\mathbf k})\vert i\rangle|^2.
 $$
-For a wave packet, integrate over $d^3\signal{\mathbf k}/(2\pi)^3$ in the notes' Fourier convention and sum over polarizations. Since $\signal{k}=\signal{\omega}/c$, the measure is
-$$
-d^3\signal{\mathbf k}=\signal{k}^2\,d\signal{k}\,d\Omega
-=\frac{\signal{\omega}^2}{c^3}\,d\signal{\omega}\,d\Omega.
-$$
-The delta evaluates the integrand at $\signal{\omega}=(\energy{E}_n-\energy{E}_i)/\hbar$ and adds a factor $1/\hbar$. The time-averaged energy density and Poynting magnitude of a Gaussian-unit plane wave with vector potential amplitude $A$ and its conjugate are $\energy{u}=\signal{\omega}^2|A|^2/(2\pi c^2)$ and $\energy{S}=c\energy{u}$.
+The delta function shows that a single sharp frequency does not give a finite rate. A real light beam contains a band of frequencies. Express $|A|^2$ through the measurable intensity in three steps:
 
-Expressing the mode strength in terms of the spectral intensity $\energy{I}(\signal{\omega})$, the notes give the absorption rate for the specified direction and polarization as
+1. **Energy density of one mode.** The electric field is $\electric{\mathbf E}=-c^{-1}\partial_{\mechanical{t}}\magnetic{\mathbf A}$, so $\langle\electric{\mathbf E}^2\rangle=2\signal{\omega}^2|A|^2/c^2$. The magnetic energy is equal to the electric energy. The time-averaged Gaussian-unit energy density and the Poynting magnitude are
+$$
+\energy{u}=\frac{\langle\electric{\mathbf E}^2\rangle+\langle\magnetic{\mathbf B}^2\rangle}{8\pi}=\frac{\signal{\omega}^2|A|^2}{2\pi c^2},\qquad
+\energy{S}=c\energy{u}=\frac{\signal{\omega}^2|A|^2}{2\pi c}.
+$$
+2. **Band of incoherent modes.** For a beam with a fixed direction and polarization, let $\energy{I}(\signal{\omega})\,d\signal{\omega}$ be the intensity in the band $d\signal{\omega}$. The modes have random relative phases, so their rates add. Replace
+$$
+|A|^2\ \longrightarrow\ \int d\signal{\omega}\,\frac{2\pi c}{\signal{\omega}^2}\energy{I}(\signal{\omega}).
+$$
+3. **Frequency integral.** The delta function $\delta(\energy{E}_n-\energy{E}_i-\hbar\signal{\omega})$ evaluates the integrand at $\signal{\omega}=(\energy{E}_n-\energy{E}_i)/\hbar$ and adds a factor $1/\hbar$.
+
+The result is the absorption rate for the specified direction and polarization:
 $$
 \Gamma_{i\to n}^{\mathrm{abs}}
+=\frac{2\pi}{\hbar}\frac{\electric{q}^2}{c^2}\frac{2\pi c}{\hbar\signal{\omega}^2}\energy{I}(\signal{\omega})
+|\langle n\vert\boldsymbol\epsilon_s\cdot\mathbf j(-\signal{\mathbf k})\vert i\rangle|^2
 =\frac{4\pi^2\electric{q}^2}{\hbar^2 c\signal{\omega}^2}
 \energy{I}(\signal{\omega})
 |\langle n\vert\boldsymbol\epsilon_s\cdot\mathbf j(-\signal{\mathbf k})\vert i\rangle|^2.
 $$
+The rate is proportional to the intensity, as expected for a first-order process. For radiation from all directions, also sum over the modes. Since $\signal{k}=\signal{\omega}/c$, the mode measure is
+$$
+d^3\signal{\mathbf k}=\signal{k}^2\,d\signal{k}\,d\Omega
+=\frac{\signal{\omega}^2}{c^3}\,d\signal{\omega}\,d\Omega.
+$$
 
-##### Induced emission
+### Dipole approximation
 
-For the reverse transition, the matrix element is $\langle i\vert\boldsymbol\epsilon_s^*\cdot\mathbf j(\signal{\mathbf k})\vert n\rangle$. It is the complex conjugate of the absorption matrix element because $\mathbf j(\signal{\mathbf k})^\dagger=\mathbf j(-\signal{\mathbf k})$. Hence the induced emission and absorption rates are equal for the same incident field and the same pair of states.
+For optical light and an atom, the wavelength is much larger than the atom, so $|\signal{\mathbf k}\cdot\mechanical{\mathbf r}|\ll1$. Then $e^{-i\signal{\mathbf k}\cdot\mechanical{\mathbf r}}\approx1$, and $\mathbf j(-\signal{\mathbf k})$ becomes $\sum_i\mechanical{\widehat{\mathbf p}}_i/\mechanical{m}$. The commutator $[\mechanical{\mathbf r},H_0]=i\hbar\mechanical{\widehat{\mathbf p}}/\mechanical{m}$ changes the momentum matrix element into a position matrix element:
+$$
+\langle n\vert\mechanical{\widehat{\mathbf p}}\vert i\rangle=i\mechanical{m}\signal{\omega}_{ni}\langle n\vert\mechanical{\mathbf r}\vert i\rangle,
+\qquad
+\langle n\vert\boldsymbol\epsilon_s\cdot\mathbf j(-\signal{\mathbf k})\vert i\rangle\approx i\signal{\omega}_{ni}\,\boldsymbol\epsilon_s\cdot\langle n\vert\mechanical{\mathbf r}\vert i\rangle.
+$$
+At resonance, $\signal{\omega}=\signal{\omega}_{ni}$, and the absorption rate becomes
+$$
+\Gamma_{i\to n}^{\mathrm{abs}}\approx\frac{4\pi^2}{\hbar^2c}\energy{I}(\signal{\omega}_{ni})
+|\langle n\vert\electric{q}\,\boldsymbol\epsilon_s\cdot\mechanical{\mathbf r}\vert i\rangle|^2.
+$$
+The matrix element is that of the dipole energy $-\electric{q}\electric{\boldsymbol{\mathcal E}}\cdot\mechanical{\mathbf r}$ for a field along $\boldsymbol\epsilon_s$. It is the same matrix element as in the spherical-well example above, where the field is along $z$ and $\boldsymbol\epsilon_s\cdot\mechanical{\mathbf r}=\mechanical{z}$.
 
-In a box at fixed temperature, a photon mode has mean occupation
+## Induced emission
+
+For the reverse transition, the matrix element is $\langle i\vert\boldsymbol\epsilon_s^*\cdot\mathbf j(\signal{\mathbf k})\vert n\rangle$. It is the complex conjugate of the absorption matrix element, because $\mathbf j(\signal{\mathbf k})^\dagger=\mathbf j(-\signal{\mathbf k})$. Hence the induced emission and absorption rates are equal for the same incident field and the same pair of states.
+
+In a box at fixed temperature, a photon mode has the mean occupation
 $$
 \overline N(\signal{k})
 =\frac{\sum_{N=0}^\infty N e^{-N\hbar c\signal{k}/(k_B\thermal{T})}}
 {\sum_{N=0}^\infty e^{-N\hbar c\signal{k}/(k_B\thermal{T})}}
 =\frac1{e^{\hbar c\signal{k}/(k_B\thermal{T})}-1}.
 $$
-For two individual atomic states, their equilibrium probability ratio is $P_n/P_i=e^{-(\energy{E}_n-\energy{E}_i)/(k_B\thermal{T})}$.
+For two individual atomic states, the equilibrium probability ratio is $P_n/P_i=e^{-(\energy{E}_n-\energy{E}_i)/(k_B\thermal{T})}$.
+
+Now apply detailed balance to one resonant mode. Absorption removes photons at a rate proportional to $\overline N P_i$. Induced emission adds photons with the same coefficient, at a rate proportional to $\overline N P_n$. If only these two processes occurred, equilibrium would require $P_n=P_i$. This contradicts the Boltzmann ratio, which gives $P_n<P_i$. Thus the excited atom must also emit when no photon is present: this is spontaneous emission. The balance condition sets its rate per mode equal to the induced rate per photon. The derivation and the relation to the Einstein coefficients are in [[Einstein coefficients and electric dipole transition rates]].
 
 ## Source
 
@@ -284,19 +328,21 @@ Kyle Kabasares, *Quantum Mechanics II (Physics 215B, UC Irvine 2018)*.
 | $\mechanical{m}$ | $\unit{kg}$ | Mass | Particle mass. |
 | $\energy{E}$, $\energy{E}_0$ | $\unit{J}$ | Energy eigenvalue | Energy of an eigenstate, and the ground-state energy of the spherical well. |
 | $\mechanical{z}$, $\mechanical{r}$ | $\unit{m}$ | Vertical position and radius | Position along the drive direction and distance from the origin. |
+| $\mechanical{\mathbf r}$, $\mechanical{\mathbf r}_j$ | $\unit{m}$ | Position vectors | Position of a particle, or relative position of electron and proton. |
 | $\Gamma_{i\to n}$, $\Gamma_{i\to n}^{\mathrm{abs}}$ | $\unit{s^{-1}}$ | Transition rate | Probability per unit time for a transition from $i$ to $n$. |
 | $\Omega$ | $\unit{sr}$ | Solid angle | Angular measure for a direction of the wave vector or position. |
 | $\signal{\mathbf k}$, $\signal{k}$ | $\unit{m^{-1}}$ | Wave vector and wave number | Wave vector of a radiation mode or continuum state and its magnitude. |
 | $\mechanical{\mathbf p}_e$, $\mechanical{\mathbf p}_p$ | $\unit{kg\,m\,s^{-1}}$ | Particle momenta | Momenta of the electron and the proton. |
 | $N$ | 1 | Photon number | Number of photons in one mode. |
+| $P_i$, $P_n$ | 1 | Occupation probabilities | Equilibrium probabilities to find the atom in the lower or upper state. |
 | $\eta$ | $\unit{s^{-1}}$ | Switching rate | Parameter setting the speed of the smooth switch-on. |
-| $\electric{\phi}$ | $\unit{V}$ | Scalar electric potential | Time component of the four-potential multiplied by the speed of light. |
+| $\electric{\phi}$ | $\unit{V}$ | Scalar electric potential | Scalar potential; it equals $cA^0$ in SI units and $A^0$ in Gaussian units. |
 | $\magnetic{\mathbf A}$ | $\unit{T\,m}$ | Magnetic vector potential | Spatial part of the electromagnetic four-potential. |
 | $c$ | $\unit{m\,s^{-1}}$ | Speed of light | Vacuum light speed used in the time coordinate and Maxwell equations. |
 | $\electric{\rho}_q$ | $\unit{C\,m^{-3}}$ | Charge density | Charge per unit volume. |
 | $\electric{\mathbf J}$ | $\unit{A\,m^{-2}}$ | Current density | Charge flow per unit area. |
-| $\electric{E}^i$ | $\unit{V\,m^{-1}}$ | Electric field component | Component of the electric field in the field tensor. |
-| $\magnetic{B}^k$ | $\unit{T}$ | Magnetic field component | Component of the magnetic flux density in the field tensor. |
+| $\electric{\mathbf E}$, $\electric{E}^i$ | $\unit{V\,m^{-1}}$ | Electric field | Electric field of the wave and its component in the field tensor. |
+| $\magnetic{\mathbf B}$, $\magnetic{B}^k$ | $\unit{T}$ | Magnetic flux density | Magnetic field of the wave and its component in the field tensor. |
 | $\electric{\varepsilon}_0$ | $\unit{F\,m^{-1}}$ | Vacuum permittivity | Constant relating charge density to the divergence of the electric field. |
 | $\magnetic{\mu}_0$ | $\unit{H\,m^{-1}}$ | Vacuum permeability | Constant multiplying the four-current in the sourced field equations. |
 | $\electric{q}$ | $\unit{C}$ | Electric charge | Signed charge of the particle, with the value expressed in the unit system used for the potentials. |
@@ -307,7 +353,7 @@ Kyle Kabasares, *Quantum Mechanics II (Physics 215B, UC Irvine 2018)*.
 | $\boldsymbol\epsilon_s$ | 1 | Polarization vector | Unit vector specifying the polarization of a transverse wave mode. |
 | $\mechanical{R}$ | $\unit{m}$ | Well radius | Radius at which the finite binding potential changes. |
 | $\energy{V}_0$, $\energy{V}$ | $\unit{J}$ | Well depth and potential energy | Positive depth and the signed binding potential as a function of radius. |
-| $\electric{\mathcal E}$ | $\unit{V\,m^{-1}}$ | Electric field amplitude | Amplitude of the uniform oscillating field. |
+| $\electric{\mathcal E}$, $\electric{\boldsymbol{\mathcal E}}$ | $\unit{V\,m^{-1}}$ | Electric field amplitude | Amplitude of the uniform oscillating field and the corresponding vector. |
 | $R_0$, $R_{k\ell}$ | — | Radial wavefunctions | Radial factors for the ground state and partial-wave continuum states. |
 | $\mechanical{v}$ | $\unit{m\,s^{-1}}$ | Particle speed | Speed associated with the continuum wave number. |
 | $\mechanical{d}$ | $\unit{m}$ | Crossing length | Size of the region used to estimate a transit time. |
@@ -320,4 +366,4 @@ Kyle Kabasares, *Quantum Mechanics II (Physics 215B, UC Irvine 2018)*.
 | $\overline N(\signal{k})$ | 1 | Mean mode occupation | Thermal average of the photon number in one mode. |
 | $\thermal{T}$ | $\unit{K}$ | Temperature | Temperature of the equilibrium radiation and atom. |
 | $k_B$ | $\unit{J\,K^{-1}}$ | Boltzmann constant | Converts temperature to the thermal energy scale. |
-| $A(\signal{\mathbf k},s)$ | — | Mode amplitude | Gaussian-unit vector-potential amplitude of mode $(\signal{\mathbf k},s)$. Its unit depends on the normalization. |
+| $A(\signal{\mathbf k},s)$, $A$ | — | Mode amplitude | Gaussian-unit vector-potential amplitude of mode $(\signal{\mathbf k},s)$, or of one discrete plane wave. Its unit depends on the normalization. |

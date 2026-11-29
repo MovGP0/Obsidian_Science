@@ -98,7 +98,7 @@ $$
 
 The weight in the mode inner product is $w$, because it is the coefficient of the eigenvalue. For homogeneous separated Dirichlet, Neumann, or real Robin conditions, the boundary term in Green’s identity vanishes for a pair of eigenfunctions. Their product then has weighted integral zero when the eigenvalues differ. As a check, the equation $x^2y''+xy'+\lambda y=0$ on $[1,e]$ admits $p=x$, $w=1/x$. Setting $s=\ln x$ gives the ordinary sine eigenproblem with Dirichlet ends, and $ds=dx/x$ explains the same weight.
 
-Source material from Kyle Kabasares’s UC Merced notes. [[Endpoint eigenvalues and Fourier orthogonality#Review of initial-value and boundary-value problems|Math 125]], [[The wave equation on a line and a finite string#Sturm–Liouville eigenvalue problems|Math 126]].
+Source material from Kyle Kabasares’s UC Merced notes. [[Endpoint eigenvalues and Fourier orthogonality#Initial-value and boundary-value problems|Math 125]], [[The wave equation on a line and a finite string#Sturm–Liouville eigenvalue problems|Math 126]].
 
 ## Practice
 

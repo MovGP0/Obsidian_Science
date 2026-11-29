@@ -21,7 +21,7 @@ The review found 7 possible errors or notation conflicts. 7 of them are verified
 
 ## Tracking table
 
-Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
+Legend: **Status** is Rewritten when the suggestions were applied to the note. **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
 
 | ID | Note | Status | Priority | Graph | Manim | Suggestions |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -42,10 +42,10 @@ Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and *
 | N2318 | [[02.05.01 Continuous Symmetries and Conservation Laws\|02.05.01 Continuous Symmetries and Conservation Laws]] | Analyzed | medium | no | no | [[#N2318\|View]] |
 | N2319 | [[02.05.02 U(1) Symmetry and Charge Conservation\|02.05.02 U(1) Symmetry and Charge Conservation]] | Analyzed | low | no | no | [[#N2319\|View]] |
 | N2320 | [[02.05.03 Translations and the Energy–Momentum Tensor\|02.05.03 Translations and the Energy–Momentum Tensor]] | Analyzed | low | no | no | [[#N2320\|View]] |
-| N2321 | [[02.05.04 Rotations and Angular Momentum\|02.05.04 Rotations and Angular Momentum]] | Analyzed | high | no | no | [[#N2321\|View]] |
+| N2321 | [[02.05.04 Rotations and Angular Momentum\|02.05.04 Rotations and Angular Momentum]] | Rewritten | high | no | no | [[#N2321\|View]] |
 | N2322 | [[02.06 Energy–Momentum Tensor\|02.06 Energy–Momentum Tensor]] | Analyzed | low | no | no | [[#N2322\|View]] |
 | N2323 | [[02.06.01 Limits of the Canonical Tensor\|02.06.01 Limits of the Canonical Tensor]] | Analyzed | low | no | no | [[#N2323\|View]] |
-| N2324 | [[02.06.02 The Belinfante–Rosenfeld Tensor\|02.06.02 The Belinfante–Rosenfeld Tensor]] | Analyzed | high | no | no | [[#N2324\|View]] |
+| N2324 | [[02.06.02 The Belinfante–Rosenfeld Tensor\|02.06.02 The Belinfante–Rosenfeld Tensor]] | Rewritten | high | no | no | [[#N2324\|View]] |
 | N2325 | [[02.07 Examples of Classical Field Theories\|02.07 Examples of Classical Field Theories]] | Analyzed | low | no | no | [[#N2325\|View]] |
 | N2326 | [[02.07.01 The Real Scalar Klein–Gordon Field\|02.07.01 The Real Scalar Klein–Gordon Field]] | Analyzed | medium | no | no | [[#N2326\|View]] |
 | N2327 | [[02.07.02 The Complex Scalar Field\|02.07.02 The Complex Scalar Field]] | Analyzed | medium | yes | yes | [[#N2327\|View]] |
@@ -250,6 +250,10 @@ The note states a vector transformation sign and then contradicts it in a callou
 - [Simplify] Give the spin current explicitly in terms of the representation generators of 02.08.04, $\mechanical{S}^{\mu\nu\rho}\propto\partial\energy{\mathcal L}/\partial(\partial_\mu\signal{\phi}^a)\,(S^{\nu\rho})^a{}_b\signal{\phi}^b$ with the coefficient fixed by the chosen convention, so "a spin matrix $\Sigma$" is not left undefined and is not a second name for $S^{\mu\nu}$.
 - [Structure] The title says "Rotations" but the content covers all six Lorentz generators including boosts; mention boosts in the title or TLDR.
 
+**Rewrite applied:** restructured into symmetry / current / conservation / charges sections; defined the spin variation through the generators S^{νρ} of 02.08.04 (replaces the undefined "spin matrix Σ"); gave S^{μνρ} = i ∂L/∂(∂_μφ^a)(S^{νρ})^a_b φ^b, derived from Noether with the sign of (2.37) and checked against the Maxwell Belinfante term and the Dirac spin density; derived ∂_μS^{μνρ} = T^{νρ} − T^{ρν} with its meaning; stated that rotations and boosts are both covered (TLDR, text, charges incl. centre-of-energy meaning of boost charges); stated J^k = −½ε^{kij}M^{ij} for this sign convention; updated quantities table  
+**Skipped:** title rename to include boosts (kept title; boosts now named in TLDR and text, as the suggestion allows)  
+**New graphs:** 0 · **New animations:** 0
+
 ### N2322
 
 Note: [[02.06 Energy–Momentum Tensor|02.06 Energy–Momentum Tensor]]  
@@ -280,6 +284,10 @@ Examples 2.9–2.10 are correct, but two displayed equations are kept in a wrong
 - [Correctness] Eq. (2.40) with the leading minus sign gives $-\energy{T}_{\mu\nu}$ for the scalar (since $\tfrac{2}{\sqrt{-g}}\partial(\sqrt{-g}\energy{\mathcal L})/\partial g^{\mu\nu}=\partial_\mu\signal{\phi}\partial_\nu\signal{\phi}-g_{\mu\nu}\energy{\mathcal L}$); print the plus-sign form inline and remove the correction callout.
 - [Example] Show the scalar metric variation explicitly (using $\delta\sqrt{-g}=-\tfrac12\sqrt{-g}g_{\mu\nu}\delta g^{\mu\nu}$), which is the "direct sign check" the text only describes.
 - [Example] In Example 2.10, show the two-line evaluation of $\energy{\Theta}^{00}$ with $\electric{F}^{0i}=-\electric{E}^i$ and $\electric{F}_{\rho\sigma}\electric{F}^{\rho\sigma}=2(\magnetic{\mathbf B}^2-\electric{\mathbf E}^2)$.
+
+**Rewrite applied:** linked the spin current to 02.05.04 with one shared convention and showed in two lines that (2.38) removes exactly the antisymmetric part (B^{ρμν}−B^{ρνμ}=S^{ρμν}); explicit scalar metric variation with δ√−g and the positive-energy sign check; Example 2.10: explicit improvement term B=F^{ρμ}A^ν, two-line evaluation of Θ^{00}=½(E²+B²) and of the Poynting vector  
+**Skipped:** none  
+**New graphs:** 0 · **New animations:** 0
 
 ### N2325
 

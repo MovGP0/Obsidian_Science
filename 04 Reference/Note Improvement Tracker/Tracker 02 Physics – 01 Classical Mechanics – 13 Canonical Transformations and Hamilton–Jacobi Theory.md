@@ -20,7 +20,7 @@ The review found 6 possible errors or notation conflicts. 6 of them are verified
 
 ## Tracking table
 
-Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
+Legend: **Status** is Rewritten when the suggestions were applied to the note. **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
 
 | ID | Note | Status | Priority | Graph | Manim | Suggestions |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -32,7 +32,7 @@ Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and *
 | N1036 | [[13.05 Hamilton–Jacobi Equation\|13.05 Hamilton–Jacobi Equation]] | Analyzed | medium | yes | yes | [[#N1036\|View]] |
 | N1037 | [[13.06 Separation of Variables\|13.06 Separation of Variables]] | Analyzed | medium | no | no | [[#N1037\|View]] |
 | N1038 | [[13.07 Worked Example of an Oscillator Using Hamilton–Jacobi Theory\|13.07 Worked Example of an Oscillator Using Hamilton–Jacobi Theory]] | Analyzed | low | yes | no | [[#N1038\|View]] |
-| N1039 | [[13.08 Action–Angle Variables\|13.08 Action–Angle Variables]] | Analyzed | high | yes | yes | [[#N1039\|View]] |
+| N1039 | [[13.08 Action–Angle Variables\|13.08 Action–Angle Variables]] | Rewritten | high | yes | yes | [[#N1039\|View]] |
 | N1040 | [[13.09 Application to the Kepler Problem\|13.09 Application to the Kepler Problem]] | Analyzed | medium | yes | no | [[#N1040\|View]] |
 | N1041 | [[13.10 Infinitesimal Canonical Transformations\|13.10 Infinitesimal Canonical Transformations]] | Analyzed | medium | no | yes | [[#N1041\|View]] |
 | N1042 | [[13.11 Canonical Transformations and Symplectomorphisms\|13.11 Canonical Transformations and Symplectomorphisms]] | Analyzed | medium | yes | no | [[#N1042\|View]] |
@@ -144,6 +144,10 @@ The statements are correct, but the geometric meaning of $J$ (area/$2\pi$) and t
 - [Example] Make the anharmonic case concrete: for the pendulum, $\signal{\omega}(J)$ decreases with $J$. For the quartic oscillator $\energy{U}=\lambda q^4$, $\energy{E}\propto J^{4/3}$, so $\signal{\omega}\propto J^{1/3}$.
 - [Graph] Plot $\energy{E}(J)$ for the harmonic oscillator (a straight line) and the pendulum (bending below the line toward the separatrix) on the same axes, with $\mechanical{m}=\mechanical{\ell}=\mechanical{g}=1$.
 - [Manim] Shade the area inside a phase-space ellipse as a point goes around it, labelling area $=2\pi J$. Then morph the ellipse into a horizontal line in $(\theta,J)$ coordinates, where the point moves at constant speed.
+
+**Rewrite applied:** TLDR updated; geometric meaning (2 pi J = enclosed phase area, theta/2pi = fraction of the cycle, omega = dE/dJ as energy per added action); explicit oscillator area with semi-axes q_max, p_max -> J = E/omega, and q, p in terms of (theta, J); pendulum softening (omega decreases, zero at the separatrix, J_sep = 8/pi); quartic oscillator scaling J ~ E^(3/4), E ~ J^(4/3), omega ~ J^(1/3); several-degrees-of-freedom paragraph in its own section with links to 13.13 and 12.09; quantity table extended (q_max, p_max, l, g, lambda)  
+**Skipped:** none  
+**New graphs:** 1 (Fig. 2, E(J) for the harmonic oscillator (line) and the pendulum (exact J = (8/pi)[E(k)-(1-k^2)K(k)], checked against quadrature), energy measured from the bottom, m=l=g=1; checked in the JSXGraph harness) · **New animations:** 1 (Fig. 1, swept area inside the oscillator ellipse grows uniformly while the point goes round, then the ellipse is transformed into the line J=const in (theta, J) and both points move together; ran to completion in the harness, about 19 s)
 
 ### N1040
 

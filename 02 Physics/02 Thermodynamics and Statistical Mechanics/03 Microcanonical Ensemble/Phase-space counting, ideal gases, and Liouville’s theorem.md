@@ -3,39 +3,49 @@ title: "Phase-space counting, ideal gases, and Liouville’s theorem"
 ---
 
 > [!TLDR]
-> Count accessible states, derive ideal-gas thermodynamics, and connect ensemble averages with conservation of phase-space density.
+> Count the accessible states of an isolated system to get its entropy, and use the count to derive the ideal-gas laws. Liouville's theorem shows that Hamiltonian flow keeps the phase-space density constant, so a distribution that depends only on the energy is stationary.
 
 ## Worked lecture material
 
 ##### Statistical mechanics
 
-The reading list names Pathria, a name that appears to read “Carder” (almost certainly Kardar, *Statistical Physics of Particles*), and Feynman's statistical mechanics lectures, with a note about the density matrix. As the number of particles grows from one or a few to $N\sim10^{23}$, statistical mechanics describes observables through averages $\langle A\rangle$, fluctuations, and correlations.
+The reading list names Pathria, Kardar (*Statistical Physics of Particles*), and Feynman's lectures on statistical mechanics, which also treat the density matrix. For one or a few particles, you can solve the equations of motion. For $N\sim10^{23}$ particles, statistical mechanics describes observables through averages $\langle A\rangle$, fluctuations, and correlations.
+
+This note follows the lecture order:
+
+1. history and a short review of thermodynamics;
+2. counting states, and the conditions for equilibrium between two subsystems;
+3. the classical ideal gas: equation of state, entropy, and chemical potential;
+4. fluctuations of additive observables;
+5. ergodicity, Hamilton's equations, and Liouville's theorem.
+
+Each part has a full chapter counterpart, for example [[03.04 Classical Ideal Gas in the Microcanonical Ensemble]], [[03.06.01 Complete Derivation]], [[03.09.02 Fluctuations in the Microcanonical Ensemble]], [[02.04 Ergodic Hypothesis]], and [[02.03 Liouville's Theorem]].
 
 ##### Historical outline
 
-The dates below follow the notebook.
+The dates are approximate.
 
-- **Bernoulli, about 1738.** Molecules exert pressure, with $\mechanical{P}\propto1/\mechanical{V}$ at fixed $\thermal{T}$. The notes also mention van der Waals's replacement $\mechanical{V}-\mechanical{b}$ to account for finite molecular size.
+- **Bernoulli, about 1738.** Molecules exert pressure, with $\mechanical{P}\propto1/\mechanical{V}$ at fixed $\thermal{T}$. Later, van der Waals replaced $\mechanical{V}$ by $\mechanical{V}-\mechanical{b}$ to account for the finite size of the molecules.
 - **Krönig, about 1856.** Random-walk ideas and probability.
 - **Clausius, about 1859.** Mean free path and the kinetic theory of gases.
-- **Maxwell, about 1860.** The distribution of molecular velocities. The notebook labels it Gaussian, which applies to a velocity component.
-- **Boltzmann, about 1868–1871.** The Boltzmann weight is proportional to $e^{-\thermal{\beta}\energy{E}}$, with $\thermal{\beta}=1/(\thermal{k}_{\mathrm B}\thermal{T})$. The microscopic Hamiltonian is $\energy{H}(\mechanical{p}_i,\mechanical{q}_i)$ for coordinates and momenta indexed by $i$. Equipartition assigns mean energy $\tfrac12\thermal{k}_{\mathrm B}\thermal{T}$ to each quadratic term. The notes connect the $H$-theorem with relaxation toward an equilibrium distribution under suitable conditions and with irreversibility at the macroscopic level. They date the Boltzmann transport equations to 1876. Boltzmann published the transport equation and the $H$-theorem in 1872.
-- **Gibbs, about 1902.** Thermodynamic potentials are functions of state variables. The notebook sketches partial derivatives of the grand potential, written here as $\energy{\Omega}_G(\thermal{T},\mechanical{V},\energy{\mu})$ to avoid a clash with the multiplicity $\Omega$. The notebook writes its arguments as $(T,V,N)$, but the natural variables of the grand potential are $T$, $V$, and $\mu$. The Helmholtz free energy $\energy{F}$, called $\energy{A}$ in Pathria, relates to the partition function $Z$ by $\energy{F}=-\thermal{\beta}^{-1}\ln Z$.
+- **Maxwell, about 1860.** The distribution of molecular velocities. Each velocity component has a Gaussian distribution.
+- **Boltzmann, about 1868–1871.** The Boltzmann weight is proportional to $e^{-\thermal{\beta}\energy{E}}$, with $\thermal{\beta}=1/(\thermal{k}_{\mathrm B}\thermal{T})$. The microscopic Hamiltonian is $\energy{H}(\mechanical{p}_i,\mechanical{q}_i)$ for coordinates and momenta indexed by $i$. Equipartition assigns mean energy $\tfrac12\thermal{k}_{\mathrm B}\thermal{T}$ to each quadratic term. In 1872, Boltzmann published the transport equation and the $H$-theorem. The $H$-theorem describes the relaxation toward an equilibrium distribution under suitable conditions, and it connects microscopic dynamics with macroscopic irreversibility.
+- **Gibbs, about 1902.** Thermodynamic potentials are functions of state variables, and their partial derivatives give the other variables. An example is the grand potential $\energy{\Omega}_G(\thermal{T},\mechanical{V},\energy{\mu})$, whose natural variables are $\thermal{T}$, $\mechanical{V}$, and $\energy{\mu}$. The subscript $G$ prevents a clash with the multiplicity $\Omega$. The Helmholtz free energy $\energy{F}$, called $\energy{A}$ in Pathria, relates to the partition function $Z$ by $\energy{F}=-\thermal{\beta}^{-1}\ln Z$.
 - **Planck, about 1900.** Blackbody radiation.
 - **Einstein, early 1900s.** Photons are quanta of light.
 - **Bose statistics, about 1924.** Indistinguishable bosons and Bose condensation.
 - **Fermi statistics, about 1926.** Indistinguishable fermions and Fermi states.
-- **Pauli, about 1941.** The notebook gives this date, but Pauli published the proof in 1940. The spin–statistics theorem associates integer spin with bosons and half-integer spin with fermions.
+- **Pauli, 1940.** Pauli published the proof of the spin–statistics theorem. The theorem associates integer spin with bosons and half-integer spin with fermions.
 
 ##### Phase space and ensembles
 
-The notes introduce a phase-space density $P(\mechanical{p}_i,\mechanical{q}_i,t)$ and sketch an evolving set of configurations at constant energy. At equilibrium $\partial P/\partial t=0$. A distribution that depends only on the conserved energy, $P=P(\energy{E})$, is stationary. In an **ergodic** system, a trajectory samples the accessible states so that a long-time average agrees with the ensemble average.
+Instead of one system, imagine many copies of it with the same macroscopic values but different microscopic states. A phase-space density $P(\mechanical{p}_i,\mechanical{q}_i,t)$ describes how these copies spread over phase space at time $t$. At equilibrium, $\partial P/\partial t=0$. A distribution that depends only on the conserved energy, $P=P(\energy{E})$, is stationary. The section [[#Liouville's theorem]] at the end of this note proves this. In an **ergodic** system, one trajectory samples all accessible states, so that a long-time average agrees with the ensemble average.
 
 ##### Thermodynamics review and classical statistical mechanics
 
-The notebook lists Reif and Fermi as undergraduate references.
+Reif and Fermi are good undergraduate references for this review.
 
-At fixed particle number, the first law with pressure–volume work gives $d\energy{E}=\delta\thermal{Q}+\delta\energy{W}$, with $\delta\energy{W}=-\mechanical{P}\,d\mechanical{V}$ for a quasistatic process. The reversible heat term is $\thermal{T}\,d\thermal{S}$. The handwritten annotation appears to interchange the roles of $\thermal{S}$ and $\thermal{T}$ in this term. Entropy is maximized at equilibrium for an isolated system, and its exact differential integrates to zero over a closed cycle.
+At fixed particle number, the first law with pressure–volume work gives $d\energy{E}=\delta\thermal{Q}+\delta\energy{W}$, with $\delta\energy{W}=-\mechanical{P}\,d\mechanical{V}$ for a quasistatic process. The reversible heat term is $\delta\thermal{Q}_{\mathrm{rev}}=\thermal{T}\,d\thermal{S}$. Entropy is maximized at equilibrium for an isolated system, and its exact differential integrates to zero over a closed cycle.
 
 In the energy representation,
 
@@ -55,22 +65,22 @@ d\energy{F}&=-\thermal{S}\,d\thermal{T}-\mechanical{P}\,d\mechanical{V},\\
 \end{aligned}
 $$
 
-The notebook also gives $\energy{G}=\energy{A}+\mechanical{P}\mechanical{V}$, where $\energy{A}=\energy{F}$, and $\energy{H}=\energy{G}+\thermal{T}\thermal{S}$.
+The Gibbs free energy is $\energy{G}=\energy{F}+\mechanical{P}\mechanical{V}$. Pathria writes $\energy{A}$ for $\energy{F}$. Adding $\thermal{T}\thermal{S}$ to $\energy{G}$ gives the enthalpy $\energy{E}+\mechanical{P}\mechanical{V}$.
 
 ##### Counting states and exchanging energy
 
 In the thermodynamic limit, $N$ and $\mechanical{V}$ both tend to infinity with the number density $n=N/\mechanical{V}$ held fixed. Here $n$ denotes density, whereas it denotes the amount in moles in the later ideal gas calculation. Extensive quantities scale with $N$ or $\mechanical{V}$. Temperature, pressure, and chemical potential $\energy{\mu}$ are intensive.
 
-If $n_i$ particles occupy level $i$ with energy $\energy{\epsilon}_i$, then $N=\sum_i n_i$ and $\energy{E}=\sum_i n_i\energy{\epsilon}_i$. Specifying $N,\mechanical{V},\energy{E}$ defines a macrostate that can have many microscopic realizations. The notebook calls it a “microstate” on the first line, then draws two microscopic configurations for the same macroscopic values. Write $\Omega(N,\energy{E},\mechanical{V})$ for the multiplicity.
+If $n_i$ particles occupy level $i$ with energy $\energy{\epsilon}_i$, then $N=\sum_i n_i$ and $\energy{E}=\sum_i n_i\energy{\epsilon}_i$. The values $N,\mechanical{V},\energy{E}$ define a macrostate. Many different microscopic configurations, or microstates, have the same macroscopic values. Write $\Omega(N,\energy{E},\mechanical{V})$ for the multiplicity.
 
-Two weakly interacting subsystems can exchange energy while their total $\energy{E}\approx\energy{E}_1+\energy{E}_2$ stays fixed. For a given split, the combined multiplicity is $\Omega_1(\energy{E}_1)\Omega_2(\energy{E}-\energy{E}_1)$. The two density-of-states factors scale as
+Two weakly interacting subsystems can exchange energy while their total $\energy{E}\approx\energy{E}_1+\energy{E}_2$ stays fixed. For a given split, the combined multiplicity is $\Omega_1(\energy{E}_1)\Omega_2(\energy{E}-\energy{E}_1)$. For ideal gases, the two density-of-states factors scale as
 
 $$
 \Omega_1\propto\energy{E}_1^{3N_1/2-1},\qquad
 \Omega_2\propto(\energy{E}-\energy{E}_1)^{3N_2/2-1},\qquad N_2=N-N_1.
 $$
 
-The sketch shows the first factor rising and the second falling with $\energy{E}_1$. Their product has a peak at the most probable energy split. At the maximum,
+The first factor rises and the second falls with $\energy{E}_1$. Their product has a peak at the most probable energy split. Because the exponents are of order $N$, the peak is extremely sharp, so in practice you observe only the most probable split. At the maximum,
 
 $$
 0=\frac{d}{d\energy{E}_1}(\Omega_1\Omega_2)
@@ -86,7 +96,7 @@ $$
 \qquad \thermal{\beta}_1=\thermal{\beta}_2.
 $$
 
-A margin note compares the density of states with a frequency spectrum written $d\energy{u}=\rho(\signal{\nu})\,d\signal{\nu}$ and recalls $\energy{E}=\energy{h}\signal{\nu}$ for one photon. The prefactor of the accompanying expression proportional to $\signal{\nu}^2/\mechanical{c}^3$ is unclear.
+The density of states has the same role as the mode density in blackbody radiation. There, the number of modes per unit volume in $d\signal{\nu}$ is $8\pi\signal{\nu}^2\,d\signal{\nu}/\signal{c}^3$, and one photon has the energy $\energy{E}=\energy{h}\signal{\nu}$.
 
 ##### Entropy and the Boltzmann distribution
 
@@ -96,7 +106,7 @@ $$
 \thermal{S}=\thermal{k}_{\mathrm B}\ln\Omega.
 $$
 
-If $\Omega=1$, the entropy is zero. The notebook describes entropy qualitatively as a measure of disorder.
+If $\Omega=1$, the entropy is zero. Qualitatively, entropy measures disorder: it counts in how many microscopic ways the system can have the same macroscopic values.
 
 For a small subsystem $1$ in contact with a much larger thermal bath $2$, write $\energy{E}_2=\energy{E}-\energy{E}_1\gg\energy{E}_1$. The probability of an energy in $d\energy{E}_1$ is proportional to $\Omega_1(\energy{E}_1)\Omega_2(\energy{E}-\energy{E}_1)\,d\energy{E}_1$. Expand the logarithm of the bath multiplicity to first order.
 
@@ -114,7 +124,7 @@ dP\propto\Omega_1(\energy{E}_1)
 e^{-\energy{E}_1/(\thermal{k}_{\mathrm B}\thermal{T})}\,d\energy{E}_1.
 $$
 
-This derivation uses the small subsystem and large bath assumptions. The written logarithm appears to include an extra constant bath factor, which is absorbed into normalization.
+This derivation uses the small-subsystem and large-bath assumptions. The constant factor $\Omega_2(\energy{E})$ goes into the normalization.
 
 ##### Volume and particle exchange
 
@@ -192,7 +202,7 @@ $$
 
 ##### Pressure from the scaling of energy levels
 
-For a cube, $\mechanical{V}=\mechanical{L}^3$. The one-particle box energies on the preceding page give
+For a cube, $\mechanical{V}=\mechanical{L}^3$. Sum the one-particle box energies above over all particles:
 
 $$
 \sum_i(n_{ix}^2+n_{iy}^2+n_{iz}^2)
@@ -206,9 +216,9 @@ $$
 =\frac{2\energy{E}}{3\mechanical{V}}.
 $$
 
-**Exercise.** For ultrarelativistic particles use $\energy{E}=\mechanical{c}|\mechanical{\vec p}|$ for a single particle. Momentum in the box scales as $\mechanical{L}^{-1}$, so the corresponding adiabatic invariant is $\mechanical{V}^{1/3}\energy{E}$. It gives $\mechanical{P}=\energy{E}/(3\mechanical{V})$.
+**Exercise.** For ultrarelativistic particles, use $\energy{E}=\signal{c}|\mechanical{\vec p}|$ for a single particle. Momentum in the box scales as $\mechanical{L}^{-1}$, so the corresponding adiabatic invariant is $\mechanical{V}^{1/3}\energy{E}$. It gives $\mechanical{P}=\energy{E}/(3\mechanical{V})$.
 
-The notebook recommends James Sethna's *Entropy, Order Parameters, and Complexity*.
+For further reading, see James Sethna, *Entropy, Order Parameters, and Complexity*.
 
 ##### Cumulative state count and the momentum distribution
 
@@ -237,9 +247,9 @@ $$
 \Theta\left(\energy{E}-\sum_{i=1}^N\frac{\mechanical{p}_i^2}{2\mechanical{m}}\right).
 $$
 
-Several sketches show particles with different directions of motion inside a box. A margin question asks whether the ideal-gas calculation assumes no collisions.
+Does the ideal-gas calculation assume that the particles do not collide? The particles must collide occasionally, with each other or with the walls, to share energy and reach equilibrium. But the collisions are short and rare, so they do not contribute to the energy, and the count ignores them.
 
-To get the distribution of the first particle's $x$ component, integrate over $\mechanical{p}_{1y},\mechanical{p}_{1z}$ and all the other momenta. For a shell at fixed energy the notes indicate a delta function to impose the energy constraint. The result at large $N$ is Gaussian.
+To get the distribution of the first particle's $x$ component, integrate over $\mechanical{p}_{1y},\mechanical{p}_{1z}$ and all the other momenta. For a shell at fixed energy, replace the step function by a delta function to impose the energy constraint. The result at large $N$ is a Gaussian:
 
 $$
 F(\mechanical{p}_{1x})\propto
@@ -248,7 +258,7 @@ F(\mechanical{p}_{1x})\propto
 \int_{-\infty}^{\infty}F(\mechanical{p}_{1x})\,d\mechanical{p}_{1x}=1.
 $$
 
-The question uses the velocity component $\mechanical{v}_{1x}$. The boxed result uses the momentum component, with $\mechanical{p}_{1x}=\mechanical{m}\mechanical{v}_{1x}$.
+With $\energy{E}=\tfrac32N\thermal{k}_{\mathrm B}\thermal{T}$, the exponent is $-\mechanical{p}_{1x}^2/(2\mechanical{m}\thermal{k}_{\mathrm B}\thermal{T})$. With $\mechanical{p}_{1x}=\mechanical{m}\mechanical{v}_{1x}$, it is $-\mechanical{m}\mechanical{v}_{1x}^2/(2\thermal{k}_{\mathrm B}\thermal{T})$. This is the Maxwell distribution for one velocity component.
 
 The cumulative classical count $\Sigma$ integrates the phase-space measure with a step function restricting the kinetic energy. The coordinate integrations contribute $\mechanical{V}^N$ because the kinetic energy is independent of position inside the box.
 
@@ -264,7 +274,7 @@ d^3\mechanical{\vec q}_1\cdots d^3\mechanical{\vec q}_N\,
 \delta\left(\energy{E}-\sum_{i=1}^N\frac{\mechanical{p}_i^2}{2\mechanical{m}}\right).
 $$
 
-The notebook labels the integral $\Omega$ and calls it dimensionless. With a Dirac delta in energy, the integral is a density per unit energy. The dimensionless count $\Omega$ used in $\thermal{S}=\thermal{k}_{\mathrm B}\ln\Omega$ is obtained by integrating over an energy shell. The notes identify $2\pi\energy{\hbar}$ as a phase-space cell for one coordinate and its conjugate momentum, and link the $1/N!$ to the Gibbs paradox. The shorthand $\int[dp\,dq/(2\pi\energy{\hbar})]$ is compared to Feynman's path-integral notation.
+With a Dirac delta in energy, this integral is a density per unit energy, with the unit $\unit{J^{-1}}$. The dimensionless count $\Omega$ in $\thermal{S}=\thermal{k}_{\mathrm B}\ln\Omega$ is the integral over a thin energy shell, $\Omega\approx(\partial\Sigma/\partial\energy{E})\,\delta\energy{E}$. The constant $2\pi\energy{\hbar}=\energy{h}$ is the phase-space cell for one coordinate and its conjugate momentum. The factor $1/N!$ removes the Gibbs paradox, see [[03.05 Gibbs Paradox]]. The shorthand $\int[dp\,dq/(2\pi\energy{\hbar})]$ looks like Feynman's path-integral notation.
 
 ##### Volume of a ball in $D$ dimensions
 
@@ -288,7 +298,7 @@ $$
 \end{aligned}
 $$
 
-The margin names MathWorld alongside the gamma function. The formulas listed are
+The gamma function has these properties:
 
 $$
 \Gamma(n)=\int_0^\infty t^{n-1}e^{-t}\,dt,\qquad
@@ -296,11 +306,11 @@ $$
 \Gamma(1)=1,\qquad \Gamma(1/2)=\sqrt{\pi}.
 $$
 
-For positive integer $n$, $\Gamma(n)=(n-1)!$.
+For positive integer $n$, $\Gamma(n)=(n-1)!$. For more detail, see [[03.02.02 Volume of a Ball in n Dimensions]].
 
 ##### Stirling's approximation and the ideal gas entropy
 
-For large $n$, the notes give
+For large $n$, Stirling's series is
 
 $$
 \begin{aligned}
@@ -354,7 +364,7 @@ $$
 \exp\left(\frac{2\thermal{S}}{3N\thermal{k}_{\mathrm B}}-\frac53\right).
 $$
 
-The notebook also considers the expression without $N!$, which has $N$ in place of $N^{5/3}$ and $-1$ in the exponent. The energy form is convenient when $\thermal{S}$ is fixed along a reversible adiabat.
+Without the factor $1/N!$, the result has $N$ in place of $N^{5/3}$ and $-1$ in the exponent, and the entropy is not extensive. The energy form is convenient when $\thermal{S}$ is fixed along a reversible adiabat.
 
 Taking the entropy derivative with respect to energy gives
 
@@ -365,19 +375,17 @@ $$
 \thermal{C}_V=\frac32N\thermal{k}_{\mathrm B}.
 $$
 
-The last handwritten derivative is inverted relative to the differentiated entropy and the boxed energy result.
-
 The monatomic ideal gas has $\thermal{C}_V=(\partial\energy{E}/\partial\thermal{T})_{N,V}=\tfrac32N\thermal{k}_{\mathrm B}$ and $\mechanical{P}=-(\partial\energy{E}/\partial\mechanical{V})_{N,S}=2\energy{E}/(3\mechanical{V})$. Their common energy dependence recovers the ideal gas law.
 
 ##### Chemical potential and thermal wavelength
 
-The chemical potential is $\energy{\mu}=(\partial\energy{E}/\partial N)_{S,V}$. Differentiating the extensive energy representation from the previous page gives
+The chemical potential is $\energy{\mu}=(\partial\energy{E}/\partial N)_{S,V}$. In the energy representation, $\energy{E}\propto N^{5/3}\exp[2\thermal{S}/(3N\thermal{k}_{\mathrm B})]$ at fixed $\thermal{S}$ and $\mechanical{V}$. Differentiate $\ln\energy{E}$ with respect to $N$:
 
 $$
 \energy{\mu}=\energy{E}\left(\frac{5}{3N}-\frac{2\thermal{S}}{3N^2\thermal{k}_{\mathrm B}}\right).
 $$
 
-The handwritten intermediate expression is difficult to reconcile with the energy representation. The boxed result can be recovered by substituting $\energy{E}=\tfrac32N\thermal{k}_{\mathrm B}\thermal{T}$ and the entropy formula.
+Substitute $\energy{E}=\tfrac32N\thermal{k}_{\mathrm B}\thermal{T}$. This gives $\energy{\mu}=\thermal{k}_{\mathrm B}\thermal{T}\,[5/2-\thermal{S}/(N\thermal{k}_{\mathrm B})]$. Then insert the entropy formula, in which $\mechanical{m}\energy{E}/(3\pi\energy{\hbar}^2N)=\mechanical{m}\thermal{k}_{\mathrm B}\thermal{T}/(2\pi\energy{\hbar}^2)$. The constant $5/2$ cancels:
 
 $$
 \energy{\mu}=\thermal{k}_{\mathrm B}\thermal{T}\ln\left[
@@ -387,15 +395,15 @@ $$
 \signal{\lambda}_{\mathrm{th}}=\frac{\energy{h}}{\sqrt{2\pi\mechanical{m}\thermal{k}_{\mathrm B}\thermal{T}}}.
 $$
 
-Here $n=N/\mechanical{V}$. The notes point out that the logarithm can change sign and connect the wavelength scale to the de Broglie relation $\mechanical{p}=\energy{h}/\signal{\lambda}$ and $\energy{E}=\mechanical{p}^2/(2\mechanical{m})$ at thermal energies. The classical gas result applies at high temperature or low density, where $n\signal{\lambda}_{\mathrm{th}}^3\ll1$.
+Here $n=N/\mechanical{V}$. The thermal wavelength is, up to a factor of order one, the de Broglie wavelength $\signal{\lambda}=\energy{h}/\mechanical{p}$ of a particle with the thermal kinetic energy $\mechanical{p}^2/(2\mechanical{m})\sim\thermal{k}_{\mathrm B}\thermal{T}$. The classical gas result applies at high temperature or low density, where $n\signal{\lambda}_{\mathrm{th}}^3\ll1$. In this regime the logarithm is negative, so $\energy{\mu}<0$. When $n\signal{\lambda}_{\mathrm{th}}^3$ approaches one, the wave packets of neighboring particles overlap, and quantum statistics is necessary.
 
 The lecture moves from the ideal gas in the microcanonical ensemble to the canonical ensemble at fixed $\thermal{T}$.
 
 ##### Fluctuations and phase-space averages
 
-The variance of an observable $A$ is $\langle A^2\rangle-\langle A\rangle^2$. The notes anticipate relative fluctuations of order $N^{-1/2}$ in the thermodynamic limit. This scaling refers to the relative standard deviation of an extensive observable under the usual weak-correlation assumptions.
+The variance of an observable $A$ is $\langle A^2\rangle-\langle A\rangle^2$. In the thermodynamic limit, the relative fluctuations are of order $N^{-1/2}$. This scaling refers to the relative standard deviation of an extensive observable under the usual weak-correlation assumptions.
 
-For $N$ degrees of freedom, the phase space has $2N$ coordinates $(\mechanical{q}_1,\ldots,\mechanical{q}_N,\mechanical{p}_1,\ldots,\mechanical{p}_N)$. The notes relate the probability of occupying a small region to the limiting fraction of observation time spent there. Write $d\Gamma$ for the product of coordinate and momentum differentials. For a region $B$,
+For $N$ degrees of freedom, the phase space has $2N$ coordinates $(\mechanical{q}_1,\ldots,\mechanical{q}_N,\mechanical{p}_1,\ldots,\mechanical{p}_N)$. The probability to find the system in a small region is the limiting fraction of observation time that it spends there. Write $d\Gamma$ for the product of coordinate and momentum differentials. For a region $B$,
 
 $$
 P_B=\int_B P(\mechanical{\vec p},\mechanical{\vec q})\,d\Gamma,\qquad
@@ -403,7 +411,7 @@ P_B=\int_B P(\mechanical{\vec p},\mechanical{\vec q})\,d\Gamma,\qquad
 \langle A\rangle=\int P(\mechanical{\vec p},\mechanical{\vec q})A(\mechanical{\vec p},\mechanical{\vec q})\,d\Gamma.
 $$
 
-The ensemble average is taken to agree with the long-time average. The final sketch divides the system into two weakly interacting parts with approximately factorized probability density $P_{12}=P_1P_2$.
+The ensemble average is taken to agree with the long-time average. If the system has two weakly interacting parts, the probability density approximately factorizes, $P_{12}=P_1P_2$.
 
 A large system is divided into $K$ blocks, with a distribution that approximately factors as $P\approx\prod_{i=1}^KP_i$. To motivate neglecting interactions across block boundaries, compare surface and volume contributions. For a block of linear size $\mechanical{L}$, the surface scales as $\mechanical{L}^2$ and the volume as $\mechanical{L}^3$. Their ratio scales as $1/\mechanical{L}$ and tends to zero for large blocks.
 
@@ -441,11 +449,11 @@ $$
 =\sum_{i=1}^K(\langle A_i^2\rangle-\langle A_i\rangle^2)\sim K.
 $$
 
-For blocks with comparable variances and nonzero mean contributions, $\langle A\rangle\sim K$. The relative variance scales as $K/K^2=1/K$. Hence the relative standard deviation $\sqrt{\langle(\Delta A)^2\rangle}/|\langle A\rangle|$ scales as $1/\sqrt K$.
+For blocks with comparable variances and nonzero mean contributions, $\langle A\rangle\sim K$. The relative variance scales as $K/K^2=1/K$. Hence the relative standard deviation $\sqrt{\langle(\Delta A)^2\rangle}/|\langle A\rangle|$ scales as $1/\sqrt K$. Because $K\propto N$ for blocks of fixed size, this is the $N^{-1/2}$ law. For $N\sim10^{23}$, the relative fluctuations are about $10^{-11}$, so thermodynamic quantities have sharp values. For the energy fluctuations, see [[03.09.02 Fluctuations in the Microcanonical Ensemble]].
 
 ##### More examples of the microcanonical ensemble
 
-The microcanonical ensemble fixes $\energy{E}=\energy{H}(\mechanical{\vec p},\mechanical{\vec q})$. For an ideal gas the pair potential vanishes and the energy is $\sum_i\tfrac12\mechanical{m}\mechanical{v}_i^2$. A sketch asks when classical mechanics suffices. High temperature and low density favor the classical regime. Quantum statistics matters when wavefunctions of nearby particles overlap, as at low temperature or high density.
+The microcanonical ensemble fixes $\energy{E}=\energy{H}(\mechanical{\vec p},\mechanical{\vec q})$. For an ideal gas the pair potential vanishes and the energy is $\sum_i\tfrac12\mechanical{m}\mechanical{v}_i^2$. When is classical mechanics sufficient? High temperature and low density favor the classical regime. Quantum statistics matters when wavefunctions of nearby particles overlap, as at low temperature or high density.
 
 **Exercise.** Repeat the state count for a three-dimensional simple harmonic oscillator. Its classical Hamiltonian and phase-space volume below energy $\energy{E}$ are
 
@@ -462,7 +470,7 @@ $$
 \energy{E}=\energy{\hbar}\signal{\omega}\left(\frac32+n_x+n_y+n_z\right).
 $$
 
-At fixed $\ell=n_x+n_y+n_z$, the degeneracy is $(\ell+1)(\ell+2)/2$. With the index $j=\ell+1$ this is $j(j+1)/2$, the form used in the notebook's sum. Summing from $j=1$ through $j=M$ gives $M(M+1)(M+2)/6$. For an energy cutoff, $M=1+\lfloor\energy{E}/(\energy{\hbar}\signal{\omega})-3/2\rfloor$ when the cutoff is at or above the ground-state energy. The notes use the same letter for the excitation cutoff and the upper sum index. At high energies the cumulative quantum count approaches $\Sigma_{\mathrm{class}}/\energy{h}^3$.
+At fixed $\ell=n_x+n_y+n_z$, the degeneracy is $(\ell+1)(\ell+2)/2$. With the index $j=\ell+1$, this is $j(j+1)/2$. Summing from $j=1$ through $j=M$ gives $M(M+1)(M+2)/6$. For an energy cutoff, $M=1+\lfloor\energy{E}/(\energy{\hbar}\signal{\omega})-3/2\rfloor$ when the cutoff is at or above the ground-state energy. At high energies, $M\approx\energy{E}/(\energy{\hbar}\signal{\omega})$, and the cumulative quantum count $M^3/6$ approaches $\Sigma_{\mathrm{class}}/\energy{h}^3=\energy{E}^3/[6(\energy{\hbar}\signal{\omega})^3]$. Each quantum state occupies the phase-space volume $\energy{h}^3$.
 
 For $N$ independent one-dimensional oscillators the leading energy dependence is $\Sigma(\energy{E})\propto(\energy{E}/(\energy{\hbar}\signal{\omega}))^N$. Using $\thermal{S}\approx\thermal{k}_{\mathrm B}\ln\Sigma$ gives $\energy{E}=N\thermal{k}_{\mathrm B}\thermal{T}$ in the classical limit. Each oscillator has a quadratic kinetic term and a quadratic potential term, each contributing $\tfrac12\thermal{k}_{\mathrm B}\thermal{T}$.
 
@@ -487,11 +495,11 @@ P_B=\int_B P(\mechanical{\vec p},\mechanical{\vec q})\,d\Gamma,\qquad
 \int P(\mechanical{\vec p},\mechanical{\vec q})\,d\Gamma=1.
 $$
 
-Compare the time average $\bar f$ along one trajectory with the ensemble average $\langle f\rangle=\int P f\,d\Gamma$ over many systems observed at a fixed time. Ergodicity gives equality for the appropriate equilibrium measure and almost all initial conditions.
+Compare the time average $\bar f$ along one trajectory with the ensemble average $\langle f\rangle=\int P f\,d\Gamma$ over many systems observed at a fixed time. Ergodicity gives equality for the appropriate equilibrium measure and almost all initial conditions. For a critical discussion, see [[02.04 Ergodic Hypothesis]].
 
 ##### Billiard example
 
-A ball in a rectangular billiard can bounce vertically along a fixed line or follow a different path at an angle. The direction of motion constrains the trajectory, so a time average can differ from the full ensemble average. The notes credit Sinai's example of adding a circular obstacle, yielding a dispersing billiard that can be ergodic. They connect chaotic trajectories with the possibility of ergodicity.
+A ball in a rectangular billiard can bounce vertically along a fixed line or follow a different path at an angle. In a rectangle, the magnitudes of the two velocity components stay constant, so a trajectory never visits most directions of motion, and its time average can differ from the full ensemble average. Sinai added a circular obstacle. The obstacle scatters nearby trajectories apart, and this dispersing billiard is ergodic. Chaotic trajectories thus make ergodicity possible.
 
 ![[Kyle Kabasares - Thermodynamics and Statistical Mechanics - Rectangular and Sinai billiards.png|**Fig. 5** Two trajectories in an empty rectangle and a billiard with a circular obstacle.]]
 
@@ -511,7 +519,119 @@ $$
 \frac{\partial P}{\partial t}+\nabla_\Gamma\cdot(P\vec v_\Gamma)=0.
 $$
 
-The exercise expands the divergence into a sum of $\dot{\mechanical{q}}_i\,\partial P/\partial\mechanical{q}_i$ and $\dot{\mechanical{p}}_i\,\partial P/\partial\mechanical{p}_i$, plus $P\nabla_\Gamma\cdot\vec v_\Gamma$. Use Hamilton's equations to simplify the last term.
+Expand the divergence with the product rule:
+
+$$
+\nabla_\Gamma\cdot(P\vec v_\Gamma)
+=\sum_{i=1}^{3N}\left(\dot{\mechanical{q}}_i\frac{\partial P}{\partial\mechanical{q}_i}
++\dot{\mechanical{p}}_i\frac{\partial P}{\partial\mechanical{p}_i}\right)
++P\,\nabla_\Gamma\cdot\vec v_\Gamma.
+$$
+
+Now use Hamilton's equations for the divergence of the phase-space velocity. The mixed second derivatives of $\energy{H}$ cancel in pairs:
+
+$$
+\nabla_\Gamma\cdot\vec v_\Gamma
+=\sum_{i=1}^{3N}\left(\frac{\partial\dot{\mechanical{q}}_i}{\partial\mechanical{q}_i}
++\frac{\partial\dot{\mechanical{p}}_i}{\partial\mechanical{p}_i}\right)
+=\sum_{i=1}^{3N}\left(\frac{\partial^2\energy{H}}{\partial\mechanical{q}_i\,\partial\mechanical{p}_i}
+-\frac{\partial^2\energy{H}}{\partial\mechanical{p}_i\,\partial\mechanical{q}_i}\right)=0.
+$$
+
+The flow in phase space is therefore incompressible. Put this result into the continuity equation, and insert Hamilton's equations for $\dot{\mechanical{q}}_i$ and $\dot{\mechanical{p}}_i$:
+
+$$
+\frac{dP}{dt}
+=\frac{\partial P}{\partial t}
++\sum_{i=1}^{3N}\left(\frac{\partial P}{\partial\mechanical{q}_i}\frac{\partial\energy{H}}{\partial\mechanical{p}_i}
+-\frac{\partial P}{\partial\mechanical{p}_i}\frac{\partial\energy{H}}{\partial\mechanical{q}_i}\right)
+=\frac{\partial P}{\partial t}+\{P,\energy{H}\}=0.
+$$
+
+This is **Liouville's theorem**. The total derivative $dP/dt$ follows one phase-space point along its trajectory, and $\{P,\energy{H}\}$ is the Poisson bracket. The theorem has three consequences:
+
+- **Constant density along a trajectory.** An observer who moves with the flow sees a constant probability density.
+- **Constant phase-space volume.** A region of phase space can stretch and shear, but its volume does not change.
+- **Stationary equilibrium distributions.** If $P=f(\energy{H})$, then $\{P,\energy{H}\}=f'(\energy{H})\{\energy{H},\energy{H}\}=0$, so $\partial P/\partial t=0$. The microcanonical density, which is constant on the energy shell, is an example.
+
+Friction breaks the theorem. For a damped oscillator, $\dot{\mechanical{p}}=-\partial\energy{H}/\partial\mechanical{q}-\gamma\mechanical{p}$, the divergence is $\nabla_\Gamma\cdot\vec v_\Gamma=-\gamma<0$, and a phase-space area shrinks as $e^{-\gamma t}$. For the full proof and the geometric picture, see [[02.03.02 Statement and Proof]] and [[02.03.03 Geometric Interpretation - Incompressibility]].
+
+```manim
+const { Axes, Polygon, Text, ValueTracker, Create, FadeIn, linear } = manim;
+
+// Pendulum H = p^2/2 - cos q (m = l = g = 1). Left: Hamiltonian flow. Right: damping gamma = 0.2.
+const gam = 0.2, dt = 0.01, steps = 1200, every = 10, n = 50;
+const q0 = 1.5, q1 = 2.3, p0 = -0.35, p1 = 0.35;
+const init = [];
+for (let i = 0; i < n; i++) init.push([q0 + (q1 - q0) * i / n, p0]);
+for (let i = 0; i < n; i++) init.push([q1, p0 + (p1 - p0) * i / n]);
+for (let i = 0; i < n; i++) init.push([q1 - (q1 - q0) * i / n, p1]);
+for (let i = 0; i < n; i++) init.push([q0, p1 - (p1 - p0) * i / n]);
+const integrate = (g) => {
+  const f = (q, p) => [p, -Math.sin(q) - g * p];
+  let Y = init.map((v) => v.slice());
+  const frames = [Y];
+  for (let s = 1; s <= steps; s++) {
+    Y = Y.map(([q, p]) => {
+      const k1 = f(q, p);
+      const k2 = f(q + dt / 2 * k1[0], p + dt / 2 * k1[1]);
+      const k3 = f(q + dt / 2 * k2[0], p + dt / 2 * k2[1]);
+      const k4 = f(q + dt * k3[0], p + dt * k3[1]);
+      return [q + dt / 6 * (k1[0] + 2 * k2[0] + 2 * k3[0] + k4[0]), p + dt / 6 * (k1[1] + 2 * k2[1] + 2 * k3[1] + k4[1])];
+    });
+    if (s % every === 0) frames.push(Y);
+  }
+  return frames;
+};
+const F0 = integrate(0), F1 = integrate(gam);
+const area = (P) => {
+  let s = 0;
+  for (let i = 0; i < P.length; i++) { const a = P[i], b = P[(i + 1) % P.length]; s += a[0] * b[1] - b[0] * a[1]; }
+  return Math.abs(s) / 2;
+};
+
+const mkAxes = (x) => new Axes({ xRange: [-3.2, 3.2, 1], yRange: [-2.2, 2.2, 1], xLength: 5.8, yLength: 4.4, tips: false }).shift([x, -0.6, 0]);
+const axL = mkAxes(-3.4), axR = mkAxes(3.4);
+const sep = (ax) => [1, -1].map((s) => ax.plot((q) => s * 2 * Math.cos(q / 2), { xRange: [-Math.PI, Math.PI], color: '#666666', strokeWidth: 2 }));
+const labels = [
+  new Text({ text: 'Hamiltonian flow', fontSize: 28, color: '#58c4dd' }).moveTo([-3.4, 3.3, 0]),
+  new Text({ text: 'Damped, gamma = 0.2', fontSize: 28, color: '#fc6255' }).moveTo([3.4, 3.3, 0]),
+  new Text({ text: 'q', fontSize: 24, color: '#bbbbbb' }).moveTo(axL.c2p(3.0, -0.35)),
+  new Text({ text: 'p', fontSize: 24, color: '#bbbbbb' }).moveTo(axL.c2p(0.3, 2.0)),
+  new Text({ text: 'q', fontSize: 24, color: '#bbbbbb' }).moveTo(axR.c2p(3.0, -0.35)),
+  new Text({ text: 'p', fontSize: 24, color: '#bbbbbb' }).moveTo(axR.c2p(0.3, 2.0)),
+];
+
+const tr = new ValueTracker(0);
+const frameOf = (F) => F[Math.min(F.length - 1, Math.round(tr.getValue()))];
+const patch = (ax, F, color) => new Polygon({ vertices: frameOf(F).map(([q, p]) => ax.c2p(q, p)), color: color, fillOpacity: 0.5, strokeWidth: 2 });
+const pL = patch(axL, F0, '#58c4dd'), pR = patch(axR, F1, '#fc6255');
+let readout = [];
+const showReadout = () => {
+  if (readout.length) scene.remove(...readout);
+  const t = (Math.min(F0.length - 1, Math.round(tr.getValue())) * every * dt).toFixed(1);
+  readout = [
+    new Text({ text: 'area = ' + area(frameOf(F0)).toFixed(3), fontSize: 26, color: '#58c4dd' }).moveTo([-3.4, 2.7, 0]),
+    new Text({ text: 'area = ' + area(frameOf(F1)).toFixed(3), fontSize: 26, color: '#fc6255' }).moveTo([3.4, 2.7, 0]),
+    new Text({ text: 't = ' + t, fontSize: 26, color: '#ffffff' }).moveTo([0, -3.6, 0]),
+  ];
+  scene.add(...readout);
+};
+pL.addUpdater((m) => { m.become(patch(axL, F0, '#58c4dd')); showReadout(); });
+pR.addUpdater((m) => m.become(patch(axR, F1, '#fc6255')));
+
+await scene.play(new Create(axL), new Create(axR), ...sep(axL).map((c) => new Create(c)), ...sep(axR).map((c) => new Create(c)), ...labels.map((l) => new FadeIn(l)));
+scene.add(pL, pR);
+showReadout();
+await scene.wait(1);
+await scene.play(tr.animateTo(F0.length - 1, { duration: 11, rateFunc: linear }));
+pL.clearUpdaters();
+pR.clearUpdaters();
+showReadout();
+await scene.wait(1.5);
+```
+
+**Fig. 6** A rectangular patch of pendulum initial conditions flows in the $(\mechanical{q},\mechanical{p})$ plane for $0\le t\le12$ in dimensionless pendulum units, with $\energy{H}=\mechanical{p}^2/2-\cos\mechanical{q}$. The gray curve is the separatrix. Under Hamiltonian flow (left), the patch shears because outer orbits have longer periods, but its area stays at $0.56$. With damping $\gamma=0.2$ (right), the patch shrinks toward the origin and its area decreases as $0.56\,e^{-\gamma t}$.
 
 ## Source
 
@@ -531,18 +651,19 @@ Kyle Kabasares, *Thermodynamics and Statistical Mechanics (Chem 232A - Physics 2
 | $\thermal{S}$ | $\unit{J\,K^{-1}}$ | Entropy | State function whose change along a reversible path is the integral of reversible heat divided by temperature. |
 | $\thermal{Q}$ | $\unit{J}$ | Heat | Energy transferred by heating. |
 | $\energy{W}$ | $\unit{J}$ | Work | Energy transferred by work, positive when done on the system. |
-| $\energy{G}$ | $\unit{J}$ | Gibbs free energy | Thermodynamic potential whose change determines the spontaneous reaction direction at fixed temperature and pressure. |
+| $\energy{G}$ | $\unit{J}$ | Gibbs free energy | Thermodynamic potential with the natural variables temperature, pressure, and particle number. |
 | $\mechanical{\vec x}$ | $\unit{m}$ | Position | Spatial position of a particle in the virial derivation. |
-| $\mechanical{\vec p}$ | $\unit{kg\,m\,s^{-1}}$ | Momentum | Particle momentum, which changes sign under time reversal. |
+| $\mechanical{\vec p}$, $\mechanical{p}_{1x}$ | $\unit{kg\,m\,s^{-1}}$ | Momentum | Particle momentum and the $x$ component for particle 1. |
 | $\mechanical{V}$ | $\unit{m^3}$ | Volume | Spatial extent of a simple system. |
 | $\mechanical{P}$ | $\unit{Pa}$ | Pressure | Force per unit area. |
 | $n$ | $\unit{mol}$ | Amount of substance | Number of moles in the gas. |
 | $\thermal{R}$ | $\unit{J\,mol^{-1}\,K^{-1}}$ | Molar gas constant | Proportionality constant in the ideal gas law. |
 | $\thermal{C}_V$ | $\unit{J\,K^{-1}}$ | Heat capacity at constant volume | Temperature derivative of internal energy at fixed volume and composition. |
-| $\energy{H}$ | $\unit{J}$ | Enthalpy or Hamiltonian | Internal energy plus the pressure–volume product in thermodynamics. In mechanics and ensemble weights, the Hamiltonian. |
-| $\energy{u}$ | $\unit{J\,m^{-3}}$ | Radiation energy density | Energy per unit volume in the margin note; $\rho(\signal{\nu})$ is its spectral density per unit frequency. |
+| $\energy{H}$ | $\unit{J}$ | Hamiltonian | Energy as a function of the coordinates and momenta. |
 | $\mechanical{b}$ | $\unit{m^3}$ or $\unit{m^3\,mol^{-1}}$ | Excluded volume parameter | Volume correction accounting for the finite size of molecules. Its units follow the volume convention. |
-| $\energy{E}$ | $\unit{J}$ | Energy | Microscopic energy that enters the Boltzmann weight. |
+| $\energy{E}$, $\energy{E}_1$, $\energy{E}_2$ | $\unit{J}$ | Energy | Total energy of the system and the energies of two subsystems. |
+| $\energy{E}_{\mathrm{kin}}$ | $\unit{J}$ | Kinetic energy | Total kinetic energy of the particles in the virial theorem. |
+| $\delta\energy{E}$ | $\unit{J}$ | Energy shell width | Width of the energy shell that defines the multiplicity. |
 | $\thermal{\beta}$ | $\unit{J^{-1}}$ | Inverse thermal energy | Reciprocal of Boltzmann's constant times the absolute temperature. |
 | $\mechanical{q}_i$, $\mechanical{p}_i$ | — | Generalized coordinates and momenta | Conjugate variables that specify a phase-space point. Their units depend on the coordinates. |
 | $\energy{F}$, $\energy{A}$ | $\unit{J}$ | Helmholtz free energy | Canonical thermodynamic potential obtained from the partition function. |
@@ -556,7 +677,7 @@ Kyle Kabasares, *Thermodynamics and Statistical Mechanics (Chem 232A - Physics 2
 | $\energy{\Omega}_G$ | $\unit{J}$ | Grand potential | Thermodynamic potential with the natural variables temperature, volume, and chemical potential. |
 | $\energy{h}$ | $\unit{J\,s}$ | Planck constant | Relates photon energy to frequency. |
 | $\signal{\nu}$, $\signal{\omega}$ | $\unit{Hz}$, $\unit{rad\,s^{-1}}$ | Frequency and angular frequency | Radiation frequency and the angular frequency of the harmonic oscillator, related by $\signal{\omega}=2\pi\signal{\nu}$. |
-| $\mechanical{c}$ | $\unit{m\,s^{-1}}$ | Speed of light | Propagation speed in the photon spectrum formula. |
+| $\signal{c}$ | $\unit{m\,s^{-1}}$ | Speed of light | Speed in the mode density and in the ultrarelativistic energy. |
 | $\eta$ | $\unit{m^{-3}}$ | Volume derivative of log multiplicity | Pressure divided by the thermal energy scale. |
 | $\xi$ | 1 | Particle-number derivative of log multiplicity | Negative chemical potential divided by the thermal energy scale. |
 | $\mechanical{v}_i$ | $\unit{m\,s^{-1}}$ | Particle speed | Magnitude of the velocity of particle $i$. |
@@ -564,6 +685,11 @@ Kyle Kabasares, *Thermodynamics and Statistical Mechanics (Chem 232A - Physics 2
 | $\signal{k}$ | $\unit{m^{-1}}$ | Wavenumber | Magnitude of the wavevector for a quantum state in the box. |
 | $\Sigma$ | 1 | Cumulative state count | Number of states below the specified energy cutoff. |
 | $F(\mechanical{p}_{1x})$ | $\unit{s\,kg^{-1}\,m^{-1}}$ | Momentum-component probability density | Distribution of one particle's momentum along one axis. |
+| $R$ | $\unit{kg\,m\,s^{-1}}$ | Momentum-ball radius | Radius $\sqrt{2\mechanical{m}\energy{E}}$ of the ball in the $3N$-dimensional momentum space. |
+| $\signal{\lambda}$ | $\unit{m}$ | de Broglie wavelength | Wavelength of a particle with momentum $\mechanical{p}$. |
 | $\signal{\lambda}_{\mathrm{th}}$ | $\unit{m}$ | Thermal de Broglie wavelength | Wavelength scale for a particle of the given mass at the absolute temperature. |
 | $P(\mechanical{\vec p},\mechanical{\vec q})$ | — | Phase-space probability density | Density normalized with respect to the chosen phase-space measure. |
 | $P_i$ | — | Block probability density | Phase-space probability density of block $i$ in the factorized distribution. |
+| $\vec v_\Gamma$ | — | Phase-space velocity | Vector of all $\dot{\mechanical{q}}_i$ and $\dot{\mechanical{p}}_i$. Its components have different units. |
+| $\gamma$ | $\unit{s^{-1}}$ | Damping rate | Friction coefficient per unit mass that makes phase-space areas shrink. |
+| $A$, $A_i$ | — | Observable | Phase-space function and its contribution from block $i$. Its unit depends on the observable. |

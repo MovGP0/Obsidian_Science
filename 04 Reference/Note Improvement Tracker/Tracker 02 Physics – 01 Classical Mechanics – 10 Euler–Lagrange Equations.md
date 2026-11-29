@@ -20,14 +20,14 @@ The review found 6 possible errors or notation conflicts. 6 of them are verified
 
 ## Tracking table
 
-Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
+Legend: **Status** is Rewritten when the suggestions were applied to the note. **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
 
 | ID | Note | Status | Priority | Graph | Manim | Suggestions |
 | --- | --- | --- | --- | --- | --- | --- |
 | N0980 | [[10.00 Euler–Lagrange Equations\|10.00 Euler–Lagrange Equations]] | Analyzed | low | no | no | [[#N0980\|View]] |
 | N0981 | [[10.01 History of Analytical Mechanics\|10.01 History of Analytical Mechanics]] | Analyzed | low | no | no | [[#N0981\|View]] |
 | N0982 | [[10.02 Kinetic Energy in Generalized Coordinates\|10.02 Kinetic Energy in Generalized Coordinates]] | Analyzed | medium | no | no | [[#N0982\|View]] |
-| N0983 | [[10.03 Derivation of Lagrange's Equations\|10.03 Derivation of Lagrange's Equations]] | Analyzed | high | no | no | [[#N0983\|View]] |
+| N0983 | [[10.03 Derivation of Lagrange's Equations\|10.03 Derivation of Lagrange's Equations]] | Rewritten | high | no | no | [[#N0983\|View]] |
 | N0984 | [[10.04 Lagrangian\|10.04 Lagrangian]] | Analyzed | medium | no | no | [[#N0984\|View]] |
 | N0985 | [[10.05 Representative Examples of Lagrangian Mechanics\|10.05 Representative Examples of Lagrangian Mechanics]] | Analyzed | medium | yes | yes | [[#N0985\|View]] |
 | N0986 | [[10.06 Worked Examples of Lagrangians\|10.06 Worked Examples of Lagrangians]] | Analyzed | medium | yes | yes | [[#N0986\|View]] |
@@ -38,11 +38,11 @@ Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and *
 | N0991 | [[10.11 Inertial Forces in the Lagrangian Formulation\|10.11 Inertial Forces in the Lagrangian Formulation]] | Analyzed | medium | no | yes | [[#N0991\|View]] |
 | N0992 | [[10.12 Dissipative Forces and the Rayleigh Dissipation Function\|10.12 Dissipative Forces and the Rayleigh Dissipation Function]] | Analyzed | low | yes | no | [[#N0992\|View]] |
 | N0993 | [[10.13 Lagrangian for Systems of Multiple Particles\|10.13 Lagrangian for Systems of Multiple Particles]] | Analyzed | low | no | yes | [[#N0993\|View]] |
-| N0994 | [[10.14 Lagrangian and the Galilean Principle of Relativity\|10.14 Lagrangian and the Galilean Principle of Relativity]] | Analyzed | high | no | no | [[#N0994\|View]] |
+| N0994 | [[10.14 Lagrangian and the Galilean Principle of Relativity\|10.14 Lagrangian and the Galilean Principle of Relativity]] | Rewritten | high | no | no | [[#N0994\|View]] |
 | N0995 | [[10.15 Lagrangian and Symmetries\|10.15 Lagrangian and Symmetries]] | Analyzed | low | yes | no | [[#N0995\|View]] |
 | N0996 | [[10.16 Advanced Examples of Lagrangians for Constrained Systems\|10.16 Advanced Examples of Lagrangians for Constrained Systems]] | Analyzed | medium | yes | yes | [[#N0996\|View]] |
 | N0997 | [[10.17 Euler–Lagrange Exercises\|10.17 Euler–Lagrange Exercises]] | Analyzed | low | no | no | [[#N0997\|View]] |
-| N0998 | [[Generalized coordinates and the Hamiltonian\|Generalized coordinates and the Hamiltonian]] | Analyzed | high | yes | yes | [[#N0998\|View]] |
+| N0998 | [[Generalized coordinates and the Hamiltonian\|Generalized coordinates and the Hamiltonian]] | Rewritten | high | yes | yes | [[#N0998\|View]] |
 
 ## Suggestions
 
@@ -86,6 +86,10 @@ The derivation structure is correct, but the central identity is only asserted (
 - [Simplify] Show the one-line proof of each lemma: $\vec v=\sum_j\partial_j\vec r\,\dot q_j+\partial_t\vec r$, so $\partial\vec v/\partial\dot q_k=\partial\vec r/\partial q_k$ ("cancellation of dots").
 - [Correctness] Notation is inconsistent with 09.06: here d'Alembert's equation uses $\mechanical{\vec F}_i$, while 09.06 uses $\mechanical{\vec F}_i^{\,\mathrm{act}}$. Use the "act" superscript so that $Q_k$ visibly excludes ideal reactions.
 - [Example] End with a one-coordinate check (e.g. the pendulum with $T=\tfrac12m\ell^2\dot\theta^2$ and $Q_\theta=-mg\ell\sin\theta$) to show that the result reproduces the known equation.
+
+**Rewrite applied:** three-step plan; explicit Q_k definition with link to 09.07; velocity expansion including the explicit time term; one-line proofs of Lemma 1 (cancellation of dots) and Lemma 2 (d/dt and d/dq_k commute, via mixed partials); full proof of the kinetic-energy identity by the product rule plus the two lemmas; result with the potential case and link to 10.04; pendulum check (T=½mℓ²θ̇², Q_θ=-mgℓ sinθ gives θ̈=-(g/ℓ) sinθ); link to the lecture note section "Generalized force and Lagrange’s equation"; quantity table extended  
+**Skipped:** none  
+**New graphs:** 0 · **New animations:** 0
 
 ### N0984
 
@@ -213,6 +217,10 @@ Landau's argument is compressed into a few sentences that skip the key assumptio
 - [Intuition] Explain "positive for stability" more precisely: $m>0$ is needed for the action to have a minimum (Landau), equivalently for kinetic energy to be bounded below.
 - [Example] Close the loop with a check: for $L=\tfrac12mv^2$, the boost gives $\delta L=m\vec v\cdot\vec V+\tfrac12mV^2=\tfrac{d}{dt}(m\vec r\cdot\vec V+\tfrac12mV^2t)$. Link 11.09.
 
+**Rewrite applied:** restructured into question + four steps (homogeneity -> L(v), isotropy -> L(v²), first-order boost delta L = 2 dL/d(v²) v.V, why dL/d(v²) must be constant because df/dt is linear in v with (r,t)-dependent coefficients); mass positivity explained as existence of an action minimum / kinetic energy bounded below; finite-boost check delta L = d/dt(m r.V + ½mV²t) with link to 11.09 and 10.08; TLDR and quantity table updated (S, L', V)  
+**Skipped:** none  
+**New graphs:** 0 · **New animations:** 0
+
 ### N0995
 
 Note: [[10.15 Lagrangian and Symmetries|10.15 Lagrangian and Symmetries]]  
@@ -259,3 +267,7 @@ The mathematics is correct, but the note is a raw lecture transcription: persona
 - [Example] Extend the free-particle Hamiltonian example to the harmonic oscillator, $H=p^2/2m+\tfrac12kx^2$. Show Hamilton's equations reproducing $m\ddot x=-kx$.
 - [Graph] Add a phase-space plot of harmonic-oscillator trajectories $H(x,p)=E$ for $E=0.5,1,2$ (ellipses, $m=k=1$) as level curves, with flow arrows from $\dot x=p/m$, $\dot p=-kx$.
 - [Manim] Animate the elastic pendulum swinging and stretching, linked to a moving point on its $(x,\theta)$ trajectory. This shows the energy exchange between the radial and angular modes.
+
+**Rewrite applied:** removed all transcription artifacts (missing-minus-sign remark, margin rotating object, Fana reminder, repeated z denominator remark, "the notes call", "the sketch"); notation changed from \mathcal L / \mathcal H to \energy{L} / \energy{H} as in the chapter; θ colored as \mechanical{\theta}; quadratic-form indices renamed from ℓ,m to l,j to avoid clashing with pendulum length and mass; merged the three dH/dt derivations ("Hamiltonian and conservation of energy", "Time derivative of the Lagrangian", "Hamilton’s equations") into one energy theorem followed by the canonical equations; moved the quadratic-form section before the Hamiltonian and added Euler's theorem sum q̇_k dT/dq̇_k = 2T; short physical reading of the elastic-pendulum equations; harmonic-oscillator Hamiltonian example with Hamilton's equations reproducing m ẍ = -kx and level-curve discussion; quantity table cleaned (removed drag rate, flight time, rod length, polar constant, unused angles, Δt, K, ω, F_net; added E, p_x, L_z); kept headings that other notes link to  
+**Skipped:** none  
+**New graphs:** 1 (Fig. 2, phase-plane level curves H=E for E=0.5,1,2 with m=k=1 (circles in this case; text gives general ellipse semi-axes) and clockwise flow arrows; checked in the JSXGraph harness) · **New animations:** 1 (Fig. 1, elastic pendulum at 2:1 internal resonance (k/m=3g/ℓ) integrated with RK4 in the block, linked to a traced point in the (θ, Δx) plane showing radial-to-angular energy exchange; ran to completion in the manim-web 0.3.24 harness, about 18 s; spring drawn as per-segment Line updaters after a VGroup.become version detached from the bob)

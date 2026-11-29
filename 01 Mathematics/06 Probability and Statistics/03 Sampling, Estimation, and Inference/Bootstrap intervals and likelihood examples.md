@@ -3,11 +3,11 @@ title: "Bootstrap intervals and likelihood examples"
 ---
 
 > [!TLDR]
-> Build sampling intervals with bootstrap resampling or model assumptions and estimate parameters with likelihood.
+> Build confidence intervals with bootstrap resampling or normal theory, and estimate parameters with maximum likelihood, including censored and boundary cases.
 
 ## Worked lecture material
 
-##### )
+##### Confidence intervals and the bootstrap
 
 Homework 5 is due April 24, 2015. A $95\%$ confidence procedure produces intervals that contain the true parameter in $95\%$ of repeated samples. For a large sample, with $n\ge 30$ given as a rule of thumb, the notes illustrate a normal approximation for the population mean with standard normal critical values $\pm1.96$.
 
@@ -20,6 +20,83 @@ To construct a bootstrap confidence interval for a parameter $T$, start with a d
 3. Repeat the first two steps many times, for example 1,000 or 10,000 times.
 
 This process is called bootstrapping. A $95\%$ percentile bootstrap confidence interval is bounded by the 2.5th and 97.5th percentiles of the bootstrap estimates, leaving the middle $95\%$.
+
+The idea is to use the sample in place of the unknown population. We cannot draw new samples from the population, but we can draw new samples from the data. The spread of the estimates over many resamples approximates the sampling variability of the estimate. Each resample repeats some data values and omits others. The method needs no formula for the standard error, but it assumes that the sample represents the population well.
+
+```manim
+const { Rectangle, Text, Line, DashedLine, VGroup, FadeIn, FadeOut, Create } = manim;
+
+// Original sample (n = 8) and a seeded random generator, so every run is the same.
+const data = [2.1, 3.4, 1.8, 4.6, 2.9, 3.7, 2.4, 5.2];
+const n = data.length;
+let seed = 11;
+const rnd = () => { seed = (seed * 16807) % 2147483647; return seed / 2147483647; };
+const fmt = (v) => v.toFixed(2);
+
+const cellX = (i) => -4.9 + 1.2 * i;
+const title = new Text({ text: 'sample', fontSize: 24 }).moveTo([-6.1, 3.2, 0]);
+const title2 = new Text({ text: 'resample', fontSize: 24, color: '#ffff00' }).moveTo([-6.1, 2.0, 0]);
+const cells = new VGroup(...data.map((v, i) => new Rectangle({ width: 1.0, height: 0.6, color: '#58c4dd', strokeWidth: 2 }).moveTo([cellX(i), 3.2, 0])));
+const vals = data.map((v, i) => new Text({ text: v.toFixed(1), fontSize: 24 }).moveTo([cellX(i), 3.2, 0]));
+scene.add(title, cells, ...vals);
+await scene.play(new FadeIn(title2, { duration: 0.4 }));
+
+// Histogram axis for bootstrap means: value v maps to screen x = 4 (v - 3.3).
+const sx = (v) => 4 * (v - 3.3);
+const yBase = -3.2, binW = 0.1, boxH = 0.07;
+const axis = new Line({ start: [sx(2.0), yBase, 0], end: [sx(4.6), yBase, 0], color: '#ffffff', strokeWidth: 2 });
+const ticks = [2.0, 2.5, 3.0, 3.5, 4.0, 4.5].map((v) => new Text({ text: v.toFixed(1), fontSize: 20 }).moveTo([sx(v), yBase - 0.35, 0]));
+const hTitle = new Text({ text: 'bootstrap means', fontSize: 24 }).moveTo([-5.4, -1.2, 0]);
+scene.add(axis, ...ticks, hTitle);
+const stack = {};
+const boxFor = (m, color) => {
+  const b = Math.floor((m - 2.0) / binW);
+  stack[b] = (stack[b] || 0) + 1;
+  const cx = sx(2.0 + (b + 0.5) * binW), cy = yBase + (stack[b] - 0.5) * boxH;
+  return new Rectangle({ width: 4 * binW * 0.85, height: boxH * 0.85, color, fillOpacity: 0.8, strokeWidth: 0 }).moveTo([cx, cy, 0]);
+};
+const means = [];
+const resample = () => Array.from({ length: n }, () => Math.floor(rnd() * n));
+
+// Four slow resamples.
+for (let r = 0; r < 4; r++) {
+  const idx = resample();
+  const copies = idx.map((j) => new Text({ text: data[j].toFixed(1), fontSize: 24, color: '#ffff00' }).moveTo([cellX(j), 3.2, 0]));
+  await scene.play(...copies.map((c, k) => c.animate.moveTo([cellX(k), 2.0, 0]).withDuration(0.8)));
+  const m = idx.reduce((s, j) => s + data[j], 0) / n;
+  means.push(m);
+  const mText = new Text({ text: 'mean = ' + fmt(m), fontSize: 26, color: '#ffff00' }).moveTo([4.3, 0.9, 0]);
+  await scene.play(new FadeIn(mText, { duration: 0.4 }));
+  const box = boxFor(m, '#fc6255');
+  const flyer = box.copy().moveTo([4.3, 0.5, 0]);
+  scene.add(flyer);
+  await scene.play(flyer.animate.moveTo(box.getCenter()).withDuration(0.6), ...copies.map((c) => new FadeOut(c, { duration: 0.6 })), new FadeOut(mText, { duration: 0.6 }));
+}
+
+// Many more resamples at once: B = 400 means in total.
+const B = 400;
+const extra = [];
+for (let r = means.length; r < B; r++) {
+  const idx = resample();
+  const m = idx.reduce((s, j) => s + data[j], 0) / n;
+  means.push(m);
+  extra.push(boxFor(m, '#fc6255'));
+}
+const many = new Text({ text: 'repeat to B = 400 resamples', fontSize: 24 }).moveTo([3.4, 0.9, 0]);
+await scene.play(new FadeIn(new VGroup(...extra), { duration: 1.5 }), new FadeIn(many, { duration: 1.5 }));
+
+// Percentile interval: the 2.5th and 97.5th percentiles of the bootstrap means.
+const sorted = [...means].sort((a, b) => a - b);
+const lo = sorted[Math.floor(0.025 * B)], hi = sorted[Math.ceil(0.975 * B) - 1];
+const top = yBase + Math.max(...Object.values(stack)) * boxH + 0.3;
+const lLo = new DashedLine({ start: [sx(lo), yBase, 0], end: [sx(lo), top, 0], color: '#83c167', strokeWidth: 3 });
+const lHi = new DashedLine({ start: [sx(hi), yBase, 0], end: [sx(hi), top, 0], color: '#83c167', strokeWidth: 3 });
+const ci = new Text({ text: '95% percentile interval: (' + fmt(lo) + ', ' + fmt(hi) + ')', fontSize: 26, color: '#83c167' }).moveTo([0.6, top + 0.35, 0]);
+await scene.play(new Create(lLo, { duration: 0.8 }), new Create(lHi, { duration: 0.8 }), new FadeIn(ci, { duration: 0.8 }));
+await scene.wait(2);
+```
+
+**Fig. 69a** Bootstrap resampling of a sample of eight values. Each resample draws eight values with replacement, and its mean drops into a histogram. After 400 resamples, the 2.5th and 97.5th percentiles of the means (green) bound the $95\%$ percentile interval for the population mean.
 
 ##### Covariance and expectation
 
@@ -228,7 +305,17 @@ E[Y]&=\int_{-\infty}^{\infty}\int_{-\infty}^{\infty} y f(x,y)\,dx\,dy.
 \end{aligned}
 $$
 
-The integrals are left unevaluated on the page.
+The page leaves the integrals unevaluated. The density is a product of a function of $x$ and a function of $y$, so each double integral splits into two single integrals. With $\int_0^1 x(1-x)\,dx=1/6$, $\int_0^1x^2(1-x)\,dx=1/12$, $\int_0^1y\,dy=1/2$, and $\int_0^1y^2\,dy=1/3$,
+
+$$
+\begin{aligned}
+E[XY]&=12\cdot\tfrac1{12}\cdot\tfrac13=\tfrac13,\\
+E[X]&=12\cdot\tfrac1{12}\cdot\tfrac12=\tfrac12,\\
+E[Y]&=12\cdot\tfrac16\cdot\tfrac13=\tfrac23.
+\end{aligned}
+$$
+
+Thus $\operatorname{Cov}(X,Y)=\tfrac13-\tfrac12\cdot\tfrac23=0$. This agrees with the factorization $f(x,y)=[6x(1-x)][2y]=f_X(x)f_Y(y)$, which shows that $X$ and $Y$ are independent.
 
 **4.** Each chip has probability $1/5$ of being defective. Set $X_i=1$ if chip $i$ is defective and $X_i=0$ otherwise. Then
 
@@ -254,6 +341,14 @@ P(S<15)=P\left(\frac{S-20}{\sqrt{16}}<\frac{15-20}{\sqrt{16}}\right)
 \approx P(Z<-5/4)=P(Z>5/4)\approx 0.1056.
 $$
 
+This uncorrected value is noticeably too large. The count $S$ takes only integer values, so $P(S<15)=P(S\le14)$. The continuity correction puts the cutoff halfway between 14 and 15.
+
+$$
+P(S\le14)\approx P\left(Z<\frac{14.5-20}{4}\right)=P(Z<-1.375)\approx0.085.
+$$
+
+The exact binomial value is $P(S\le14)=\sum_{k=0}^{14}\binom{100}{k}0.2^k0.8^{100-k}\approx0.0804$. The corrected approximation is much closer to it than $0.1056$.
+
 ##### Practice midterm 2
 
 **1a.** For $Y=-1$, each of $X=0,1,2$ has joint mass $1/6$. For $Y=1$, the corresponding masses are $0$, $1/2$, and $0$. The product expectation is
@@ -267,24 +362,7 @@ $$
 
 **1c.** The marginal expectations are $E[X]=0\cdot(1/6)+1\cdot(2/3)+2\cdot(1/6)=1$ and $E[Y]=(-1)(1/2)+1(1/2)=0$. Hence $\operatorname{Cov}(X,Y)=E[XY]-E[X]E[Y]=0-(1)(0)=0$.
 
-**2.** Let $X_i=1$ for a defective chip and $X_i=0$ otherwise. For $S=X_1+\cdots+X_{100}$, approximate $P(S<15)$. From $P(X_i=1)=1/5$ and $P(X_i=0)=4/5$,
-
-$$
-\begin{aligned}
-E[X_i]&=1\cdot\tfrac15+0\cdot\tfrac45=\tfrac15,\\
-E[S]&=100E[X_i]=20,\\
-\operatorname{Var}(X_i)&=0^2\cdot\tfrac45+1^2\cdot\tfrac15-(\tfrac15)^2
-=\tfrac4{25},\\
-\operatorname{Var}(S)&=100\operatorname{Var}(X_i)=16.
-\end{aligned}
-$$
-
-The normal approximation with the cutoff at 15 gives
-
-$$
-P(S<15)\approx P\left(Z<\frac{15-20}{\sqrt{16}}\right)
-=P(Z>1.25)\approx 0.1056.
-$$
+**2.** This problem is the defective-chip problem of [[#Practice midterm 1]], item 4: $S=X_1+\cdots+X_{100}$ with $P(X_i=1)=1/5$, so $E[S]=20$ and $\operatorname{Var}(S)=16$. The uncorrected normal approximation gives $P(S<15)\approx0.1056$, the continuity-corrected value is $0.085$, and the exact binomial value is $0.0804$.
 
 **3.** For a score $X$ with $E[X]=75$ and $\operatorname{Var}(X)=25$, use Chebyshev's inequality for the interval from $55$ to $95$.
 
@@ -296,15 +374,15 @@ Taking the complement yields $P(55<X<95)=P(\lvert X-75\rvert<20)\ge15/16$.
 
 Let $Y_n=X_1^2+\cdots+X_n^2$ for independent $X_i\sim N(0,1)$.
 
-##### A
+##### A. Mean of a squared standard normal
 
 Since $\operatorname{Var}(X_i)=E[X_i^2]-(E[X_i])^2=1$ and $E[X_i]=0$, we have $E[X_i^2]=1$.
 
-##### B
+##### B. Variance of a squared standard normal
 
 The standard normal fourth moment is $E[X_i^4]=3$. Therefore $\operatorname{Var}(X_i^2)=E[X_i^4]-(E[X_i^2])^2=3-1^2=2$.
 
-##### C
+##### C. Normal approximation for the sum of squares
 
 To approximate $P(Y_{50}>60)$, use $E[Y_{50}]=50E[X_i^2]=50$ and $\operatorname{Var}(Y_{50})=50\operatorname{Var}(X_i^2)=100$. By the central limit theorem,
 
@@ -437,7 +515,15 @@ Start with a default theory, the null hypothesis $H_0$, and assess whether the o
 
 To test whether a coin is fair, let $X_1,\ldots,X_n$ be independent $\operatorname{Ber}(p)$ variables. Test $H_0:p=1/2$ against $H_1:p\ne1/2$.
 
-**)**
+The page stops after the hypotheses. A standard way to complete the test uses the number of heads $S=X_1+\cdots+X_n$. If $H_0$ is true, then $E[S]=n/2$ and $\operatorname{Var}(S)=n/4$. For large $n$, the central limit theorem gives
+
+$$
+Z=\frac{S-n/2}{\sqrt n/2}\approx N(0,1)\quad\text{under }H_0.
+$$
+
+At significance level $\alpha=0.05$, reject $H_0$ when $\lvert Z\rvert>1.96$. The probability of a type I error is then approximately $5\%$. For example (an illustration, not from the page), 60 heads in $n=100$ tosses give $Z=(60-50)/5=2>1.96$, so the test rejects fairness at the $5\%$ level.
+
+##### Smoking and the number of cycles to pregnancy
 
 The lecture records counts by number of menstrual cycles.
 
@@ -446,7 +532,7 @@ The lecture records counts by number of menstrual cycles.
 | Smokers | 29 | 16 | 17 | 4 | 3 | 9 | 4 | 5 | 1 | 1 | 1 | 3 | 7 |
 | Nonsmokers | 198 | 107 | 55 | 38 | 18 | 22 | 7 | 9 | 5 | 3 | 6 | 6 | 12 |
 
-Model the counts of cycles to the event as $X\sim\operatorname{Geo}(p_{\mathrm{smokers}})$ and $Y\sim\operatorname{Geo}(p_{\mathrm{nonsmokers}})$.
+Each count is the number of women in the group whose pregnancy occurred in that cycle. The last column counts the women who were not pregnant after 12 cycles; their waiting times are censored. Model the counts of cycles to the event as $X\sim\operatorname{Geo}(p_{\mathrm{smokers}})$ and $Y\sim\operatorname{Geo}(p_{\mathrm{nonsmokers}})$.
 
 ##### Two estimates of the geometric parameter
 
@@ -492,7 +578,7 @@ $$
 
 For $0<k<n$, set $\ell'(p)=k/p-(n-k)/(1-p)=0$. Clearing the denominators gives $k(1-p)-(n-k)p=k-np=0$, so the maximum likelihood estimate is $\hat p=k/n$.
 
-**)**
+##### Exponential maximum likelihood
 
 Suppose the observed data $x_1,\ldots,x_n$ come from an independent sample of $\operatorname{Exp}(\lambda)$ random variables. Find the maximum likelihood estimator of $\lambda$. The exponential density is
 
@@ -534,9 +620,34 @@ L(\theta)=f(x_1)f(x_2)f(x_3)=\begin{cases}
 \end{cases}
 $$
 
-Since $\theta^{-3}$ decreases on the positive part of the likelihood, the maximum occurs at the boundary $\hat\theta=\max\{x_1,x_2,x_3\}=1.57$.
+Since $\theta^{-3}$ decreases on the positive part of the likelihood, the maximum occurs at the boundary $\hat\theta=\max\{x_1,x_2,x_3\}=1.57$. Setting a derivative to zero does not work here: the likelihood has no interior stationary point, and it jumps from zero to its largest value at $\theta=1.57$. A value $\theta<1.57$ is impossible, because then the observation $1.57$ could not occur.
 
-![[Kyle Kabasares - Probability and Statistics - Likelihood for the uniform upper endpoint.png|**Fig. 74** The likelihood is zero below the largest observation, reaches its maximum there, and then decreases.]]
+```graph
+bounds: [-0.3, 0.32, 4.2, -0.04]
+height: 360
+width: 640
+drag: false
+showNavigation: false
+keepAspectRatio: false
+defaultAxes:
+  x:
+    withLabel: false
+  y:
+    withLabel: false
+elements: [
+  {type: functiongraph, def: [f:0, 0, 1.57], att: {strokeColor: '#2455e6', strokeWidth: 3}},
+  {type: functiongraph, def: [f:x**(-3), 1.57, 4], att: {strokeColor: '#2455e6', strokeWidth: 3}},
+  {type: line, def: [[1.57, 0], [1.57, 0.2584]], att: {straightFirst: false, straightLast: false, dash: 2, strokeColor: '#777777', strokeWidth: 1.5, fixed: true}},
+  {type: point, def: [1.57, 0.2584], att: {size: 4, fixed: true, withLabel: false, fillColor: '#d1495b', strokeColor: '#d1495b'}},
+  {type: point, def: [1.57, 0], att: {size: 3, fixed: true, withLabel: false, fillColor: '#ffffff', strokeColor: '#2455e6'}},
+  {type: text, def: [1.68, 0.268, 'maximum at θ̂ = 1.57, L ≈ 0.258'], att: {fixed: true, fontSize: 14, anchorX: 'left', anchorY: 'middle'}},
+  {type: text, def: [0.78, 0.025, 'L = 0'], att: {fixed: true, fontSize: 14, anchorX: 'middle', anchorY: 'middle'}},
+  {type: text, def: [4.12, -0.022, 'θ'], att: {fixed: true, fontSize: 16, anchorX: 'middle', anchorY: 'middle'}},
+  {type: text, def: [0.06, 0.305, 'L(θ)'], att: {fixed: true, fontSize: 16, anchorX: 'left', anchorY: 'middle'}}
+]
+```
+
+**Fig. 74** Computed likelihood $L(\theta)$ for the three observations. It is zero for $\theta<1.57$, jumps to its maximum $1.57^{-3}\approx0.258$ at the largest observation, and then decreases as $\theta^{-3}$.
 
 ##### Maximum likelihood for a normal sample
 
@@ -591,7 +702,13 @@ The notes introduce the following properties under suitable regularity condition
 
 ##### Pregnancy data
 
-The geometric-model estimates quoted here are $\hat p_{\mathrm{smokers}}=0.224$ and $\hat p_{\mathrm{nonsmokers}}=0.33$. For the geometric maximum likelihood estimator, the asymptotic standard error and its estimate are
+The geometric-model estimates quoted here are $\hat p_{\mathrm{smokers}}=0.224$ and $\hat p_{\mathrm{nonsmokers}}=0.33$. They differ from the first-cycle estimates $0.29$ and $0.41$ because they use all the data, including the censored women. In the geometric model, a woman who became pregnant in cycle $k$ contributes $(1-p)^{k-1}p$ to the likelihood. A woman who was still not pregnant after 12 cycles contributes $(1-p)^{12}$. Maximizing this likelihood gives
+
+$$
+\hat p=\frac{\text{number of observed pregnancies}}{\text{total number of observed cycles}},
+$$
+
+where each censored woman contributes 12 cycles to the denominator. For smokers, 93 pregnancies occurred in $331+12\cdot7=415$ cycles, so $\hat p=93/415\approx0.2241$. For nonsmokers, 474 pregnancies occurred in $1285+12\cdot12=1429$ cycles, so $\hat p=474/1429\approx0.3317$. Here $331$ and $1285$ are the sums $\sum_k k\,n_k$ over the uncensored women. If one constant $p$ described every woman, the two methods would give similar values. The difference suggests that the probability per cycle varies between women: women with a high probability tend to become pregnant in the first cycle. For the geometric maximum likelihood estimator, the asymptotic standard error and its estimate are
 
 $$
 \operatorname{se}=\sqrt{\frac{p^2(1-p)}n},
@@ -606,9 +723,9 @@ $$
 \hat p+1.96\sqrt{\frac{\hat p^2(1-\hat p)}n}\right).
 $$
 
-The notes report $(0.19,0.26)$ for smokers and $(0.31,0.35)$ for nonsmokers.
+The notes report $(0.19,0.26)$ for smokers and $(0.31,0.35)$ for nonsmokers. With $n=100$ and $n=486$ women, the formula gives $(0.185,0.263)$ and $(0.308,0.356)$; the reported upper limit $0.35$ for nonsmokers rounds $0.356$ down. The two intervals do not overlap, so the data suggest that smokers have a lower probability of pregnancy per cycle.
 
-**)**
+##### Normal mean with known variance
 
 For an independent sample from $N(\mu,\sigma^2)$ with known $\sigma^2$, the normal-theory $95\%$ interval for $\mu$ is
 

@@ -109,17 +109,17 @@ The review found 95 possible errors or notation conflicts. 95 of them are verifi
 
 ## Tracking table
 
-Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
+Legend: **Status** is Rewritten when the suggestions were applied to the note. **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
 
 | ID | Note | Status | Priority | Graph | Manim | Suggestions |
 | --- | --- | --- | --- | --- | --- | --- |
-| N3779 | [[Advanced stellar burning, polytropes, and compact stars\|Advanced stellar burning, polytropes, and compact stars]] | Analyzed | high | yes | no | [[#N3779\|View]] |
+| N3779 | [[Advanced stellar burning, polytropes, and compact stars\|Advanced stellar burning, polytropes, and compact stars]] | Rewritten | high | yes | no | [[#N3779\|View]] |
 | N3780 | [[Astronomical fluxes, magnitudes, and extinction\|Astronomical fluxes, magnitudes, and extinction]] | Analyzed | medium | yes | no | [[#N3780\|View]] |
 | N3781 | [[Atomic oscillators and line absorption cross sections\|Atomic oscillators and line absorption cross sections]] | Analyzed | medium | yes | yes | [[#N3781\|View]] |
 | N3782 | [[Baryon–photon coupling and growth of matter perturbations\|Baryon–photon coupling and growth of matter perturbations]] | Analyzed | medium | yes | yes | [[#N3782\|View]] |
 | N3783 | [[Celestial coordinates, astrometry, and stellar binaries\|Celestial coordinates, astrometry, and stellar binaries]] | Analyzed | medium | yes | yes | [[#N3783\|View]] |
 | N3784 | [[Comptonization and the Sunyaev–Zeldovich effect\|Comptonization and the Sunyaev–Zeldovich effect]] | Analyzed | medium | yes | no | [[#N3784\|View]] |
-| N3785 | [[Cosmic Background Microwave Radiation\|Cosmic Background Microwave Radiation]] | Analyzed | high | yes | no | [[#N3785\|View]] |
+| N3785 | [[Cosmic Background Microwave Radiation\|Cosmic Background Microwave Radiation]] | Rewritten | high | yes | no | [[#N3785\|View]] |
 | N3786 | [[Cosmic energy components and thermal equilibrium\|Cosmic energy components and thermal equilibrium]] | Analyzed | medium | yes | no | [[#N3786\|View]] |
 | N3787 | [[Cosmological geodesics and photon redshift\|Cosmological geodesics and photon redshift]] | Analyzed | medium | no | yes | [[#N3787\|View]] |
 | N3788 | [[Cosmological horizons, photon multipoles, and density spectra\|Cosmological horizons, photon multipoles, and density spectra]] | Analyzed | medium | yes | yes | [[#N3788\|View]] |
@@ -137,29 +137,29 @@ Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and *
 | N3800 | [[Gravitational encounters and collisionless galactic dynamics\|Gravitational encounters and collisionless galactic dynamics]] | Analyzed | low | yes | yes | [[#N3800\|View]] |
 | N3801 | [[Interstellar gas and X-ray scaling in elliptical galaxies\|Interstellar gas and X-ray scaling in elliptical galaxies]] | Analyzed | medium | yes | no | [[#N3801\|View]] |
 | N3802 | [[Inverse Compton scattering and photon energy exchange\|Inverse Compton scattering and photon energy exchange]] | Analyzed | medium | yes | yes | [[#N3802\|View]] |
-| N3803 | [[Metric Tensor of the Universe\|Metric Tensor of the Universe]] | Analyzed | high | no | no | [[#N3803\|View]] |
+| N3803 | [[Metric Tensor of the Universe\|Metric Tensor of the Universe]] | Rewritten | high | no | no | [[#N3803\|View]] |
 | N3804 | [[Milky Way populations, clusters, and rotation\|Milky Way populations, clusters, and rotation]] | Analyzed | medium | yes | yes | [[#N3804\|View]] |
 | N3805 | [[Natural and Doppler broadening and the Voigt profile\|Natural and Doppler broadening and the Voigt profile]] | Analyzed | medium | yes | yes | [[#N3805\|View]] |
 | N3806 | [[Perturbed metrics and the cosmological Boltzmann equation\|Perturbed metrics and the cosmological Boltzmann equation]] | Analyzed | medium | no | no | [[#N3806\|View]] |
-| N3807 | [[Post-main-sequence evolution, mass loss, and shell burning\|Post-main-sequence evolution, mass loss, and shell burning]] | Analyzed | high | no | yes | [[#N3807\|View]] |
+| N3807 | [[Post-main-sequence evolution, mass loss, and shell burning\|Post-main-sequence evolution, mass loss, and shell burning]] | Rewritten | high | no | yes | [[#N3807\|View]] |
 | N3808 | [[Radiative absorption, recombination, and Thomson scattering\|Radiative absorption, recombination, and Thomson scattering]] | Analyzed | medium | yes | yes | [[#N3808\|View]] |
 | N3809 | [[Specific intensity and the radiative-transfer equation\|Specific intensity and the radiative-transfer equation]] | Analyzed | low | yes | yes | [[#N3809\|View]] |
 | N3810 | [[Spectral lines and Einstein transition coefficients\|Spectral lines and Einstein transition coefficients]] | Analyzed | medium | yes | no | [[#N3810\|View]] |
-| N3811 | [[Star formation and main-sequence lifetimes\|Star formation and main-sequence lifetimes]] | Analyzed | high | yes | no | [[#N3811\|View]] |
+| N3811 | [[Star formation and main-sequence lifetimes\|Star formation and main-sequence lifetimes]] | Rewritten | high | yes | no | [[#N3811\|View]] |
 | N3812 | [[Stellar evolution and variable-star observations\|Stellar evolution and variable-star observations]] | Analyzed | medium | yes | yes | [[#N3812\|View]] |
 | N3813 | [[Stellar hydrostatic equilibrium and the virial theorem\|Stellar hydrostatic equilibrium and the virial theorem]] | Analyzed | medium | yes | no | [[#N3813\|View]] |
 | N3814 | [[Stellar luminosity functions, star counts, and selection bias\|Stellar luminosity functions, star counts, and selection bias]] | Analyzed | medium | yes | no | [[#N3814\|View]] |
 | N3815 | [[Stellar pressure balance and degenerate matter\|Stellar pressure balance and degenerate matter]] | Analyzed | medium | yes | no | [[#N3815\|View]] |
-| N3816 | [[Stellar remnants and neutron-capture nucleosynthesis\|Stellar remnants and neutron-capture nucleosynthesis]] | Analyzed | high | yes | yes | [[#N3816\|View]] |
+| N3816 | [[Stellar remnants and neutron-capture nucleosynthesis\|Stellar remnants and neutron-capture nucleosynthesis]] | Rewritten | high | yes | yes | [[#N3816\|View]] |
 | N3817 | [[Stellar spectroscopy and exoplanet detection\|Stellar spectroscopy and exoplanet detection]] | Analyzed | medium | yes | yes | [[#N3817\|View]] |
-| N3818 | [[Stellar structure equations, homology, and energy transport\|Stellar structure equations, homology, and energy transport]] | Analyzed | high | yes | no | [[#N3818\|View]] |
+| N3818 | [[Stellar structure equations, homology, and energy transport\|Stellar structure equations, homology, and energy transport]] | Rewritten | high | yes | no | [[#N3818\|View]] |
 | N3819 | [[Synchrotron populations, self-absorption, and equipartition\|Synchrotron populations, self-absorption, and equipartition]] | Analyzed | medium | yes | yes | [[#N3819\|View]] |
 | N3820 | [[The collisionless Boltzmann equation and Jeans moments\|The collisionless Boltzmann equation and Jeans moments]] | Analyzed | low | yes | yes | [[#N3820\|View]] |
 | N3821 | [[The fundamental plane of elliptical galaxies\|The fundamental plane of elliptical galaxies]] | Analyzed | medium | yes | yes | [[#N3821\|View]] |
 | N3822 | [[Thermal bremsstrahlung and cluster hydrostatic equilibrium\|Thermal bremsstrahlung and cluster hydrostatic equilibrium]] | Analyzed | medium | yes | yes | [[#N3822\|View]] |
 | N3823 | [[Thermal source functions and optically thick spectra\|Thermal source functions and optically thick spectra]] | Analyzed | low | yes | no | [[#N3823\|View]] |
-| N3824 | [[Thermonuclear rates and hydrogen-burning chains\|Thermonuclear rates and hydrogen-burning chains]] | Analyzed | high | yes | no | [[#N3824\|View]] |
-| N3825 | [[Variable stars and stellar pulsation\|Variable stars and stellar pulsation]] | Analyzed | high | yes | yes | [[#N3825\|View]] |
+| N3824 | [[Thermonuclear rates and hydrogen-burning chains\|Thermonuclear rates and hydrogen-burning chains]] | Rewritten | high | yes | no | [[#N3824\|View]] |
+| N3825 | [[Variable stars and stellar pulsation\|Variable stars and stellar pulsation]] | Rewritten | high | yes | yes | [[#N3825\|View]] |
 
 ## Suggestions
 
@@ -176,6 +176,10 @@ A page-by-page transcription that keeps many handwritten errors, flags some of t
 - [Correctness] Chandrasekhar mass: the correct coefficient is $\sqrt{3\pi}/2$, not $(3\pi)^{3/2}/2$. The composition factor is $(2/\mu_e)^2$, giving $M_{\mathrm{Ch}}=1.457\,(2/\mu_e)^2M_\odot$ (recomputed 1.456). For $\mu_e=1$ this is $5.83M_\odot$, not the quoted $5.73M_\odot$. Replace the hedging callout with this result.
 - [Correctness] The physical-quantity table is a merged list from other notes. Examples: $z$ is listed as "Redshift … DSNB sketch" but is used as the Lane–Emden coordinate. $a$ appears three times, as radiation constant, confinement length and polytropic length. $\mu$ has three different units. $D$ is a diffusion coefficient but is used as a speed. There are neutron-drip, impact-parameter and DSNB entries the note never uses. Rebuild the table from symbols actually present and resolve the $a$, $n$, $\mu$ and $E$ clashes.
 - [Graph] Plot Lane–Emden solutions $\omega(z)$ for $n=0,1,1.5,3,5$ on $0\le z\le10$, marking $z_{3/2}=3.65$ and $z_3=6.90$, to replace the hand sketch in Fig. 24. Optionally add a log-log plot of the white-dwarf mass–radius relation $M\propto R^{-3}$ approaching the Chandrasekhar limit.
+
+**Rewrite applied:** added a roadmap (burning stages -> neutrino losses -> degeneracy -> polytropes -> Chandrasekhar mass); new TLDR; removed personal asides (year/Tajima, "Joke", "Worst time of year"); fixed the corrupted "\approx" in the iron-56 row of the composition table; added a note that the "bremsstrahlung" line is not neutrino bremsstrahlung (e- + nucleus -> e- + nucleus + nu nubar) and explained why neutrino losses shorten late stages; intuition for degeneracy from the uncertainty relation; numerical Lane-Emden solutions (z_3/2 = 3.654, z_3 = 6.897, mass integrals 2.714 / 2.018 checked); explanation of M ~ R^-3 and the transition to the n = 3 limiting mass; white dwarf mass-radius relation (Nauenberg 1972 approximation); compactness interpretation; table rows for R_sun and M_Ch  
+**Skipped:** none  
+**New graphs:** 2 (Fig. 25 Lane-Emden solutions for n = 0, 1, 3/2, 3, 5; Fig. 26 white dwarf mass-radius relation approaching the Chandrasekhar mass) · **New animations:** 0
 
 ### N3780
 
@@ -253,6 +257,10 @@ A two-line stub without frontmatter or TLDR, with a mis-ordered title and a tran
 - [Correctness] "$2.72584\pm0.00057$ K" has two digits transposed. The Fixsen (2009) value is $T_0=2.72548\pm0.00057$ K, which also matches the quoted $-270.425\,^\circ$C (2.72548 − 273.15 = −270.4245).
 - [Structure] Rename to "Cosmic microwave background" (standard word order), add quoted frontmatter title, TLDR and quantity table, and use `\thermal{T}` with `\unit{K}`. Update the incoming links in "05 Cosmic Relativity/00 Acronyms.md" and "04 Reference/Note Improvement Tracker.md". Alternatively, turn it into a short hub that links to \[\[Cosmic energy components and thermal equilibrium\]\], \[\[Cosmological horizons, photon multipoles, and density spectra\]\] and \[\[Comptonization and the Sunyaev–Zeldovich effect\]\].
 - [Graph] If expanded, add the blackbody $B_\nu(T_0)$ for 1–1000 GHz with its peak at 160.2 GHz. It could also show the $T\propto1+z$ scaling.
+
+**Rewrite applied:** turned the stub into a short hub note: quoted frontmatter title "Cosmic microwave background (CMB)", TLDR, origin at decoupling (z ~ 1100, ~380 000 yr), T0 = 2.72548 +- 0.00057 K with \thermal/\unit macros, Planck law and peak 160.2 GHz (checked numerically), T = T0(1+z) with a worked example (~3000 K at decoupling), dipole and 1e-5 anisotropies, links to the three related notes, physical quantities table  
+**Skipped:** renaming the file to "Cosmic microwave background" and updating the incoming links in "00 Acronyms.md" and the tracker - both linking notes are outside this batch; the display title was changed through the frontmatter instead  
+**New graphs:** 1 (Fig. 1 CMB blackbody spectrum B_nu, 1-1000 GHz, peak at 160.2 GHz marked) · **New animations:** 0
 
 ### N3786
 
@@ -493,6 +501,10 @@ A short stub with three factual errors that duplicates the FRW metric section of
 - [Correctness] $a(t)=1+Ht$ is only the first-order Taylor expansion about today (with $t$ measured from now and $H=H_0$), not the expansion law; say so, and call $H_0$ the present Hubble parameter, not a constant.
 - [Structure] Add the quoted frontmatter title, TLDR, Source and Physical quantities table, and either merge into or link to \[\[General relativity and the expanding-universe metric#Metric of the expanding universe\]\]; use one time convention ($x^0=t$ with $g_{00}=-c^2$, or $x^0=ct$ with $g_{00}=-1$) consistently.
 
+**Rewrite applied:** added quoted frontmatter title, TLDR, motivation (homogeneity and isotropy -> one scale factor), explicit assumptions (flat, x0 = t, comoving coordinates, (-,+,+,+)), line element and its interpretation (comoving distances scale with a; t is the proper time of comoving observers), consistent time convention with a note on the c = 1 / x0 = ct form and a link to \[\[General relativity and the expanding-universe metric#Metric of the expanding universe\]\], validity of the Taylor expansion, worked 1/H0 = 13.97 Gyr calculation, remark that 1/H0 ~ age is not a general identity, physical quantities table  
+**Skipped:** Source section - the source of this note is not identified anywhere in the vault; merging into the GR note - that note is outside this batch and "Spacetime Interval.md" links to this note, so it stays a linked stand-alone note  
+**New graphs:** 0 · **New animations:** 0
+
 ### N3804
 
 Note: [[Milky Way populations, clusters, and rotation|Milky Way populations, clusters, and rotation]]  
@@ -548,6 +560,10 @@ Largely a transcription of sketches and margin remarks rather than an explanatio
 - [Structure] Remove the MACHO anecdote, "BS!" and tick-mark descriptions and rewrite as a narrative (core contraction, mirror principle, shell burning, helium ignition); state the assumed $L$ ratio of 10 in the Earth example (at the RGB tip $L\sim2000L_\odot$ gives ~1900 K) and note later HD 140283 ages (~12–13.7 Gyr) that remove the tension with 13.8 Gyr.
 - [Manim] Move a point along a $1M_\odot$ track on the HR diagram with an inset cross-section showing core contraction, hydrogen shell burning, envelope expansion, the helium flash and the horizontal branch.
 
+**Rewrite applied:** rewrote as a narrative (leaving the MS -> core contraction and virial heating -> shell burning and mirror principle -> Hertzsprung gap -> tracks, ages, mass loss -> RGB and degeneracy -> helium flash as thermal runaway -> triple-alpha -> double shell burning -> summary); removed the MACHO anecdote, "BS!" (now an explanation of blue stragglers) and repeated paragraphs; added a note that the fast KH-time crossing applies above ~1.5-2 Msun (Schonberg-Chandrasekhar limit), not below; stated the assumed luminosity ratio of 10 in the Earth example and added the RGB-tip estimate (2000 Lsun -> ~1900 K); added later HD 140283 ages (~12-13.7 Gyr) that remove the tension; corrected the uncertainty relation to >= hbar/2; explained the 8Be bottleneck and why 16O(alpha,gamma)20Ne is slow; kept figures in sequence 8-13; made table units consistent (CGS)  
+**Skipped:** none  
+**New graphs:** 0 · **New animations:** 1 (Fig. 13 schematic 1 Msun HR track with an inset cross-section: main sequence, subgiant shell burning, RGB envelope expansion, helium flash, horizontal branch)
+
 ### N3808
 
 Note: [[Radiative absorption, recombination, and Thomson scattering|Radiative absorption, recombination, and Thomson scattering]]  
@@ -602,6 +618,10 @@ The note is a fragmentary transcription with stray fragments and margin jokes, s
 - [Correctness] The Physical quantities table lists many symbols the note does not use ($D$, $a$, $K$, polytropic $n$, impact parameter $s$, nuclear radius, total lifetime $\tau$, $V$). It also repeats $\mechanical{M}$, $\tau$, $Z$ and $n$ with conflicting meanings. Rebuild it from the symbols actually used.
 - [Structure] The note opens with leftover fragments: the $\delta_X$ scalings, an axion diagram and a DSNB inset. Move the $\delta_X$ result to the homology note and drop the rest. Despite the title, the note never gives a lifetime formula; add $t_{\mathrm{MS}}\approx10\,\mathrm{Gyr}\,(M/M_\odot)^{-2.5}$ from $t\propto M/L$ with $L\propto M^{3.5}$.
 - [Graph] Make a log–log plot of $t_{\mathrm{MS}}=10\,\mathrm{Gyr}\,(M/M_\odot)^{-2.5}$ for $M=0.08$–$60\,M_\odot$, with a horizontal line at 13.8 Gyr and the 0.08 $M_\odot$ hydrogen-burning limit marked. Also clarify that "20 K lower" refers to Earth's equilibrium temperature: $T\propto L^{1/4}$ and $0.75^{1/4}\approx0.93$.
+
+**Rewrite applied:** removed the leftover fragments (the delta_X scalings and the helium-abundance bound moved into the homology note of this batch; axion diagram and DSNB inset dropped); new TLDR; new section "Main-sequence lifetime" that derives t_MS ~ M/L and t_MS = 10 Gyr (M/Msun)^-2.5 with worked examples and its limits (0.9 Msun at 13.8 Gyr, massive-star and fully convective deviations); new section "The young Sun" that states "20 K lower" is the Earth's equilibrium temperature (0.75^1/4 = 0.93, 255 K -> 237 K) and the faint young Sun problem; removed margin jokes and the "better books" aside; explained the particle-number decrease in hydrogen burning, the selection effect between the two HR samples, the Kraft-break rotation point and the IAU deuterium criterion; trimmed the quantities table to the quantities still used  
+**Skipped:** none  
+**New graphs:** 1 (Fig. 8 log-log main-sequence lifetime for 0.08-60 Msun with the 13.8 Gyr line and the 0.08 Msun hydrogen-burning limit) · **New animations:** 0
 
 ### N3812
 
@@ -673,6 +693,10 @@ The note is a loose transcription full of personal asides and sketch description
 - [Graph] Plot the binding energy per nucleon $B/A$ from the semi-empirical mass formula for $A=1$–240, marking the peak near $^{56}$Fe/$^{62}$Ni (about 8.8 MeV) and $^{238}$U. The handwritten sketch has no vertical scale.
 - [Manim] Animate the r-process path on an $N$–$Z$ chart: rapid neutron captures push nuclei right to the drip line, waiting points stall at magic $N$, and β⁻ decays then carry the nuclei diagonally back to stability, building the abundance peaks.
 
+**Rewrite applied:** new TLDR and opening overview; removed personal asides ("Fight for Votes", "Outreach! Prevent Google!", Fermilab and no-class remarks); explained forbidden lines, white dwarf cooling ages, the Coulomb bottleneck and the alpha ladder; corrected "emission" to absorption for DA/DB white dwarf lines; corrected the "parity" remark for 12C+12C -> 24Mg+gamma; explained the 5-6 Msun neutron-degeneracy value (M_Ch ~ 1/mu^2, mu = 1 -> ~5.7 Msun) and the GR maximum of ~2-2.3 Msun; checked 0.1 Msun c^2 ~ 2e53 erg; fixed the mislabelled heading by splitting the old "Rapid neutron capture" section into "Supernova types", "Rapid neutron capture" (s versus r time scales, drip line, waiting points, freeze-out), "Origin of the elements" and "Slow neutron capture" (AGB site, B2FH spelled out); renumbered figures 16-19; added table rows  
+**Skipped:** none  
+**New graphs:** 1 (Fig. 16 binding energy per nucleon from the semi-empirical mass formula, A = 8-240, with measured points and the Fe/Ni peak and 238U marked) · **New animations:** 1 (Fig. 19 r-process path on an N-Z chart: rapid captures toward the drip line, waiting points at N = 50 and 82, beta decays back to stability that form the A ~ 80 and 130 peaks)
+
 ### N3817
 
 Note: [[Stellar spectroscopy and exoplanet detection|Stellar spectroscopy and exoplanet detection]]  
@@ -700,6 +724,10 @@ The core results are correct (uniform-density $T$, $P_c$, $T_c$, $\mu$ formulas,
 - [Intuition] In the homology matrix, state which inputs give the example exponents. $\chi_\rho=\chi_T=\lambda=1$ with Thomson opacity ($n=s=0$) and CNO burning ($\nu=15$) gives $(\alpha_R,\alpha_\rho,\alpha_L,\alpha_T)=(7/9,-4/3,3,2/9)$. Kramers opacity with pp burning ($\nu=4$) gives $\alpha_L\approx5.5$, matching the low-mass value of 5.0. Also note that the $\delta_X$ result $L'\propto y^{-1/2}$ assumes Kramers opacity.
 - [Structure] Move "Axions and neutrino magnetic moments", the $\sigma_8$ and power-spectrum material and "Warm dark matter streaming" to a cosmology or particle note. Replace the opening "Dynamical times" display ($W=\Omega/2\approx-GM^2/R$, which mixes $\gamma=4/3$ and $5/3$) with a clean derivation of $\tau_{\mathrm{dyn}}\sim(G\bar\rho)^{-1/2}\approx0.5$–1 h.
 - [Graph] Plot the constant-density profiles $M_r/M=x^3$, $P/P_c=1-x^2$ and $T/T_c=1-x^2$ against $x=r/R$. In a second panel, plot log–log homology lines $L\propto M^{3}$, $L\propto M^{5.5}$ and $R\propto M^{0.78}$ over 0.1–50 $M_\odot$.
+
+**Rewrite applied:** new TLDR; replaced the mixed-gamma "Dynamical times" display with a clean free-fall derivation of tau_dyn ~ (G rho)^-1/2 (0.5-1 h for the Sun, values checked) and kept the original lines in a note; clarified the sound-speed scalings and the link to the virial theorem; added a constant-density profile figure; named Kramers' law; explained each row of the homology matrix and stated the inputs for the example exponents (Thomson + CNO -> (7/9, -4/3, 3, 2/9); Kramers + pp -> alpha_L = 71/13 ~ 5.5), verified with sympy together with the determinant; rewrote the delta_X material as "Effect of an additional energy loss" with the Kramers assumption for L' ~ y^-1/2 stated, the scaling steps shown, the corrected fixed-enclosed-mass rescaling (M'_r = M_r instead of M_r y^3), the delta T and delta tau results, interpretation, worked example and the helium-abundance bound moved here from the star-formation note; moved the sterile-neutrino, sigma_8/power-spectrum and warm-dark-matter material into an "Aside" section at the end; renumbered figures 1-7; added table rows (t_ff, K, tau, Y_initial)  
+**Skipped:** physically moving the axion/sigma_8/WDM material into a cosmology note - the target notes are outside this batch, so it is kept in a clearly separated aside section; the sound-crossing and sigma_8 coefficients were already corrected in the earlier pass  
+**New graphs:** 2 (Fig. 2 constant-density profiles M_r/M, P/P_c, T/T_c; Fig. 5 log-log homology lines L ~ M^3, L ~ M^5.5, R ~ M^0.78 over 0.1-50 Msun) · **New animations:** 0
 
 ### N3819
 
@@ -783,6 +811,10 @@ The core nuclear-rate physics is right ($\pi\bar\lambda^2=0.657$ b/($\mu\epsilon
 - [Structure] Remove the margin asides ("Texas accent", "Communism", "Monster salary", EM drive and others). Clarify that $Q_{\mathrm{eff,pp}}\approx13$ MeV is per pp reaction, i.e. half of the 26.2 MeV released per $^4$He.
 - [Graph] Plot the Gamow peak: $e^{-E/kT}$, $e^{-b/\sqrt E}$ with $b=31.28\,Z_1Z_2\,\mu^{1/2}\,\mathrm{keV^{1/2}}$, and their product for $^{12}$C + p at $T_6=20$ and 22, over $E=0$–100 keV. The peak sits near 29 keV, and comparing the two areas shows the $T^{\sim16}$ sensitivity.
 
+**Rewrite applied:** new TLDR; short Overview section; removed margin asides ("DON'T NEED UNITS??", "Texas accent", nuclear-physics/Communism remark, homework/emails line, Fuller/Kev/Livermore/EM-drive paragraph reduced to a Fuller, Fowler, Newman 1982/1983 citation, "GF in Chicago", "Monster salary" asides); Coulomb-barrier intuition paragraph; substitution step to the Gamow integral; new "The Gamow peak" subsection with b in MeV^1/2 and keV^1/2, E0, 1/e width, local exponent nu=(tau-2)/3, worked 12C+p example (b=180.3 keV^1/2, E0=28.9 keV at T6=20, 30.8 keV at T6=22, nu about 16, rate ratio 4.5 for 10 % temperature change; note that handwritten T^17 is the same order); clarified Q_eff,pp of about 13 MeV is per p+p reaction (half of 26.2 MeV kept per He-4 after neutrino loss); resolved symbol clashes (nuclear radius now R_nuc, nucleon masses now m_n, m_p instead of M); quantities table updated (R_nuc, m_n/m_p, E0, Delta E0, tau_G, nu, Q_eff description). CNO chain and mu^1/2 prefactor were already correct and were kept.  
+**Skipped:** none  
+**New graphs:** 1 (Fig. 19a, Gamow peak for 12C + p at T6 = 20 and 22; numerically checked, rendered in a headless JSXGraph check) · **New animations:** 0
+
 ### N3825
 
 Note: [[Variable stars and stellar pulsation|Variable stars and stellar pulsation]]  
@@ -796,3 +828,7 @@ Mostly a list of class names, sketch descriptions and margin remarks with almost
 - [Intuition] Add the physics the note lacks: the κ mechanism, in which the He II ionization zone traps heat on compression and acts as a valve, and the period–mean-density relation $\Pi\sqrt{\bar\rho/\bar\rho_\odot}\approx Q$ with $Q\approx0.03$–0.04 d for Cepheids.
 - [Graph] Plot the Leavitt law $M_V=-2.43(\log P-1)-4.05$ for classical Cepheids with $P=1$–100 d. Add Type II Cepheids about 1.5 mag fainter and RR Lyrae at $M_V\approx0.6$, $P\approx0.5$ d.
 - [Manim] Animate a radially pulsating star whose ionization layer changes opacity, together with synchronized radius and light curves, to show the driving and the phase lag between maximum light and minimum radius.
+
+**Rewrite applied:** new TLDR; Kr/Rb neutron-capture sketch kept (image retained) but put behind a note callout that links to \[\[Stellar remnants and neutron-capture nucleosynthesis\]\]; removed asides ("Murdered by Burbidge", stick figure "according to Kev", Rod Luger line, deltascuti.net/Ames margin remarks); radial versus nonradial mode explanation; new section on the kappa mechanism (He II zone, valve/heat-engine picture, instability-strip edges, phase lag of maximum light); new section on period-mean-density relation with derivation from sound crossing time, Q of about 0.03-0.04 d, uniform-Sun check (1.5 h), worked example for a 10 d Cepheid (mean density 1.7e-5 g/cm3); new period-luminosity section with Leavitt law M_V=-2.43(log P-1)-4.05, Type II and RR Lyrae, distance-modulus worked example; fixed RR Lyrae periods (0.2-1 d, not "hours to days"), FG Sge name (FG Sagittae) and very-late-thermal-pulse wording, RCB expanded; quantities table rebuilt (removed unrelated a, K, h, Z, N, tau rows; added Q, M, R, P, c_s, Gamma_1, T, kappa, M_V, m_V, d, mean solar density; Pi is now the pulsation period, G unit in cgs).  
+**Skipped:** moving the Kr/Rb sketch into the nucleosynthesis note (other note is outside this batch; kept here behind a linked note callout instead)  
+**New graphs:** 1 (Fig. 18c, period-luminosity relations of classical Cepheids, Type II Cepheids, RR Lyrae; rendered in a headless JSXGraph check) · **New animations:** 1 (Fig. 18b, pulsating star with He II opacity ring and synchronized radius and light curves showing the quarter-cycle phase lag; ran to completion in a headless manim-web 0.3.24 check, about 16 s)

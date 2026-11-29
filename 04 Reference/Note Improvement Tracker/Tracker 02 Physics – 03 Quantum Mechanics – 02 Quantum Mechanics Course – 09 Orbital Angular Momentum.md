@@ -18,7 +18,7 @@ The review found 4 possible errors or notation conflicts. 4 of them are verified
 
 ## Tracking table
 
-Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
+Legend: **Status** is Rewritten when the suggestions were applied to the note. **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
 
 | ID | Note | Status | Priority | Graph | Manim | Suggestions |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -31,8 +31,8 @@ Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and *
 | N2089 | [[09.06 Particle on a Sphere\|09.06 Particle on a Sphere]] | Analyzed | low | yes | no | [[#N2089\|View]] |
 | N2090 | [[09.07 Rotations as Unitary Operators\|09.07 Rotations as Unitary Operators]] | Analyzed | low | no | yes | [[#N2090\|View]] |
 | N2091 | [[09.08 Orbital Angular Momentum Exercises\|09.08 Orbital Angular Momentum Exercises]] | Analyzed | low | no | no | [[#N2091\|View]] |
-| N2092 | [[Orbital angular momentum, rings, and spheres\|Orbital angular momentum, rings, and spheres]] | Analyzed | high | yes | no | [[#N2092\|View]] |
-| N2093 | [[Spatial rotations and the angular momentum generators\|Spatial rotations and the angular momentum generators]] | Analyzed | high | no | yes | [[#N2093\|View]] |
+| N2092 | [[Orbital angular momentum, rings, and spheres\|Orbital angular momentum, rings, and spheres]] | Rewritten | high | yes | no | [[#N2092\|View]] |
+| N2093 | [[Spatial rotations and the angular momentum generators\|Spatial rotations and the angular momentum generators]] | Rewritten | high | no | yes | [[#N2093\|View]] |
 
 ## Suggestions
 
@@ -145,6 +145,10 @@ The derivations checked are correct (eigenvectors, $\Lambda^2Y_{21}=-6Y_{21}$, h
 - [Example] The quantum-dot question ("about 20 eV or more") is left unanswered; add the estimate $\Delta E=3\pi^2\hbar^2/(2m_eL^2)=20\,\mathrm{eV}\Rightarrow L\approx0.24\,\mathrm{nm}$, which shows such a dot would be atom-sized.
 - [Graph] Replace the image Fig. 43 with a native polar plot $r(\phi)=1+0.4\cos(m\phi)$ (the real part of $\Phi_m$ on the ring) for $m=1,2,3$, adding $m=1.5$ dashed to show that only integer $m$ closes on itself.
 
+**Rewrite applied:** new intro and section structure (ring, sphere, space quantization, operators, algebraic derivation with a 4-step plan, hydrogen superposition application, "Other review problems"); stated the matrix M and the eigenvalue problem for the opening fragment, moved it to the review-problems section and added the third eigenvalue lambda=i with eigenvector (0,1,0); added the quantum-dot estimate (Delta E=3 pi^2 hbar^2/(2 m_e L^2)=20 eV gives L≈0.24 nm, atom-sized); added ring energy formula, classical oscillator density P(x)=1/(pi sqrt(A^2-x^2)), Atkins 3.30 normalization N=4/5, Problem 3.1 hint; removed handwriting/"left as a question" remarks; rotor omega now \mechanical{\omega}; rewrote the physical-quantities table (consistent units, added h, c, m_e, I, omega, v, S/J, P, e, epsilon_0, lambda, L, A, alpha, a); existing image captions after Fig. 43 renumbered +1 for the new figure.  
+**Skipped:** moving quantum dots, oscillator probability, double delta, Hilbert-space and bra-ket review into other notes (batch-only edit rule); grouped them under "Other review problems" with links. Did not replace image Fig. 43 (it shows m=+1 real/imaginary parts, different content); the new polar plot is added beside it and the image is kept.  
+**New graphs:** 1 (Fig. 44: r(phi)=1+0.4cos(m phi) for m=1,2,3 and dashed m=1.5 with open/closed end points) · **New animations:** 0
+
 ### N2093
 
 Note: [[Spatial rotations and the angular momentum generators|Spatial rotations and the angular momentum generators]]  
@@ -158,3 +162,7 @@ Mostly correct group-theory material (generator matrices, dipole selection-rule 
 - [Simplify] The passive/active switch is confusing; state once at the top which convention each matrix uses, and present the active generators $(J_k)_{ij}=-i\epsilon_{kij}$ with $[J_i,J_j]=i\epsilon_{ijk}J_k$ as the main result.
 - [Simplify] The SO(2)–U(1) paragraph uses generator $1$ but writes $e^{i\alpha}$ while the matrix case uses $e^{-i\alpha T}$; use the same sign convention ($e^{-i\alpha}$) for consistency.
 - [Manim] Animate a book rotated by $90^\circ$ about $x$ then $y$, and in the opposite order, ending in different orientations; then shrink the angles to show the difference becomes a small rotation about $z$.
+
+**Rewrite applied:** removed course chatter (discussion canceled, 23 vs 27 exam scores, qualifying exam scope); added a Conventions section stating passive/active once and presenting (J_k)_{ij}=-i eps_{kij}, [J_i,J_j]=i eps_{ijk} J_k as the main result (Eq. 1); SO(2)-U(1) paragraph now uses e^{-i alpha} consistently; active-convention passages now use J (and T for fixed-l generators) instead of reusing L; added J_z and e^{-i phi J_z} explicitly; moved the dipole selection rule to an "Application" section at the end with an example (2p->1s vs 2s->1s); added 9=1+3+5 remark and link to 11.03; re-verified the passive commutator difference (no sign error remains); renumbered image captions (axes Fig. 21, dipole Fig. 22); updated table.  
+**Skipped:** none  
+**New graphs:** 0 · **New animations:** 1 (Fig. 20: book rotated 90° about x then y vs y then x, then angle shrunk to 10° showing a residual z-rotation of ≈theta^2; render-checked headless, final frame shows 1.74° vs theta^2=1.75°)

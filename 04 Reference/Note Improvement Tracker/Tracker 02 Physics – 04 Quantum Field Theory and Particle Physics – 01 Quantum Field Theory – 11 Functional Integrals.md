@@ -20,7 +20,7 @@ The review found 6 possible errors or notation conflicts. 6 of them are verified
 
 ## Tracking table
 
-Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
+Legend: **Status** is Rewritten when the suggestions were applied to the note. **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
 
 | ID | Note | Status | Priority | Graph | Manim | Suggestions |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -31,7 +31,7 @@ Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and *
 | N2772 | [[11.01.04 Harmonic Oscillator\|11.01.04 Harmonic Oscillator]] | Analyzed | medium | yes | no | [[#N2772\|View]] |
 | N2773 | [[11.02 Functional Integrals for the Scalar Field\|11.02 Functional Integrals for the Scalar Field]] | Analyzed | low | no | no | [[#N2773\|View]] |
 | N2774 | [[11.02.01 Generating Functional Z[J]\|11.02.01 Generating Functional Z[J]]] | Analyzed | medium | no | no | [[#N2774\|View]] |
-| N2775 | [[11.02.02 The Free Scalar Field and Gaussian Functional Integrals\|11.02.02 The Free Scalar Field and Gaussian Functional Integrals]] | Analyzed | high | yes | no | [[#N2775\|View]] |
+| N2775 | [[11.02.02 The Free Scalar Field and Gaussian Functional Integrals\|11.02.02 The Free Scalar Field and Gaussian Functional Integrals]] | Rewritten | high | yes | no | [[#N2775\|View]] |
 | N2776 | [[11.02.03 Functional Determinants and Zeta Regularization\|11.02.03 Functional Determinants and Zeta Regularization]] | Analyzed | medium | no | no | [[#N2776\|View]] |
 | N2777 | [[11.03 Connected Green's Functions and W[J]\|11.03 Connected Green's Functions and W[J]]] | Analyzed | low | no | no | [[#N2777\|View]] |
 | N2778 | [[11.04 The Effective Action Γ[φ_cl]\|11.04 The Effective Action Γ[φ_cl]]] | Analyzed | low | no | no | [[#N2778\|View]] |
@@ -158,6 +158,10 @@ The derivation is correct up to the boxed result, but the box itself is wrong an
 - [Simplify] The source-term display drops the $-i\epsilon$ that the line above kept; keep it consistently or state once that it is implicit from here on.
 - [Graph] Plot the Euclidean free propagator $\Delta_E(r)=mK_1(mr)/(4\pi^2r)$ against $r\in[0.1,5]/m$ together with the massless $1/(4\pi^2r^2)$ on a log scale, to show short-distance agreement and exponential decay beyond the Compton length.
 - [Example] For Wick's theorem, write the four-point result explicitly: $\langle\phi_1\phi_2\phi_3\phi_4\rangle=(i\Delta_{12})(i\Delta_{34})+(i\Delta_{13})(i\Delta_{24})+(i\Delta_{14})(i\Delta_{23})$.
+
+**Rewrite applied:** finite-dimensional Gaussian integral added as motivation; -i epsilon kept in the source-term display and stated once as implicit afterwards (replaces the "source writes" line); Example 11.4 rewritten as one clean computation (first derivative, second derivative, 1/i^2, result i Delta_F), "source calls"/"next line of the source" passages and the reconciling callout removed; new subsection "Shape of the propagator" (spacelike i Delta_F = m K1(mr)/(4 pi^2 r), short- and long-distance limits); explicit Wick four-point result with three pairings and (2n-1)!! count; TLDR updated; r and Delta_E added to the table. The boxed (11.9) was checked and is already correct (-i/2 exponent).  
+**Skipped:** none  
+**New graphs:** 1 (Fig. 11.0, log10 of the massive Euclidean propagator K1(x)/x from scipy and the massless 1/x^2 for mr in [0.1, 5]; numbered 11.0 because Fig. 11.1 is the next note's figure; checked in the JSXGraph harness) · **New animations:** 0
 
 ### N2776
 

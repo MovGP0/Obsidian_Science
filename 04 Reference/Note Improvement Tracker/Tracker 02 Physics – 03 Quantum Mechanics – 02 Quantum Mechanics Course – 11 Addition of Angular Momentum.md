@@ -19,7 +19,7 @@ The review found 5 possible errors or notation conflicts. 5 of them are verified
 
 ## Tracking table
 
-Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
+Legend: **Status** is Rewritten when the suggestions were applied to the note. **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
 
 | ID | Note | Status | Priority | Graph | Manim | Suggestions |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -34,7 +34,7 @@ Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and *
 | N2112 | [[11.08 Wigner–Eckart Theorem\|11.08 Wigner–Eckart Theorem]] | Analyzed | medium | no | no | [[#N2112\|View]] |
 | N2113 | [[11.09 Electric Dipole Selection Rules\|11.09 Electric Dipole Selection Rules]] | Analyzed | low | no | no | [[#N2113\|View]] |
 | N2114 | [[11.10 Addition of Angular Momentum Exercises\|11.10 Addition of Angular Momentum Exercises]] | Analyzed | low | no | no | [[#N2114\|View]] |
-| N2115 | [[Coupled angular momentum and Clebsch–Gordan calculations\|Coupled angular momentum and Clebsch–Gordan calculations]] | Analyzed | high | yes | no | [[#N2115\|View]] |
+| N2115 | [[Coupled angular momentum and Clebsch–Gordan calculations\|Coupled angular momentum and Clebsch–Gordan calculations]] | Rewritten | high | yes | no | [[#N2115\|View]] |
 | N2116 | [[Pauli matrices and two-spin calculations\|Pauli matrices and two-spin calculations]] | Analyzed | medium | no | no | [[#N2116\|View]] |
 
 ## Suggestions
@@ -164,6 +164,10 @@ The derivations are correct (ladder CG coefficients, spinor $\varepsilon$ tensor
 - [Structure] Remove the exam schedule, the topic list of the final, and meta comments ("The factors of two ... correct the earlier spin-raising calculation", "duplicate label in the sketch", "margin note"); split the note into clearly headed sections (two spins, $\ell\otimes\tfrac12$, spinor indices, Zeeman effect, spin–orbit from the boost, practice problem).
 - [Example] Finish the "Practice problem on coupled spins" for a uniform field $\mathbf B=B\hat z$: the triplet $m=\pm1$ levels are $A\hbar^2/4\mp\hbar\omega$ with $\omega=qB/(mc)$, and because both spins have the same factor the $m=0$ block stays diagonal with $A\hbar^2/4$ (triplet) and $-3A\hbar^2/4$ (singlet); mention that unequal fields $\mathbf B(\mathbf r_1)\ne\mathbf B(\mathbf r_2)$ mix $\lvert1,0\rangle$ and $\lvert0,0\rangle$.
 - [Graph] Replace the PNG "Zeeman shifts for the 2p level" with a native 2D plot of $\Delta E/\mu_B$ versus $B$ for the six $(m,m_s)$ lines with slopes $m+2m_s\in\{2,1,0,0,-1,-2\}$, showing five levels and the doubly degenerate zero line.
+
+**Rewrite applied:** split into headed sections (two spins, general addition and CG method, l⊗1/2, spinor indices, identical particles, magnetic moment and Zeeman effect, spin-orbit from the boost, practice problem); removed exam schedule, final topic list and meta comments (factors of two, duplicate label, margin note, source count, handwritten g-2 estimate, "preceding page"); finished the practice problem (S1·S2 matrix in product basis, uniform-field levels A hbar^2/4 ∓ hbar omega, A hbar^2/4, -3A hbar^2/4, diagonal m=0 block; nonuniform field mixes |1,0> and |0,0>, link to the spin note); added checks/examples (l=1 CG state, strong-field validity of the 2p shifts, L·S diagonal in coupled basis, link to 14.06); added a units note and table rows for varphi and omega.  
+**Skipped:** none  
+**New graphs:** 1 (Fig. 22: Zeeman shifts of 2p vs B, orbital-only panel and with-spin panel with slopes m+2m_s and the doubly degenerate zero line; replaces the embedded PNG "Kyle Kabasares - Quantum Mechanics II - Zeeman splitting of the 2p level.png", which stays on disk in Attachements) · **New animations:** 0
 
 ### N2116
 

@@ -26,7 +26,7 @@ An ideal string has $\signal{\omega}=\signal{v}\signal{k}$ for positive wave num
 
 ## Sources
 
-Source material from Kyle Kabasares’s UC Merced notes. [[Fixed-string normal modes and Fourier coefficients#Continuous systems|Physics 122]], [[Wave pulses, interfaces, and dispersive propagation|Physics 122]], [[Mechanical oscillation and traveling-wave problems#) — Energy of a mass–spring oscillator|Physics 8]], [[The wave equation on a line and a finite string#Vibrating string with fixed ends|Math 126]].
+Source material from Kyle Kabasares’s UC Merced notes. [[Fixed-string normal modes and Fourier coefficients#Continuous systems|Physics 122]], [[Wave pulses, interfaces, and dispersive propagation|Physics 122]], [[Mechanical oscillation and traveling-wave problems#Energy of a mass–spring oscillator|Physics 8]], [[The wave equation on a line and a finite string#Vibrating string with fixed ends|Math 126]].
 
 ## Physical quantities
 

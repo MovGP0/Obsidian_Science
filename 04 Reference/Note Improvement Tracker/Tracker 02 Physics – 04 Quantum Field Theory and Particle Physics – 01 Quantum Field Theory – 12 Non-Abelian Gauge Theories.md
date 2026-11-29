@@ -19,7 +19,7 @@ The review found 5 possible errors or notation conflicts. 5 of them are verified
 
 ## Tracking table
 
-Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
+Legend: **Status** is Rewritten when the suggestions were applied to the note. **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
 
 | ID | Note | Status | Priority | Graph | Manim | Suggestions |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -48,7 +48,7 @@ Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and *
 | N2832 | [[12.05.01 Color Charge and Representations\|12.05.01 Color Charge and Representations]] | Analyzed | low | no | no | [[#N2832\|View]] |
 | N2833 | [[12.05.02 Color Factors\|12.05.02 Color Factors]] | Analyzed | low | no | no | [[#N2833\|View]] |
 | N2834 | [[12.06 Asymptotic Freedom and the QCD Beta Function\|12.06 Asymptotic Freedom and the QCD Beta Function]] | Analyzed | low | no | no | [[#N2834\|View]] |
-| N2835 | [[12.06.01 Structure of the One-Loop Calculation\|12.06.01 Structure of the One-Loop Calculation]] | Analyzed | high | no | no | [[#N2835\|View]] |
+| N2835 | [[12.06.01 Structure of the One-Loop Calculation\|12.06.01 Structure of the One-Loop Calculation]] | Rewritten | high | no | no | [[#N2835\|View]] |
 | N2836 | [[12.06.02 Overall Result\|12.06.02 Overall Result]] | Analyzed | medium | no | no | [[#N2836\|View]] |
 | N2837 | [[12.06.03 Running Coupling and the Landau Scale\|12.06.03 Running Coupling and the Landau Scale]] | Analyzed | medium | yes | no | [[#N2837\|View]] |
 | N2838 | [[12.07 Confinement\|12.07 Confinement]] | Analyzed | low | no | no | [[#N2838\|View]] |
@@ -338,6 +338,10 @@ The note is dominated by caveats about the source's non-standard polarization no
 - [Simplify] Rewrite the gauge-sector result in the background-field gauge, where the coefficients are clean and gauge independent: $\signal{\Pi}_{\mathrm{BF}}=\frac{\signal{g}_s^2}{16\pi^2}\left(\frac{11}{3}C_A-\frac43T_FN_f\right)\ln(\energy{\mu}^2/(-\mechanical{k}^2))$, which gives $\beta_0$ directly; then the four source-normalization callouts can shrink to one sentence.
 - [Example] Alternatively show the ordinary covariant-gauge numbers explicitly, $Z_3=1+\frac{\signal{g}_s^2}{16\pi^2\varepsilon}\left[\left(\frac{13}{6}-\frac{\xi}{2}\right)C_A-\frac43T_FN_f\right]$ and $Z_1$ from the three-gluon vertex, and combine $Z_g=Z_1Z_3^{-3/2}$ so the $\xi$-dependence visibly cancels.
 - [Structure] Group all source-convention remarks (factor-two normalization, tadpole vanishing in dimensional regularization, external-momentum arrows) into one callout at the end, keeping the main text a linear derivation.
+
+**Rewrite applied:** restructured as a linear derivation with a goal section and two routes; Feynman-gauge pole structures of the gluon loop (19/12, -11/6) and ghost loop (1/12, +1/6) showing transversality of the sum (5/3); quark-loop pole -4/3 T_F N_f; Route 1 background-field gauge with Pi_BF = (g^2/16 pi^2)(11/3 C_A - 4/3 T_F N_f) ln(mu^2/(-k^2)), Z_g Z_A^(1/2) = 1, and the screening/antiscreening sign interpretation; Route 2 covariant gauge with Z_3, Z_1 (three-gluon vertex) and Z_g = Z_1 Z_3^(-3/2) where the xi terms visibly cancel, plus the beta-function derivation giving beta_0; all source-convention remarks (factor-two normalization = Z_g coefficients, tadpole vanishing in dim reg, external-momentum arrows) grouped into one callout at the end; TLDR and table updated.  
+**Skipped:** none  
+**New graphs:** 0 · **New animations:** 0
 
 ### N2836
 

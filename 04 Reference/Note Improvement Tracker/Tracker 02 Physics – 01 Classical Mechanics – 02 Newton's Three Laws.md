@@ -18,7 +18,7 @@ The review found 4 possible errors or notation conflicts. 4 of them are verified
 
 ## Tracking table
 
-Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
+Legend: **Status** is Rewritten when the suggestions were applied to the note. **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
 
 | ID | Note | Status | Priority | Graph | Manim | Suggestions |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -29,16 +29,16 @@ Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and *
 | N0849 | [[02.04 Third Law – Action and Reaction\|02.04 Third Law – Action and Reaction]] | Analyzed | medium | no | no | [[#N0849\|View]] |
 | N0850 | [[02.05 Fundamental Forces and Contact Forces\|02.05 Fundamental Forces and Contact Forces]] | Analyzed | low | no | no | [[#N0850\|View]] |
 | N0851 | [[02.06 Tension, Friction, and Constraints\|02.06 Tension, Friction, and Constraints]] | Analyzed | medium | yes | no | [[#N0851\|View]] |
-| N0852 | [[02.07 Noninertial Reference Frames\|02.07 Noninertial Reference Frames]] | Analyzed | high | no | yes | [[#N0852\|View]] |
+| N0852 | [[02.07 Noninertial Reference Frames\|02.07 Noninertial Reference Frames]] | Rewritten | high | no | yes | [[#N0852\|View]] |
 | N0853 | [[02.08 Worked Examples in Dynamics\|02.08 Worked Examples in Dynamics]] | Analyzed | medium | yes | no | [[#N0853\|View]] |
 | N0854 | [[02.09 Elastic Forces and Elastic Cords\|02.09 Elastic Forces and Elastic Cords]] | Analyzed | medium | yes | yes | [[#N0854\|View]] |
-| N0855 | [[02.10 Viscous Drag and Terminal Velocity\|02.10 Viscous Drag and Terminal Velocity]] | Analyzed | high | yes | no | [[#N0855\|View]] |
+| N0855 | [[02.10 Viscous Drag and Terminal Velocity\|02.10 Viscous Drag and Terminal Velocity]] | Rewritten | high | yes | no | [[#N0855\|View]] |
 | N0856 | [[02.11 Free-Body Diagram\|02.11 Free-Body Diagram]] | Analyzed | medium | yes | no | [[#N0856\|View]] |
 | N0857 | [[02.12 Momentum and the Impulse–Momentum Theorem\|02.12 Momentum and the Impulse–Momentum Theorem]] | Analyzed | medium | yes | no | [[#N0857\|View]] |
 | N0858 | [[02.13 Dynamics of the Simple Pendulum\|02.13 Dynamics of the Simple Pendulum]] | Analyzed | medium | yes | yes | [[#N0858\|View]] |
 | N0859 | [[02.14 Newtonian Dynamics Exercises\|02.14 Newtonian Dynamics Exercises]] | Analyzed | low | no | no | [[#N0859\|View]] |
-| N0860 | [[Newton’s laws, friction, and drag problems\|Newton’s laws, friction, and drag problems]] | Analyzed | high | yes | no | [[#N0860\|View]] |
-| N0861 | [[Projectile motion with linear and quadratic drag\|Projectile motion with linear and quadratic drag]] | Analyzed | high | yes | yes | [[#N0861\|View]] |
+| N0860 | [[Newton’s laws, friction, and drag problems\|Newton’s laws, friction, and drag problems]] | Rewritten | high | yes | no | [[#N0860\|View]] |
+| N0861 | [[Projectile motion with linear and quadratic drag\|Projectile motion with linear and quadratic drag]] | Rewritten | high | yes | yes | [[#N0861\|View]] |
 
 ## Suggestions
 
@@ -129,6 +129,10 @@ Correct but brief; centrifugal and Coriolis forces are listed without a simple w
 - [Manim] Animate the Foucault pendulum seen from above: the swing plane fixed in the inertial frame while the floor rotates at $\mechanical{\omega}_T\sin\mechanical{\lambda}$, then switch to the floor's frame where the plane precesses.
 - [Simplify] State the general equation including the frame-origin acceleration and the Euler term, $-\mechanical{m}\mechanical{\vec A}-\mechanical{m}\mechanical{\dot{\vec\omega}}\times\mechanical{\vec r}\,'$, then specialise, so it matches 1.10.
 
+**Rewrite applied:** general equation with −mA and Euler term −m ω̇ × r′ stated first, then specialized (matches 01.10); translating-frame example (pendulum in accelerating car, tan φ = A/g, 17° for 3 m/s²; elevator apparent weight); Euler force added to the list; direction of centrifugal force explained; Coriolis direction (right in northern hemisphere) with estimate 1.4 cm deflection for a 3 s throw at 30 m/s, 45°; third-law remark; Foucault example explained at the pole; TLDR and table updated  
+**Skipped:** none  
+**New graphs:** 0 · **New animations:** 1 (Fig. 2.1, Foucault pendulum from above: inertial frame then floor frame)
+
 ### N0853
 
 Note: [[02.08 Worked Examples in Dynamics|02.08 Worked Examples in Dynamics]]  
@@ -166,6 +170,10 @@ Correct and physically honest (it flags that Stokes drag fails for raindrops), b
 - [Intuition] Introduce the Reynolds number $Re=\mechanical{\rho}_f\mechanical{v}\,2\mechanical{R}/\mechanical{\eta}$ as the criterion for choosing between the two drag laws; for the raindrop $Re\approx10^3$ at $\quantity{6.5}{m\,s^{-1}}$, explaining why the Stokes estimate of $\quantity{121}{m\,s^{-1}}$ fails.
 - [Example] Complete the raindrop example with the quadratic law: $\mechanical{v}_\infty=\sqrt{2\mechanical{m}\mechanical{g}/(\mechanical{\rho}_{\mathrm{air}}\mechanical{C}_d\mechanical{A})}$ with $\mechanical{C}_d\approx0.5$ gives $\approx\quantity{6.6}{m\,s^{-1}}$, close to the measured value.
 - [Structure] The water density is written $\mechanical{\rho}_a$, which reads as "air"; use $\mechanical{\rho}_w$, and give the fluid density in the quadratic law its own subscript.
+
+**Rewrite applied:** separation-of-variables derivation of v(t) = v∞(1 − e^{−t/τ}) with limits t ≪ τ (free fall) and t ≫ τ; τ = v∞/g noted; quadratic-drag terminal speed and tanh solution; Reynolds number criterion with regimes; raindrop Re ≈ 9×10² explains the failed Stokes estimate; quadratic-law raindrop result ≈ 6.6 m/s and τ_q ≈ 0.67 s; water density renamed ρ_w and fluid density ρ_f; TLDR and table updated (Re, τ_q, ρ_f, ρ_w)  
+**Skipped:** none  
+**New graphs:** 1 (Fig. 2.2, v/v∞ versus t/τ for linear drag, quadratic drag, and free fall) · **New animations:** 0
 
 ### N0856
 
@@ -225,6 +233,10 @@ Long transcription with mostly correct worked problems, but broken headings, orp
 - [Graph] Replace the scanned "Approach to terminal speed" sketch with a native plot of $v(t)=v_t\tanh(gt/v_t)$ for $v_t=\quantity{40.4}{m\,s^{-1}}$ (problem 4) over $t\in[0,15]\,\unit{s}$, and the static-to-kinetic friction plot with a native graph.
 - [Simplify] Apply semantic macros to the many plain symbols ($T$, $m$, $g$, $F_N$, $\mu_k$ in the equations) and keep macro arguments to the symbol only ($\mechanical{v}_x$, not $\mechanical{v_x}$ as in problem 4.79).
 
+**Rewrite applied:** fixed all malformed headings (third-law example, Week 4 worksheet, block released from rest, discussion problems, quadratic drag force, dot product); removed the 5.7 and 6.13 stubs and the Euler-identity remark; moved the problem 4.44 fragment (now ordered a, b, c, with a link to its statement in Kinematics, projectiles, and circular motion problems), problems 4.45-4.79, the Week 4 projectile items and the 45° projectile into a labelled "Appendix: projectile problems" at the end of the note; kept the Week 4 Newton's-laws/free-body items in the main part; finished the dot-product example with cos θ = −47/√(83·29) ≈ −0.958, θ ≈ 163°; added the tanh solution for a fall with quadratic drag; applied semantic macros to the plain symbols in all equations (T, m, g, F_N, μ, θ, ...; 4.62 period as \signal{T}); fixed \mechanical{v_x} to \mechanical{v}_x; replaced transcription wording; renumbered figures by order of appearance (range 37-86 unchanged); new TLDR; expanded the physical-quantities table  
+**Skipped:** moving the projectile material into the Kinematics note itself (the brief allows edits only to batch notes; the material is in an appendix with links instead)  
+**New graphs:** 2 (Fig. 55 static-to-kinetic friction, replacing the scanned image; Fig. 66 v(t) = v_t tanh(gt/v_t) with |a(t)| for v_t = 40.4 m/s, replacing the "Approach to terminal speed" sketch; both image files stay on disk) · **New animations:** 0
+
 ### N0861
 
 Note: [[Projectile motion with linear and quadratic drag|Projectile motion with linear and quadratic drag]]  
@@ -238,3 +250,7 @@ The linear-drag derivation and weak-drag expansions are correct, but the note re
 - [Manim] Animate two projectiles launched together, one drag-free and one with linear drag, with velocity arrows; the drag projectile's horizontal velocity decays exponentially and it lands earlier and shorter, matching $\mechanical{R}'\approx\mechanical{R}(1-4\mechanical{k}\mechanical{v}_{0y}/(3\mechanical{g}))$.
 - [Intuition] Interpret the weak-drag result: the factor $\mechanical{k}\mechanical{v}_{0y}/\mechanical{g}=\mechanical{v}_{0y}/\mechanical{v}_{\mathrm{ter}}$ compares the launch speed with terminal speed, giving a clear validity criterion; also note that the $\quantity{201.6}{km}$ drag-free example is far outside this regime.
 - [Simplify] Remove sentences about the scan ("The height formula at the edge of the scan is partly clipped", "The horizontal line on the scan appears to omit the minus sign") once the equations are verified, and color $\phi$, $\theta$ with the mechanical macro for consistency.
+
+**Rewrite applied:** merged the three overlapping linear-drag sections into one derivation (equations of motion, horizontal motion, vertical motion with general h, trajectory, small-k check); added the terminal-speed interpretation and the validity criterion v0y/v_ter ≪ 1 with numerical comparison (k = 0.1 and 0.3 s⁻¹) and a note that the 201.6 km drag-free example is far outside the regime; noted why linear drag separates the components and quadratic drag does not; removed the scan remarks; colored θ, φ with \mechanical; moved "Sliding in a circular track" and "Momentum of a system" into a labelled section "Other material from the same lectures"; new TLDR; cleaned and extended the quantities table  
+**Skipped:** physically moving the circular-track and momentum sections to the pendulum and Chapter 5 notes (outside the batch; kept in a labelled end section)  
+**New graphs:** 1 (Fig. 1 trajectories for v0 = 30 m/s, 45°, k = 0, 0.1, 0.3 s⁻¹ with the asymptote x = v0x/k) · **New animations:** 1 (Fig. 2 drag-free and linear-drag (k = 0.2 s⁻¹) projectiles launched together, with velocity arrows and the decaying horizontal velocity)

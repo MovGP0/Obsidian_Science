@@ -29,34 +29,34 @@ The review found 15 possible errors or notation conflicts. 15 of them are verifi
 
 ## Tracking table
 
-Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
+Legend: **Status** is Rewritten when the suggestions were applied to the note. **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
 
 | ID | Note | Status | Priority | Graph | Manim | Suggestions |
 | --- | --- | --- | --- | --- | --- | --- |
-| N0505 | [[Bisection, fixed-point, Newton, and secant iterations\|01 Error, Floating Point, and Root Finding/Bisection, fixed-point, Newton, and secant iterations]] | Analyzed | high | yes | yes | [[#N0505\|View]] |
+| N0505 | [[Bisection, fixed-point, Newton, and secant iterations\|01 Error, Floating Point, and Root Finding/Bisection, fixed-point, Newton, and secant iterations]] | Rewritten | high | yes | yes | [[#N0505\|View]] |
 | N0506 | [[Floating-point arithmetic and error\|01 Error, Floating Point, and Root Finding/Floating-point arithmetic and error]] | Analyzed | low | yes | no | [[#N0506\|View]] |
 | N0507 | [[Numerical mathematics - Catalogue Guide\|01 Error, Floating Point, and Root Finding/Numerical mathematics - Catalogue Guide]] | Analyzed | low | no | no | [[#N0507\|View]] |
 | N0508 | [[Polynomial root algorithms\|01 Error, Floating Point, and Root Finding/Polynomial root algorithms]] | Analyzed | low | yes | no | [[#N0508\|View]] |
 | N0509 | [[Scalar root finding\|01 Error, Floating Point, and Root Finding/Scalar root finding]] | Analyzed | low | yes | yes | [[#N0509\|View]] |
-| N0510 | [[Taylor error bounds and finite-digit arithmetic\|01 Error, Floating Point, and Root Finding/Taylor error bounds and finite-digit arithmetic]] | Analyzed | high | yes | no | [[#N0510\|View]] |
+| N0510 | [[Taylor error bounds and finite-digit arithmetic\|01 Error, Floating Point, and Root Finding/Taylor error bounds and finite-digit arithmetic]] | Rewritten | high | yes | no | [[#N0510\|View]] |
 | N0511 | [[Bezier curves and surfaces\|02 Interpolation, Approximation, and Quadrature/Bezier curves and surfaces]] | Analyzed | low | yes | yes | [[#N0511\|View]] |
 | N0512 | [[Bicubic spline algorithms\|02 Interpolation, Approximation, and Quadrature/Bicubic spline algorithms]] | Analyzed | low | yes | no | [[#N0512\|View]] |
-| N0513 | [[Chebyshev nodes and least-squares approximation\|02 Interpolation, Approximation, and Quadrature/Chebyshev nodes and least-squares approximation]] | Analyzed | high | yes | no | [[#N0513\|View]] |
+| N0513 | [[Chebyshev nodes and least-squares approximation\|02 Interpolation, Approximation, and Quadrature/Chebyshev nodes and least-squares approximation]] | Rewritten | high | yes | no | [[#N0513\|View]] |
 | N0514 | [[Choosing and rectifying empirical curves\|02 Interpolation, Approximation, and Quadrature/Choosing and rectifying empirical curves]] | Analyzed | low | yes | no | [[#N0514\|View]] |
 | N0515 | [[Cubic spline algorithms\|02 Interpolation, Approximation, and Quadrature/Cubic spline algorithms]] | Analyzed | low | yes | no | [[#N0515\|View]] |
 | N0516 | [[Empirical powers and exponential models\|02 Interpolation, Approximation, and Quadrature/Empirical powers and exponential models]] | Analyzed | low | yes | no | [[#N0516\|View]] |
 | N0517 | [[Exponential sums and power products\|02 Interpolation, Approximation, and Quadrature/Exponential sums and power products]] | Analyzed | low | yes | no | [[#N0517\|View]] |
-| N0518 | [[Finite differences and Richardson calculations\|02 Interpolation, Approximation, and Quadrature/Finite differences and Richardson calculations]] | Analyzed | high | yes | no | [[#N0518\|View]] |
+| N0518 | [[Finite differences and Richardson calculations\|02 Interpolation, Approximation, and Quadrature/Finite differences and Richardson calculations]] | Rewritten | high | yes | no | [[#N0518\|View]] |
 | N0519 | [[Fitting combined exponential models\|02 Interpolation, Approximation, and Quadrature/Fitting combined exponential models]] | Analyzed | low | yes | no | [[#N0519\|View]] |
 | N0520 | [[Gaussian and Romberg quadrature\|02 Interpolation, Approximation, and Quadrature/Gaussian and Romberg quadrature]] | Analyzed | low | yes | no | [[#N0520\|View]] |
-| N0521 | [[Least-squares and numerical calculus review problems\|02 Interpolation, Approximation, and Quadrature/Least-squares and numerical calculus review problems]] | Analyzed | high | yes | no | [[#N0521\|View]] |
+| N0521 | [[Least-squares and numerical calculus review problems\|02 Interpolation, Approximation, and Quadrature/Least-squares and numerical calculus review problems]] | Rewritten | high | yes | no | [[#N0521\|View]] |
 | N0522 | [[Minimax approximation\|02 Interpolation, Approximation, and Quadrature/Minimax approximation]] | Analyzed | low | yes | yes | [[#N0522\|View]] |
 | N0523 | [[Numerical derivatives and extrapolation\|02 Interpolation, Approximation, and Quadrature/Numerical derivatives and extrapolation]] | Analyzed | medium | yes | no | [[#N0523\|View]] |
-| N0524 | [[Polynomial and spline interpolation problems\|02 Interpolation, Approximation, and Quadrature/Polynomial and spline interpolation problems]] | Analyzed | high | yes | no | [[#N0524\|View]] |
+| N0524 | [[Polynomial and spline interpolation problems\|02 Interpolation, Approximation, and Quadrature/Polynomial and spline interpolation problems]] | Rewritten | high | yes | no | [[#N0524\|View]] |
 | N0525 | [[Polynomial interpolation algorithms\|02 Interpolation, Approximation, and Quadrature/Polynomial interpolation algorithms]] | Analyzed | low | yes | yes | [[#N0525\|View]] |
 | N0526 | [[Quadratic and reciprocal empirical models\|02 Interpolation, Approximation, and Quadrature/Quadratic and reciprocal empirical models]] | Analyzed | low | yes | no | [[#N0526\|View]] |
 | N0527 | [[Quadrature from interpolation\|02 Interpolation, Approximation, and Quadrature/Quadrature from interpolation]] | Analyzed | low | yes | no | [[#N0527\|View]] |
-| N0528 | [[Trapezoidal, Simpson, and Gaussian quadrature\|02 Interpolation, Approximation, and Quadrature/Trapezoidal, Simpson, and Gaussian quadrature]] | Analyzed | high | yes | no | [[#N0528\|View]] |
+| N0528 | [[Trapezoidal, Simpson, and Gaussian quadrature\|02 Interpolation, Approximation, and Quadrature/Trapezoidal, Simpson, and Gaussian quadrature]] | Rewritten | high | yes | no | [[#N0528\|View]] |
 | N0529 | [[Trigonometric interpolation and FFT\|02 Interpolation, Approximation, and Quadrature/Trigonometric interpolation and FFT]] | Analyzed | low | yes | no | [[#N0529\|View]] |
 | N0530 | [[Boundary value algorithms\|03 Numerical Linear Algebra and Differential Equations/Boundary value algorithms]] | Analyzed | low | yes | yes | [[#N0530\|View]] |
 | N0531 | [[Direct linear system methods\|03 Numerical Linear Algebra and Differential Equations/Direct linear system methods]] | Analyzed | low | yes | no | [[#N0531\|View]] |
@@ -67,13 +67,13 @@ Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and *
 | N0536 | [[Partial differential equation algorithms\|03 Numerical Linear Algebra and Differential Equations/Partial differential equation algorithms]] | Analyzed | low | yes | yes | [[#N0536\|View]] |
 | N0537 | [[A product-mix simplex tableau\|04 Linear, Nonlinear, and Discrete Optimization/A product-mix simplex tableau]] | Analyzed | medium | no | no | [[#N0537\|View]] |
 | N0538 | [[Bases and simplex tableaux\|04 Linear, Nonlinear, and Discrete Optimization/Bases and simplex tableaux]] | Analyzed | low | yes | yes | [[#N0538\|View]] |
-| N0539 | [[Constrained estimation and model fitting\|04 Linear, Nonlinear, and Discrete Optimization/Constrained estimation and model fitting]] | Analyzed | high | yes | no | [[#N0539\|View]] |
+| N0539 | [[Constrained estimation and model fitting\|04 Linear, Nonlinear, and Discrete Optimization/Constrained estimation and model fitting]] | Rewritten | high | yes | no | [[#N0539\|View]] |
 | N0540 | [[Direct search and unconstrained descent\|04 Linear, Nonlinear, and Discrete Optimization/Direct search and unconstrained descent]] | Analyzed | low | yes | yes | [[#N0540\|View]] |
 | N0541 | [[Dynamic decisions and Bellman equations\|04 Linear, Nonlinear, and Discrete Optimization/Dynamic decisions and Bellman equations]] | Analyzed | low | no | no | [[#N0541\|View]] |
 | N0542 | [[Evolution strategies\|04 Linear, Nonlinear, and Discrete Optimization/Evolution strategies]] | Analyzed | low | no | yes | [[#N0542\|View]] |
 | N0543 | [[Feasible directions and projected gradients\|04 Linear, Nonlinear, and Discrete Optimization/Feasible directions and projected gradients]] | Analyzed | low | no | no | [[#N0543\|View]] |
 | N0544 | [[Linear models and graphical solutions\|04 Linear, Nonlinear, and Discrete Optimization/Linear models and graphical solutions]] | Analyzed | low | no | no | [[#N0544\|View]] |
-| N0545 | [[Linear programming and gradient-search problems\|04 Linear, Nonlinear, and Discrete Optimization/Linear programming and gradient-search problems]] | Analyzed | high | yes | no | [[#N0545\|View]] |
+| N0545 | [[Linear programming and gradient-search problems\|04 Linear, Nonlinear, and Discrete Optimization/Linear programming and gradient-search problems]] | Rewritten | high | yes | no | [[#N0545\|View]] |
 | N0546 | [[Nonlinear derivatives and Newton iteration\|04 Linear, Nonlinear, and Discrete Optimization/Nonlinear derivatives and Newton iteration]] | Analyzed | low | yes | no | [[#N0546\|View]] |
 | N0547 | [[Nonlinear optimality and convexity\|04 Linear, Nonlinear, and Discrete Optimization/Nonlinear optimality and convexity]] | Analyzed | low | yes | no | [[#N0547\|View]] |
 | N0548 | [[Numerical variational methods\|04 Linear, Nonlinear, and Discrete Optimization/Numerical variational methods]] | Analyzed | low | yes | no | [[#N0548\|View]] |
@@ -101,6 +101,10 @@ Mathematically sound transcription (Newton and secant error constants check out)
 - [Simplify] Name the function behind $|R_2|=|x^3e^\xi(\cos\xi-\sin\xi)/3|$ ($f=e^x\sin x$, $f'''=2e^x(\cos x-\sin x)$), and finish the $g(x)=x^2+3/16$ example: fixed points $1/4$ and $3/4$, with $g'(1/4)=1/2$ (attracting) and $g'(3/4)=3/2$ (repelling).
 - [Graph] Cobweb plot of $y=e^{-x}$ and $y=x$ on $[0,1.2]$ with iterates from $x_0=1$, plus a semilog plot of $|x_k-x^*|$ against $k$ for bisection, fixed point, Newton and secant on $x^3+4x^2-10$ starting from $[1,2]$.
 - [Manim] Animate successive Newton tangents and secant lines on $x^3+4x^2-10$, with the error digits shown doubling (Newton) versus growing by about 1.6 (secant).
+
+**Rewrite applied:** new TLDR and overview with a method comparison table (information needed, order, risk); moved the Taylor-remainder examples (R2 bound, e^x about a=1, e^xi/5! bound), the chapter review list and "Taylor polynomial example 1" to the Taylor note; moved "Solutions of nonlinear equations in one variable" (Figs. 7, 8, stopping tests) here from the Taylor note, so the global figure order stays 7-16; added the 3x-e^x bisection table from the Polynomial note; removed the empty "Fixed-point iteration" heading, gave "Proof of the fixed-point theorem" an outline with Existence/Uniqueness as subheadings, renamed "2.3 Newton's method"; cobweb intuition (g'(x*)=-x*≈-0.567 explains the alternating spiral); repelling fixed points of x^2-2; local |g'(x*)|<1 criterion; finished g(x)=x^2+3/16 (fixed points 1/4 attracting with g'=1/2, 3/4 repelling with g'=3/2, sample iterates); g'(x*)=0 explanation of Newton's speed; Newton error data for x^3+4x^2-10 with the constant 0.490 checked; secant efficiency remark; new section "Comparison on one equation"; heading "Exercises on existence and Newton's hypotheses"; link to the Taylor note  
+**Skipped:** none  
+**New graphs:** 2 (Fig. 10a cobweb of e^-x from x0=1 on [0,1.2]; Fig. 15a semilog error vs k for bisection with its bound, fixed point g=sqrt(10/(x+4)), Newton and secant on x^3+4x^2-10 from [1,2]; values computed in Python, checked in the JSXGraph harness) · **New animations:** 1 (Fig. 15b Newton tangents from x0=2 and secant chords from 1, 2 on x^3+4x^2-10 with error columns; ran to completion in the manim-web 0.3.24 harness, about 18 s)
 
 ### N0506
 
@@ -161,6 +165,10 @@ Most derivations are correct, but the note mixes course logistics with content, 
 - [Simplify] Remove grading percentages, the midterm date, "previous page" references and the repeated decimal-machine-number paragraph; move the nonlinear-equation examples and stopping tests to the root-finding notes.
 - [Graph] Log-log plot of forward-difference error for $\sin$ at $1.2$ for $h\in[10^{-12},10^{-1}]$: truncation line $0.466h$, roundoff curve $\approx\varepsilon/h$ with $\varepsilon=2^{-52}$, their sum, and the table values as points; optionally $e^x$ with $P_1,\ldots,P_4$ on $[-1,1]$.
 
+**Rewrite applied:** new TLDR and overview; removed grading percentages, the midterm date, "previous page" wording and the repeated decimal-machine-number paragraph (its 3/62 example merged into "Decimal machine numbers"); moved the nonlinear-equation examples and stopping tests to the Bisection note; three-step recipe for bounding a remainder; new section "More remainder bounds" with the function named (f=e^x sin x, f'''=2e^x(cos x - sin x)) plus the e^x-about-1 and e^xi/5! bounds moved from the Bisection note; "Taylor polynomial example 1" moved here and solved (bound 2.60e-4, actual error 2.40e-4), using the P4/R4 text from the Polynomial note; sharper R3 bound for cos(0.01); sine-degree values at n=7 and n=8; round-off model E(h)=0.466h+eps/h with h_opt≈2e-8 and minimum ≈2e-8, explanation that 1e-10 is unreachable and that the 1e-8 table value is lucky; stability remark for the y_n recurrence (backward recurrence is stable); review list kept at the end; link to the Bisection note  
+**Skipped:** the optional e^x with P1..P4 graph (would add little next to Fig. 1); the review's "misquoted bound", "wrong internal link" and "meaningless physical-quantities table" are no longer present in the note  
+**New graphs:** 1 (Fig. 6a log-log forward-difference error for sin at 1.2: truncation 0.466h, round-off eps/h with eps=2^-52, their sum, table points, optimum marker; checked in the JSXGraph harness) · **New animations:** 0
+
 ### N0511
 
 Note: [[Bezier curves and surfaces|Bezier curves and surfaces]]  
@@ -195,6 +203,10 @@ The calculations are correct (both cubic interpolants reproduce), but headings a
 - [Simplify] Replace "the weight on the preceding page" by $w(x)=1/\sqrt{1-x^2}$ and state $\alpha_0=\pi$, $\alpha_j=\pi/2$ ($j\ge1$); avoid reusing $\alpha,\beta$ in the cosine identity.
 - [Example] Conclude the comparison: max error on $[0,1.5]$ is about $0.031$ for equally spaced nodes and $0.021$ for mapped Chebyshev nodes, within the scaled bound $(0.75)^4\,5.5e^{1.5}/(2^3\,4!)\approx0.041$; also give the mapped nodes accurately ($1.443, 1.037, 0.463, 0.057$).
 - [Graph] Plot $f-P_3$ and $f-\widetilde P_3$ on $[0,1.5]$ to show equioscillation, and $T_0,\ldots,T_4$ on $[-1,1]$.
+
+**Rewrite applied:** new TLDR and overview; added heading "Chebyshev polynomials"; weight stated as w(x)=1/sqrt(1-x^2) with alpha_0=pi, alpha_j=pi/2; cosine identity rewritten with u, v; explicit T3, T4; minimax property of the monic polynomial; moved Corollary 8.11 before the example and explained why the zeros minimize the node factor; renamed the misnamed heading to "Chebyshev nodes on a general interval" and added the scaled bound; accurate mapped nodes (1.4429, 1.0370, 0.4630, 0.0571) next to the notes' values; unrounded P3 coefficients; concluded the comparison (max error 0.031 equally spaced vs 0.021 Chebyshev, bound 0.041); new parent heading "Least-squares approximations" over the real least-squares content, so the incoming links from "From row reduction to least squares" and "Least-squares algorithms" still resolve and now land on least-squares material; residual check for y=5-3x; diagonal normal equations for an orthogonal basis; review bullets, page list and exercise table moved to a final "Course review list" section  
+**Skipped:** updating the two incoming links (they are outside this batch; the heading "Least-squares approximations" was kept on the least-squares section instead)  
+**New graphs:** 2 (Fig. 19a T0..T4 on [-1,1]; Fig. 20a errors f-P3 and f-P3~ on [0,1.5] with nodes; checked in the JSXGraph harness) · **New animations:** 0
 
 ### N0514
 
@@ -252,6 +264,10 @@ The derivations and coefficients are correct, but quadrature fragments, handwrit
 - [Simplify] Replace the three separate Richardson derivations with one rule for first-order methods, $M\approx(rN(h/r)-N(h))/(r-1)$, where $r=4$ and $r=-2$ give the two cases in the note.
 - [Graph] Log-log plot of the error against $h$ for the forward difference, the centered difference and first-order Richardson for $e^{1.5x}$ at $1.2$, with reference slopes 1 and 2.
 
+**Rewrite applied:** new TLDR and overview; removed the opening Gaussian-quadrature fragment (its integral and the two-point result now in the Trapezoidal note) and the "next page"/"preceding page" and handwritten-value remarks; stated f(x)=e^{1.5x}, f'(1.2)=1.5e^{1.8}≈9.074471; one combined data table (fixes 6.04967 -> 6.049647) and a table of N(h) with exact errors; one rule M≈(rN(h/r)-N(h))/(r-1) with remainder -K2h^2/r, applied to r=4, r=-2, r=2 (Burden-Faires form); added the missing results (2N(-h/2)+N(h))/3≈9.0918, error 0.017, and the three-step value 9.0731, error 0.0014, with a summary table; checks for the four-node formula; closing trapezoid and Newton-Cotes fragments collected in "Quadrature fragments" with links to the three quadrature notes  
+**Skipped:** physically moving Figs. 31 and 32 into a quadrature note (their numbers would break the global figure order 22-37; kept in a final linked section instead); the three original Richardson derivations are condensed to rule (R) plus a two-line check display  
+**New graphs:** 1 (Fig. 30a log-log error vs h for forward, centered and 2N(h/2)-N(h) for e^{1.5x} at 1.2, reference slopes 1 and 2; checked in the JSXGraph harness) · **New animations:** 0
+
 ### N0519
 
 Note: [[Fitting combined exponential models|Fitting combined exponential models]]  
@@ -286,6 +302,10 @@ A review page that duplicates other notes, leaves its main examples unfinished, 
 - [Example] Finish the open examples: the height–weight data give $\bar x=65.125$, $\bar y=120$, $b_1\approx4.706$, $b_0\approx-186.47$; the continuous fit of $e^x$ on $[-1,1]$ gives $a_0=\sinh1\approx1.1752$ and $a_1=3/e\approx1.1036$.
 - [Simplify] Once correct values are given, drop the "PatrickJMT", "this page" and handwritten-value commentary (e.g. $7.08286876$, $9.06552213$); in "Trapezoid rule from the Lagrange interpolant" give the linear formula before the quadratic one.
 - [Graph] Scatter plot of the height–weight data with the fitted line and vertical residual segments; $e^x$ with its least-squares line on $[-1,1]$.
+
+**Rewrite applied:** new TLDR and overview; removed PatrickJMT, "this page" and handwritten-value commentary (7.08286876, 9.06552213, missing 3/8 weights); renamed the regression heading; finished the height-weight example (sums, xbar=65.125, ybar=120, b1≈4.706, b0≈-186.47, interpretation); replaced the duplicate (0,6),(1,0),(2,0) example with a link to the Chebyshev note; finished the continuous fit (a0=sinh 1≈1.1752, a1=3/e≈1.1036) and explained the decoupling; trapezoid section now gives the linear formula before the quadratic one; replaced the duplicated Richardson tables and the Burden-Faires derivation with a summary and a link to the Finite differences note; kept the f'(0.8) example; physical-quantities units changed from m/N to in/lb (the values fit inches and pounds)  
+**Skipped:** none  
+**New graphs:** 2 (Fig. 33a height-weight scatter with fitted line, residual segments and point of means; Fig. 33b e^x and its least-squares line on [-1,1]; checked in the JSXGraph harness) · **New animations:** 0
 
 ### N0522
 
@@ -323,6 +343,10 @@ Long lecture log with correct core derivations, but it contains off-topic openin
 - [Simplify] Replace the partial Newton table, whose entries "do not match $e^{x_i}$", with a correct worked table (e.g. $e^x$ at $0,0.5,1,1.5,2$).
 - [Example] Finish the open examples: for $1/x$ at $x=3$ the actual error is $1/264\approx0.0038$ against the bound $9/256\approx0.035$; the natural spline system for $(1,1),(2,1/2),(3,1/3),(4,1/4)$ gives $M_2=1/2$, $M_3=0$, and $s(2.5)\approx0.3854$ versus $0.4$.
 - [Graph] Plot $1/x$ and $P_2$ on $[2,4]$ with the error $f-P_2$ and the envelope $|k(x)|/16$, and the natural spline through the four $1/x$ points.
+
+**Rewrite applied:** removed the opening Taylor P4 and bisection examples (moved to the Taylor and Bisection notes, with links), "Midterm scheduled for November 1", the "October 7 example" with handwritten values and the empty "Interpolation error" heading; added an overview; finished 1/x at x=3 (actual error 1/264≈0.0038 vs bound 9/256≈0.035, two-sided estimate, xi≈2.85); replaced the wrong partial Newton table with a full divided-difference table for e^x at 0, 0.5, 1, 1.5, 2, the Newton form of P4, a check at x=0.75 and the derivative property of the fourth difference; solved the natural spline system (M2=1/2, M3=0) and s(2.5)≈0.3854 vs 0.4, with the clamped comparison (0.4036); O(h^4) remark for clamped splines  
+**Skipped:** none  
+**New graphs:** 2 (Fig. 18a f-P2 for 1/x with the envelope ±|k(x)|/16; Fig. 18b natural spline through the four 1/x points vs 1/x; checked in the JSXGraph harness) · **New animations:** 0
 
 ### N0525
 
@@ -368,6 +392,10 @@ The derivations and numbers are correct, but the note is a lecture transcript th
 - [Simplify] Write the single-panel trapezoid error as $-(b-a)^3f''(\mu)/12$ rather than $-h^2(b-a)f''(\mu)/12$ with $h=b-a$, which suggests the composite form.
 - [Structure] Content overlaps Quadrature from interpolation and Gaussian and Romberg quadrature; keep the derivations here and link to those notes for the summaries.
 - [Graph] Plot $x\cos3x-\cos x$ on $[-1,1]$ with the 2-point and 3-point Gauss nodes and the Simpson nodes, and the monic Legendre polynomials $P_1,\ldots,P_4$.
+
+**Rewrite applied:** new TLDR and overview with links to Quadrature from interpolation and Gaussian and Romberg quadrature; renamed "Dr. Tokman. Numerical integration" to "Trapezoidal rule: example and error"; removed the "Tuesday" remark and the handwritten I_S commentary; Simpson weights derived by symmetry; added Simpson's value for the sine example and the factor-4 error check; single-panel error written as -(b-a)^3 f''(mu)/12; worked the 3x^3+2x^2 margin example; parameter-count reason for degree 2n+1; merged "Step 3"-"Step 6" and the two list items into one numbered six-step construction; added the two-point Gauss error and the Gauss-vs-Simpson comparison; added the two- and three-point Gauss results for the integral of x cos x on [2,7] (moved from the Finite differences note) with the exact value  
+**Skipped:** renaming the heading "Dr. Kim. Numerical integration" (Quadrature from interpolation links to it and is outside this batch; rename it together with that link later)  
+**New graphs:** 2 (Fig. 29a monic Legendre P1..P4 with the Gauss nodes; Fig. 29b x cos 3x - cos x with 2-point, 3-point Gauss and Simpson nodes; checked in the JSXGraph harness) · **New animations:** 0
 
 ### N0529
 
@@ -489,6 +517,10 @@ The corrected calculations are right (the score-equation root $0.94161$ verifies
 - [Simplify] Remove "The page marks this lecture as missed" and the handwritten-error commentary once the correct values are given.
 - [Graph] Contour plot of $x^2-2y^2$ with the unit circle and the four candidates, and the Dream Team log-likelihood against $p\in[0.2,3]$ with its maximum at $0.9416$.
 
+**Rewrite applied:** TLDR updated; intuition for why grad f is normal to the constraint at an extremum; stated that the Lagrange condition gives candidates only; finished the unit-circle example (value table, max 1 at (±1,0), min -2 at (0,±1), check via f=3x²-2); finished the two-team model with the Lagrange solution p1=w1/(w1+w2) and a short example; added the "observed wins = expected wins" reading of the score equation; equal-ratings check against the two-team result; Newton iterates from k/N=2/3 to 0.94161; removed "lecture marked as missed" and all handwritten-error commentary (λ label, log f=0, 0.89/0.654 values); split the boundary cases into a list; stated C(61,29)=32418.  
+**Skipped:** physical-quantities table removal: the note already had no table (the note has no physical quantities).  
+**New graphs:** 2 (Fig. 53a contour plot of x²-2y² with unit circle and four candidates; Fig. 53b shifted Dream Team log-likelihood on p in [0.2,3], maximum at 0.9416). Lettered numbers avoid collisions with Fig. 54+ in other Kabasares notes. · **New animations:** 0
+
 ### N0540
 
 Note: [[Direct search and unconstrained descent|Direct search and unconstrained descent]]  
@@ -553,6 +585,10 @@ Very long lecture log mixing gradient search, LP modeling, simplex and search-pa
 - [Example] Finish the open examples: jewelry optimum $(10,5)$ with value $250$; sofa/chair optimum $(18,10)$ with value $2250$; the simplex example $\max x+y$ ends at $(16,6)$ with value $22$. Also state the chicken-stock content (7 g protein, 4 iron units per ounce) in the soup problem statement.
 - [Structure] Split into separate notes (convexity and projected gradient ascent; LP formulation and standard form; simplex start; search-path probability; line search and Newton), remove the logistics (10% deduction, meetings with Terese, the 2016 date remark), and fix the numbered list that starts at "2." and the orphan "**3.**".
 - [Graph] Native plots of the bakery polygon with revenue contours and optimum $(5/3,10/3)$, and of the five-corner region of the simplex example with optimum $(16,6)$.
+
+**Rewrite applied:** TLDR updated; intro paragraph that relates gradient search and vertex search; regrouped under clear subheadings (projected gradient, convex domains, linear programs, standard form, simplex, search paths, nonlinear optimization with Methods 1-3); fixed the list that started at "2." (minimization rule is now item 1) and replaced the orphan "**3.**" with Method 1/2/3 labels; stated the chicken-stock content (7 g protein, 4 iron units per ounce); finished jewelry (corner table, optimum (10,5), value 250), sofa/chair (corner table, optimum (18,10), value 2250, finishing slack 18), soup (cost 14.4 cents, other corners); completed the simplex example with entering/ratio/pivot rules and three pivoted tableaux, ending at (16,6) with value 22 (checked numerically); listed the three LP outcomes; Cauchy-Schwarz named in the disk proof; added the meaning of the spiral turn spacing; removed logistics (10% deduction, Terese meetings, MATLAB reminder, 2016 date) and transcription remarks (butter/flour typo, 45 vs 40, 4 vs 7, -10 vs 10, reversed block arrows, "basic variables" wording); physical-quantities table: t and T made dimensionless (one unit of t is one turn).  
+**Skipped:** [Structure] split into separate notes: creating new notes is outside the batch scope and would change links; did the split as clear subsections inside the note instead.  
+**New graphs:** 2 (Fig. 93a bakery polygon with resource lines, revenue contours, optimum (5/3,10/3); Fig. 96a five-corner simplex region with the simplex path (0,0)->(0,7)->(4/3,29/3)->(16,6) and contour x+y=22). · **New animations:** 0
 
 ### N0546
 

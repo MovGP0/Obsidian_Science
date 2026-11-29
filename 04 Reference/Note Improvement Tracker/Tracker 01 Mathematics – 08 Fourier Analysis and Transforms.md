@@ -17,7 +17,7 @@ The review found 3 possible errors or notation conflicts. 3 of them are verified
 
 ## Tracking table
 
-Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
+Legend: **Status** is Rewritten when the suggestions were applied to the note. **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
 
 | ID | Note | Status | Priority | Graph | Manim | Suggestions |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -40,7 +40,7 @@ Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and *
 | N0402 | [[Integral transforms - Catalogue Guide\|02 Fourier, Laplace, and Z-Transforms/Integral transforms - Catalogue Guide]] | Analyzed | low | no | no | [[#N0402\|View]] |
 | N0403 | [[Invert Laplace transforms\|02 Fourier, Laplace, and Z-Transforms/Invert Laplace transforms]] | Analyzed | low | yes | no | [[#N0403\|View]] |
 | N0404 | [[Laplace transform rules and impulses\|02 Fourier, Laplace, and Z-Transforms/Laplace transform rules and impulses]] | Analyzed | low | yes | no | [[#N0404\|View]] |
-| N0405 | [[Periodic forcing and Laplace-transform problems\|02 Fourier, Laplace, and Z-Transforms/Periodic forcing and Laplace-transform problems]] | Analyzed | high | yes | no | [[#N0405\|View]] |
+| N0405 | [[Periodic forcing and Laplace-transform problems\|02 Fourier, Laplace, and Z-Transforms/Periodic forcing and Laplace-transform problems]] | Rewritten | high | yes | no | [[#N0405\|View]] |
 | N0406 | [[Solve difference equations with Z-transforms\|02 Fourier, Laplace, and Z-Transforms/Solve difference equations with Z-transforms]] | Analyzed | low | yes | no | [[#N0406\|View]] |
 | N0407 | [[Solve equations with Fourier transforms\|02 Fourier, Laplace, and Z-Transforms/Solve equations with Fourier transforms]] | Analyzed | low | yes | yes | [[#N0407\|View]] |
 | N0408 | [[Solve equations with Laplace transforms\|02 Fourier, Laplace, and Z-Transforms/Solve equations with Laplace transforms]] | Analyzed | low | yes | no | [[#N0408\|View]] |
@@ -273,6 +273,10 @@ The calculations are correct, but the note is a raw lecture transcription with p
 - [Simplify] Remove page narration ("on the page", "upper margin", "boxed handwritten solution", "appears to have $s-6$") and the orphan "Practice midterm, problem 4b" (or complete it: $x=e^t$ turns the equation into $y_{tt}+\lambda y=0$); regroup the long run of level-5 headings into two level-2 sections (Fourier forcing, Laplace method).
 - [Graph] Plot the sawtooth force partial sums ($N=1,3,10$) and the particular response $x_p(t)$ on $t\in[0,4]$; note in text that $|B_2|\approx0.65$ is the largest coefficient because $2\pi$ is the harmonic closest to $\omega_0=8\,\mathrm{rad/s}$.
 - [Structure] The $y'+6y=e^{4t}$ example duplicates the last section of "Solve equations with Laplace transforms"; keep it in one place and link.
+
+**Rewrite applied:** regrouped the level-5 headings into two h2 sections (Fourier series for periodic forcing; The Laplace-transform method) with h3 subsections, keeping the heading "Matching the oscillator's sine coefficients" that another note links to; removed page narration; finished the first problem (a_n = 4(1-(-1)^n)/(n²π²), check at x=0, A0 = 5/4, A_n = a_n/(4-n²π²/4), homogeneous terms c1 cos2x + c2 sin2x, c2 = 0, c1 = -y_p(0) ≈ -1.773, closed-form cross-check on [0,2]); completed the practice problem (x = e^t gives y_tt + λy = 0); labelled "Example 3" as "Example: y''-2y'+5y=8e^t" and changed its references; added ω0 = 8 rad/s, B_1..B_4 values and the explanation why |B_2| ≈ 0.65 is largest (2π is the harmonic closest to ω0), plus a closed-form check x_p = (π/4)(t - sin8t/sin8); merged the two duplicate existence sections and fixed the statement about t^n (bound holds for every c > 0, not c = 0); added short checks to the first-order, polynomial and second-order examples; moved the handwritten-source corrections into one note callout; renumbered the old Figs. 6, 7 to 8, 9; added ω0 to the physical-quantities table  
+**Skipped:** the y'+6y=e^{4t} example is kept here with its full partial-fraction steps and now links to \[\[Solve equations with Laplace transforms\]\], which has the compact version; removing it from either note would need an edit outside this batch or lose the detailed steps  
+**New graphs:** 2 (Fig. 6 sawtooth partial sums N = 1, 3, 10 with the exact force; Fig. 7 particular response x_p(t) with the n = 2 term) · **New animations:** 0
 
 ### N0406
 

@@ -16,7 +16,7 @@ The review found 2 possible errors or notation conflicts. 2 of them are verified
 
 ## Tracking table
 
-Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
+Legend: **Status** is Rewritten when the suggestions were applied to the note. **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
 
 | ID | Note | Status | Priority | Graph | Manim | Suggestions |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -25,7 +25,7 @@ Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and *
 | N0901 | [[05.02 Center of Mass of a System\|05.02 Center of Mass of a System]] | Analyzed | medium | yes | yes | [[#N0901\|View]] |
 | N0902 | [[05.03 Total Momentum\|05.03 Total Momentum]] | Analyzed | medium | no | no | [[#N0902\|View]] |
 | N0903 | [[05.04 Elastic and Inelastic Collisions in One Dimension\|05.04 Elastic and Inelastic Collisions in One Dimension]] | Analyzed | medium | yes | no | [[#N0903\|View]] |
-| N0904 | [[05.05 Collisions in Two Dimensions and the Center-of-Mass Frame\|05.05 Collisions in Two Dimensions and the Center-of-Mass Frame]] | Analyzed | high | yes | yes | [[#N0904\|View]] |
+| N0904 | [[05.05 Collisions in Two Dimensions and the Center-of-Mass Frame\|05.05 Collisions in Two Dimensions and the Center-of-Mass Frame]] | Rewritten | high | yes | yes | [[#N0904\|View]] |
 | N0905 | [[05.06 Worked Examples of Collisions\|05.06 Worked Examples of Collisions]] | Analyzed | medium | no | no | [[#N0905\|View]] |
 | N0906 | [[05.07 Angular Momentum\|05.07 Angular Momentum]] | Analyzed | medium | no | no | [[#N0906\|View]] |
 | N0907 | [[05.08 Variable-Mass Systems and the Rocket Equation\|05.08 Variable-Mass Systems and the Rocket Equation]] | Analyzed | medium | yes | no | [[#N0907\|View]] |
@@ -34,8 +34,8 @@ Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and *
 | N0910 | [[05.11 Collisions with a Stationary Target in the Laboratory Frame\|05.11 Collisions with a Stationary Target in the Laboratory Frame]] | Analyzed | medium | yes | no | [[#N0910\|View]] |
 | N0911 | [[05.12 Full Derivation of the Rocket Equation\|05.12 Full Derivation of the Rocket Equation]] | Analyzed | medium | yes | no | [[#N0911\|View]] |
 | N0912 | [[05.13 Particle Systems and Collisions Exercises\|05.13 Particle Systems and Collisions Exercises]] | Analyzed | low | no | no | [[#N0912\|View]] |
-| N0913 | [[Momentum, impulse, and collision calculations\|Momentum, impulse, and collision calculations]] | Analyzed | high | yes | no | [[#N0913\|View]] |
-| N0914 | [[Rocket momentum, centers of mass, and internal torque\|Rocket momentum, centers of mass, and internal torque]] | Analyzed | high | no | no | [[#N0914\|View]] |
+| N0913 | [[Momentum, impulse, and collision calculations\|Momentum, impulse, and collision calculations]] | Rewritten | high | yes | no | [[#N0913\|View]] |
+| N0914 | [[Rocket momentum, centers of mass, and internal torque\|Rocket momentum, centers of mass, and internal torque]] | Rewritten | high | no | no | [[#N0914\|View]] |
 
 ## Suggestions
 
@@ -103,6 +103,10 @@ Too terse. It states the CM-frame results and the equal-mass right-angle result 
 - [Graph] Draw the velocity-space construction: the vector $\vec V$, a circle of radius $|\vec u_1|=(m_2/M)v_1$ centred at the tip of $\vec V$, and outgoing lab velocities for a chosen $\theta^*$. Repeat for $m_1<m_2$ and $m_1>m_2$ to show the maximum lab angle.
 - [Manim] Animate the same elastic collision twice side by side. In the lab frame, the target is at rest and the balls leave at different angles. In the CM frame, the balls approach head-on and leave back-to-back rotated by $\theta^*$. A final overlay shows that adding $\vec V$ maps one picture onto the other.
 - [Example] Work one numerical case, for example $m_1=m_2$, $v_1=\quantity{2}{m/s}$, $\theta^*=60^\circ$, giving lab angles of $30^\circ$ and $-60^\circ$ and speeds of $\sqrt3$ and $1\unit{m/s}$.
+
+**Rewrite applied:** intro and assumptions; derivation of V, v_i^CM=(m2/M)v_rel and -(m1/M)v_rel, p^CM=+-mu v_rel; proof that an elastic collision only rotates v_rel (K^CM=p^2/(2mu)); velocity-space construction with the three mass-ratio cases and sin(theta_max)=m2/m1; equal-mass right-angle proof from v1^2=v1'^2+v2'^2+2v1'.v2' and Thales interpretation; numerical case m1=m2, v1=2 m/s, theta*=60 deg (lab +30/-60 deg, speeds sqrt3 and 1 m/s, energy and orthogonality checks); link to 05.11; TLDR and table updated (M, u, p^CM, K^CM, theta_lab, theta_max)  
+**Skipped:** none  
+**New graphs:** 2 (Fig. 5.1 velocity-space construction m1<m2; Fig. 5.2 m1>m2 with tangent at theta_max; checked in the JSXGraph harness) · **New animations:** 1 (Fig. 5.3 lab frame and CM frame side by side for the numerical case, final overlay v' = V + u'; ran to completion in the manim-web 0.3.24 harness, about 13 s)
 
 ### N0905
 
@@ -205,6 +209,10 @@ Correct numerical work, but the title says momentum while the note opens with ci
 - [Example] Finish the homework recoil sketch, or remove it. As written it gives no numbers and no result.
 - [Simplify] Apply \mechanical{} macros consistently. Most symbols in this note ($m$, $v$, $p$, $J$, $x_{\mathrm{CM}}$) are uncoloured, while a few are wrapped.
 
+**Rewrite applied:** intro and new TLDR; peg-pendulum/hill-crest ("Chapter 10"), sled, spring-loop ("Energy", renamed "Spring launch into a vertical loop"), rotational kinematics, rotational examples and moment of inertia collected in a final "Related material from the same lecture pages" section with links to 03.05, 07.02 and the course's energy and rigid-body problem notes; fixed the "##### )" heading; removed the duplicated inelastic-collision example (the first instance, with its figure, is kept and now says "perfectly inelastic collision in one dimension"); airbag intuition (same Delta p over longer time, 0.01 s on concrete gives 80000 N, bag force F_avg+mg ~ 4800 N, average force = equal-area constant force); finished the recoil sketch symbolically (p_N = -(p_e+p_gamma), magnitude, direction, small recoil speed); \mechanical{}/\energy{} macros applied to all quantity symbols (m, v, p, J, F, x_CM, lambda, sigma, mu_k, T, N, omega, alpha, K, ...); image figures renumbered 128-149 in the new reading order; table expanded  
+**Skipped:** moving the energy and rotation sections to other notes (outside this batch; collected at the end instead)  
+**New graphs:** 1 (Fig. 128a, half-sine impact force for the airbag case with the equal-area 4 kN rectangle; letter suffix keeps the global Kabasares sequence, because the next note starts at Fig. 150; checked in the JSXGraph harness) · **New animations:** 0
+
 ### N0914
 
 Note: [[Rocket momentum, centers of mass, and internal torque|Rocket momentum, centers of mass, and internal torque]]  
@@ -217,3 +225,7 @@ The derivations are correct, but the note interleaves rocket, centre-of-mass, an
 - [Structure] Move the two weak-drag range sections and "Comparing the range formula with scratch work" to the projectile-drag note. Order the rest as: rocket balance → rocket in gravity → CM definition → rod, wire and cone → angular momentum → internal torques → moment of inertia.
 - [Simplify] In the semicircular-wire section, drop the misleading "$\simeq2R/3$". Instead give $2R/\pi\approx0.64R$, and contrast it with the semicircular lamina, $4R/(3\pi)\approx0.42R$, which the sketch actually introduces with $\sigma$.
 - [Intuition] Under "Cancellation of internal torques", add one sentence noting that the cancellation requires the strong form of the third law (forces along the line joining the particles). Magnetic forces between moving charges are a counterexample.
+
+**Rewrite applied:** intro paragraph; reordered to collisions -> rocket balance -> rocket equation -> rocket in gravity -> exhaust momentum -> particle system and CM -> rod, wire, cone -> angular momentum -> equal areas -> internal torques -> rotation and moment of inertia; added the rocket-in-gravity solution v(t)=v0+vex ln(m0/(m0-alpha t))-g t and the lift-off condition; semicircular wire: removed the misleading ~2R/3, kept 2R/pi ~ 0.64R, added the semicircular lamina 4R/(3pi) ~ 0.42R with derivation and comparison; strong form of the third law for internal-torque cancellation, magnetic forces as counterexample; table cleaned (removed spring constant, particle diameter, complex coefficients, radial potential, travel time, cycloid and polar-integral rows; added P, m0, ms, mp, tau_z, L_z, a_tan, v0x, v0y)  
+**Skipped:** moving the two weak-drag range sections and "Comparing the range formula with scratch work" to the projectile-drag note (outside this batch; collected in a final related-material section with a link to Projectile motion with linear and quadratic drag)  
+**New graphs:** 0 · **New animations:** 0

@@ -23,7 +23,7 @@ The review found 9 possible errors or notation conflicts. 9 of them are verified
 
 ## Tracking table
 
-Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
+Legend: **Status** is Rewritten when the suggestions were applied to the note. **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
 
 | ID | Note | Status | Priority | Graph | Manim | Suggestions |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -45,8 +45,8 @@ Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and *
 | N0292 | [[12.08 Coordinate substitution\|02 Constrained Extrema and Multiple Integrals/12.08 Coordinate substitution]] | Analyzed | low | no | yes | [[#N0292\|View]] |
 | N0293 | [[Double and triple integrals\|02 Constrained Extrema and Multiple Integrals/Double and triple integrals]] | Analyzed | low | yes | no | [[#N0293\|View]] |
 | N0294 | [[Extrema in several variables\|02 Constrained Extrema and Multiple Integrals/Extrema in several variables]] | Analyzed | low | yes | no | [[#N0294\|View]] |
-| N0295 | [[Multiple integrals and changes of variables\|02 Constrained Extrema and Multiple Integrals/Multiple integrals and changes of variables]] | Analyzed | high | yes | yes | [[#N0295\|View]] |
-| N0296 | [[Partial derivatives and constrained extrema\|02 Constrained Extrema and Multiple Integrals/Partial derivatives and constrained extrema]] | Analyzed | high | yes | yes | [[#N0296\|View]] |
+| N0295 | [[Multiple integrals and changes of variables\|02 Constrained Extrema and Multiple Integrals/Multiple integrals and changes of variables]] | Rewritten | high | yes | yes | [[#N0295\|View]] |
+| N0296 | [[Partial derivatives and constrained extrema\|02 Constrained Extrema and Multiple Integrals/Partial derivatives and constrained extrema]] | Rewritten | high | yes | yes | [[#N0296\|View]] |
 | N0297 | [[13.01 Fields and domains\|03 Vector Fields, Gradients, Divergence, and Curl/13.01 Fields and domains]] | Analyzed | low | yes | no | [[#N0297\|View]] |
 | N0298 | [[13.02 Gradient\|03 Vector Fields, Gradients, Divergence, and Curl/13.02 Gradient]] | Analyzed | low | yes | no | [[#N0298\|View]] |
 | N0299 | [[13.03 Divergence\|03 Vector Fields, Gradients, Divergence, and Curl/13.03 Divergence]] | Analyzed | low | yes | no | [[#N0299\|View]] |
@@ -67,7 +67,7 @@ Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and *
 | N0314 | [[13.06 Line and surface integrals\|04 Line Integrals, Surface Integrals, and Integral Theorems/13.06 Line and surface integrals]] | Analyzed | low | yes | no | [[#N0314\|View]] |
 | N0315 | [[13.07 Integral theorems\|04 Line Integrals, Surface Integrals, and Integral Theorems/13.07 Integral theorems]] | Analyzed | low | yes | yes | [[#N0315\|View]] |
 | N0316 | [[13.08 Potentials and path independence\|04 Line Integrals, Surface Integrals, and Integral Theorems/13.08 Potentials and path independence]] | Analyzed | low | yes | no | [[#N0316\|View]] |
-| N0317 | [[Green’s theorem, surface integrals, and flux\|04 Line Integrals, Surface Integrals, and Integral Theorems/Green’s theorem, surface integrals, and flux]] | Analyzed | high | yes | no | [[#N0317\|View]] |
+| N0317 | [[Green’s theorem, surface integrals, and flux\|04 Line Integrals, Surface Integrals, and Integral Theorems/Green’s theorem, surface integrals, and flux]] | Rewritten | high | yes | no | [[#N0317\|View]] |
 | N0318 | [[Integral theorems and boundary identities\|04 Line Integrals, Surface Integrals, and Integral Theorems/Integral theorems and boundary identities]] | Analyzed | low | no | no | [[#N0318\|View]] |
 | N0319 | [[Line integrals and scalar potentials\|04 Line Integrals, Surface Integrals, and Integral Theorems/Line integrals and scalar potentials]] | Analyzed | low | yes | no | [[#N0319\|View]] |
 | N0320 | [[Line integrals, work, and conservative fields\|04 Line Integrals, Surface Integrals, and Integral Theorems/Line integrals, work, and conservative fields]] | Analyzed | medium | yes | no | [[#N0320\|View]] |
@@ -276,6 +276,10 @@ Transcribed lecture notes with correct computations but a fragmentary structure,
 - [Graph] Add a polar plot of the petal $r=\cos2\theta$ for $-\pi/4\le\theta\le\pi/4$ with area $\pi/8$, and a graph3d of the cone $z=2r$ capped at $z=H$.
 - [Manim] Animate a double Riemann sum over $[0,2]\times[1,3]$ for $f=x+2y+3$, with columns refining from $2\times2$ to $16\times16$ and the sum converging to 32.
 
+**Rewrite applied:** moved the study-time boundary check to Partial derivatives and constrained extrema (link at the top); ##### headings made ###; removed administrative lines (midterm material list, "previous page", "preceding page", "Review problems 5 and 6"); new headings "Change of variables", "Midterm 1 review problems", "Midterm 2 review problems"; finished the parallelogram integral (= 9, area 2), the Jacobian of x=sqrt(uv), y=sqrt(v/u) (J = 1/(2u), area (1/2) ln(8/3), checked with the reciprocal rule); replaced the open 1D example x^2 e^{x^2} (no elementary antiderivative) with the completed integral of x e^{x^2} on [0,1] = (e-1)/2 to show dx/du as a 1D Jacobian; local-parallelogram explanation of |J|; midpoint check for the value 32; petal bounds from r >= 0; sphere-cone intersection height sqrt(3)H/2 instead of the sketch remark  
+**Skipped:** none (the density/radius symbol clash was already fixed with delta)  
+**New graphs:** 2 (Fig. 108b, petal r=cos 2theta between theta=+-pi/4 with area pi/8 and the dashed rest of the rose; Fig. 117b, graph3d wireframe of the cone z=2r capped at z=H, drawn with H=2, rim radius H/2; both checked in the JSXGraph harness) · **New animations:** 1 (Fig. 102b, lower-left double Riemann sums of x+2y+3 on [0,2]x[1,3] as a colored top-view grid from 2x2 to 16x16 with bars S=32-12/n approaching 32; shown as a top view plus convergence bars instead of 3D columns because the plugin scene is 2D; ran to completion in the harness, about 11 s)
+
 ### N0296
 
 Note: [[Partial derivatives and constrained extrema|Partial derivatives and constrained extrema]]  
@@ -289,6 +293,10 @@ Transcribed lecture notes whose math checks out, but the order is jumbled, the p
 - [Structure] Many sentences comment on the handwritten source ("The handwritten expression repeats a term...", "appears to use $x-b$"). Keep only the corrected statement, and append the boundary check that currently opens \[\[Multiple integrals and changes of variables\]\] so the study-time problem is complete in one place.
 - [Graph] Add a contour plot of the study-time function $f=x^3/3-5x^2/2+4x+100+(y-2)^2$ on the triangle $0\le x\le y\le24$ (or a zoom to $0\le x\le5$), marking the saddle $(1,2)$, the minimum $(3,3)$ and the corners.
 - [Manim] Animate a unit vector $\mathbf u$ rotating around $(2,\pi/4)$ for $f=x\cos y$, with $D_{\mathbf u}f=\|\nabla f\|\cos\theta$ displayed. The value peaks along $\nabla f$ and is zero along the level curve.
+
+**Rewrite applied:** both projectile examples grouped in one section (first and second example, with numeric v0 = <-30sqrt2, -30sqrt2, 60sqrt3> and the meaning of the integration constants); removed "The midterm covers Chapters 12-14" and "Math 122"; removed all comments on the handwritten source and kept the corrected statements; ##### headings made ###; angle in D_u f renamed alpha to avoid a clash with the azimuth theta; interpretation of the D_u f example (close to -|grad f|); appended the complete study-time solution (interior saddle f(1,2)=101.83, three edges, corners, comparison: max 3848 at (24,24), min 99.5 at (3,3))  
+**Skipped:** moving the projectiles to a kinematics note (outside this batch; grouped in one section instead)  
+**New graphs:** 1 (Fig. 100b, contours of the study-time function on the zoom -0.5 <= x <= 5.5 with the region 0 <= x <= y shaded, saddle S, minimum M, edge minimum A and corner O marked; contours computed as exact closed curves y = 2 +- sqrt(c - g(x)); checked in the JSXGraph harness) · **New animations:** 1 (Fig. 98b, unit vector u turns around (2, pi/4) for f = x cos y while D_u f = |grad f| cos alpha is traced against the direction angle; maximum 1.58 along grad f, zero along the level curve; ran to completion in the harness, about 14 s)
 
 ### N0297
 
@@ -502,6 +510,10 @@ Transcribed lecture notes with correct calculations, but with duplicated example
 - [Example] Finish the open problems. $\iint_S x^2\,dS$ on the radius-3 sphere is $\tfrac13\cdot9\cdot36\pi=108\pi$; $\iint_S z^2\,dS=4\pi R^4/3$; the worksheet integral has $x=(u-v)/5$, $y=(3u+2v)/5$, $|J|=1/5$, giving $\tfrac15\int_0^5\int_0^5vu^2\,dv\,du=625/6$.
 - [Intuition] For the ellipsoid and sphere parametrizations, say explicitly that $\mathbf r_u\times\mathbf r_v$ (and $\mathbf r_\theta\times\mathbf r_\phi$) points inward. This explains why the solar-wind example switches to $\mathbf r_\phi\times\mathbf r_\theta$.
 - [Graph] Add a graph3d of the hemisphere $x^2+y^2+z^2=9$, $y\le0$, closed by the disk in $y=0$, with outward normals drawn on both pieces.
+
+**Rewrite applied:** merged the duplicated (-y,x) circle and semicircle examples into "Example 1" and "Example 2", each with Green's theorem and direct parametrization side by side (all four figures kept); removed the administrative lines (review chapters, final exam date/room); ##### headings made ###/####; new headings "Curl and divergence", "Parametrized surfaces", "Divergence theorem", "Midterm review", "Change of variables"; finished x^2 on the radius-3 sphere (108 pi, also by symmetry), z^2 on the radius-R sphere (4 pi R^4/3), the worksheet change of variables (x=(u-v)/5, y=(3u+2v)/5, J=1/5, result 625/6), and the boundary table of Problem 2; explained that r_u x r_v of the ellipsoid and r_theta x r_phi of the sphere point inward (why the solar-wind example uses r_phi x r_theta); replaced the "source's boxed value" remark with a divergence-theorem check (div F = -1)  
+**Skipped:** none  
+**New graphs:** 1 (Fig. 153b, graph3d of the hemisphere x^2+y^2+z^2=9, y<=0, closed by the disk in y=0, with outward normals on both pieces; checked in the JSXGraph harness) · **New animations:** 0
 
 ### N0318
 

@@ -22,7 +22,7 @@ The review found 8 possible errors or notation conflicts. 8 of them are verified
 
 ## Tracking table
 
-Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
+Legend: **Status** is Rewritten when the suggestions were applied to the note. **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
 
 | ID | Note | Status | Priority | Graph | Manim | Suggestions |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -36,8 +36,8 @@ Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and *
 | N2696 | [[09.02.03 Dimensional Regularization\|09.02.03 Dimensional Regularization]] | Analyzed | medium | yes | yes | [[#N2696\|View]] |
 | N2697 | [[09.03 One-Loop Corrections in QED\|09.03 One-Loop Corrections in QED]] | Analyzed | low | no | no | [[#N2697\|View]] |
 | N2698 | [[09.03.01 Electron Self-Energy Σ(p)\|09.03.01 Electron Self-Energy Σ(p)]] | Analyzed | medium | yes | no | [[#N2698\|View]] |
-| N2699 | [[09.03.02 Vacuum Polarization Πμν(q)\|09.03.02 Vacuum Polarization Πμν(q)]] | Analyzed | high | yes | no | [[#N2699\|View]] |
-| N2700 | [[09.03.03 Vertex Correction Γμ(p′, p) and Anomalous Moment\|09.03.03 Vertex Correction Γμ(p′, p) and Anomalous Moment]] | Analyzed | high | yes | no | [[#N2700\|View]] |
+| N2699 | [[09.03.02 Vacuum Polarization Πμν(q)\|09.03.02 Vacuum Polarization Πμν(q)]] | Rewritten | high | yes | no | [[#N2699\|View]] |
+| N2700 | [[09.03.03 Vertex Correction Γμ(p′, p) and Anomalous Moment\|09.03.03 Vertex Correction Γμ(p′, p) and Anomalous Moment]] | Rewritten | high | yes | no | [[#N2700\|View]] |
 | N2701 | [[09.04 Renormalization Procedure\|09.04 Renormalization Procedure]] | Analyzed | low | no | no | [[#N2701\|View]] |
 | N2702 | [[09.04.01 Bare and Renormalized Quantities\|09.04.01 Bare and Renormalized Quantities]] | Analyzed | medium | no | no | [[#N2702\|View]] |
 | N2703 | [[09.04.02 On-Shell Renormalization Conditions\|09.04.02 On-Shell Renormalization Conditions]] | Analyzed | medium | no | no | [[#N2703\|View]] |
@@ -49,7 +49,7 @@ Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and *
 | N2709 | [[09.06 The Lamb Shift\|09.06 The Lamb Shift]] | Analyzed | low | no | no | [[#N2709\|View]] |
 | N2710 | [[09.06.01 Historical and Experimental Context\|09.06.01 Historical and Experimental Context]] | Analyzed | low | no | no | [[#N2710\|View]] |
 | N2711 | [[09.06.02 Physical Origin\|09.06.02 Physical Origin]] | Analyzed | low | yes | no | [[#N2711\|View]] |
-| N2712 | [[09.06.03 Self-Energy Estimate - The Bethe Method\|09.06.03 Self-Energy Estimate - The Bethe Method]] | Analyzed | high | no | no | [[#N2712\|View]] |
+| N2712 | [[09.06.03 Self-Energy Estimate - The Bethe Method\|09.06.03 Self-Energy Estimate - The Bethe Method]] | Rewritten | high | no | no | [[#N2712\|View]] |
 | N2713 | [[09.07 Renormalization Constants in QED - Summary\|09.07 Renormalization Constants in QED - Summary]] | Analyzed | low | yes | no | [[#N2713\|View]] |
 | N2714 | [[09.08 Exercises\|09.08 Exercises/09.08 Exercises]] | Analyzed | low | no | no | [[#N2714\|View]] |
 | N2715 | [[09.08.01 QED superficial degree of divergence\|09.08 Exercises/09.08.01 QED superficial degree of divergence]] | Analyzed | low | no | no | [[#N2715\|View]] |
@@ -185,6 +185,10 @@ The final result (9.57), the $-\alpha/(3\pi\bar\epsilon)$ pole, the running form
 - [Graph] Plot $\alpha^{-1}_{\rm eff}(Q)=\alpha^{-1}[1-\Pi_R(-Q^2)]$ for the electron loop with $Q$ from $10^{-2}m_e$ to $M_Z$ on a log axis, overlay the leading-log line $\alpha^{-1}-\frac{2}{3\pi}\ln(Q/m_e)$, and mark the value $\approx134.5$ at $M_Z$.
 - [Intuition] Instead of "the source calls the following expression a Compton-scattering amplitude" plus a corrective note, call (9.59) the photon-exchange factor in Coulomb or Møller scattering.
 
+**Rewrite applied:** replaced (9.53)–(9.55) with the correct forms (I₁ = −i/(4π)^{d/2}(d/2)Γ(1−d/2)Δ^{d/2−1} = d/(d−2) ΔI₂, (2/d−1)I₁ = −ΔI₂), with a sign check, and deleted the three "as printed" notes; d^dℓ in (9.50)–(9.51) and dropped that note; (4π)^ε now in the first line of the Π expansion and dropped that note; relabeled (9.48)/(9.49) and replaced their callout with one sentence; replaced the "photon charge" callout with a dielectric-screening intuition; called (9.59) the photon-exchange factor in Coulomb/Møller scattering and removed the Compton callout; added the Π_R formula with the Uehling limit −αq²/(15πm²) and the large-momentum limit (α/3π)[ln(−q²/m²)−5/3], connected to (9.61); added Fig. 9.2a; clarified that 134.5 is the leading-log value and the full one-loop electron curve gives 134.6 at M_Z; updated TLDR and table  
+**Skipped:** editing the SVG arrows (the brief allows edits only to batch notes and says to keep existing images); the momentum-routing note was instead shortened and corrected (loop labels follow the fermion flow; only the external q guides point the wrong way; Π^{μν} is even in q). Proposed asset fix: reverse the two external gray q arrows in Attachements/QFT-09-02-Vacuum-Polarization-Momenta.svg, then delete the note  
+**New graphs:** 1 (Fig. 9.2a, running α⁻¹ versus Q on a log axis, exact one-loop vs leading log; values checked in python; rendered with JSXGraph 1.10.1 in headless Edge from a scratchpad copy of graphcheck, not in Obsidian reading mode, because the shared Browser pane had no free tab) · **New animations:** 0
+
 ### N2700
 
 Note: [[09.03.03 Vertex Correction Γμ(p′, p) and Anomalous Moment|09.03.03 Vertex Correction Γμ(p′, p) and Anomalous Moment]]  
@@ -198,6 +202,10 @@ The Schwinger result $\alpha/2\pi\approx1.16\times10^{-3}$ and both parameter in
 - [Graph] Plot $F_2(q^2)/F_2(0)$ for spacelike transfer, $-q^2/m^2\in[0,20]$, using the closed form $\theta/\sinh\theta$ with $-q^2=4m^2\sinh^2(\theta/2)$ (checked numerically against the parameter integral), showing that the anomaly is a low-momentum-transfer property.
 - [Simplify] In (9.70) remove the redundant arrow that maps the expression to itself.
 - [Example] Update the precision statement with the 2023 Penning-trap value $a_e=0.001\,159\,652\,180\,59(13)$ and compare with $\alpha/2\pi=0.001\,161\,41$, so the reader sees the size of the higher orders (about $-1.8\times10^{-6}$, dominated by the $-0.328(\alpha/\pi)^2$ term).
+
+**Rewrite applied:** new motivation section (g-2 problem, physical picture, 3-step plan); (9.62) replaced by the correct fermion-line order gamma^alpha (p'-k+m) gamma^mu (p-k+m) gamma^beta without the extra (-i), with the factor count; (9.63) now has -i e^2; (9.67) corrected to Delta = m^2(x+y)^2 - x y q^2 with 2p.p' = 2m^2 - q^2; (9.68)/(9.71) factor order corrected (p'-k factor left of gamma^mu); correct d-dimensional contraction identities (all four); redundant arrow in (9.70) removed; the six corrective callouts deleted (q-arrow figure note, S_F notation note, d-dim charge note kept); new subsection "Extraction of the Pauli form factor" with the 7-step d=4 derivation (contraction, shift, Dirac equation, sorting with sigma identities, Gordon identity, x<->y antisymmetry of the q^mu term, loop integral and prefactor alpha/2pi) giving F2(q^2); new "Comparison with experiment" with the 2023 value a_e = 0.001 159 652 180 59(13), alpha/2pi = 0.001 161 41, difference -1.76e-6 explained by the -0.32848 (alpha/pi)^2 term (-1.77e-6) and the three-loop term (+1.5e-8); new "Dependence on momentum transfer" with theta/sinh theta (checked numerically against the parameter integral at -q^2/m^2 = 0,1,4,10,20), half value near 7 m^2, large-transfer asymptotics; TLDR updated; theta added to the quantities table.  
+**Skipped:** none  
+**New graphs:** 1 (Fig. 9.3a, F2(q^2)/F2(0) = theta/sinh theta for 0 <= -q^2/m^2 <= 20 with two red numerical check points; checked in the JSXGraph harness) · **New animations:** 0
 
 ### N2701
 
@@ -323,6 +331,10 @@ The notes correctly diagnose that both source equations (9.89) and (9.90) are wr
 - [Example] Add the numerical evaluation: with Bethe's average excitation energy $\langle E\rangle\approx17.8\,\mathrm{Ry}$ for $2S$, $\frac{\alpha^5m}{6\pi}\ln\frac{m}{17.8\,\mathrm{Ry}}\approx1040\,\mathrm{MHz}$, whereas the naive $\ln(1/\alpha^2)$ gives about $1335\,\mathrm{MHz}$; this shows why the Bethe logarithm matters.
 - [Simplify] Sketch the physical derivation in a few lines: the subtracted nonrelativistic self-energy is $\frac{2\alpha}{3\pi m^2}\sum_m|\mathbf p_{nm}|^2(E_m-E_n)\ln\frac{m}{|E_m-E_n|}$, and the sum rule $\sum_m|\mathbf p_{nm}|^2(E_m-E_n)=\tfrac12\langle\nabla^2V\rangle=2\pi Z\alpha|\psi_n(0)|^2$ produces the $|\psi_n(0)|^2$ factor.
 - [Simplify] Replace the "equivalence principle" wording by "the high-frequency part is identical for bound and free electrons" and drop the note explaining it.
+
+**Rewrite applied:** rewritten as a linear derivation; "equivalence principle" wording replaced by "the high-frequency part is identical for bound and free electrons" and its note dropped; derivation sketch with the subtracted self-energy (2 alpha / 3 pi m^2) sum |p_nm|^2 (E_m-E_n) ln(m/|E_m-E_n|), definition of the average excitation energy, sum rule = (1/2)<nabla^2 V> = 2 pi Z alpha |psi_n(0)|^2, |psi_n(0)|^2 = (Z alpha m)^3/(pi n^3); (9.89) replaced by Bethe's 4 alpha (Z alpha)^4 m /(3 pi n^3) ln(m/<E_n>); checks list (dimensions, sign, 1/n^3, P states, large log); numerical 2S evaluation (prefactor 135.6 MHz, 17.8 Ry -> 1040 MHz, naive ln(1/alpha^2) -> 1335 MHz, modern 16.6 Ry -> 1047 MHz); (9.90) replaced by (alpha^5 m / 6 pi)[ln(1/alpha^2) + C']; source formulas and the three corrective notes removed; historical value (about 1000 MHz in 1947, modern 1058 MHz) added; units/higher-order note and Remark 9.4 kept; TLDR and quantities table updated (E_n, <E_n>, p_nm, V, Z, Ry, h).  
+**Skipped:** none  
+**New graphs:** 0 · **New animations:** 0
 
 ### N2713
 

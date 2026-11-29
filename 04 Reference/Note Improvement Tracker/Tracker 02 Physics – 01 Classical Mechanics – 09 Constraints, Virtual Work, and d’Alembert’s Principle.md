@@ -15,7 +15,7 @@ The review found 1 possible errors or notation conflicts. 1 of them are verified
 
 ## Tracking table
 
-Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
+Legend: **Status** is Rewritten when the suggestions were applied to the note. **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
 
 | ID | Note | Status | Priority | Graph | Manim | Suggestions |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -23,7 +23,7 @@ Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and *
 | N0966 | [[09.01 Motivation and Overview of Constrained Systems\|09.01 Motivation and Overview of Constrained Systems]] | Analyzed | medium | no | no | [[#N0966\|View]] |
 | N0967 | [[09.02 Holonomic and Nonholonomic Constraints\|09.02 Holonomic and Nonholonomic Constraints]] | Analyzed | medium | no | yes | [[#N0967\|View]] |
 | N0968 | [[09.03 Generalized Coordinates and Degrees of Freedom\|09.03 Generalized Coordinates and Degrees of Freedom]] | Analyzed | low | no | no | [[#N0968\|View]] |
-| N0969 | [[09.04 Virtual Displacements\|09.04 Virtual Displacements]] | Analyzed | high | yes | yes | [[#N0969\|View]] |
+| N0969 | [[09.04 Virtual Displacements\|09.04 Virtual Displacements]] | Rewritten | high | yes | yes | [[#N0969\|View]] |
 | N0970 | [[09.05 Principle of Virtual Work\|09.05 Principle of Virtual Work]] | Analyzed | medium | no | no | [[#N0970\|View]] |
 | N0971 | [[09.06 d’Alembert’s Equation in Symbolic Form\|09.06 d’Alembert’s Equation in Symbolic Form]] | Analyzed | medium | no | no | [[#N0971\|View]] |
 | N0972 | [[09.07 Generalized Forces\|09.07 Generalized Forces]] | Analyzed | low | no | no | [[#N0972\|View]] |
@@ -91,6 +91,10 @@ The definition is correct, but the key distinction between virtual and actual di
 - [Intuition] Explain the freezing of time: "imagine stopping the clock, then nudging the system along the constraint as it is at that instant". This explains why ideal reactions are perpendicular to $\delta\vec r$ but not necessarily to $d\vec r$.
 - [Graph] Add a 2D figure of the pendulum circle $x^2+y^2=\ell^2$ with the bob at $\theta=30^\circ$, the tangent vector $\partial\vec r/\partial\theta=(\ell\cos\theta,\ell\sin\theta)$, and the radial cord, showing $\delta\vec r\perp$ cord.
 - [Manim] Animate an expanding ring $|\vec r|=a(t)$ with a bead on it. Show the actual displacement over $dt$ (an outward-tilted arrow) next to the virtual displacement at frozen $t$ (tangent arrow). The ring radius then advances, and the comparison repeats.
+
+**Rewrite applied:** TLDR updated; "stop the clock" intuition section (delta r = where the system can go now with frozen constraints, dr = where it actually goes); explained why ideal reactions are perpendicular to delta r but not to dr, link to 09.05; positions written as r_i(q,t); scleronomic vs rheonomic comparison (dr is one of the virtual displacements only when dr/dt partial = 0); pendulum example kept and extended with the check delta r . r = 0; new rheonomic example bead on an expanding ring a(t) with delta r = a delta phi e_phi, dr = a_dot dt e_r + a phi_dot dt e_phi, N . delta r = 0 but N . dr = N a_dot dt, link to 09.11; summary section; quantity table extended (theta_dot, a, phi, N)  
+**Skipped:** none  
+**New graphs:** 1 (Fig. 1, pendulum circle x²+y²=ℓ² at θ=30°, cord, cord force, tangent δr, right-angle mark; checked in the JSXGraph harness) · **New animations:** 1 (Fig. 2, expanding ring with bead, two frozen-clock snapshots comparing actual dr (tilted outward) and virtual δr (tangent); ran to completion in the manim-web 0.3.24 harness, about 14 s)
 
 ### N0970
 

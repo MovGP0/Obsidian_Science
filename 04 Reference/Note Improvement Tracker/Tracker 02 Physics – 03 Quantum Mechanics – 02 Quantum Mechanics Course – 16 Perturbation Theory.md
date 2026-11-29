@@ -22,7 +22,7 @@ The review found 8 possible errors or notation conflicts. 8 of them are verified
 
 ## Tracking table
 
-Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
+Legend: **Status** is Rewritten when the suggestions were applied to the note. **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
 
 | ID | Note | Status | Priority | Graph | Manim | Suggestions |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -35,11 +35,11 @@ Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and *
 | N2165 | [[16.06 Radiation Absorption by an Atom\|16.06 Radiation Absorption by an Atom]] | Analyzed | medium | no | no | [[#N2165\|View]] |
 | N2166 | [[16.07 Two-Level Dynamics and Rabi Oscillations\|16.07 Two-Level Dynamics and Rabi Oscillations]] | Analyzed | low | no | yes | [[#N2166\|View]] |
 | N2167 | [[16.08 Perturbation Theory Exercises\|16.08 Perturbation Theory Exercises]] | Analyzed | low | no | no | [[#N2167\|View]] |
-| N2168 | [[Degenerate perturbation theory and oscillator transitions\|Degenerate perturbation theory and oscillator transitions]] | Analyzed | high | yes | no | [[#N2168\|View]] |
-| N2169 | [[Einstein coefficients and electric dipole transition rates\|Einstein coefficients and electric dipole transition rates]] | Analyzed | high | yes | no | [[#N2169\|View]] |
-| N2170 | [[Heisenberg and interaction pictures in perturbation calculations\|Heisenberg and interaction pictures in perturbation calculations]] | Analyzed | high | yes | yes | [[#N2170\|View]] |
-| N2171 | [[Light–matter coupling, absorption, and induced emission\|Light–matter coupling, absorption, and induced emission]] | Analyzed | high | no | no | [[#N2171\|View]] |
-| N2172 | [[Time-dependent transition rates and the golden rule\|Time-dependent transition rates and the golden rule]] | Analyzed | high | yes | yes | [[#N2172\|View]] |
+| N2168 | [[Degenerate perturbation theory and oscillator transitions\|Degenerate perturbation theory and oscillator transitions]] | Rewritten | high | yes | no | [[#N2168\|View]] |
+| N2169 | [[Einstein coefficients and electric dipole transition rates\|Einstein coefficients and electric dipole transition rates]] | Rewritten | high | yes | no | [[#N2169\|View]] |
+| N2170 | [[Heisenberg and interaction pictures in perturbation calculations\|Heisenberg and interaction pictures in perturbation calculations]] | Rewritten | high | yes | yes | [[#N2170\|View]] |
+| N2171 | [[Light–matter coupling, absorption, and induced emission\|Light–matter coupling, absorption, and induced emission]] | Rewritten | high | no | no | [[#N2171\|View]] |
+| N2172 | [[Time-dependent transition rates and the golden rule\|Time-dependent transition rates and the golden rule]] | Rewritten | high | yes | yes | [[#N2172\|View]] |
 
 ## Suggestions
 
@@ -157,6 +157,10 @@ A lecture transcript with course logistics, page references, and a physical-quan
 - [Simplify] In the degenerate section, give the closed-form mixing angle $\tan2\alpha=2V_{12}/(V_{11}-V_{22})$ and eigenvalues $\tfrac{V_{11}+V_{22}}2\pm\sqrt{(\tfrac{V_{11}-V_{22}}2)^2+V_{12}^2}$ instead of stopping at the condition $V_{\tilde1\tilde2}=0$.
 - [Graph] Plot the two eigenvalues of $\begin{pmatrix}\Delta/2&v\\v&-\Delta/2\end{pmatrix}$ versus $\Delta\in[-4v,4v]$ (avoided crossing), with the nondegenerate second-order result $\pm(\Delta/2+v^2/\Delta)$ overlaid, to show why the formula diverges as $\Delta\to0$ and how diagonalization fixes it.
 
+**Rewrite applied:** deleted course-logistics paragraphs and page references ("previous page", "bottom of the page"); new title "Degenerate perturbation theory and the time-evolution operator" with intro link to \[\[Heisenberg and interaction pictures in perturbation calculations\]\] for oscillator transitions; split into H2 "Degenerate perturbation theory" / "Time-dependent perturbations and the evolution operator" with H3 subsections (was H2 + H5); explained why the nondegenerate ratio fails; added closed-form mixing angle tan2α = 2V12/(V11−V22) and eigenvalues; added avoided-crossing worked example (exact vs second-order levels); added intuition on time ordering and the link to the Dyson series; TLDR and quantity table updated (Δ, v, E±).  
+**Skipped:** none  
+**New graphs:** 1 (Fig. 0a, avoided crossing: exact ±√(Δ²/4+v²), second-order ±(Δ/2+v²/Δ) and unperturbed ±Δ/2 for Δ∈[−4v,4v]; numbered 0a because the note's existing Fig. 1 comes later; checked in the JSXGraph harness) · **New animations:** 0
+
 ### N2169
 
 Note: [[Einstein coefficients and electric dipole transition rates|Einstein coefficients and electric dipole transition rates]]  
@@ -169,6 +173,10 @@ Correct core results (detailed balance $A=B$ per mode, $\langle0\vert\mathbf j_0
 - [Intuition] Explain that $A=B$ holds only for rates per single mode, and relate it to the standard Einstein relation $A_{21}/B_{21}=\hbar\omega^3/(\pi^2c^3)$ (with $B$ defined per spectral energy density per angular frequency) by counting the $\omega^2/(\pi^2c^3)$ modes per unit volume and frequency, so it does not appear to contradict 16.06.
 - [Simplify] The text says "the notes set $k_B=1$" while every formula keeps $k_B$; delete the remark. Also state once that this note uses Gaussian units (16.06 uses SI) and give the SI form of $dP/d\Omega$.
 - [Graph] Plot the dipole radiation patterns in polar form: $\sin^2\theta$ for $\Delta m=0$ and $(1+\cos^2\theta)/2$ for $\Delta m=\pm1$, $\theta\in[0,2\pi]$.
+
+**Rewrite applied:** removed exam and lecture remarks (midterm, February 12 lecture, "Yuri chooses exam problems", "notes repeat the derivation") and the "k_B = 1" remark; merged the two detailed-balance derivations into one (lower state 0, upper state n) with a list of the three processes and the argument that equilibrium requires spontaneous emission; added a section relating per-mode A = B to A21/B21 = ħω³/(π²c³) by mode counting; added a units callout (Gaussian here, SI in 16.06) and the SI form of dP/dΩ; added the (1+cos²θ)/2 pattern for Δm = ±1; split into H2/H3 sections; TLDR and quantity table updated (A21, B21, u(ω), ε0, θ).  
+**Skipped:** none  
+**New graphs:** 1 (Fig. 19a, polar dipole patterns sin²θ for Δm=0 and (1+cos²θ)/2 for Δm=±1 with z as dipole axis; checked in the JSXGraph harness) · **New animations:** 0
 
 ### N2170
 
@@ -184,6 +192,10 @@ A long, mostly correct lecture transcript (the driven-oscillator result $\langle
 - [Manim] Animate the sudden force step: the original Gaussian ground state sits off-centre in the shifted parabola $\tfrac12m\omega^2(x-x_0)^2$ and oscillates rigidly as a coherent state, with the overlap $\lvert c_0\rvert^2=e^{-m\omega x_0^2/(2\hbar)}$ displayed.
 - [Simplify] In the force-step section, give the closed forms instead of only defining the integrals: $\lvert c_n\rvert^2=e^{-\lvert\alpha\rvert^2}\lvert\alpha\rvert^{2n}/n!$ with $\lvert\alpha\rvert=\lvert x_0\rvert\sqrt{m\omega/2\hbar}$, so the return amplitude $\tilde c_0=\sum_n\lvert c_n\rvert^2e^{-i\omega_nt_0}$ sums to a closed expression.
 
+**Rewrite applied:** split into "Schrödinger, Heisenberg, and interaction pictures", "Driven oscillator examples", "Dyson series and time ordering", and "Further first-order examples"; moved Sakurai chapter 5, homework 5.28, Landau-Lifshitz and the handwritten-1/2 remark to the Source section; added closed forms for the force step (Poisson |c_n|², |c0|² = exp(−mωx0²/2ħ), coherent-state motion x0(1−cos ωt)) and the closed return amplitude c̃0 with |c̃0|² = exp[−4|α|² sin²(ωt0/2)] (checked against the first-order pulse result in the golden-rule note); added the classical/Ehrenfest check of ⟨x(t)⟩ and the resonance discussion (linear growth, failure of first order); intro list comparing the pictures; TLDR and table updated (α, E_n^pert, θ, c̃0).  
+**Skipped:** [Structure] order (1) pictures, (2) Dyson, (3) examples changed to pictures, driven-oscillator examples, Dyson series, further examples, so the series figure numbers stay in order (Fig. 2 before Fig. 3) and the first-order oscillator examples follow the coefficient equations they use.  
+**New graphs:** 1 (Fig. 2b, ⟨x⟩ in units F0/(mω0²) vs ω0t ∈ [0,60] for ω/ω0 = 0.5 and 0.95 with the beat envelope; time-axis label moved below the 60 tick after the harness check) · **New animations:** 1 (Fig. 2a, sudden force step: old and shifted parabola, Gaussian density oscillating rigidly between 0 and 2x0 with |c0|² ≈ 0.32 shown; ran to completion in the manim-web 0.3.24 harness, about 14 s)
+
 ### N2171
 
 Note: [[Light–matter coupling, absorption, and induced emission|Light–matter coupling, absorption, and induced emission]]  
@@ -198,6 +210,10 @@ The gauge-invariance and minimal-coupling algebra checks out, but the note is a 
 - [Structure] The "Induced emission" section stops after the Bose–Einstein occupation and the Boltzmann ratio without drawing the conclusion; add the detailed-balance step that requires spontaneous emission (or link to \[\[Einstein coefficients and electric dipole transition rates\]\]), and remove administrative lines such as "For the midterm, review…".
 - [Simplify] Under "Absorption of light", add the dipole approximation $e^{-i\signal{\mathbf k}\cdot\mechanical{\mathbf r}}\approx1$ and $\langle n|\mechanical{\widehat{\mathbf p}}|i\rangle=i\mechanical{m}\signal{\omega}_{ni}\langle n|\mechanical{\mathbf r}|i\rangle$ to connect $\mathbf j(-\signal{\mathbf k})$ with the familiar $\electric{q}\,\boldsymbol\epsilon\cdot\mechanical{\mathbf r}$ matrix element used in the Baym 12.1 example.
 
+**Rewrite applied:** units callout (SI Maxwell/four-vectors, Gaussian Hamiltonian and rates, table in SI); fixed the φ table description (cA⁰ in SI, A⁰ in Gaussian); replaced "SI normalization of the preceding page" with a reference to the SI four-vector in the same section (it was not another note); removed the midterm line and "the notes give"/"on this page" wording and the handwritten-sign remark; replaced the (2π)⁻³ statement by an explicit three-step derivation from |A|² through u and S to I(ω) that gives the stated Γ_abs (single discrete mode, incoherent band); added a dipole-approximation subsection (e^{−ik·r}≈1, ⟨n|p|i⟩ = imω_ni⟨n|r|i⟩) linking to the Baym 12.1 matrix element; completed the induced-emission argument (detailed balance needs spontaneous emission) with a link to the Einstein-coefficients note; headings H5 to H2/H3, linked the opening second-order section to the golden-rule note; TLDR and table updated (E, B, 𝓔 vectors, r, P_i, P_n, discrete A).  
+**Skipped:** none  
+**New graphs:** 0 · **New animations:** 0
+
 ### N2172
 
 Note: [[Time-dependent transition rates and the golden rule|Time-dependent transition rates and the golden rule]]  
@@ -211,3 +227,7 @@ All key formulas check out (sinc² kernel integral $2\pi t/\hbar$, box density o
 - [Example] After $d\Gamma/d\Omega=\mechanical{m}\signal{k}|\widetilde V|^2/(4\pi^2\hbar^3\mechanical{L}^3)$, finish the stated step: dividing by $j_{\mathrm{in}}$ gives the Born cross section $d\sigma/d\Omega=\mechanical{m}^2|\widetilde V(\signal{\mathbf k}'-\signal{\mathbf k})|^2/(4\pi^2\hbar^4)$, independent of $\mechanical{L}$; this shows why the box size drops out.
 - [Graph] Replace or supplement Figs. 4–5 with a native plot of $P(\Delta\energy{E},\mechanical{t})=4|\energy{V}|^2\sin^2(\Delta\energy{E}\,\mechanical{t}/2\hbar)/\Delta\energy{E}^2$ against $\Delta\energy{E}$ (units $\hbar=|\energy{V}|=1$, range $-10\le\Delta\energy{E}\le10$) for $\mechanical{t}=1,2,4$, showing peak height $\propto\mechanical{t}^2$ and width $\propto1/\mechanical{t}$.
 - [Manim] Animate the kernel $P/\mechanical{t}$ as $\mechanical{t}$ grows, with the shaded area fixed at $2\pi/\hbar$ while the peak narrows towards $(2\pi/\hbar)\delta(\Delta\energy{E})$, over a row of discrete final levels of spacing $\delta\energy{E}$; this shows both ends of the golden-rule time window directly.
+
+**Rewrite applied:** reordered: general first- and second-order amplitudes first, constant-coupling sine identity moved into the golden-rule derivation, the quadratic-drive sine-envelope fragment moved into "Harmonic perturbation" as an example linked to the interaction-picture note; removed "previous page", "February 9 discussion", handwritten remarks; merged the two golden-rule window paragraphs into one "Time window" paragraph before Fig. 6; added the regimes list, explanation of linear growth, the finished Born cross section dσ/dΩ = m²|Ṽ|²/(4π²ħ⁴) with why L³ cancels; cross-links to the force-pulse closed form and to the second-order slow-switch result; TLDR and table updated (ν±, P, Ṽ).  
+**Skipped:** [Graph] "replace" Figs. 4–5: kept both images and added the native plot as a supplement.  
+**New graphs:** 1 (Fig. 4a, P = 4 sin²(ΔE t/2)/ΔE² for t = 1, 2, 4 on ΔE ∈ [−10,10] with the 4/ΔE² envelope; checked in the JSXGraph harness, envelope label moved next to the curve) · **New animations:** 1 (Fig. 6a, kernel P/t for t from 0.3 to 8 over discrete levels of spacing 2 and a slow factor bump, with phase labels "too short", "golden-rule window", "too long"; area kept at 2π by construction (not shaded, to avoid a per-frame area rebuild); ran to completion in the harness, about 18 s)

@@ -3,13 +3,16 @@ title: "Degenerate Fermi gases and the Sommerfeld expansion"
 ---
 
 > [!TLDR]
-> Compute zero-temperature Fermi-gas properties and finite-temperature corrections, including the ultrarelativistic limit.
+> At zero temperature, fermions fill all momentum states up to the Fermi momentum, which gives the Fermi energy, a mean energy of $\tfrac35\energy{E}_{\mathrm F}$ per particle, and a degeneracy pressure. The Sommerfeld expansion gives the small corrections in $(\thermal{k}_{\mathrm B}\thermal{T}/\energy{E}_{\mathrm F})^2$ and a heat capacity linear in $\thermal{T}$.
 
 ## Worked lecture material
 
+> [!note]
+> Source notes. This note corrects several slips in the handwritten lecture notes: a square in place of the cube in the ball volume, a missing $\energy{E}_{\mathrm F}$ in a short pressure box, two primes in place of $f'''$ in the quartic Sommerfeld term, and a wrong power in the centimeter-based nuclear density. The lecture writes $z$ for the integration variable $x=\thermal{\beta}(\energy{\epsilon}-\energy{\mu})$. The lecture follows Pathria (chapter 8 and the appendix integral table), Feynman's lectures, and Landau and Lifshitz for the Sommerfeld expansion.
+
 ##### Degenerate Fermi gas at zero temperature
 
-The notes cite Pathria chapter 8 and Feynman page 34. At $\thermal{T}=0$ the occupation is a step at $\energy{E}=\energy{\mu}=\energy{E}_{\mathrm F}$ in the continuum description. One sketch shows paired spin occupations in the filled levels, and the notes stress that the Fermi energy is an energy scale. With spin degeneracy $g=2s+1$, the occupied momentum states fill the ball of radius $\mechanical{p}_{\mathrm F}$.
+At $\thermal{T}=0$, the occupation is a step at $\energy{E}=\energy{\mu}=\energy{E}_{\mathrm F}$ in the continuum description. Because of the exclusion principle, each one-particle state holds at most one fermion. The ground state therefore fills the states from the bottom up, with $g$ spin states per momentum state. The Fermi energy is the energy of the last filled state, and it sets the energy scale of the gas. With spin degeneracy $g=2s+1$, the occupied momentum states fill the ball of radius $\mechanical{p}_{\mathrm F}$:
 
 $$
 N=\frac{g\mechanical{V}}{(2\pi\energy{\hbar})^3}
@@ -17,7 +20,7 @@ N=\frac{g\mechanical{V}}{(2\pi\energy{\hbar})^3}
 =\frac{g\mechanical{V}}{(2\pi\energy{\hbar})^3}\frac{4\pi}{3}\mechanical{p}_{\mathrm F}^3.
 $$
 
-The note “Next: $T\ne0$” appears before this integral, but the step function and resulting boxed values use $\thermal{T}=0$. The handwritten volume also has an apparent square where the ball volume requires a cube. Solving for the Fermi momentum and energy gives
+Solve for the Fermi momentum and energy:
 
 $$
 \mechanical{p}_{\mathrm F}=\energy{\hbar}\left(\frac{6\pi^2n}{g}\right)^{1/3},
@@ -36,7 +39,7 @@ $$
 =\frac35N\energy{E}_{\mathrm F}.
 $$
 
-Thus the mean energy per particle is $3\energy{E}_{\mathrm F}/5$. The nonrelativistic relation $\mechanical{P}\mechanical{V}=\tfrac23\langle\energy{E}\rangle$ then yields the Fermi degeneracy pressure,
+Thus the mean energy per particle is $3\energy{E}_{\mathrm F}/5$. It is not zero even at $\thermal{T}=0$, because the exclusion principle forces most particles into states with large momentum. The nonrelativistic relation $\mechanical{P}\mechanical{V}=\tfrac23\langle\energy{E}\rangle$ then yields the Fermi degeneracy pressure,
 
 $$
 \mechanical{P}=\frac25n\energy{E}_{\mathrm F}
@@ -44,13 +47,15 @@ $$
 \left(\frac{6\pi^2}{g}\right)^{2/3}n^{5/3}.
 $$
 
-The short handwritten intermediate pressure box omits $\energy{E}_{\mathrm F}$, which is present in the expanded expression. **Exercise.** Repeat the counting and thermodynamic calculation for $\energy{\epsilon}=\mechanical{c}|\mechanical{\vec p}|$ in the ultrarelativistic case.
+This pressure exists at $\thermal{T}=0$. It supports white dwarfs against gravity.
 
-**Exercise.** Check the nonrelativistic degeneracy-pressure formula for electrons in a neutron star. The notebook says to use the ultrarelativistic expression instead and anticipates a density exponent of $4/3$ in place of $5/3$.
+**Exercise.** Repeat the counting and thermodynamic calculation for $\energy{\epsilon}=\signal{c}|\mechanical{\vec p}|$ in the ultrarelativistic case. The result is in the section [[#Ultrarelativistic degenerate Fermi gas]].
+
+**Exercise.** Check whether the nonrelativistic degeneracy-pressure formula applies to the electrons in a compact star. At high density, $\mechanical{p}_{\mathrm F}\gtrsim\mechanical{m}\signal{c}$, so you must use the ultrarelativistic expression. The density exponent then changes from $5/3$ to $4/3$. For the full relativistic treatment, see [[07.09 Further Study - Relativistic Fermi Gas]].
 
 ##### Fermi gas at nonzero temperature
 
-The sketch shows the Fermi occupation smoothed around $\energy{\mu}$. For the particle count, use
+At a small nonzero temperature, the step becomes smooth over an energy range of a few $\thermal{k}_{\mathrm B}\thermal{T}$ around $\energy{\mu}$. Only particles in this thin shell can be excited. This is why the corrections are small. For the particle count, use
 
 $$
 N=\frac{g\mechanical{V}(2\mechanical{m})^{3/2}}{4\pi^2\energy{\hbar}^3}
@@ -63,7 +68,7 @@ $$
 I=\int_0^\infty\frac{f(\energy{\epsilon})}{e^{\thermal{\beta}(\energy{\epsilon}-\energy{\mu})}+1}\,d\energy{\epsilon},
 $$
 
-with $f(\energy{\epsilon})=\sqrt{\energy{\epsilon}}$ or $\energy{\epsilon}^{3/2}$, respectively. The page mentions the polylogarithm. For the low-temperature expansion, set $x=\thermal{\beta}(\energy{\epsilon}-\energy{\mu})$, written $z$ in the notebook. Then $d\energy{\epsilon}=\thermal{k}_{\mathrm B}\thermal{T}\,dx$ and $\energy{\epsilon}=\energy{\mu}+\thermal{k}_{\mathrm B}\thermal{T}x$. Split the integral at $x=0$ and reflect the negative part to positive $x$.
+with $f(\energy{\epsilon})=\sqrt{\energy{\epsilon}}$ or $\energy{\epsilon}^{3/2}$, respectively. In closed form, these integrals are polylogarithms. For the low-temperature expansion, set $x=\thermal{\beta}(\energy{\epsilon}-\energy{\mu})$. Then $d\energy{\epsilon}=\thermal{k}_{\mathrm B}\thermal{T}\,dx$ and $\energy{\epsilon}=\energy{\mu}+\thermal{k}_{\mathrm B}\thermal{T}x$. Split the integral at $x=0$ and reflect the negative part to positive $x$.
 
 $$
 \begin{aligned}
@@ -77,11 +82,13 @@ I
 \end{aligned}
 $$
 
-The signs in the arguments of $f$ differ on the two sides. The identity used on the next page is $(e^{-x}+1)^{-1}=1-(e^x+1)^{-1}$.
+The signs in the arguments of $f$ differ on the two sides. The next step uses the identity $(e^{-x}+1)^{-1}=1-(e^x+1)^{-1}$.
 
 ##### Sommerfeld expansion
 
-The sketch overlays the zero-temperature step and the rounded finite-temperature Fermi distribution. For $\energy{\mu}>0$, use the identity from the previous page to split $I$ into three integrals.
+**Idea.** Write the smooth Fermi function as the zero-temperature step plus a small correction. The correction is antisymmetric about $\energy{\mu}$: it removes particles just below $\energy{\mu}$ and adds them just above. For a constant $f$, the two parts cancel exactly. Only the slope and the odd derivatives of $f$ give a net result. For the full treatment, see [[07.03.03 Sommerfeld Expansion]].
+
+For $\energy{\mu}>0$, use the identity above to split $I$ into three integrals.
 
 $$
 \begin{aligned}
@@ -103,24 +110,24 @@ I=\int_0^{\energy{\mu}}f(\energy{\epsilon})\,d\energy{\epsilon}
 +O((\thermal{k}_{\mathrm B}\thermal{T})^6).
 $$
 
-The handwritten quartic term shows two primes. The cubic Taylor term of the difference requires $f'''$. The references listed are Landau page 155 and the integral table in Pathria's appendix.
+The coefficients come from $\int_0^\infty x\,dx/(e^x+1)=\pi^2/12$ and $\int_0^\infty x^3\,dx/(e^x+1)=7\pi^4/120$.
 
-The notes apply the formula first to particle count, taking $f(\energy{\epsilon})=\sqrt{\energy{\epsilon}}$. Its integral becomes
+Apply the formula first to the particle count, with $f(\energy{\epsilon})=\sqrt{\energy{\epsilon}}$ and $f'(\energy{\mu})=\tfrac12\energy{\mu}^{-1/2}$. The integral becomes
 
 $$
 I=\frac23\energy{\mu}^{3/2}
 \left[1+\frac{\pi^2}{8}\left(\frac{\thermal{k}_{\mathrm B}\thermal{T}}{\energy{\mu}}\right)^2+\cdots\right].
 $$
 
-Multiply by $g\mechanical{V}(2\mechanical{m})^{3/2}/(4\pi^2\energy{\hbar}^3)$ to recover $N$. The page points next to expansions for energy and pressure.
+Multiply by $g\mechanical{V}(2\mechanical{m})^{3/2}/(4\pi^2\energy{\hbar}^3)$ to recover $N$.
 
-At fixed $N$ and $\mechanical{V}$, invert the low-temperature particle-count expression. To quadratic order, replace $\energy{\mu}$ in the correction by its leading value $\energy{E}_{\mathrm F}$. With $t=\thermal{k}_{\mathrm B}\thermal{T}/\energy{E}_{\mathrm F}$,
+At fixed $N$ and $\mechanical{V}$, the left side is fixed and equal to its zero-temperature value $\tfrac23\energy{E}_{\mathrm F}^{3/2}$ times the same prefactor. Thus $\energy{\mu}^{3/2}[1+(\pi^2/8)(\thermal{k}_{\mathrm B}\thermal{T}/\energy{\mu})^2]=\energy{E}_{\mathrm F}^{3/2}$. To quadratic order, replace $\energy{\mu}$ in the correction by its leading value $\energy{E}_{\mathrm F}$. With $t=\thermal{k}_{\mathrm B}\thermal{T}/\energy{E}_{\mathrm F}$,
 
 $$
 \energy{\mu}=\energy{E}_{\mathrm F}\left[1-\frac{\pi^2}{12}t^2+O(t^4)\right].
 $$
 
-The prefactor $\energy{E}_{\mathrm F}=\frac{\energy{\hbar}^2}{2\mechanical{m}}(6\pi^2n/g)^{2/3}$ depends on density. For the energy integral take $f(\energy{\epsilon})=\energy{\epsilon}^{3/2}$.
+The chemical potential decreases slightly as the temperature rises. The prefactor $\energy{E}_{\mathrm F}=\frac{\energy{\hbar}^2}{2\mechanical{m}}(6\pi^2n/g)^{2/3}$ depends on density. For details, see [[07.03.04 Chemical Potential at Low Temperature]]. For the energy integral, take $f(\energy{\epsilon})=\energy{\epsilon}^{3/2}$.
 
 $$
 \begin{aligned}
@@ -148,15 +155,15 @@ $$
 \left[1+\frac{5\pi^2}{12}t^2+O(t^4)\right].
 $$
 
-The notebook gives $\thermal{k}_{\mathrm B}\thermal{T}\approx0.024\;\unit{eV}$ at room temperature (at $300\;\unit{K}$ the value is $0.0259\;\unit{eV}$, as used under Metals) and asks for the Fermi energy of copper. At fixed $N,\mechanical{V}$, differentiating the energy yields
+At fixed $N,\mechanical{V}$, differentiate the energy with respect to $\thermal{T}$:
 
 $$
 \thermal{C}_V=N\thermal{k}_{\mathrm B}\left[\frac{\pi^2}{2}t+O(t^3)\right],
 $$
 
-so the low-temperature electronic heat capacity is linear in temperature.
+so the low-temperature electronic heat capacity is linear in temperature. A simple picture explains this result. Only the fraction $\sim\thermal{k}_{\mathrm B}\thermal{T}/\energy{E}_{\mathrm F}$ of the electrons near the Fermi surface can absorb thermal energy, and each of them absorbs about $\thermal{k}_{\mathrm B}\thermal{T}$. The thermal energy is then $\sim N(\thermal{k}_{\mathrm B}\thermal{T})^2/\energy{E}_{\mathrm F}$, and its derivative is linear in $\thermal{T}$. The classical value $\tfrac32N\thermal{k}_{\mathrm B}$ is much larger.
 
-Let $t=\thermal{k}_{\mathrm B}\thermal{T}/\energy{E}_{\mathrm F}$ as on the preceding page. The low-temperature Helmholtz free energy and entropy are
+With the same $t=\thermal{k}_{\mathrm B}\thermal{T}/\energy{E}_{\mathrm F}$, the low-temperature Helmholtz free energy and entropy are
 
 $$
 \begin{aligned}
@@ -170,7 +177,7 @@ $$
 
 ##### Metals
 
-At room temperature $\thermal{T}\approx300\;\unit{K}$ and $\thermal{k}_{\mathrm B}\thermal{T}\approx0.026\;\unit{eV}$. The notebook describes a Fermi energy of a few electronvolts as typical and gives the following values, with a reference to Pathria page 209.
+At room temperature, $\thermal{T}\approx300\;\unit{K}$ and $\thermal{k}_{\mathrm B}\thermal{T}\approx0.026\;\unit{eV}$. The conduction electrons in a metal have Fermi energies of a few electronvolts. Pathria gives these values:
 
 | Metal | Fermi energy |
 | --- | --- |
@@ -181,21 +188,21 @@ At room temperature $\thermal{T}\approx300\;\unit{K}$ and $\thermal{k}_{\mathrm 
 | Iron (Fe) | $11.1\;\unit{eV}$ |
 | Aluminum (Al) | $11.7\;\unit{eV}$ |
 
-The gold symbol is overwritten in the handwriting. For copper, $(\thermal{k}_{\mathrm B}\thermal{T}/\energy{E}_{\mathrm F})^2\approx1.38\times10^{-5}$, so the zero-temperature result is a good approximation for quantities with this leading relative correction.
+**Example: copper.** With $\energy{E}_{\mathrm F}=7.00\;\unit{eV}$, $t=0.026/7.00\approx3.7\times10^{-3}$ and $t^2\approx1.38\times10^{-5}$. The energy and the pressure therefore differ from their zero-temperature values by about $10^{-5}$, and the electron gas in a metal at room temperature is strongly degenerate. The electronic heat capacity is $\thermal{C}_V\approx(\pi^2/2)t\,N\thermal{k}_{\mathrm B}\approx0.018\,N\thermal{k}_{\mathrm B}$, about one percent of the classical value $\tfrac32N\thermal{k}_{\mathrm B}$.
 
 ##### White dwarfs
 
-A solar mass corresponds to about $10^{57}$ nucleons. For the example, the notebook takes a temperature of order $10^4\;\unit{K}$ from luminosity and an electron density of order $10^{36}\;\unit{m^{-3}}$. The thermal energy is of order $\unit{eV}$. The exercise estimates $\energy{E}_{\mathrm F}\approx3\times10^5\;\unit{eV}=0.3\;\unit{MeV}$, so the ratio $\thermal{k}_{\mathrm B}\thermal{T}/\energy{E}_{\mathrm F}$ is very small, written as order $10^{-5}$. Sirius B is named as a white dwarf example. A margin comment asks what changes when the electrons cannot be treated as a free Fermi gas.
+A solar mass corresponds to about $10^{57}$ nucleons. For a white dwarf, take a temperature of order $10^4\;\unit{K}$, estimated from the luminosity, and an electron density of order $10^{36}\;\unit{m^{-3}}$. The thermal energy is of order $1\;\unit{eV}$. The Fermi energy is $\energy{E}_{\mathrm F}\approx3\times10^5\;\unit{eV}=0.3\;\unit{MeV}$, so the ratio $\thermal{k}_{\mathrm B}\thermal{T}/\energy{E}_{\mathrm F}$ is of order $10^{-5}$. Thus a hot star is a cold Fermi gas. Because $\energy{E}_{\mathrm F}$ is comparable with the electron rest energy $0.511\;\unit{MeV}$, relativistic corrections are necessary. Sirius B is an example, see [[07.01 Sirius B - Degenerate Electrons]]. An open question is what changes when the electrons cannot be treated as a free Fermi gas.
 
 ##### Neutron stars
 
-The notes mention Chandrasekhar and use $e^-+p^+\to n^0$ as shorthand for electron capture. Neutrons are fermions and contribute degeneracy pressure. The page gives $\thermal{k}_{\mathrm B}\thermal{T}\approx1\;\unit{MeV}$, a nuclear-scale number density of order one nucleon per cubic femtometer, and $\energy{E}_{\mathrm F}\sim30$–$100\;\unit{MeV}$. Since $1\;\unit{fm}=10^{-13}\;\unit{cm}$, one nucleon per cubic femtometer corresponds to $10^{39}\;\unit{cm^{-3}}$. The handwritten power in the centimeter-based density differs from this conversion.
+Above the Chandrasekhar mass, electron degeneracy pressure cannot support the star. The electrons are then captured by protons, $e^-+p^+\to n^0$. Neutrons are fermions, and they contribute degeneracy pressure. Take $\thermal{k}_{\mathrm B}\thermal{T}\approx1\;\unit{MeV}$ and a nuclear-scale number density of order one nucleon per cubic femtometer. Then $\energy{E}_{\mathrm F}\sim30$–$100\;\unit{MeV}$. Since $1\;\unit{fm}=10^{-13}\;\unit{cm}$, one nucleon per cubic femtometer corresponds to $10^{39}\;\unit{cm^{-3}}$.
 
-The source gives a mass of order $1.2$–$2$ solar masses and a radius of about $10\;\unit{km}$. A separate line appears to give $\thermal{k}_{\mathrm B}\thermal{T}\sim10$–$10{,}000\;\unit{MeV}$ without specifying the conditions, alongside the earlier $1\;\unit{MeV}$ estimate. The notes emphasize that neutrons interact strongly.
+A neutron star has a mass of order $1.2$–$2$ solar masses and a radius of about $10\;\unit{km}$. The free-gas model is only a first estimate, because neutrons interact strongly.
 
 ##### Nuclei
 
-The notebook again takes $\thermal{k}_{\mathrm B}\thermal{T}\sim1\;\unit{MeV}$ and a nuclear-scale density, with $\energy{E}_{\mathrm F}\sim30\;\unit{MeV}$. It gives a rough range $10^{-2}$ to $10^{-4}$ for $(\thermal{k}_{\mathrm B}\thermal{T}/\energy{E}_{\mathrm F})^2$.
+For nucleons in a nucleus, take $\thermal{k}_{\mathrm B}\thermal{T}\sim1\;\unit{MeV}$ and a nuclear-scale density, with $\energy{E}_{\mathrm F}\sim30\;\unit{MeV}$. Then $(\thermal{k}_{\mathrm B}\thermal{T}/\energy{E}_{\mathrm F})^2$ is roughly in the range $10^{-2}$ to $10^{-4}$, and the nucleons also form a degenerate Fermi gas.
 
 ##### Ultrarelativistic degenerate Fermi gas
 
@@ -203,21 +210,28 @@ The nonrelativistic kinetic energy is $\mechanical{p}^2/(2\mechanical{m})$. In t
 
 $$
 \energy{\epsilon}(\mechanical{\vec p})
-=\sqrt{\mechanical{p}^2\mechanical{c}^2+\mechanical{m}^2\mechanical{c}^4}
-\approx\mechanical{c}|\mechanical{\vec p}|
+=\sqrt{\mechanical{p}^2\signal{c}^2+\mechanical{m}^2\signal{c}^4}
+\approx\signal{c}|\mechanical{\vec p}|
 $$
 
-when the rest-energy term is negligible. The phase-space state count is unchanged. At zero temperature, the momentum cutoff is $\energy{E}_{\mathrm F}/\mechanical{c}$, so
+when the rest-energy term is negligible, $\mechanical{p}\gg\mechanical{m}\signal{c}$. The phase-space state count is unchanged. At zero temperature, the momentum cutoff is $\energy{E}_{\mathrm F}/\signal{c}$, so
 
 $$
 N=\frac{g\mechanical{V}}{6\pi^2\energy{\hbar}^3}
-\left(\frac{\energy{E}_{\mathrm F}}{\mechanical{c}}\right)^3,\qquad
+\left(\frac{\energy{E}_{\mathrm F}}{\signal{c}}\right)^3,\qquad
 \energy{E}_{\mathrm F}
-=\energy{\hbar}\mechanical{c}\left(\frac{6\pi^2}{g}\right)^{1/3}
+=\energy{\hbar}\signal{c}\left(\frac{6\pi^2}{g}\right)^{1/3}
 \left(\frac{N}{\mechanical{V}}\right)^{1/3}.
 $$
 
-The mass drops out. Integrating $\mechanical{c}\mechanical{p}$ over the occupied ball gives $\langle\energy{E}\rangle=\tfrac34N\energy{E}_{\mathrm F}$. The nonrelativistic factor was $3/5$.
+The mass drops out. Integrate $\signal{c}\mechanical{p}$ over the occupied ball. Because the state count grows as $\mechanical{p}^2$, the mean of $\mechanical{p}$ is $\int_0^{\mechanical{p}_{\mathrm F}}\mechanical{p}^3\,d\mechanical{p}/\int_0^{\mechanical{p}_{\mathrm F}}\mechanical{p}^2\,d\mechanical{p}=\tfrac34\mechanical{p}_{\mathrm F}$, so $\langle\energy{E}\rangle=\tfrac34N\energy{E}_{\mathrm F}$. The nonrelativistic factor was $3/5$. With $\mechanical{P}\mechanical{V}=\tfrac13\langle\energy{E}\rangle$, the pressure is
+
+$$
+\mechanical{P}=\frac14n\energy{E}_{\mathrm F}
+=\frac14\energy{\hbar}\signal{c}\left(\frac{6\pi^2}{g}\right)^{1/3}n^{4/3}.
+$$
+
+The pressure grows only as $n^{4/3}$ instead of $n^{5/3}$. This weaker growth is the origin of the Chandrasekhar mass limit, see [[07.09 Further Study - Relativistic Fermi Gas]].
 
 ## Source
 
@@ -233,7 +247,7 @@ Kyle Kabasares, *Thermodynamics and Statistical Mechanics (Chem 232A - Physics 2
 | $\thermal{k}_{\mathrm B}$ | $\unit{J\,K^{-1}}$ | Boltzmann constant | Relates absolute temperature to a microscopic energy scale. |
 | $\thermal{T}$ | $\unit{K}$ | Absolute temperature | Temperature of the system or reservoir. |
 | $\thermal{S}$ | $\unit{J\,K^{-1}}$ | Entropy | State function whose change along a reversible path is the integral of reversible heat divided by temperature. |
-| $\mechanical{\vec p}$ | $\unit{kg\,m\,s^{-1}}$ | Momentum | Particle momentum, which changes sign under time reversal. |
+| $\mechanical{\vec p}$ | $\unit{kg\,m\,s^{-1}}$ | Momentum | Momentum of one particle. |
 | $\mechanical{V}$ | $\unit{m^3}$ | Volume | Spatial extent of a simple system. |
 | $\mechanical{P}$ | $\unit{Pa}$ | Pressure | Force per unit area of the gas, including the degeneracy pressure. |
 | $\thermal{C}_V$ | $\unit{J\,K^{-1}}$ | Heat capacity at constant volume | Temperature derivative of internal energy at fixed volume and composition. |
@@ -242,8 +256,11 @@ Kyle Kabasares, *Thermodynamics and Statistical Mechanics (Chem 232A - Physics 2
 | $\energy{F}$, $\energy{A}$ | $\unit{J}$ | Helmholtz free energy | Canonical thermodynamic potential obtained from the partition function. |
 | $n$ | $\unit{m^{-3}}$ | Number density | Particle count per unit volume. |
 | $\energy{\mu}$ | $\unit{J}$ per particle | Chemical potential | Intensive energy variable conjugate to particle number. |
-| $\mechanical{c}$ | $\unit{m\,s^{-1}}$ | Speed of light | Propagation speed in the photon spectrum formula. |
+| $\signal{c}$ | $\unit{m\,s^{-1}}$ | Speed of light | Constant in the relativistic dispersion. |
 | $\energy{\Omega}$ | $\unit{J}$ | Grand potential | Legendre transform of Helmholtz free energy with respect to particle number. |
 | $\energy{E}_{\mathrm F}$ | $\unit{J}$ or $\unit{eV}$ | Fermi energy | Zero-temperature energy at the edge of the filled one-particle states. |
 | $g$ | 1 | Spin degeneracy | Number of spin states per momentum state, $g=2s+1$. |
 | $\mechanical{p}_{\mathrm F}$ | $\unit{kg\,m\,s^{-1}}$ | Fermi momentum | Momentum magnitude at the boundary of the occupied states at zero temperature. |
+| $\energy{\epsilon}$ | $\unit{J}$ | One-particle energy | Energy of one fermion as a function of its momentum. |
+| $I$ | — | Fermi integral | Integral of $f(\energy{\epsilon})$ times the Fermi function. Its unit depends on $f$. |
+| $t$ | 1 | Reduced temperature | Ratio $\thermal{k}_{\mathrm B}\thermal{T}/\energy{E}_{\mathrm F}$. |

@@ -34,7 +34,7 @@ The review found 20 possible errors or notation conflicts. 20 of them are verifi
 
 ## Tracking table
 
-Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
+Legend: **Status** is Rewritten when the suggestions were applied to the note. **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
 
 | ID | Note | Status | Priority | Graph | Manim | Suggestions |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -44,9 +44,9 @@ Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and *
 | N3664 | [[11.01.01 Past Experiments on the One-Way Propagation of Light\|11.01.01 Past Experiments on the One-Way Propagation of Light]] | Analyzed | medium | no | yes | [[#N3664\|View]] |
 | N3665 | [[11.02 True Relative Velocity of Light - The Prediction\|11.02 True Relative Velocity of Light - The Prediction]] | Analyzed | low | no | no | [[#N3665\|View]] |
 | N3666 | [[11.03 The True Relative Velocity of Light - A Prelude to a Test\|11.03 The True Relative Velocity of Light - A Prelude to a Test]] | Analyzed | medium | no | yes | [[#N3666\|View]] |
-| N3667 | [[11.03.01 The Propagation of Light in a Moving Frame\|11.03.01 The Propagation of Light in a Moving Frame]] | Analyzed | high | no | yes | [[#N3667\|View]] |
+| N3667 | [[11.03.01 The Propagation of Light in a Moving Frame\|11.03.01 The Propagation of Light in a Moving Frame]] | Rewritten | high | no | yes | [[#N3667\|View]] |
 | N3668 | [[11.03.02 A Simple Demonstration of the Conflict Between the PoR and the Light Hypothesis\|11.03.02 A Simple Demonstration of the Conflict Between the PoR and the Light Hypothesis]] | Analyzed | medium | no | no | [[#N3668\|View]] |
-| N3669 | [[11.04 The Experiment on the One-Way Relative Velocity of Light\|11.04 The Experiment on the One-Way Relative Velocity of Light]] | Analyzed | high | no | yes | [[#N3669\|View]] |
+| N3669 | [[11.04 The Experiment on the One-Way Relative Velocity of Light\|11.04 The Experiment on the One-Way Relative Velocity of Light]] | Rewritten | high | no | yes | [[#N3669\|View]] |
 | N3670 | [[11.05 Motional Time Dilation - The Predictions\|11.05 Motional Time Dilation - The Predictions]] | Analyzed | low | no | no | [[#N3670\|View]] |
 | N3671 | [[11.06 Cosmic Relativity and Clock Synchronisation\|11.06 Cosmic Relativity and Clock Synchronisation]] | Analyzed | low | no | no | [[#N3671\|View]] |
 | N3672 | [[11.07 Experimental Tests of Time Dilation - Atomic Clocks\|11.07 Experimental Tests of Time Dilation - Atomic Clocks]] | Analyzed | medium | yes | no | [[#N3672\|View]] |
@@ -137,6 +137,10 @@ The straight-path GT/LT comparison (11.3)–(11.7) is correct, but the loop anal
 - [Structure] Instead of four note boxes on retained source errors (missing $\signal{\gamma}$, row a times, $2\mechanical{l}+2\mechanical{h}$, $\mechanical{c}$ vs $\mechanical{c}_w$), give the corrected table once and mention the source discrepancies in a single note.
 - [Manim] Animate the tabulated rectangular loop (points A, b, c, d, a, B) moving at $\mechanical{v}$ in frame O with the light front, labelling the O-frame times of each corner, to show segment-by-segment cancellation.
 
+**Rewrite applied:** replaced the source loop table and the four separate note boxes on retained source errors (missing gamma, row a times, 2l+2h, c vs c_w) with one corrected first-order table (apparatus position, O time = GT time, LT time for light) calculated segment by segment, a paragraph that explains the cancellation, and one consolidated note on the source discrepancies; kept the existing correctness note on (11.8)-(11.10); updated the TLDR  
+**Skipped:** none  
+**New graphs:** 0 · **New animations:** 1 (Fig. 11.2a, the rectangular loop A, b, c, d, a, B moving right at v = 0.2c in frame O with the light pulse and its traced path, and the O-frame time of each leg listed as it ends, ending with the first-order cancellation; about 13 s; checked in the manim-web harness: a VGroup Shift/updater did not move the apparatus, so each part now follows the tracker with its own moveTo updater. Not checked in Obsidian itself)
+
 ### N3668
 
 Note: [[11.03.02 A Simple Demonstration of the Conflict Between the PoR and the Light Hypothesis|11.03.02 A Simple Demonstration of the Conflict Between the PoR and the Light Hypothesis]]  
@@ -158,6 +162,10 @@ Detailed description of the sound and light loop experiments with well-recreated
 - [Correctness] The sound-test check is consistent ($\mechanical{T}\mechanical{v}/\mechanical{c}_s=26\,\unit{ms}/343\approx76\,\unit{\mu s}$ per m/s versus a plotted slope of $80\,\unit{\mu s}$ per m/s), which confirms that the "$5\,\unit{ms}$" precision must be $5\,\unit{\mu s}$; correct it rather than retaining it in a note box.
 - [Simplify] Replace the note box on $3.3\times10^{-7}\,\unit{ns}$ by the correct value $\delta T=3.3\times10^{-8}\,\unit{ns}=33\,\unit{as}$ at $1\,\unit{m/s}$.
 - [Manim] Animate the light loop with fixed mirrors and a moving detector/beam splitter: two counter-propagating pulses, the detector advancing during transit, and the resulting path-length difference, to show where the measured phase comes from.
+
+**Rewrite applied:** corrected deltaT to 3.3e-8 ns = 33 as in the text and rewrote the note box (source printed 3.3e-7 ns); TLDR now says that standard relativity predicts the same slope because the mirrors are lab-fixed; new subsection "Where the light signal comes from" with the lab-frame derivation t- = L/(c-v), t+ = L/(c+v), t- - t+ ~ 2Lv/c^2, comparison with the source's Galilean 2Tv/c, and a worked example at 0.15 m/s (1.0e-17 s, 3 nm path difference, 0.03 rad at 633 nm, about 50 mV, which agrees with Fig. 11.5(b)); manim animation of the fixed-mirror loop with the moving beam splitter/detector and two counter-propagating pulses; Fig. 11.5(b) caption clarified about the source's panel "c" label; former checks paragraph kept under "Further checks"  
+**Skipped:** none  
+**New graphs:** 0 · **New animations:** 1 (Fig. 11.5(c)); checked in headless Chrome with manim-web 0.3.24 (runs, final frame correct), not checked in Obsidian
 
 ### N3670
 

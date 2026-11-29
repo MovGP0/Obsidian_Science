@@ -19,7 +19,7 @@ The review found 5 possible errors or notation conflicts. 5 of them are verified
 
 ## Tracking table
 
-Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
+Legend: **Status** is Rewritten when the suggestions were applied to the note. **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
 
 | ID | Note | Status | Priority | Graph | Manim | Suggestions |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -60,7 +60,7 @@ Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and *
 | N1451 | [[07.10 Summary\|07.10 Summary]] | Analyzed | low | no | no | [[#N1451\|View]] |
 | N1452 | [[07.99 Exercises\|07.99 Exercises]] | Analyzed | low | no | no | [[#N1452\|View]] |
 | N1453 | [[07.01 Sirius B - Degenerate Electrons\|99 Exercises/07.01 Sirius B - Degenerate Electrons]] | Analyzed | low | no | no | [[#N1453\|View]] |
-| N1454 | [[Degenerate Fermi gases and the Sommerfeld expansion\|Degenerate Fermi gases and the Sommerfeld expansion]] | Analyzed | high | no | no | [[#N1454\|View]] |
+| N1454 | [[Degenerate Fermi gases and the Sommerfeld expansion\|Degenerate Fermi gases and the Sommerfeld expansion]] | Rewritten | high | no | no | [[#N1454\|View]] |
 
 ## Suggestions
 
@@ -433,3 +433,7 @@ The derivations are correct (the Sommerfeld cancellation of even terms, the $\pi
 - [Correctness] Room-temperature thermal energy is given as $0.024\,\mathrm{eV}$ in "Sommerfeld expansion" and as $0.026\,\mathrm{eV}$ in "Metals". At 300 K, $k_BT=0.0259\,\mathrm{eV}$; mark the first as the notebook's rounding or correct it.
 - [Simplify] Collect the transcription remarks ("handwritten volume has an apparent square", "short handwritten box omits", "gold symbol is overwritten", "handwritten power ... differs", "written $z$ in the notebook") in one source-notes callout so that the physics reads continuously.
 - [Links] Link the material to the chapter notes that treat it fully: \[\[07.03.03 Sommerfeld Expansion\]\], \[\[07.03.04 Chemical Potential at Low Temperature\]\], \[\[07.09 Further Study - Relativistic Fermi Gas\]\], and \[\[07.01 Sirius B - Degenerate Electrons\]\] for the white-dwarf estimate. Also use ${\signal{c}}$ for the speed of light instead of ${\mechanical{c}}$.
+
+**Rewrite applied:** collected the transcription remarks (ball-volume square, missing E_F in pressure box, f'' vs f''', centimetre density power, z naming, page references) in one source-notes callout and removed the rest (gold symbol, "Next: T≠0", unclear 10–10,000 MeV line, margin comments); linked \[\[07.03.03 Sommerfeld Expansion\]\], \[\[07.03.04 Chemical Potential at Low Temperature\]\], \[\[07.09 Further Study - Relativistic Fermi Gas\]\], \[\[07.01 Sirius B - Degenerate Electrons\]\]; c now \signal{c}; added intuition (exclusion principle and nonzero E at T = 0, antisymmetric-correction idea of the Sommerfeld expansion with the two moment integrals, why C_V is linear in T, copper worked example t² ≈ 1.4×10⁻⁵ and C_V ≈ 0.018 Nk_B, white dwarf as a cold Fermi gas with relativistic caveat, neutron-star and nucleus estimates rephrased); added the ultrarelativistic pressure P = n E_F/4 ∝ n^(4/3) and its link to the Chandrasekhar limit; updated TLDR and quantity table (ε, I, t)  
+**Skipped:** none  
+**New graphs:** 0 · **New animations:** 0

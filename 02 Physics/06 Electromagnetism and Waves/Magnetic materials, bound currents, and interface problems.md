@@ -3,7 +3,7 @@ title: "Magnetic materials, bound currents, and interface problems"
 ---
 
 > [!TLDR]
-> Use magnetization and boundary conditions to find fields in and around magnetized spheres, cylinders, and shells.
+> Magnetization acts like bound currents, or like magnetic surface and volume "charges" $-\nabla\cdot\magnetic{\mathbf M}$ and $\hat{\mathbf n}\cdot\magnetic{\mathbf M}$ for a scalar potential. With the interface conditions on $\magnetic{B}_\perp$ and $\magnetic{\mathbf H}_\parallel$, this gives the fields of magnetized spheres and cylinders and of a permeable sphere in a uniform field.
 
 ## Worked lecture material
 
@@ -75,12 +75,9 @@ $$
 \,d^3\mechanical{r}'.
 $$
 
-The vector-potential approach uses the bound-current integral from [[#Hysteresis and two simple material models|the section on Hysteresis and two simple material models]], followed by $\magnetic{\mathbf B}=\nabla\times\magnetic{\mathbf A}$ and $\magnetic{\mathbf H}=(\nabla\times\magnetic{\mathbf A})/\magnetic{\mu}_0-\magnetic{\mathbf M}$. In the scalar approach the factor $\magnetic{\mu}_0$ multiplies both $-\nabla\magnetic{\phi}_{\mathrm m}$ and $\magnetic{\mathbf M}$ in the expression for $\magnetic{\mathbf B}$.
+The vector-potential approach uses the bound-current integral from [[#Bound currents in a hard magnet]], followed by $\magnetic{\mathbf B}=\nabla\times\magnetic{\mathbf A}$ and $\magnetic{\mathbf H}=(\nabla\times\magnetic{\mathbf A})/\magnetic{\mu}_0-\magnetic{\mathbf M}$. In the scalar approach the factor $\magnetic{\mu}_0$ multiplies both $-\nabla\magnetic{\phi}_{\mathrm m}$ and $\magnetic{\mathbf M}$ in the expression for $\magnetic{\mathbf B}$.
 
-- Study Jackson chapters 0 through §4.2 in detail, leaving out the cylindrical material.
-- Review Green's functions for planes and spheres.
-- Also review §§4.3, 4.4, and 4.7, with less emphasis on the energy material.
-- The main emphasis is multipoles.
+The scalar method is the magnetic copy of electrostatics. The quantity $-\nabla\cdot\magnetic{\mathbf M}$ plays the role of a charge density $\electric{\rho}/\electric{\varepsilon}_0$, and $\magnetic{\mathbf H}$ plays the role of $\electric{\mathbf E}$. Thus every electrostatic technique in the next section also applies to $\magnetic{\phi}_{\mathrm m}$.
 
 ##### Electrostatics review
 
@@ -126,8 +123,6 @@ $$
 Y_{\ell m}^*(\theta',\varphi')\,d^3\mechanical{r}'.
 \end{aligned}
 $$
-
-The handwritten last Coulomb integral uses $\magnetic{\mu}_0/(4\pi)$. The electrostatic source $\electric{\rho}$ requires the reciprocal vacuum permittivity used in the first example on the page.
 
 Even without a closed form for the potential, one can compute the multipole coefficients directly from boundary data. For example, match $\sum_{\ell,m}B_{\ell m}Y_{\ell m}/\mechanical{r}^{\ell+1}$ to $\electric{V}_0\sin\theta$ at $\mechanical{r}=\mechanical{R}$.
 
@@ -177,28 +172,12 @@ $$
 
 ##### Magnetostatics review
 
-A note at the top of the lecture says that being around the average is fine.
+The next lecture repeats the setup of [[#Magnetostatics in materials]] and [[#Bound currents in a hard magnet]]. It uses the same two special cases as [[#Hysteresis and two simple material models]]:
 
-In the Coulomb gauge, $\magnetic{\mathbf B}=\nabla\times\magnetic{\mathbf A}$ and $\nabla^2\magnetic{\mathbf A}=-\magnetic{\mu}_0\circuit{\mathbf J}$, with solution
+- A permanent magnet has a prescribed magnetization $\magnetic{\mathbf M}=\magnetic{\mathbf M}_0$ that does not depend on $\magnetic{\mathbf B}$. Its bound current $\circuit{\mathbf J}_{\mathrm b}=\nabla\times\magnetic{\mathbf M}$ goes into the vector-potential integral.
+- A linear isotropic medium has $\magnetic{\mathbf H}=\magnetic{\mathbf B}/\magnetic{\mu}$, with the material permeability $\magnetic{\mu}$. Then $\magnetic{\mathbf M}$ is also linear in $\magnetic{\mathbf B}$.
 
-$$
-\magnetic{\mathbf A}(\mechanical{\mathbf x})
-=\frac{\magnetic{\mu}_0}{4\pi}\int\frac{\circuit{\mathbf J}(\mechanical{\mathbf x}')}{\lvert\mechanical{\mathbf x}-\mechanical{\mathbf x}'\rvert}\,d^3\mechanical{x}'.
-$$
-
-In a material, $\magnetic{\mathbf H}=\magnetic{\mathbf B}/\magnetic{\mu}_0-\magnetic{\mathbf M}$. The response may be complicated, so the lecture takes two special cases.
-
-- A permanent magnet has prescribed $\magnetic{\mathbf M}=\magnetic{\mathbf M}_0$ independent of $\magnetic{\mathbf B}$.
-- In a linear isotropic medium, $\magnetic{\mathbf H}=\magnetic{\mathbf B}/\magnetic{\mu}$ and $\magnetic{\mathbf M}$ is also linear in $\magnetic{\mathbf B}$. The handwritten review uses $\magnetic{\mu}_0$ here. The material permeability $\magnetic{\mu}$ follows the definition on [[#Hysteresis and two simple material models|the section on Hysteresis and two simple material models]].
-
-For the permanent magnet, use $\circuit{\mathbf J}_{\mathrm b}=\nabla\times\magnetic{\mathbf M}$ in the vector-potential integral.
-
-$$
-\magnetic{\mathbf A}(\mechanical{\mathbf x})
-=\frac{\magnetic{\mu}_0}{4\pi}\int\frac{\nabla'\times\magnetic{\mathbf M}(\mechanical{\mathbf x}')}{\lvert\mechanical{\mathbf x}-\mechanical{\mathbf x}'\rvert}\,d^3\mechanical{x}'.
-$$
-
-With bound currents alone, $\nabla\times\magnetic{\mathbf H}=0$ and $\nabla\cdot\magnetic{\mathbf B}=0$.
+With bound currents alone, $\nabla\times\magnetic{\mathbf H}=0$ and $\nabla\cdot\magnetic{\mathbf B}=0$. The examples below use the scalar potential, because it turns each problem into an electrostatics problem.
 
 ##### Magnetic scalar potential at an interface
 
@@ -216,7 +195,7 @@ $$
 \frac{\hat{\mathbf n}'\cdot\magnetic{\mathbf M}(\mechanical{\mathbf x}')}{\lvert\mechanical{\mathbf x}-\mechanical{\mathbf x}'\rvert}\,dA'.
 $$
 
-The first term keeps the minus sign of the boxed formula above it in the handwriting. The vector potential admits a similar separation into volume and surface currents.
+The surface term comes from the jump of $\magnetic{\mathbf M}$ to zero at the boundary. It acts like a magnetic surface charge $\hat{\mathbf n}'\cdot\magnetic{\mathbf M}$: positive where the magnetization points out of the material (a "north" face) and negative where it points in. The vector potential admits a similar separation into volume and surface currents.
 
 ##### Infinitely long magnetized cylinder
 
@@ -243,13 +222,33 @@ $$
 {\sqrt{(\mechanical{x}-\mechanical{R}\cos\theta')^2+(\mechanical{y}-\mechanical{R}\sin\theta')^2+(\mechanical{z}-\mechanical{z}')^2}}.
 $$
 
+Do the $\mechanical{z}'$ integral first. It turns the kernel into the two-dimensional kernel $-2\ln\rho_\perp$, where $\rho_\perp$ is the distance in the $xy$ plane. The divergent constant drops out because $\int_0^{2\pi}\cos\theta'\,d\theta'=0$. The remaining problem is the two-dimensional copy of the uniformly magnetized sphere: a surface charge $\magnetic{M}_0\cos\theta'$ on a circle. With $\rho$ and $\varphi$ the cylindrical radius and angle, the result is
+
+$$
+\magnetic{\phi}_{\mathrm m}
+=\begin{cases}
+\magnetic{M}_0\rho\cos\varphi/2=\magnetic{M}_0\mechanical{x}/2,&\rho<\mechanical{R},\\
+\magnetic{M}_0\mechanical{R}^2\cos\varphi/(2\rho),&\rho>\mechanical{R}.
+\end{cases}
+$$
+
+Check the interface: the potential is continuous at $\rho=\mechanical{R}$, and the jump of $-\partial_\rho\magnetic{\phi}_{\mathrm m}$ is $\magnetic{M}_0\cos\varphi$, equal to the surface charge. Inside the cylinder,
+
+$$
+\magnetic{\mathbf H}_{\mathrm{in}}=-\frac{\magnetic{M}_0}{2}\hat{\mathbf x},
+\qquad
+\magnetic{\mathbf B}_{\mathrm{in}}=\magnetic{\mu}_0(\magnetic{\mathbf H}_{\mathrm{in}}+\magnetic{\mathbf M})=\frac{\magnetic{\mu}_0\magnetic{M}_0}{2}\hat{\mathbf x}.
+$$
+
+Compare the three uniform shapes. The interior field is $\magnetic{\mathbf H}_{\mathrm{in}}=-N\magnetic{\mathbf M}$, with the demagnetizing factor $N=0$ for the axially magnetized long cylinder, $N=1/2$ for the transversely magnetized cylinder, and $N=1/3$ for the sphere below.
+
 ##### Uniformly magnetized sphere
 
 For a sphere with $\magnetic{\mathbf M}=\magnetic{M}_0\hat{\mathbf z}$, the volume divergence again vanishes. On the sphere, $\hat{\mathbf r}'\cdot\hat{\mathbf z}=\cos\theta'$.
 
 ![[Kyle Kabasares - Electrodynamics - Uniformly magnetized sphere.png|**Fig. 96** Spherical volume with uniform magnetization along $\mechanical{z}$.]]
 
-The surface element is $\mechanical{R}^2\sin\theta'\,d\theta'\,d\varphi'$, as written in the corrected line in red.
+The surface element is $\mechanical{R}^2\sin\theta'\,d\theta'\,d\varphi'=\mechanical{R}^2\,d\Omega'$.
 
 $$
 \magnetic{\phi}_{\mathrm m}(\mechanical{\mathbf x})
@@ -285,8 +284,43 @@ $$
 =-\magnetic{\mu}_0\left(
 \frac{\partial\magnetic{\phi}_{\mathrm m}}{\partial\mechanical{r}}\hat{\mathbf r}
 +\frac{1}{\mechanical{r}}\frac{\partial\magnetic{\phi}_{\mathrm m}}{\partial\theta}\hat{\boldsymbol\theta}
-\right).
+\right)
+=\frac{\magnetic{\mu}_0\magnetic{M}_0\mechanical{R}^3}{3\mechanical{r}^3}
+\left(2\cos\theta\,\hat{\mathbf r}+\sin\theta\,\hat{\boldsymbol\theta}\right).
 $$
+
+This is the field of a point dipole with moment $\magnetic{m}=\tfrac{4\pi}{3}\mechanical{R}^3\magnetic{M}_0$, which is the total moment of the sphere. On the $\mechanical{z}$ axis, $\magnetic{B}_z=2\magnetic{\mu}_0\magnetic{M}_0\mechanical{R}^3/(3\mechanical{z}^3)$ outside. Fig. 96a compares $\magnetic{B}_z$ and $\magnetic{H}_z$ along this axis. At the pole the normal component $\magnetic{B}_z$ is continuous, but $\magnetic{H}_z$ jumps by $\magnetic{M}_0$, because the magnetization ends there.
+
+```graph
+bounds: [-0.35, 0.95, 3.2, -0.55]
+height: 360
+width: 660
+drag: false
+showNavigation: false
+keepAspectRatio: false
+defaultAxes:
+  x:
+    withLabel: false
+  y:
+    withLabel: false
+elements: [
+  {type: polygon, def: [[0, -0.5], [1, -0.5], [1, 0.9], [0, 0.9]], att: {fixed: true, fillColor: '#93c5fd', fillOpacity: 0.18, borders: {strokeWidth: 0}, vertices: {visible: false}}},
+  {type: line, def: [[1, -0.5], [1, 0.9]], att: {straightFirst: false, straightLast: false, fixed: true, dash: 2, strokeColor: '#6b7280', strokeWidth: 1}},
+  {type: line, def: [[0, 0.6667], [1, 0.6667]], att: {straightFirst: false, straightLast: false, fixed: true, strokeColor: '#2563eb', strokeWidth: 4}},
+  {type: functiongraph, def: ['f:(2/3)/x**3', 1, 3], att: {fixed: true, strokeColor: '#2563eb', strokeWidth: 4}},
+  {type: line, def: [[0, -0.3333], [1, -0.3333]], att: {straightFirst: false, straightLast: false, fixed: true, dash: 3, strokeColor: '#dc2626', strokeWidth: 3}},
+  {type: functiongraph, def: ['f:(2/3)/x**3', 1, 3], att: {fixed: true, dash: 3, strokeColor: '#dc2626', strokeWidth: 3}},
+  {type: line, def: [[1, -0.3333], [1, 0.6667]], att: {straightFirst: false, straightLast: false, fixed: true, dash: 1, strokeColor: '#dc2626', strokeWidth: 2}},
+  {type: text, def: [0.5, 0.78, 'B_z / (μ₀M₀) = 2/3'], att: {fixed: true, fontSize: 14, anchorX: 'middle', anchorY: 'middle', strokeColor: '#2563eb'}},
+  {type: text, def: [0.5, -0.43, 'H_z / M₀ = −1/3'], att: {fixed: true, fontSize: 14, anchorX: 'middle', anchorY: 'middle', strokeColor: '#dc2626'}},
+  {type: text, def: [1.08, -0.15, 'H_z jumps by M₀'], att: {fixed: true, fontSize: 13, anchorX: 'left', anchorY: 'middle', strokeColor: '#dc2626'}},
+  {type: text, def: [1.55, 0.4, 'outside: B_z/(μ₀M₀) = H_z/M₀ = (2/3)(R/z)³'], att: {fixed: true, fontSize: 13, anchorX: 'left', anchorY: 'middle', strokeColor: '#374151'}},
+  {type: text, def: [0.5, 0.1, 'inside the sphere'], att: {fixed: true, fontSize: 13, anchorX: 'middle', anchorY: 'middle', strokeColor: '#1e3a8a'}},
+  {type: text, def: [3.15, -0.13, 'z / R'], att: {fixed: true, fontSize: 15, anchorX: 'right', anchorY: 'middle'}}
+]
+```
+
+**Fig. 96a** Axial field of a uniformly magnetized sphere. Blue: $\magnetic{B}_z/(\magnetic{\mu}_0\magnetic{M}_0)$, continuous at the pole $\mechanical{z}=\mechanical{R}$. Red dashed: $\magnetic{H}_z/\magnetic{M}_0$, which points opposite to $\magnetic{\mathbf M}$ inside and jumps by one at the pole. Outside, the two normalized curves coincide because $\magnetic{\mathbf B}=\magnetic{\mu}_0\magnetic{\mathbf H}$ in vacuum.
 
 ##### Sphere with radially varying magnetization
 
@@ -338,7 +372,38 @@ $$
 \end{aligned}
 $$
 
-The radial powers and the second interior limit here follow the dipole kernel and the antiderivatives on the handwritten page.
+Simplify the interior bracket: $\tfrac{\mechanical{r}^3}{5}+\tfrac{\mechanical{r}}{2}(\mechanical{R}^2-\mechanical{r}^2)=\tfrac{\mechanical{R}^2\mechanical{r}}{2}-\tfrac{3\mechanical{r}^3}{10}$, so $\magnetic{\phi}_{\mathrm m,\mathrm{in}}^{(V)}=-\magnetic{M}_0\cos\theta\left(\tfrac{\mechanical{R}^2\mechanical{r}}{3}-\tfrac{\mechanical{r}^3}{5}\right)$.
+
+The surface term has the same form as for the uniformly magnetized sphere, with $\magnetic{M}_0$ replaced by the surface value $\magnetic{M}_0\mechanical{R}^2$:
+
+$$
+\magnetic{\phi}_{\mathrm m}^{(S)}
+=\frac{\magnetic{M}_0\mechanical{R}^4\cos\theta}{3}\frac{\mechanical{r}_<}{\mechanical{r}_>^2}
+=\begin{cases}
+\magnetic{M}_0\mechanical{R}^2\mechanical{r}\cos\theta/3,&\mechanical{r}<\mechanical{R},\\
+\magnetic{M}_0\mechanical{R}^5\cos\theta/(3\mechanical{r}^2),&\mechanical{r}>\mechanical{R}.
+\end{cases}
+$$
+
+Add the volume and surface parts. Inside, the terms in $\mechanical{R}^2\mechanical{r}$ cancel. Outside, $-\tfrac{2}{15}+\tfrac13=\tfrac15$:
+
+$$
+\magnetic{\phi}_{\mathrm m,\mathrm{in}}=\frac{\magnetic{M}_0\mechanical{r}^3\cos\theta}{5},
+\qquad
+\magnetic{\phi}_{\mathrm m,\mathrm{out}}=\frac{\magnetic{M}_0\mechanical{R}^5\cos\theta}{5\mechanical{r}^2}.
+$$
+
+Consistency check: a point dipole $\magnetic{m}$ along $\mathbf{\hat z}$ has $\magnetic{\phi}_{\mathrm m}=\magnetic{m}\cos\theta/(4\pi\mechanical{r}^2)$, so the exterior potential is a dipole with $\magnetic{m}=4\pi\magnetic{M}_0\mechanical{R}^5/5$. The total moment is also $\int\magnetic{\mathbf M}\,d^3\mechanical{x}=\magnetic{M}_0\int_0^{\mechanical{R}}\mechanical{r}^2\,4\pi\mechanical{r}^2\,d\mechanical{r}\,\hat{\mathbf z}=\tfrac{4\pi}{5}\magnetic{M}_0\mechanical{R}^5\hat{\mathbf z}$, so the two results agree.
+
+Inside, $\magnetic{\phi}_{\mathrm m,\mathrm{in}}=\magnetic{M}_0\mechanical{r}^2\mechanical{z}/5$, so
+
+$$
+\magnetic{\mathbf H}_{\mathrm{in}}=-\frac{\magnetic{M}_0}{5}\left(2\mechanical{x}\mechanical{z},\,2\mechanical{y}\mechanical{z},\,\mechanical{r}^2+2\mechanical{z}^2\right),
+\qquad
+\magnetic{\mathbf B}_{\mathrm{in}}=\magnetic{\mu}_0(\magnetic{\mathbf H}_{\mathrm{in}}+\magnetic{\mathbf M})=\frac{\magnetic{\mu}_0\magnetic{M}_0}{5}\left(-2\mechanical{x}\mechanical{z},\,-2\mechanical{y}\mechanical{z},\,4\mechanical{r}^2-2\mechanical{z}^2\right).
+$$
+
+On the axis at the pole, $\magnetic{B}_z=2\magnetic{\mu}_0\magnetic{M}_0\mechanical{R}^2/5$ from inside and $\magnetic{\mu}_0\cdot2\magnetic{m}/(4\pi\mechanical{R}^3)=2\magnetic{\mu}_0\magnetic{M}_0\mechanical{R}^2/5$ from outside, as continuity of $\magnetic{B}_\perp$ requires.
 
 ##### Linear magnetic media
 
@@ -374,7 +439,7 @@ $$
 \end{cases}
 $$
 
-The shell expression uses $\magnetic{\mu}$ as a multiplier by $\magnetic{\mathbf B}=\magnetic{\mu}\magnetic{\mathbf H}$, although the handwritten line places it in the denominator.
+In the shell, $\magnetic{\mathbf B}=\magnetic{\mu}\magnetic{\mathbf H}$, so $\magnetic{\mu}$ multiplies. The field $\magnetic{\mathbf H}$ depends only on the free current, while $\magnetic{\mathbf B}$ is larger by $\magnetic{\mu}/\magnetic{\mu}_0$ in the shell. Both interface conditions hold: $\magnetic{B}_\varphi$ and $\magnetic{H}_\varphi$ are tangential, and $\magnetic{H}_\varphi$ is continuous at both shell surfaces.
 
 ##### Magnetostatics in media
 
@@ -405,6 +470,36 @@ a_{\mathrm{in}}\mechanical{R}
 =a_{\mathrm{out}}\mechanical{R}+\frac{b_{\mathrm{out}}}{\mechanical{R}^2}.
 $$
 
+The second condition is continuity of $\magnetic{B}_\perp=\magnetic{B}_r$. With $\magnetic{B}_r=-\magnetic{\mu}\,\partial_r\magnetic{\phi}_{\mathrm m}$ inside and $-\magnetic{\mu}_0\,\partial_r\magnetic{\phi}_{\mathrm m}$ outside,
+
+$$
+\magnetic{\mu}\,\partial_r\magnetic{\phi}_{\mathrm m,\mathrm{in}}=\magnetic{\mu}_0\,\partial_r\magnetic{\phi}_{\mathrm m,\mathrm{out}}
+\quad\Longrightarrow\quad
+\magnetic{\mu}a_{\mathrm{in}}=\magnetic{\mu}_0\left(a_{\mathrm{out}}-\frac{2b_{\mathrm{out}}}{\mechanical{R}^3}\right).
+$$
+
+The far-field condition fixes $a_{\mathrm{out}}Y_{10}=-(\magnetic{B}_0/\magnetic{\mu}_0)\cos\theta$. Eliminate $b_{\mathrm{out}}=\mechanical{R}^3(a_{\mathrm{in}}-a_{\mathrm{out}})$ from the first condition:
+
+$$
+a_{\mathrm{in}}=\frac{3\magnetic{\mu}_0}{\magnetic{\mu}+2\magnetic{\mu}_0}a_{\mathrm{out}},
+\qquad
+b_{\mathrm{out}}=\frac{\magnetic{\mu}_0-\magnetic{\mu}}{\magnetic{\mu}+2\magnetic{\mu}_0}\mechanical{R}^3a_{\mathrm{out}}.
+$$
+
+The interior potential is proportional to $\mechanical{r}\cos\theta=\mechanical{z}$, so the interior field is uniform:
+
+$$
+\magnetic{\mathbf H}_{\mathrm{in}}=\frac{3\magnetic{B}_0}{\magnetic{\mu}+2\magnetic{\mu}_0}\hat{\mathbf z},
+\qquad
+\magnetic{\mathbf B}_{\mathrm{in}}=\frac{3\magnetic{\mu}\magnetic{B}_0}{\magnetic{\mu}+2\magnetic{\mu}_0}\hat{\mathbf z}.
+$$
+
+Outside, the applied field is joined by a dipole field with $\magnetic{\phi}_{\mathrm m}\propto\cos\theta/\mechanical{r}^2$ and coefficient $\mechanical{R}^3(\magnetic{B}_0/\magnetic{\mu}_0)(\magnetic{\mu}-\magnetic{\mu}_0)/(\magnetic{\mu}+2\magnetic{\mu}_0)$. Check the limits:
+
+- For $\magnetic{\mu}=\magnetic{\mu}_0$, $\magnetic{\mathbf B}_{\mathrm{in}}=\magnetic{B}_0\hat{\mathbf z}$ and the dipole term vanishes: the sphere is not there magnetically.
+- For $\magnetic{\mu}\gg\magnetic{\mu}_0$, $\magnetic{\mathbf B}_{\mathrm{in}}\to3\magnetic{B}_0\hat{\mathbf z}$. A soft iron sphere draws the field lines into itself, but $\magnetic{\mathbf H}_{\mathrm{in}}\to0$.
+- The result has the same form as a dielectric sphere in a uniform field, $\electric{\mathbf E}_{\mathrm{in}}=3\electric{\mathbf E}_0/(\electric{\varepsilon}_r+2)$, with $\magnetic{\mathbf H}$ in place of $\electric{\mathbf E}$ and $\magnetic{\mu}/\magnetic{\mu}_0$ in place of $\electric{\varepsilon}_r$.
+
 ## Source
 
 Kyle Kabasares, *Electrodynamics (Physics 213A, UC Irvine 2018)*.
@@ -422,3 +517,25 @@ Kyle Kabasares, *Electrodynamics (Physics 213A, UC Irvine 2018)*.
 | $\circuit{\mathbf J}_{\mathrm b}$ | $\unit{A\,m^{-2}}$ | Bound current density | Volume current associated with magnetization. |
 | $\magnetic{\mu}$ | $\unit{H\,m^{-1}}$ | Material permeability | Ratio of magnetic flux density to field strength in a linear isotropic medium. |
 | $\magnetic{\phi}_{\mathrm m}$ | $\unit{A}$ | Magnetic scalar potential | Scalar whose negative gradient gives the magnetic field strength where free current vanishes. |
+| $\magnetic{\mathbf A}$ | $\unit{T\,m}$ | Magnetic vector potential | Field whose curl gives the magnetic flux density. |
+| $\magnetic{\mathbf H}_0$ | $\unit{A\,m^{-1}}$ | Zero-field term | Constant term in the constitutive relation that represents a hard magnet. |
+| $\magnetic{M}_0$, $\magnetic{\mathbf M}_0$ | $\unit{A\,m^{-1}}$ | Uniform magnetization | Magnitude and vector of a uniform magnetization. |
+| $\magnetic{M}_0$ | $\unit{A\,m^{-3}}$ | Magnetization coefficient | Coefficient in $\magnetic{\mathbf M}=\magnetic{M}_0\mechanical{r}^2\hat{\mathbf z}$ for the radially varying sphere. |
+| $\magnetic{m}$ | $\unit{A\,m^2}$ | Magnetic dipole moment | Total moment of the magnetized sphere. |
+| $\magnetic{B}_0$ | $\unit{T}$ | Applied flux density | Uniform field far from the permeable sphere. |
+| $\magnetic{\mu}_1$, $\magnetic{\mu}_2$ | $\unit{H\,m^{-1}}$ | Permeabilities at an interface | Permeabilities of the two media on each side of the interface. |
+| $\circuit{I}$, $\circuit{I}_{\mathrm{enc}}$ | $\unit{A}$ | Current | Free current on the shell axis, or the free current enclosed by an Ampère loop. |
+| $\mechanical{R}$ | $\unit{m}$ | Radius | Radius of the sphere or of the cylinder. |
+| $\mechanical{\mathbf r}$, $\mechanical{\mathbf x}$, $\mechanical{r}$, $\mechanical{x}$, $\mechanical{y}$, $\mechanical{z}$ | $\unit{m}$ | Position | Field or source position and its components; $\mechanical{r}_<$ and $\mechanical{r}_>$ are the smaller and larger of two radii. |
+| $\mechanical{\mathbf d}$, $\mechanical{d}$ | $\unit{m}$ | Separation | Vector and distance between the centers of two charge distributions. |
+| $\mechanical{\mathbf y}_2$ | $\unit{m}$ | Local coordinate | Position in the second distribution relative to its center. |
+| $\electric{\rho}$, $\electric{\rho}_1$, $\electric{\rho}_2$ | $\unit{C\,m^{-3}}$ | Charge density | Volume charge density of a distribution. |
+| $\electric{\phi}$, $\electric{\phi}_1$, $\electric{\phi}_2$ | $\unit{V}$ | Electric potential | Electrostatic potential, or the potential of one distribution. |
+| $\electric{V}_0$ | $\unit{V}$ | Boundary potential amplitude | Amplitude of the prescribed potential $\electric{V}_0\sin\theta$ on the sphere. |
+| $\electric{\varepsilon}_0$ | $\unit{F\,m^{-1}}$ | Vacuum permittivity | Constant in the Coulomb integral. |
+| $\electric{\varepsilon}_r$ | 1 | Relative permittivity | Permittivity of a dielectric sphere relative to vacuum, used in the analogy. |
+| $\electric{\mathbf E}$, $\electric{\mathbf E}_0$, $\electric{\mathbf E}_{\mathrm{in}}$ | $\unit{V\,m^{-1}}$ | Electric field | Electric field, applied field, and field inside a dielectric sphere in the analogy. |
+| $\electric{\mathbf D}$ | $\unit{C\,m^{-2}}$ | Electric displacement | Field that is proportional to $\electric{\mathbf E}$ in a linear dielectric. |
+| $\electric{q}_{\ell m}$ | $\unit{C\,m^{\ell}}$ | Multipole moment | Spherical multipole moment of the charge density. |
+| $G$ | $\unit{m^{-1}}$ | Green's function | Kernel with $\nabla'^2G=-4\pi\delta^3(\mechanical{\mathbf r}-\mechanical{\mathbf r}')$ that solves the boundary-value problem. |
+| $\energy{W}_{\mathrm{int}}$ | $\unit{J}$ | Interaction energy | Electrostatic energy of two distributions without their self energies. |

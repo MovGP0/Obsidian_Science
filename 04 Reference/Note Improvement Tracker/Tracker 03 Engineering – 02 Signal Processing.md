@@ -36,11 +36,11 @@ The review found 22 possible errors or notation conflicts. 22 of them are verifi
 
 ## Tracking table
 
-Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
+Legend: **Status** is Rewritten when the suggestions were applied to the note. **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
 
 | ID | Note | Status | Priority | Graph | Manim | Suggestions |
 | --- | --- | --- | --- | --- | --- | --- |
-| N3835 | [[Fourier Transformation\|01 Fourier Transformation/Fourier Transformation]] | Analyzed | high | yes | yes | [[#N3835\|View]] |
+| N3835 | [[Fourier Transformation\|01 Fourier Transformation/Fourier Transformation]] | Rewritten | high | yes | yes | [[#N3835\|View]] |
 | N3836 | [[Biorthogonal Wavelets\|02 Wavelet Transformation/01 Wavelets/Biorthogonal Wavelets]] | Analyzed | medium | no | no | [[#N3836\|View]] |
 | N3837 | [[Coiflet (Coif N)\|02 Wavelet Transformation/01 Wavelets/Coiflet (Coif N)]] | Analyzed | medium | no | no | [[#N3837\|View]] |
 | N3838 | [[Daubechies‑20 (Db20)\|02 Wavelet Transformation/01 Wavelets/Daubechies‑20 (Db20)]] | Analyzed | medium | no | no | [[#N3838\|View]] |
@@ -48,8 +48,8 @@ Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and *
 | N3840 | [[Gaussian wavelets (p‑th derivative of Gaussian)\|02 Wavelet Transformation/01 Wavelets/Gaussian wavelets (p‑th derivative of Gaussian)]] | Analyzed | low | yes | no | [[#N3840\|View]] |
 | N3841 | [[Haar Wavelet (Db1)\|02 Wavelet Transformation/01 Wavelets/Haar Wavelet (Db1)]] | Analyzed | low | yes | no | [[#N3841\|View]] |
 | N3842 | [[Mexican Hat (Ricker - Marr)\|02 Wavelet Transformation/01 Wavelets/Mexican Hat (Ricker - Marr)]] | Analyzed | medium | yes | no | [[#N3842\|View]] |
-| N3843 | [[Shannon (Sinc‑based) Wavelet\|02 Wavelet Transformation/01 Wavelets/Shannon (Sinc‑based) Wavelet]] | Analyzed | high | yes | no | [[#N3843\|View]] |
-| N3844 | [[Father and Mother Wavelets\|02 Wavelet Transformation/Father and Mother Wavelets]] | Analyzed | high | yes | no | [[#N3844\|View]] |
+| N3843 | [[Shannon (Sinc‑based) Wavelet\|02 Wavelet Transformation/01 Wavelets/Shannon (Sinc‑based) Wavelet]] | Rewritten | high | yes | no | [[#N3843\|View]] |
+| N3844 | [[Father and Mother Wavelets\|02 Wavelet Transformation/Father and Mother Wavelets]] | Rewritten | high | yes | no | [[#N3844\|View]] |
 | N3845 | [[Wavelet Functions\|02 Wavelet Transformation/Wavelet Functions]] | Analyzed | medium | no | no | [[#N3845\|View]] |
 | N3846 | [[Wavelet Transformation\|02 Wavelet Transformation/Wavelet Transformation]] | Analyzed | medium | yes | yes | [[#N3846\|View]] |
 | N3847 | [[Signal Processing\|Signal Processing]] | Analyzed | medium | no | no | [[#N3847\|View]] |
@@ -68,6 +68,10 @@ Two formula tables with no prose, intuition, or worked example, and with some ro
 - [Structure] Add a TLDR and a short prose section explaining the transform as "correlate the signal with $e^{i2\pi ft}$ for each $f$", and explain that "Quantized DFT/DWT" are not standard transform names but DFT/DWT applied to quantized samples.
 - [Graph] Plot a rectangular pulse of width $T=1$ and its spectrum $|X(f)|=|T\,\mathrm{sinc}(fT)|$ for $f\in[-5,5]$, and a second panel with a Gaussian ↔ Gaussian pair, to show the time–bandwidth trade-off.
 - [Manim] Animate the "winding" picture: $x(t)e^{-i2\pi ft}$ traced in the complex plane while $f$ sweeps, with the center of mass jumping when $f$ matches a signal frequency.
+
+**Rewrite applied:** quoted title and TLDR; new section "Idea" (correlate with e^{i2πft}, magnitude/phase meaning, winding picture, center of mass = windowed transform / T_w, value 0.5 at f0 and 1 at f = 0 checked numerically); inverse transform in words; worked example rect pulse -> T sinc(fT) with main-lobe width 2/T; Gaussian pair and time-bandwidth trade-off (σ_t σ_f ≥ 1/(4π)); note that QDFT/QDWT are not standard names but DFT/DWT of quantized samples; both existing tables kept; physical quantities table  
+**Skipped:** none  
+**New graphs:** 2 (Fig. 2 rectangular pulse T = 1 s and |T sinc(fT)| on f ∈ [-5, 5]; Fig. 3 Gaussian pulses τ = 1 s and 0.5 s and their spectra) · **New animations:** 1 (Fig. 1 winding of x(t) = 1 + cos(2π·2t) while f sweeps 0.5 -> 3 Hz, with the center of mass and its distance from the origin plotted against f)
 
 ### N3836
 
@@ -163,6 +167,10 @@ The note gives the frequency-domain wavelet twice under two symbols, calls it ti
 - [Intuition] Explain the bands directly: $\hat\varphi$ is the indicator of $|\omega|\le\pi$, $\hat\psi$ the indicator of $\pi\le|\omega|\le2\pi$, so $\psi$ = (low-pass with cutoff $2\pi$) − (low-pass with cutoff $\pi$), which is exactly $2\,\mathrm{sinc}(2t)-\mathrm{sinc}(t)$.
 - [Graph] Plot $\psi(t)=2\,\mathrm{sinc}(2t)-\mathrm{sinc}(t)$ on $t\in[-8,8]$ beside $|\hat\psi(\omega)|$ (two boxes on $\pi\le|\omega|\le2\pi$) to show the ideal frequency localization versus slow $1/t$ decay in time.
 
+**Rewrite applied:** quoted title and TLDR; caption for the existing image (Fig. 1; checked that it shows the unshifted ψ plotted over πt); new section "Idea: two ideal low-pass filters" (band-pass box = low-pass 2π minus low-pass π, inverse transform of a box, so ψ = 2 sinc(2t) - sinc(t)); comment on 1/t decay vs exact band and a link to Db4; father: link to the sampling theorem; mother section now presents the unshifted and shifted forms consistently; band of ψ_{n,k} and why the scales are orthogonal; explanation of the two Π boxes; the Fourier convention and phase-factor statement kept (re-derived, consistent)  
+**Skipped:** physical quantities table - t and ω are dimensionless here, as in the other wavelet notes  
+**New graphs:** 1 (Fig. 2 ψ(t) on t ∈ [-8, 8] with the ±2/(π|t|) envelope, beside 2π|Ψ(ω)| boxes on π ≤ |ω| ≤ 2π) · **New animations:** 0
+
 ### N3844
 
 Note: [[Father and Mother Wavelets|Father and Mother Wavelets]]  
@@ -175,6 +183,10 @@ A useful intuition callout, but the transfer-function relations contain sign and
 - [Correctness] The heading "High-pass filter coefficients $g_k$ ↔ low-pass filter transfer function $G(z)$" should say high-pass; "Derivation" uses $g_k=(-1)^kh_{1-k}$ while the later section uses $g_k=(-1)^kh_{N-1-k}$ without saying that these are two index conventions (shift by $N-2$); also remove the zero-width spaces (U+200B) after "$h_{k}$" and inside the display "$$g_k=(−1)^k h_{1−k}$$".
 - [Correctness] The alternating-flip relation $g_k=(-1)^kh_{N-1-k}$ is the conjugate quadrature filter (CQF, Smith–Barnwell) condition; the classic QMF is $g_k=(-1)^kh_k$, which does not give orthogonal wavelets for $N>2$; rename accordingly.
 - [Graph] Plot $|H(\omega)|$ and $|G(\omega)|$ for Haar and Db4 on $\omega\in[0,\pi]$ to show the mirror symmetry about $\pi/2$ and $|H|^2+|G|^2=2$.
+
+**Rewrite applied:** quoted title and TLDR; new subsection "Mirror symmetry and power complementarity" (|G(ω)| = |H(ω+π)|, |H|² + |G|² = 2, closed forms for Haar and 4-tap Db4); re-checked all relations in the note (G(z), G(ω), the inverse relation, the index-shift remark) numerically and symbolically - no errors found  
+**Skipped:** physical quantities table - the note has no physical quantities  
+**New graphs:** 1 (Fig. 1 |H(ω)| and |G(ω)| for Haar and Db4 on ω ∈ [0, π], verified numerically against the filter coefficients) · **New animations:** 0
 
 ### N3845
 

@@ -3,9 +3,11 @@ title: "Trapezoidal, Simpson, and Gaussian quadrature"
 ---
 
 > [!TLDR]
-> Derive integration weights from interpolating polynomials and use error terms to compare quadrature rules.
+> Integrating an interpolating polynomial gives the trapezoidal and Simpson rules and their error terms. Gaussian quadrature also chooses the nodes, at the zeros of Legendre polynomials, and is exact for polynomials of degree up to $2n+1$.
 
 ## Worked lecture material
+
+All rules in this note follow one idea: replace $f$ by a polynomial that is easy to integrate. The rules differ in the degree of the polynomial and in the choice of nodes. This note keeps the full derivations. Short summaries of the same rules are in [[Quadrature from interpolation]] and [[Gaussian and Romberg quadrature]].
 
 ##### Dr. Kim. Numerical integration
 
@@ -82,9 +84,9 @@ $$
 \end{aligned}
 $$
 
-Choosing equally spaced nodes with $x_1-x_0=x_2-x_1=h$ simplifies the expressions and gives Simpson's rule.
+Choosing equally spaced nodes with $x_1-x_0=x_2-x_1=h$ simplifies the expressions and gives Simpson's rule. For example, put $x_0=-h$, $x_1=0$ and $x_2=h$. Then $\int_{-h}^{h}x(x-h)\,dx/(2h^2)=h/3$ is the weight of $f(x_0)$. By symmetry the weight of $f(x_2)$ is also $h/3$, and the weights must add up to $2h$, so the weight of $f(x_1)$ is $4h/3$.
 
-##### Dr. Tokman. Numerical integration
+##### Trapezoidal rule: example and error
 
 Replace $f$ by a polynomial and integrate the polynomial to approximate $I[f]=\int_a^b f(x)\,dx$.
 
@@ -114,20 +116,26 @@ A more accurate approximation can use both endpoint values and the midpoint valu
 
 ![[Kyle Kabasares - Numerical Analysis - Endpoint and midpoint quadrature nodes.png|**Fig. 26** The three nodes are the two endpoints and the midpoint.]]
 
-The second numerical example on this page uses the **composite trapezoid rule** on two equal subintervals. Although the handwritten error expression labels it $I_S$, its weights are $1,2,1$.
+The second numerical example uses the **composite trapezoid rule** on two equal subintervals. Its weights are $1,2,1$, so it is not Simpson's rule, although the notes label its error $I_S$.
 
 $$
 \frac\pi8\bigl[\sin0+2\sin(\pi/4)+\sin(\pi/2)\bigr]\approx0.948059.
 $$
 
-The absolute error is about $0.0519$. The lecture defers the proof of the trapezoidal error formula to Tuesday.
+The absolute error is about $0.0519$, about one quarter of the single-panel error $0.215$. Halving the step divides the trapezoid error by about $4$, as the $h^2$ error term below predicts. With the same three nodes, Simpson's weights $1,4,1$ give
+
+$$
+\frac{\pi}{12}\bigl[\sin0+4\sin(\pi/4)+\sin(\pi/2)\bigr]\approx1.002280,
+$$
+
+with error about $0.0023$, more than twenty times smaller.
 
 ##### Error of the trapezoidal rule
 
-For $f\in C^2[a,b]$ and $h=b-a$, the single-panel error is
+For $f\in C^2[a,b]$, the single-panel error is
 
 $$
-E_T[f]=I[f]-I_T[f]=-\frac{h^2(b-a)}{12}f''(\mu)
+E_T[f]=I[f]-I_T[f]=-\frac{(b-a)^3}{12}f''(\mu)
 $$
 
 for some $\mu\in(a,b)$. With $x_0=a$, $x_1=b$, integrate the linear interpolation error to obtain
@@ -292,7 +300,7 @@ $$
 =(-54+3)-(-6+1)=-46.
 $$
 
-Simpson's rule is exact for cubics because the fourth derivative vanishes. The margin gives $\int_{-1}^1(3x^3+2x^2)\,dx$ as an example.
+Simpson's rule is exact for cubics because the fourth derivative vanishes. The margin gives $\int_{-1}^1(3x^3+2x^2)\,dx$ as an example. The exact value is $0+4/3=4/3$, and Simpson's rule gives $\tfrac13[(-3+2)+4\cdot0+(3+2)]=4/3$.
 
 Can a two-node quadrature rule gain precision by choosing nodes other than the endpoints? On $[-1,1]$, take $\widetilde x_0=-\sqrt3/3$, $\widetilde x_1=\sqrt3/3$ and $c_0=c_1=1$. Then
 
@@ -338,6 +346,38 @@ $$
 =\left[\frac{x^4}{4}-\frac{x^2}{6}\right]_{-1}^1=0.
 $$
 
+```graph
+bounds: [-1.25, 1.1, 1.3, -1.1]
+height: 400
+width: 620
+drag: false
+showNavigation: false
+keepAspectRatio: false
+defaultAxes:
+  x:
+    withLabel: false
+  y:
+    withLabel: false
+elements: [
+  {type: functiongraph, def: [f:x, -1, 1], att: {strokeColor: '#2455e6', strokeWidth: 2.5}},
+  {type: functiongraph, def: [f:x**2-1/3, -1, 1], att: {strokeColor: '#2a9d8f', strokeWidth: 2.5}},
+  {type: functiongraph, def: [f:x**3-0.6*x, -1, 1], att: {strokeColor: '#e76f51', strokeWidth: 2.5}},
+  {type: functiongraph, def: [f:x**4-6/7*x**2+3/35, -1, 1], att: {strokeColor: '#d1495b', strokeWidth: 2.5}},
+  {type: text, def: [0.35, -0.45, 'P₁ = x'], att: {fixed: true, fontSize: 14, anchorX: 'left', anchorY: 'middle', strokeColor: '#2455e6', useMathJax: false}},
+  {type: text, def: [0.35, -0.6, 'P₂ = x² − 1/3'], att: {fixed: true, fontSize: 14, anchorX: 'left', anchorY: 'middle', strokeColor: '#2a9d8f', useMathJax: false}},
+  {type: text, def: [0.35, -0.75, 'P₃ = x³ − 3x/5'], att: {fixed: true, fontSize: 14, anchorX: 'left', anchorY: 'middle', strokeColor: '#e76f51', useMathJax: false}},
+  {type: text, def: [0.35, -0.9, 'P₄ = x⁴ − 6x²/7 + 3/35'], att: {fixed: true, fontSize: 14, anchorX: 'left', anchorY: 'middle', strokeColor: '#d1495b', useMathJax: false}},
+  {type: text, def: [1.25, 0.04, 'x'], att: {fixed: true, fontSize: 14, anchorX: 'middle', anchorY: 'bottom', strokeColor: '#222222', useMathJax: false}},
+  {type: point, def: [-0.5774, 0], att: {size: 3, face: 'o', fixed: true, withLabel: false, fillColor: '#2a9d8f', strokeColor: '#2a9d8f'}},
+  {type: point, def: [0.5774, 0], att: {size: 3, face: 'o', fixed: true, withLabel: false, fillColor: '#2a9d8f', strokeColor: '#2a9d8f'}},
+  {type: point, def: [-0.7746, 0], att: {size: 3, face: 'x', fixed: true, withLabel: false, fillColor: '#e76f51', strokeColor: '#e76f51'}},
+  {type: point, def: [0, 0], att: {size: 3, face: 'x', fixed: true, withLabel: false, fillColor: '#e76f51', strokeColor: '#e76f51'}},
+  {type: point, def: [0.7746, 0], att: {size: 3, face: 'x', fixed: true, withLabel: false, fillColor: '#e76f51', strokeColor: '#e76f51'}}
+]
+```
+
+**Fig. 29a** The monic Legendre polynomials $P_1,\ldots,P_4$ on $[-1,1]$. The zeros of $P_2$ (dots, $\pm0.577$) and of $P_3$ (crosses, $0$ and $\pm0.775$) are the nodes of the two- and three-point Gaussian rules. The zeros of $P_4$ are $\pm0.340$ and $\pm0.861$.
+
 ##### Gaussian quadrature
 
 By choosing both the weights $c_j$ and the nodes $\widetilde x_j$ for $j=0,\ldots,n$, Gaussian quadrature can make
@@ -346,37 +386,24 @@ $$
 \int_a^b f(x)\,dx\approx\sum_{j=0}^n c_j f(\widetilde x_j)
 $$
 
-exact for polynomials of degree at most $2n+1$. To construct the rule for $[-1,1]$, begin with two facts about the Legendre basis.
+exact for polynomials of degree at most $2n+1$. The count of free parameters explains this degree: $n+1$ weights and $n+1$ nodes give $2n+2$ parameters, and a polynomial of degree $2n+1$ has $2n+2$ coefficients.
 
-1. Any polynomial $Q$ of degree at most $n$ can be written as $\sum_{j=0}^n\alpha_jP_j(x)$. For example, $3x^2+x-4=3P_2(x)+P_1(x)-3P_0(x)$.
-2. $P_{n+1}$ is orthogonal to every such $Q$, since
+To construct the rule for $[-1,1]$, follow these six steps.
+
+1. **Expand in the Legendre basis.** Any polynomial $Q$ of degree at most $n$ can be written as $\sum_{j=0}^n\alpha_jP_j(x)$. For example, $3x^2+x-4=3P_2(x)+P_1(x)-3P_0(x)$.
+2. **Use orthogonality.** $P_{n+1}$ is orthogonal to every such $Q$, since
    $$
    \int_{-1}^1 P_{n+1}(x)Q(x)\,dx
    =\sum_{j=0}^n\alpha_j\int_{-1}^1P_{n+1}(x)P_j(x)\,dx=0.
    $$
-
-##### Step 3
-
-For a polynomial $f$ of degree $2n+1$, divide by the monic Legendre polynomial $P_{n+1}$ to write $f=P_{n+1}Q+R$, where $\deg Q=n$ and $\deg R\le n$. For example, $P_2(x)(x+1)=(x^2-\tfrac13)(x+1)=x^3+x^2-\tfrac13 x-\tfrac13$, of degree $3=2(1)+1$.
-
-The notes start another division with $n=2$, $f(x)=5x^5+3x^4-8x+1$ and divisor $P_3(x)=x^3-\tfrac35 x$. The written division uses $-1$ for the constant instead of the $+1$ in the definition. Using the stated $+1$, the quotient is $5x^2+3x+3$ and the remainder is $\tfrac95 x^2-\tfrac{31}5x+1$.
-
-##### Step 4
-
-Orthogonality gives
-
-$$
-\int_{-1}^1 f(x)\,dx=\int_{-1}^1 P_{n+1}(x)Q(x)\,dx+\int_{-1}^1R(x)\,dx
-=\int_{-1}^1R(x)\,dx.
-$$
-
-##### Step 5
-
-Let $\widetilde x_0,\ldots,\widetilde x_n$ be the roots of $P_{n+1}$. At each root, $f(\widetilde x_j)=R(\widetilde x_j)$ because the product $P_{n+1}Q$ vanishes there.
-
-##### Step 6
-
-Since $\deg R\le n$, recover $R$ from its $n+1$ values at these nodes using Lagrange interpolation.
+3. **Divide by $P_{n+1}$.** For a polynomial $f$ of degree $2n+1$, divide by the monic Legendre polynomial $P_{n+1}$ to write $f=P_{n+1}Q+R$, where $\deg Q=n$ and $\deg R\le n$. For example, $P_2(x)(x+1)=(x^2-\tfrac13)(x+1)=x^3+x^2-\tfrac13 x-\tfrac13$, of degree $3=2(1)+1$. The notes start another division with $n=2$, $f(x)=5x^5+3x^4-8x+1$ and divisor $P_3(x)=x^3-\tfrac35 x$. With the constant $+1$ of this definition, the quotient is $5x^2+3x+3$ and the remainder is $\tfrac95 x^2-\tfrac{31}5x+1$.
+4. **Integrate.** Orthogonality gives
+   $$
+   \int_{-1}^1 f(x)\,dx=\int_{-1}^1 P_{n+1}(x)Q(x)\,dx+\int_{-1}^1R(x)\,dx
+   =\int_{-1}^1R(x)\,dx.
+   $$
+5. **Evaluate at the zeros.** Let $\widetilde x_0,\ldots,\widetilde x_n$ be the roots of $P_{n+1}$. At each root, $f(\widetilde x_j)=R(\widetilde x_j)$ because the product $P_{n+1}Q$ vanishes there.
+6. **Interpolate the remainder.** Since $\deg R\le n$, recover $R$ from its $n+1$ values at these nodes using Lagrange interpolation.
 
 The Lagrange representation at the roots of $P_{n+1}$ is
 
@@ -413,7 +440,46 @@ f(-\sqrt3/3)+f(\sqrt3/3)&\approx-1.675824,\\
 \end{aligned}
 $$
 
-The first two are Gaussian quadrature with two and three points. The last is Simpson's rule. The three-point Gaussian error is about $6.1\times10^{-5}$, and the Simpson error is about $1.1\times10^{-2}$.
+The first two are Gaussian quadrature with two and three points. The last is Simpson's rule. The two-point Gaussian error is about $7.1\times10^{-3}$, the three-point Gaussian error is about $6.1\times10^{-5}$, and the Simpson error is about $1.1\times10^{-2}$.
+
+Simpson's rule and the three-point Gaussian rule both use three function values. The Gaussian rule is about $170$ times more accurate, because its nodes are placed at the zeros of $P_3$ instead of at the endpoints. Even the two-point Gaussian rule is more accurate than Simpson's rule here.
+
+```graph
+bounds: [-1.25, 0.75, 1.3, -2.35]
+height: 420
+width: 620
+drag: false
+showNavigation: false
+keepAspectRatio: false
+defaultAxes:
+  x:
+    withLabel: false
+  y:
+    withLabel: false
+elements: [
+  {type: functiongraph, def: [f:x*cos(3*x)-cos(x), -1, 1], att: {strokeColor: '#2455e6', strokeWidth: 3}},
+  {type: line, def: [[-0.5774, 0], [-0.5774, -0.7452]], att: {straightFirst: false, straightLast: false, strokeColor: '#2a9d8f', strokeWidth: 1.5, fixed: true, dash: 2}},
+  {type: point, def: [-0.5774, -0.7452], att: {size: 4, face: 'o', fixed: true, withLabel: false, fillColor: '#2a9d8f', strokeColor: '#2a9d8f'}},
+  {type: line, def: [[0.5774, 0], [0.5774, -0.9306]], att: {straightFirst: false, straightLast: false, strokeColor: '#2a9d8f', strokeWidth: 1.5, fixed: true, dash: 2}},
+  {type: point, def: [0.5774, -0.9306], att: {size: 4, face: 'o', fixed: true, withLabel: false, fillColor: '#2a9d8f', strokeColor: '#2a9d8f'}},
+  {type: line, def: [[-0.7746, 0], [-0.7746, -0.185]], att: {straightFirst: false, straightLast: false, strokeColor: '#e76f51', strokeWidth: 1.5, fixed: true, dash: 2}},
+  {type: point, def: [-0.7746, -0.185], att: {size: 4, face: 'x', fixed: true, withLabel: false, fillColor: '#e76f51', strokeColor: '#e76f51'}},
+  {type: line, def: [[0, 0], [0, -1]], att: {straightFirst: false, straightLast: false, strokeColor: '#e76f51', strokeWidth: 1.5, fixed: true, dash: 2}},
+  {type: point, def: [0, -1], att: {size: 4, face: 'x', fixed: true, withLabel: false, fillColor: '#e76f51', strokeColor: '#e76f51'}},
+  {type: line, def: [[0.7746, 0], [0.7746, -1.2444]], att: {straightFirst: false, straightLast: false, strokeColor: '#e76f51', strokeWidth: 1.5, fixed: true, dash: 2}},
+  {type: point, def: [0.7746, -1.2444], att: {size: 4, face: 'x', fixed: true, withLabel: false, fillColor: '#e76f51', strokeColor: '#e76f51'}},
+  {type: point, def: [-1, 0.4497], att: {size: 4, face: '[]', fixed: true, withLabel: false, fillColor: '#7b3fa0', strokeColor: '#7b3fa0'}},
+  {type: point, def: [0, -1], att: {size: 4, face: '[]', fixed: true, withLabel: false, fillColor: '#7b3fa0', strokeColor: '#7b3fa0'}},
+  {type: point, def: [1, -1.5303], att: {size: 4, face: '[]', fixed: true, withLabel: false, fillColor: '#7b3fa0', strokeColor: '#7b3fa0'}},
+  {type: text, def: [-0.95, -1.75, '● 2-point Gauss  ±0.577'], att: {fixed: true, fontSize: 13, anchorX: 'left', anchorY: 'middle', strokeColor: '#2a9d8f', useMathJax: false}},
+  {type: text, def: [-0.95, -1.95, '× 3-point Gauss  0, ±0.775'], att: {fixed: true, fontSize: 13, anchorX: 'left', anchorY: 'middle', strokeColor: '#e76f51', useMathJax: false}},
+  {type: text, def: [-0.95, -2.15, '■ Simpson  0, ±1'], att: {fixed: true, fontSize: 13, anchorX: 'left', anchorY: 'middle', strokeColor: '#7b3fa0', useMathJax: false}},
+  {type: text, def: [0.25, 0.4, 'f(x) = x cos 3x − cos x'], att: {fixed: true, fontSize: 13, anchorX: 'left', anchorY: 'middle', strokeColor: '#2455e6', useMathJax: false}},
+  {type: text, def: [1.25, 0.06, 'x'], att: {fixed: true, fontSize: 14, anchorX: 'middle', anchorY: 'bottom', strokeColor: '#222222', useMathJax: false}}
+]
+```
+
+**Fig. 29b** The integrand $f(x)=x\cos3x-\cos x$ on $[-1,1]$ with the nodes of the two-point Gaussian rule (dots), the three-point Gaussian rule (crosses) and Simpson's rule (squares). The three-point Gaussian rule and Simpson's rule share the node $x=0$.
 
 For a general interval $[a,b]$, set $x=(a+b+(b-a)t)/2$. Then $t=-1$ gives $x=a$, $t=1$ gives $x=b$, and $dx=(b-a)\,dt/2$. Thus
 
@@ -426,6 +492,14 @@ For example,
 $$
 \int_2^7 x\cos x\,dx=\frac52\int_{-1}^1\frac{9+5t}{2}\cos\!\left(\frac{9+5t}{2}\right)\,dt.
 $$
+
+With $g(t)=\tfrac12(9+5t)\cos((9+5t)/2)$, two-point Gaussian quadrature gives
+
+$$
+\int_2^7 x\cos x\,dx\approx\frac52\bigl[g(-\sqrt3/3)+g(\sqrt3/3)\bigr]\approx6.3948.
+$$
+
+The antiderivative $x\sin x+\cos x$ gives the exact value $7\sin7+\cos7-2\sin2-\cos2\approx3.9504$. The two-point error, about $2.44$, is large because the interval has length $5$ and the integrand oscillates on it. The three-point rule gives about $3.7449$, with error about $0.21$. For long intervals, apply the rule on subintervals, as in composite integration.
 
 ## Source
 

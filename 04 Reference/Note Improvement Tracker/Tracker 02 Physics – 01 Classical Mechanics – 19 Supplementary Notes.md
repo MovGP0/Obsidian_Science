@@ -55,20 +55,20 @@ The review found 41 possible errors or notation conflicts. 41 of them are verifi
 
 ## Tracking table
 
-Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
+Legend: **Status** is Rewritten when the suggestions were applied to the note. **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
 
 | ID | Note | Status | Priority | Graph | Manim | Suggestions |
 | --- | --- | --- | --- | --- | --- | --- |
 | N1106 | [[Acceleration\|01 Basic Concepts/Acceleration]] | Analyzed | medium | yes | yes | [[#N1106\|View]] |
-| N1107 | [[Brachistochrone vs Geodesic\|01 Basic Concepts/Brachistochrone vs Geodesic]] | Analyzed | high | yes | yes | [[#N1107\|View]] |
+| N1107 | [[Brachistochrone vs Geodesic\|01 Basic Concepts/Brachistochrone vs Geodesic]] | Rewritten | high | yes | yes | [[#N1107\|View]] |
 | N1108 | [[Coordinate Systems and Configuration Space\|01 Basic Concepts/Coordinate Systems and Configuration Space]] | Analyzed | medium | yes | no | [[#N1108\|View]] |
 | N1109 | [[Dynamic Systems\|01 Basic Concepts/Dynamic Systems]] | Analyzed | medium | no | no | [[#N1109\|View]] |
 | N1110 | [[Equations of Motion\|01 Basic Concepts/Equations of Motion]] | Analyzed | medium | yes | no | [[#N1110\|View]] |
 | N1111 | [[Inertia and Mass\|01 Basic Concepts/Inertia and Mass]] | Analyzed | medium | no | no | [[#N1111\|View]] |
-| N1112 | [[Inertial reference frame\|01 Basic Concepts/Inertial reference frame]] | Analyzed | high | no | yes | [[#N1112\|View]] |
-| N1113 | [[Material Properties\|01 Basic Concepts/Material Properties]] | Analyzed | high | yes | no | [[#N1113\|View]] |
+| N1112 | [[Inertial reference frame\|01 Basic Concepts/Inertial reference frame]] | Rewritten | high | no | yes | [[#N1112\|View]] |
+| N1113 | [[Material Properties\|01 Basic Concepts/Material Properties]] | Rewritten | high | yes | no | [[#N1113\|View]] |
 | N1114 | [[02 Physics/01 Classical Mechanics/19 Supplementary Notes/01 Basic Concepts/Momentum\|01 Basic Concepts/Momentum]] | Analyzed | medium | no | no | [[#N1114\|View]] |
-| N1115 | [[Phase Space\|01 Basic Concepts/Phase Space]] | Analyzed | high | yes | yes | [[#N1115\|View]] |
+| N1115 | [[Phase Space\|01 Basic Concepts/Phase Space]] | Rewritten | high | yes | yes | [[#N1115\|View]] |
 | N1116 | [[Position\|01 Basic Concepts/Position]] | Analyzed | low | no | no | [[#N1116\|View]] |
 | N1117 | [[Trajectory\|01 Basic Concepts/Trajectory]] | Analyzed | low | yes | no | [[#N1117\|View]] |
 | N1118 | [[Velocity and Speed\|01 Basic Concepts/Velocity and Speed]] | Analyzed | low | yes | no | [[#N1118\|View]] |
@@ -76,26 +76,26 @@ Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and *
 | N1120 | [[Newton’s 1st Law\|02 Newtonian Mechanics/01 Newton's Laws/Newton’s 1st Law]] | Analyzed | medium | no | no | [[#N1120\|View]] |
 | N1121 | [[Newton’s 2nd Law\|02 Newtonian Mechanics/01 Newton's Laws/Newton’s 2nd Law]] | Analyzed | medium | no | no | [[#N1121\|View]] |
 | N1122 | [[Newton’s 3rd Law\|02 Newtonian Mechanics/01 Newton's Laws/Newton’s 3rd Law]] | Analyzed | medium | no | no | [[#N1122\|View]] |
-| N1123 | [[Verlet Integration\|02 Newtonian Mechanics/01 Newton's Laws/Verlet Integration]] | Analyzed | high | yes | yes | [[#N1123\|View]] |
+| N1123 | [[Verlet Integration\|02 Newtonian Mechanics/01 Newton's Laws/Verlet Integration]] | Rewritten | high | yes | yes | [[#N1123\|View]] |
 | N1124 | [[Elementary Forces\|02 Newtonian Mechanics/Elementary Forces]] | Analyzed | low | no | no | [[#N1124\|View]] |
-| N1125 | [[N-body Problem\|02 Newtonian Mechanics/N-body Problem]] | Analyzed | high | yes | yes | [[#N1125\|View]] |
+| N1125 | [[N-body Problem\|02 Newtonian Mechanics/N-body Problem]] | Rewritten | high | yes | yes | [[#N1125\|View]] |
 | N1126 | [[Newton's Laws\|02 Newtonian Mechanics/Newton's Laws]] | Analyzed | low | no | no | [[#N1126\|View]] |
 | N1127 | [[System of Particles\|02 Newtonian Mechanics/System of Particles]] | Analyzed | medium | yes | yes | [[#N1127\|View]] |
 | N1128 | [[Conservation Laws\|03 Conservation Laws/Conservation Laws]] | Analyzed | low | no | no | [[#N1128\|View]] |
-| N1129 | [[Conservation of Angular Momentum\|03 Conservation Laws/Conservation of Angular Momentum]] | Analyzed | high | yes | yes | [[#N1129\|View]] |
+| N1129 | [[Conservation of Angular Momentum\|03 Conservation Laws/Conservation of Angular Momentum]] | Rewritten | high | yes | yes | [[#N1129\|View]] |
 | N1130 | [[Conservation of Energy\|03 Conservation Laws/Conservation of Energy]] | Analyzed | medium | yes | yes | [[#N1130\|View]] |
-| N1131 | [[Conservation of Linear Momentum\|03 Conservation Laws/Conservation of Linear Momentum]] | Analyzed | high | no | yes | [[#N1131\|View]] |
-| N1132 | [[Hamiltonian formulation of Angular Momentum\|04 Angular Momentum/Hamiltonian formulation of Angular Momentum]] | Analyzed | high | no | yes | [[#N1132\|View]] |
+| N1131 | [[Conservation of Linear Momentum\|03 Conservation Laws/Conservation of Linear Momentum]] | Rewritten | high | no | yes | [[#N1131\|View]] |
+| N1132 | [[Hamiltonian formulation of Angular Momentum\|04 Angular Momentum/Hamiltonian formulation of Angular Momentum]] | Rewritten | high | no | yes | [[#N1132\|View]] |
 | N1133 | [[Lagrangian formulation of Angular Momentum\|04 Angular Momentum/Lagrangian formulation of Angular Momentum]] | Analyzed | medium | no | yes | [[#N1133\|View]] |
-| N1134 | [[Atwood machine\|05 Lagrangian Mechanics/Atwood machine]] | Analyzed | high | yes | yes | [[#N1134\|View]] |
-| N1135 | [[D'Alembert's principle\|05 Lagrangian Mechanics/D'Alembert's principle]] | Analyzed | high | no | no | [[#N1135\|View]] |
-| N1136 | [[Double pendulum\|05 Lagrangian Mechanics/Double pendulum]] | Analyzed | high | yes | yes | [[#N1136\|View]] |
+| N1134 | [[Atwood machine\|05 Lagrangian Mechanics/Atwood machine]] | Rewritten | high | yes | yes | [[#N1134\|View]] |
+| N1135 | [[D'Alembert's principle\|05 Lagrangian Mechanics/D'Alembert's principle]] | Rewritten | high | no | no | [[#N1135\|View]] |
+| N1136 | [[Double pendulum\|05 Lagrangian Mechanics/Double pendulum]] | Rewritten | high | yes | yes | [[#N1136\|View]] |
 | N1137 | [[Euler-Lagrange equation\|05 Lagrangian Mechanics/Euler-Lagrange equation]] | Analyzed | medium | no | no | [[#N1137\|View]] |
 | N1138 | [[Lagrange Equation\|05 Lagrangian Mechanics/Lagrange Equation]] | Analyzed | medium | no | no | [[#N1138\|View]] |
 | N1139 | [[Noethers Theorem\|05 Lagrangian Mechanics/Noethers Theorem]] | Analyzed | medium | no | no | [[#N1139\|View]] |
-| N1140 | [[Principle of Least Action\|05 Lagrangian Mechanics/Principle of Least Action]] | Analyzed | high | yes | yes | [[#N1140\|View]] |
-| N1141 | [[Hamiltonian Equation\|06 Hamiltonian Mechanics/Hamiltonian Equation]] | Analyzed | high | yes | no | [[#N1141\|View]] |
-| N1142 | [[Legendre transformation\|06 Hamiltonian Mechanics/Legendre transformation]] | Analyzed | high | yes | yes | [[#N1142\|View]] |
+| N1140 | [[Principle of Least Action\|05 Lagrangian Mechanics/Principle of Least Action]] | Rewritten | high | yes | yes | [[#N1140\|View]] |
+| N1141 | [[Hamiltonian Equation\|06 Hamiltonian Mechanics/Hamiltonian Equation]] | Rewritten | high | yes | no | [[#N1141\|View]] |
+| N1142 | [[Legendre transformation\|06 Hamiltonian Mechanics/Legendre transformation]] | Rewritten | high | yes | yes | [[#N1142\|View]] |
 | N1143 | [[Action\|07 Glossary/Action]] | Analyzed | low | no | no | [[#N1143\|View]] |
 | N1144 | [[Energy\|07 Glossary/Energy]] | Analyzed | low | no | no | [[#N1144\|View]] |
 | N1145 | [[Impulse\|07 Glossary/Impulse]] | Analyzed | low | no | no | [[#N1145\|View]] |
@@ -127,6 +127,10 @@ A two-sentence stub that names the curves but does not explain or show either on
 - [Graph] Plot the straight line, a circular arc and the cycloid between the same two endpoints (e.g. $(0,0)$ to $(\pi,-2)$ with $a=1$), and label each curve with its descent time.
 - [Manim] Animate three beads released together on the line, the arc and the cycloid, moving at the frictionless speed $v=\sqrt{2g\lvert y\rvert}$, so the reader sees the cycloid bead arrive first even though its path is longer.
 - [Links] Link to Principle of Least Action and Euler-Lagrange equation, since both problems are solved with the same variational method.
+
+**Rewrite applied:** added quoted title "Brachistochrone vs geodesic" (aliases kept) and TLDR; kept both original definitions; added the common variational setup (length vs time functional) with links to \[\[Euler-Lagrange equation\]\] and \[\[Principle of Least Action\]\]; derivation T = ∫ds/√(2gh), Beltrami identity h(1+h'²) = 2a, cycloid solution with check, links to \[\[11.03 Detailed Example of the Brachistochrone\]\] and \[\[Cycloids and trochoids\]\]; intuition why the longer path is faster; tautochrone property; table of length and descent time for line (3.72), circular arc (3.93 / 3.18) and cycloid (4.00 / π) in units a and √(a/g), times in seconds for a = 1 m (computed numerically); geodesic view of the brachistochrone (travel-time metric, Fermat); physical-quantities table  
+**Skipped:** none  
+**New graphs:** 1 (Fig. 1, line, circular arc and cycloid from (0,0) to (π,-2) with descent times) · **New animations:** 1 (Fig. 2, three beads released together with v = √(2g|y|) from precomputed travel-time tables; cycloid first, arc just after, line last; about 11 s)
 
 ### N1108
 
@@ -186,6 +190,10 @@ A one-line, nearly circular stub ("one in which Newtonian physics is valid") tha
 - [Manim] Show a free puck sliding straight across a turntable as seen from the ground frame, then the same motion re-drawn in the rotating frame, where its path curves, illustrating why the rotating frame is non-inertial.
 - [Links] Link to Newton’s 1st Law, which this note should complement, and to the glossary's Galilean transformation and Coriolis entries.
 
+**Rewrite applied:** added quoted title "Inertial reference frame" (tags kept) and TLDR; kept the original sentence and added the operational definition (free body moves with constant velocity) with an air-table test; Galilean transformation r' = r - Vt with v' and a' and the conclusion that such frames are inertial; accelerating-car example with fictitious force -mA; rotating-carousel example with Coriolis and centrifugal terms; links to \[\[Newton’s 1st Law\]\], \[\[10.14 Lagrangian and the Galilean Principle of Relativity\]\] and \[\[02.07 Noninertial Reference Frames\]\]; physical-quantities table  
+**Skipped:** links to glossary entries "Galilean transformation" and "Coriolis" — no such notes exist in the vault; linked 10.14 and 02.07 instead  
+**New graphs:** 0 · **New animations:** 1 (Fig. 1, free puck on a counterclockwise turntable: straight path in the ground frame, curved path in the rotating frame, side by side; about 11 s)
+
 ### N1113
 
 Note: [[Material Properties|Material Properties]]  
@@ -198,6 +206,10 @@ A German-language bullet list with no frontmatter or macros that mislabels a str
 - [Correctness] The "allgemeines Hookesches Gesetz" $\epsilon_x=\sigma_x/E_x-\nu\sigma_y/E_y-\nu\sigma_z/E_z$ mixes direction-dependent $E_i$ with a single $\nu$. Either give the isotropic form $\epsilon_x=[\sigma_x-\nu(\sigma_y+\sigma_z)]/E$, or the orthotropic form with $\nu_{yx},\nu_{zx}$. Also write $\nu\in[-1,0.5]$ (not $\subset$) and say this range holds for isotropic materials.
 - [Correctness] "Höhere Elastizität in Elastomeren; gering in Keramik" sits under Young's modulus and reads as "$E$ is high for elastomers", which is backwards: elastomers have very low $E$ (~MPa) and ceramics very high $E$ (~100–400 GPa). Say so explicitly.
 - [Graph] Add a schematic stress–strain curve $\sigma(\epsilon)$ showing the linear elastic region with slope $E$, the yield point and the plastic region, for two materials (e.g. steel vs rubber-like).
+
+**Rewrite applied:** the note was already in English with title, TLDR, correct Poisson definition and isotropic Hooke's law (fixed in the earlier pass); added a "Stress and strain" section (σ = F/A, ε = Δl/l); moved the display equations in list items onto separate lines; added the uniaxial check of the generalized Hooke's law (σx = Eεx, εy = εz = -νεx) and the meaning of ν = 0.5; added a "Stress–strain curve" section (elastic region, yield, strain hardening, UTS, necking, unloading with permanent strain, rubber); TLDR updated; table extended with σ_yield, σ_UTS, ε_z, F, A  
+**Skipped:** translation/frontmatter/table suggestion already done earlier  
+**New graphs:** 1 (Fig. 1, schematic stress–strain curves for a steel-like metal and a rubber-like material, with yield point, UTS, fracture and an unloading line) · **New animations:** 0
 
 ### N1114
 
@@ -223,6 +235,10 @@ A wordy explanation that confuses a state (a point) with a region, has a typo in
 - [Links] The embedded "Pasted image 20260413201827.png" does not exist in the vault. "\[\[Configuration Space\]\]" resolves to "03 Engineering/01 Robotics/Configuration Space.md" instead of "Coordinate Systems and Configuration Space"; use an explicit path link.
 - [Graph] Replace the vague patch description with a concrete phase portrait for the harmonic oscillator: ellipses $p^2/(2m)+\tfrac12kx^2=E$ for 3–4 energies, with $x$ on the horizontal axis and $p$ on the vertical axis. Optionally add the pendulum separatrix $p=\pm2m\ell\sqrt{g\ell}\cos(\theta/2)$.
 - [Manim] Animate a cloud of initial points in a small square moving under oscillator (or pendulum) flow. The points rotate around the ellipses and the square shears, but its area stays constant, which shows Liouville's theorem and the point-vs-region distinction.
+
+**Rewrite applied:** fixed the configuration-space link to \[\[Coordinate Systems and Configuration Space|configuration space\]\] (it resolved to the Robotics note); removed the embed of the missing "Pasted image 20260413201827.png"; rewrote the 1D example so a point is one state, a curve a motion and a region a set of states; added the harmonic-oscillator energy ellipses with semi-axes and direction of motion, link to \[\[04.05 Phase Space of the Harmonic Oscillator\]\]; shortened the 3D and general-case text, fixed the "bold symbolled" typo (vectors q and p); added a Liouville paragraph with link to \[\[12.07 Liouville's Theorem\]\]; clarified the determinism note; TLDR updated; added a physical-quantities table at the end  
+**Skipped:** none (the optional pendulum separatrix is drawn in the animation instead of a second graph)  
+**New graphs:** 1 (Fig. 1, oscillator ellipses for E = 0.5, 1, 2, 3 with m = 1, k = 4, direction arrows, one state point and one region; replaces the missing image) · **New animations:** 1 (Fig. 2, a square of pendulum states under leapfrog flow inside the separatrix shears into a band; live shoelace area stays 0.64; about 17 s)
 
 ### N1116
 
@@ -316,6 +332,10 @@ The note derives constant-force kinematics, $x=x_0+v_0t+\tfrac12at^2$, and wrong
 - [Graph] Plot the exact SHO solution $x=\cos t$ against explicit Euler and Verlet steps with $\Delta t=0.3$ for $t\in[0,30]$, plus the energy error of both. Euler's energy grows while Verlet's stays bounded.
 - [Manim] Animate a mass on a spring updated step by step with Euler and Verlet side by side, with phase-space traces; the Euler orbit spirals outward while the Verlet orbit stays closed.
 
+**Rewrite applied:** added quoted title "Verlet integration" (tags kept) and TLDR; fixed the broken link to \[\[Newton’s 2nd Law\]\]; cleaned the constant-force derivation (no constant c, limits from 0 to t, one symbol x, dummy variable t'); added "The Verlet algorithm" section: position Verlet from the Taylor expansions, velocity Verlet, comparison with explicit Euler (energy factor 1+(ωΔt)², time reversibility, symplectic, bounded energy error); harmonic-oscillator example with closed forms of both methods at the step times (verified numerically); physical-quantities table  
+**Skipped:** none  
+**New graphs:** 2 (Fig. 1, x(t) for exact, Euler and velocity Verlet with Δt = 0.3 on [0, 30]; Fig. 2, log10(E/E0) for Euler and Verlet) · **New animations:** 1 (Fig. 3, 25 steps of Euler and velocity Verlet side by side in the phase plane with moving spring-mass blocks; Euler spirals out, Verlet stays closed; about 11 s)
+
 ### N1124
 
 Note: [[Elementary Forces|Elementary Forces]]  
@@ -339,6 +359,10 @@ An informative history, but the force law's index convention contradicts the vau
 - [Links] \[\[Linear momentum\]\] and \[\[Angular momentum\]\] do not resolve to any note; point them to Conservation of Linear Momentum and Conservation of Angular Momentum (or to the chapter notes 05.03 and 05.07). The "Liouville theorem $\rho(r,p,t)$" note should say that Liouville's theorem governs the phase-space density, rather than call it a distribution function.
 - [Graph] Plot a few periods of the figure-eight three-body choreography (Chenciner–Montgomery) or a chaotic three-body run in the $xy$ plane, to show that bounded but non-closed orbits are possible.
 - [Manim] Animate two runs of a planar three-body system from initial conditions that differ by $10^{-6}$, side by side; the orbits track each other at first and then diverge, showing sensitivity and why first integrals are not enough.
+
+**Rewrite applied:** added quoted title "N-body problem" (kept tags) and TLDR; replaced the three-term equation with the extra index k by the compact form m_i r̈_i = -Σ_{j≠i} κ_ij (r_i - r_j)/r_ij^n and explained the sign convention (κ>0 attraction, gravity κ=Gm_i m_j, n=3); fixed links to \[\[Conservation of Linear Momentum\]\] and \[\[Conservation of Angular Momentum\]\]; explained what first integrals do and where the 10 classical integrals come from (center-of-mass motion R0, third law, central forces, potential); clarified N=1 (free) and N=2 (Kepler problem); stated that Cauchy-Lipschitz uniqueness holds until a collision; added Sundman's 1912 series as a note; rewrote the Liouville note (theorem governs the phase-space density, not a distribution function) with links to \[\[Phase Space\]\] and \[\[12.07 Liouville's Theorem\]\]; added \[\[Verlet Integration\]\] link; added a "Special and chaotic solutions" section; semantic macros; physical-quantities table  
+**Skipped:** none  
+**New graphs:** 1 (Fig. 1, figure-eight choreography computed with DOP853, curve closes to 4e-8 after one period; bodies and velocity arrows at t=0) · **New animations:** 1 (Fig. 2, two planar three-body runs with Δx₁ = 1e-6 side by side, adaptive RK4 in JS checked against a high-accuracy reference; trajectories separate at t≈8.8-9.6; ~17 s)
 
 ### N1126
 
@@ -388,6 +412,10 @@ A one-line stub whose only claim ("no fundamental distinction between linear and
 - [Graph] Plot an elliptic Kepler orbit with two shaded sectors swept in equal times, to show equal areas.
 - [Manim] Animate a planet on an elliptical orbit sweeping out shaded sectors at equal time intervals, so the sectors are visibly equal in area while the planet speeds up near perihelion.
 
+**Rewrite applied:** added quoted title and TLDR; kept the existing "distinct conserved quantities" note; added a motivating intro, the full derivation L = Σ r_i × p_i, dL/dt = Σ r_i × F_i^(e) with the internal torques cancelling under the strong (central) third law, a theorem callout, component form, comparison with linear momentum and the Noether link; added the spinning-skater example with numbers (ω 2 → 5 rad/s, kinetic energy 8 → 20 J supplied by the muscles) and Kepler's second law derived from dA = ½|r × dr| = |L|/(2m) dt with link to \[\[06.08 Kepler's Three Laws\]\]; physical-quantities table  
+**Skipped:** none  
+**New graphs:** 1 (Fig. 1, ellipse e=0.6 with two sectors swept in equal times at perihelion and aphelion, areas checked equal 0.279/0.280 vs exact 0.280) · **New animations:** 1 (Fig. 2, planet sweeping eight sectors in equal time steps via Kepler's equation, live shoelace areas all 2.83; ~14 s)
+
 ### N1130
 
 Note: [[Conservation of Energy|Conservation of Energy]]  
@@ -415,6 +443,10 @@ Fragmentary notes with a sign or index typo that makes the third law trivial, pa
 - [Manim] Animate two carts colliding on a track, with a live readout of $p_1$, $p_2$ and $p_1+p_2$; the individual momenta jump while the total stays constant.
 - [Structure] Add frontmatter title and TLDR, remove the stray "----" before the section, and fix "excert" and "on by particle $i$".
 
+**Rewrite applied:** added frontmatter title and TLDR; removed the stray "----"; fixed "excert" and "on by particle i"; defined F_ij and external forces; explained the matrix notation F^α (α-component matrix) and why F_ii = 0; added the step Σ dp_i/dt = Σ F_i^(e) and the conservation statement (componentwise); expanded the Lagrangian argument (cyclic coordinate → p_x = ∂L/∂ẋ constant = P_x) with links to \[\[Euler-Lagrange equation\]\], \[\[Lagrange Equation\]\], \[\[Noethers Theorem\]\], \[\[05.03 Total Momentum\]\]; added a 1D collision example (perfectly inelastic 2 kg at 3 m/s on 1 kg → 2 m/s, energy loss 3 J; elastic result 1 and 4 m/s) with link to \[\[05.04 Elastic and Inelastic Collisions in One Dimension\]\]; clarified the relativity note (energy-momentum four-vector); physical-quantities table  
+**Skipped:** none  
+**New graphs:** 0 · **New animations:** 1 (Fig. 1, elastic cart collision with live p₁, p₂, p₁+p₂ readouts and bars; ~11 s)
+
 ### N1132
 
 Note: [[Hamiltonian formulation of Angular Momentum|Hamiltonian formulation of Angular Momentum]]  
@@ -427,6 +459,10 @@ An accessible narrative, but it calls $(\boldsymbol\theta,\mathbf L)$ canonical 
 - [Example] Add a concrete coupling example: a dumbbell in a non-uniform gravitational field (gravity-gradient torque), with $\dot{\mathbf S}=-\partial V/\partial\boldsymbol\theta$-type torque, to show the "conversion" in a real case.
 - [Manim] Animate an off-center impulse on a free rod: the center of mass moves off in a straight line while the rod starts spinning. Show the arrows for $\mathbf P$ and $\mathbf L$ appearing from the single impulse $\mathbf J$ and $\mathbf r\times\mathbf J$.
 - [Structure] Use a quoted, more specific title (the current title "Hamiltonian formulation" collides with other notes), and add a TLDR and semantic macros.
+
+**Rewrite applied:** changed the title to the quoted, specific "Hamiltonian formulation of angular momentum" and added TLDR; renamed the rotational variable to the spin S consistently (H uses S), introduced J = R × P + S, put the mixed bracket on J (with a short derivation for R × P) and stated {S_i, P_j} = 0; noted that θ is only a name for the orientation; added Ṗ = F and Ṡ = τ, the condition for conserved J and the exchange d(R×P)/dt = -dS/dt; added the gravity-gradient dumbbell example (expanded potential, torque -(3GM/2R³) I sin2α, stable radial orientation, tidal-locking remark) and an off-center impulse example (P = Δp, S = r × Δp); added links and semantic macros; physical-quantities table  
+**Skipped:** none  
+**New graphs:** 0 · **New animations:** 1 (Fig. 1, off-center impulse on a free rod: CM moves on a straight line with P arrow while the rod spins clockwise; ~14 s)
 
 ### N1133
 
@@ -455,6 +491,10 @@ A clear step-by-step derivation, but a sign error in the potential term flips th
 - [Graph] Plot $\ddot x_1/g=(m_2-m_1)/(m_1+m_2)$ against the mass ratio $m_2/m_1\in[0,5]$, with and without $I/r^2=m_1$.
 - [Manim] Animate the two masses on a pulley, with the pulley rotating and a live acceleration readout; then repeat with a heavy pulley to show the slower motion.
 
+**Rewrite applied:** added title and TLDR; added intro, assumptions and the coordinate convention (heights measured upward, x1 + x2 = l) — the sign is correct in the current version; formatted all equations as display blocks with macros and tags (1), (2); added interpretation and a Newton's-law check without tension; explained I/r² as extra inertial mass (uniform disk: half the pulley mass); added limiting cases (equal masses, m2 ≫ m1 → g, m1 ≫ m2 → -g, heavy pulley → 0); physical-quantities table  
+**Skipped:** none  
+**New graphs:** 1 (Fig. 1, ẍ₁/g against m₂/m₁ ∈ [0,5] for I = 0 and I/r² = m₁) · **New animations:** 1 (Fig. 2, two Atwood machines side by side, massless vs heavy pulley I/r² = 3m₁, rotating spokes and acceleration labels g/3 and g/6; ~13 s)
+
 ### N1135
 
 Note: [[D'Alembert's principle|D'Alembert's principle]]  
@@ -465,6 +505,10 @@ A short, imprecise description that misses the defining feature of d'Alembert's 
 - [Correctness] "A body is in dynamic equilibrium when the sum of the external forces … is zero if you include a fictitious inertial force ($F=ma$)" is muddled: the inertial force is $-m\vec a$, not $F=ma$. The principle proper is $\sum_i(\vec F_i^{(a)}-m_i\vec a_i)\cdot\delta\vec r_i=0$, with applied forces only, valid because ideal constraint forces do no virtual work. Write it this way, consistent with the Glossary entry.
 - [Example] Work the Atwood machine or a bead on a rotating wire with d'Alembert's principle, showing that the tension or normal force never appears.
 - [Links] Show the step from d'Alembert's principle to the Euler–Lagrange equations, linking Euler-Lagrange equation and Atwood machine. Add frontmatter title and TLDR.
+
+**Rewrite applied:** added title "D’Alembert’s principle" and TLDR; kept the original statement and equation (now tagged (1)); added a section that derives the principle from Newton's law and the ideal-constraint condition Σ F^(c)·δr = 0 (friction as applied force; single terms are not zero); worked the Atwood machine with d'Alembert's principle, showing that the tension does no virtual work; added the step-by-step reduction to generalized coordinates, generalized forces and the Euler–Lagrange equations; links to \[\[Atwood machine\]\], \[\[Euler-Lagrange equation\]\], \[\[09.04 Virtual Displacements\]\], \[\[09.06 d’Alembert’s Equation in Symbolic Form\]\], \[\[10.03 Derivation of Lagrange's Equations\]\]; physical-quantities table  
+**Skipped:** bead on a rotating wire (the Atwood example covers the suggestion; a second example would bloat the note)  
+**New graphs:** 0 · **New animations:** 0
 
 ### N1136
 
@@ -478,6 +522,10 @@ An unfinished derivation marked TODO; several partial derivatives in the table a
 - [Simplify] Expand $T$ fully to $\tfrac12(m_1+m_2)l_1^2\dot\theta_1^2+\tfrac12m_2l_2^2\dot\theta_2^2+m_2l_1l_2\dot\theta_1\dot\theta_2\cos(\theta_1-\theta_2)$ instead of leaving it in mixed $\dot x,\dot\theta$ form. Then state the two coupled equations of motion and their small-angle normal-mode limit.
 - [Graph] Plot $\theta_1(t)$ and $\theta_2(t)$ for small initial angles (regular, near-periodic) and for large angles (chaotic) with $l_1=l_2=1$ m, $m_1=m_2=1$ kg and $t\in[0,20]$ s, or plot the trajectory on the $(\theta_1,\theta_2)$ torus.
 - [Manim] Animate two double pendulums released from angles that differ by 0.001 rad, side by side with fading traces of the lower bob; they move together at first and then diverge completely, which shows deterministic chaos.
+
+**Rewrite applied:** added title and TLDR; added intro, assumptions and coordinate convention; expanded T fully in θ coordinates and gave the full Lagrangian (kept the mixed form); verified the partial-derivative table (all entries are correct now) and removed the TODO markers; stated the two coupled equations of motion (1), (2) with checks (m2 → 0 gives the simple pendulum, energy conservation); added the small-angle limit with the normal modes ω² = (2 ∓ √2) g/l, mode shapes A2 = ±√2 A1 and the quasi-periodicity remark, linked \[\[14.06 Small Oscillations of a Double Pendulum\]\]; added a chaos section; semantic macros throughout; physical-quantities table  
+**Skipped:** none  
+**New graphs:** 2 (Fig. 1, linearized small-angle θ₁(t), θ₂(t) for θ₁(0)=0.1 rad; Fig. 2, numerical θ₁(t) for two large-angle runs differing by 0.001 rad, which agree within 0.05 rad until t≈12 s) · **New animations:** 1 (Fig. 3, two double pendulums released from 2.000 and 2.001 rad side by side with 1.5 s tails of the lower bob and a live |Δθ₁| readout; RK4 dt=1 ms; ~15 s)
 
 ### N1137
 
@@ -525,6 +573,10 @@ An unfinished derivation that stops before the Euler–Lagrange equation, with e
 - [Graph] For a ball thrown up ($\mathcal L=\tfrac12m\dot x^2-mgx$ with $x(0)=x(T)=0$), plot the true parabola and the varied paths $\hat g+\alpha\sin(\pi t/T)$ for several $\alpha$. In a second panel, plot $S(\alpha)$ as an upward parabola with its minimum at $\alpha=0$.
 - [Manim] Animate the varied path $\hat g+\alpha f$ as $\alpha$ sweeps from $-1$ to $1$, with a live dot tracing $S(\alpha)$ in a side panel, so the reader sees the action bottom out exactly on the physical trajectory.
 
+**Rewrite applied:** added frontmatter title and TLDR; replaced non-semantic \color{brown} with energy/mechanical macros; explicit limits t1..t2 on the action; fixed-endpoint condition f(t1)=f(t2)=0; completed the derivation (differentiate under the integral, integrate by parts, boundary term vanishes, fundamental lemma) to the Euler-Lagrange equation (6) with a check for free fall; worked ball-thrown-up example with S(alpha) = -m g^2 t2^3/24 + pi^2 m alpha^2/(4 t2) (verified numerically); captioned existing SVG as Fig. 1; stationary-vs-minimum note; links to Euler-Lagrange equation and Lagrange Equation; fixed typo "Refaction"; physical-quantities table  
+**Skipped:** none  
+**New graphs:** 2 (Fig. 2 varied paths, Fig. 3 S(alpha) parabola) · **New animations:** 1 (Fig. 4 varied path sweep with live S(alpha) dot)
+
 ### N1141
 
 Note: [[Hamiltonian Equation|Hamiltonian Equation]]  
@@ -536,6 +588,10 @@ A two-line stub that states $H=T+V$ without its validity conditions and omits Ha
 - [Simplify] Add Hamilton's equations $\dot q_k=\partial H/\partial p_k$, $\dot p_k=-\partial H/\partial q_k$, and work the harmonic oscillator $H=p^2/(2m)+\tfrac12kx^2$.
 - [Graph] Plot the oscillator's phase-space level sets $H=E$ (ellipses), with arrows of the Hamiltonian vector field $(\partial H/\partial p,-\partial H/\partial x)$.
 
+**Rewrite applied:** added frontmatter title and TLDR; conjugate momentum definition; Hamilton's equations with interpretation and conservation of H; exact conditions and Euler-theorem proof for H=T+V, with counterexamples; harmonic-oscillator worked example (H, equations of motion, phase-space ellipses, numbers); links to Legendre transformation, 12.03 and 12.04; semantic macros; physical-quantities table  
+**Skipped:** none  
+**New graphs:** 1 (Fig. 1 phase-space ellipses with Hamiltonian vector field arrows) · **New animations:** 0
+
 ### N1142
 
 Note: [[Legendre transformation|Legendre transformation]]  
@@ -546,6 +602,10 @@ A one-sentence stub with no definition; the Glossary already says more than this
 - [Simplify] Define $g(p)=\sup_x[px-f(x)]$, or $g(p)=px-f(x)$ with $p=f'(x)$, for convex $f$. Apply it to $L(\dot q)$ to get $H(p)=p\dot q-L$ with $p=\partial L/\partial\dot q$, and show that $L=\tfrac12m\dot q^2-V$ gives $H=p^2/2m+V$.
 - [Graph] Plot a convex $f(x)=x^2/2$ with the tangent line of slope $p$; its intercept with the vertical axis is $-g(p)$. Plot $g(p)=p^2/2$ alongside.
 - [Manim] Animate the tangent line rolling along the convex curve as its slope $p$ increases, with its intercept $-g(p)$ tracing out the transformed function in a second panel.
+
+**Rewrite applied:** added frontmatter title and TLDR; idea section; definition g(p)=sup_x[px-f(x)] and the p=f'(x) form; geometric meaning (intercept -g(p), max gap between px and f); inverse g'(p)=x; example x^2/2 -> p^2/2; mechanics application L -> H with p = dL/dqdot and L = m qdot^2/2 - V giving H = p^2/2m + V; link to 12.02 Legendre Transformation; kept original sentence and links; physical-quantities table  
+**Skipped:** none  
+**New graphs:** 2 (Fig. 1 convex f with tangent and intercept, Fig. 2 g(p)) · **New animations:** 1 (Fig. 3 tangent rolling along the curve, intercept tracing g(p))
 
 ### N1143
 

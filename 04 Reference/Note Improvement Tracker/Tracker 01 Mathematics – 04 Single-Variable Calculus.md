@@ -27,7 +27,7 @@ The review found 13 possible errors or notation conflicts. 13 of them are verifi
 
 ## Tracking table
 
-Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
+Legend: **Status** is Rewritten when the suggestions were applied to the note. **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
 
 | ID | Note | Status | Priority | Graph | Manim | Suggestions |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -64,7 +64,7 @@ Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and *
 | N0235 | [[Integral applications\|03 Integral Calculus/Integral applications]] | Analyzed | low | yes | yes | [[#N0235\|View]] |
 | N0236 | [[Integral calculus - Catalogue Guide\|03 Integral Calculus/Integral calculus - Catalogue Guide]] | Analyzed | low | no | no | [[#N0236\|View]] |
 | N0237 | [[Integral calculus - Overview\|03 Integral Calculus/Integral calculus - Overview]] | Analyzed | low | no | no | [[#N0237\|View]] |
-| N0238 | [[Integral of a Derivative\|03 Integral Calculus/Integral of a Derivative]] | Analyzed | high | no | yes | [[#N0238\|View]] |
+| N0238 | [[Integral of a Derivative\|03 Integral Calculus/Integral of a Derivative]] | Rewritten | high | no | yes | [[#N0238\|View]] |
 | N0239 | [[Integration by parts and trigonometric substitutions\|03 Integral Calculus/Integration by parts and trigonometric substitutions]] | Analyzed | medium | yes | no | [[#N0239\|View]] |
 | N0240 | [[Parameter integrals and series\|03 Integral Calculus/Parameter integrals and series]] | Analyzed | low | yes | no | [[#N0240\|View]] |
 | N0241 | [[Partial fractions and improper integral problems\|03 Integral Calculus/Partial fractions and improper integral problems]] | Analyzed | medium | yes | no | [[#N0241\|View]] |
@@ -84,7 +84,7 @@ Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and *
 | N0255 | [[Absolute convergence and alternating sums\|04 Sequences, Series, and Taylor Expansions/Absolute convergence and alternating sums]] | Analyzed | low | yes | no | [[#N0255\|View]] |
 | N0256 | [[Arithmetic series\|04 Sequences, Series, and Taylor Expansions/Arithmetic series]] | Analyzed | low | no | yes | [[#N0256\|View]] |
 | N0257 | [[Asymptotic expansions\|04 Sequences, Series, and Taylor Expansions/Asymptotic expansions]] | Analyzed | low | yes | no | [[#N0257\|View]] |
-| N0258 | [[Convergence tests in worked series problems\|04 Sequences, Series, and Taylor Expansions/Convergence tests in worked series problems]] | Analyzed | high | yes | no | [[#N0258\|View]] |
+| N0258 | [[Convergence tests in worked series problems\|04 Sequences, Series, and Taylor Expansions/Convergence tests in worked series problems]] | Rewritten | high | yes | no | [[#N0258\|View]] |
 | N0259 | [[Finite limits and convergence tests\|04 Sequences, Series, and Taylor Expansions/Finite limits and convergence tests]] | Analyzed | medium | no | yes | [[#N0259\|View]] |
 | N0260 | [[Finite sums and products\|04 Sequences, Series, and Taylor Expansions/Finite sums and products]] | Analyzed | low | no | no | [[#N0260\|View]] |
 | N0261 | [[Finite sums and series\|04 Sequences, Series, and Taylor Expansions/Finite sums and series]] | Analyzed | low | no | no | [[#N0261\|View]] |
@@ -99,7 +99,7 @@ Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and *
 | N0270 | [[Sequences, series tests, and power-series review\|04 Sequences, Series, and Taylor Expansions/Sequences, series tests, and power-series review]] | Analyzed | medium | yes | no | [[#N0270\|View]] |
 | N0271 | [[Special finite series\|04 Sequences, Series, and Taylor Expansions/Special finite series]] | Analyzed | low | no | yes | [[#N0271\|View]] |
 | N0272 | [[Special sums and Bernoulli and Euler numbers\|04 Sequences, Series, and Taylor Expansions/Special sums and Bernoulli and Euler numbers]] | Analyzed | low | yes | no | [[#N0272\|View]] |
-| N0273 | [[Taylor and Maclaurin series problems\|04 Sequences, Series, and Taylor Expansions/Taylor and Maclaurin series problems]] | Analyzed | high | yes | yes | [[#N0273\|View]] |
+| N0273 | [[Taylor and Maclaurin series problems\|04 Sequences, Series, and Taylor Expansions/Taylor and Maclaurin series problems]] | Rewritten | high | yes | yes | [[#N0273\|View]] |
 | N0274 | [[Taylor polynomials with error control\|04 Sequences, Series, and Taylor Expansions/Taylor polynomials with error control]] | Analyzed | low | yes | no | [[#N0274\|View]] |
 | N0275 | [[Tests for positive series\|04 Sequences, Series, and Taylor Expansions/Tests for positive series]] | Analyzed | low | yes | no | [[#N0275\|View]] |
 | N0276 | [[Uniform convergence and operations on series\|04 Sequences, Series, and Taylor Expansions/Uniform convergence and operations on series]] | Analyzed | medium | yes | yes | [[#N0276\|View]] |
@@ -500,6 +500,10 @@ An informal fragment without frontmatter or TLDR that contains several mathemati
 - [Structure] Add a quoted frontmatter title and TLDR, replace the ad hoc `\color{brown}`/`\color{blue}` with uncolored math, and merge this note into \[\[08.03 The fundamental theorem\]\] and \[\[08.05 Integration by parts\]\] or at least link them.
 - [Manim] Animate the telescoping idea: on a graph of $F$ over $[0,n]$, the rises $F(t_i)-F(t_{i-1})$ stack vertically into $F(n)-F(0)$ while $\Delta t$ shrinks.
 
+**Rewrite applied:** added quoted frontmatter title "Integral of a derivative" and TLDR; removed all ad hoc \color{brown}/\color{blue}; links to 08.03 The fundamental theorem and 08.05 Integration by parts; fixed the errors (unit steps only worked for integer n, and "the integral over each step is the change of F" assumed the result): telescoping sum on a general partition of [a,b], mean value theorem turns it into a Riemann sum of F', limit gives the result for continuous F'; worked example t^2; notation section as display math; product-rule part rewritten with f', g', general bounds a, b, and a worked example (integral of t e^t on [0,1] = 1)  
+**Skipped:** merging into 08.03/08.05 (those notes are outside this batch; linked instead)  
+**New graphs:** 0 · **New animations:** 1 (Fig. 1, rises F(t_i)-F(t_{i-1}) of F(t)=1+0.5t+0.7sin(1.6t) move to one column and stack from F(0) to F(4) for N=4, 8, 16; ran to completion in the manim-web 0.3.24 harness, about 15 s)
+
 ### N0239
 
 Note: [[Integration by parts and trigonometric substitutions|Integration by parts and trigonometric substitutions]]  
@@ -735,6 +739,10 @@ Correct worked calculations transcribed from lecture notes, but it reads as a lo
 - [Graph] Supplement the scanned Fig. 47 with a native plot of $f(x)=6/x^2$ on $n\le x\le n+6$ with right-endpoint rectangles, matching the $\pi^2$ error-estimate example.
 - [Structure] Turn the "11.7 Testing series" checklist into a decision table (term test; $p$/geometric comparison; alternating; factorials or exponentials to ratio; $(b_n)^n$ to root; easy integral to integral test).
 
+**Rewrite applied:** TLDR updated; bold "11.x" labels made ### headings and ##### made ####; stated the monotonic sequence theorem with link to 09.01 Sequences and removed the stray Maclaurin series (linked to the Taylor notes instead); removed all editor-facing "transcription/handwritten/notes" sentences and kept the mathematical reason (geometric divergence, subsequence argument, |a_n| limit, attained bounds, root-test absolute value); limit-comparison example now opens with "test sum n^3/(n^4+1) against sum 1/n" and explains why direct comparison fails; added the lower bound 6/(n+1) to the pi^2 example; explained why the alternating error is at most b_{n+1}; completed sum n e^{-n^2} by the integral test (1/(2e)) with link to Power-series intervals and convergence practice#Integral test for series; completed the alternating n/(n^2+1) example (conditional convergence); 11.7 checklist turned into a decision table; consistent example labels  
+**Skipped:** none  
+**New graphs:** 1 (Fig. 47b, f(x)=6/x^2 with right-endpoint rectangles a_3...a_8 on [2,8] showing R_n < integral from n; numbered 47b because Figs. 48-56 continue in this and other Kabasares notes; checked in the JSXGraph harness) · **New animations:** 0
+
 ### N0259
 
 Note: [[Finite limits and convergence tests|Finite limits and convergence tests]]  
@@ -908,6 +916,10 @@ The mathematics that is present is correct, but the note has a wrong physical-qu
 - [Simplify] Remove the meta-comments about the transcription versus the handwritten source ("The transcription retains the factorials…", "The handwritten calculation uses $12000$…", "The transcription uses the plus sign…", "The transcription retains the fifth power…", "The notes first consider $\sin(0.5)$…"). They distract from the mathematics.
 - [Graph] For "How good is the partial sum?", add a native plot of $\sin x$ with $T_1$, $T_3$, $T_5$ on $[-2\pi,2\pi]$ (y clipped to $[-3,3]$), and a second plot of $|e^x-T_4(x)|$ on $[-0.5,0.5]$ against the Taylor-inequality bound $e^{0.5}|x|^5/120$.
 - [Manim] Animate successive Maclaurin polynomials $T_1,T_3,\ldots,T_{15}$ of $\sin x$ wrapping onto the sine curve, so the reader sees the region of good agreement grow with the degree.
+
+**Rewrite applied:** title changed to "Convergence tests and Taylor series problems" and TLDR updated to match the mixed content; split into "Convergence-test practice" and "Taylor and Maclaurin series" (heading kept for the incoming link) with links to 09.03, 09.06, 09.07 and the sibling practice notes; examples numbered 1-15; moved e^{5x} into the Taylor part; removed all transcription meta-comments; worked answers for sum 9^n/[(-2)^{n+1}n] (diverges, |a_n|=(9/2)^n/(2n)), ln 3 = sum (2/3)^n/n with convergence-speed numbers, cos^2 x = 1 + sum (-1)^n 2^{2n-1} x^{2n}/(2n)!, cos x by differentiation, ln(1-x) = -sum x^n/n with endpoints; short reasons for c_n = f^(n)(a)/n!, endpoint testing, M=1 for sine, n=4 vs n=5 bound values, Abel's theorem at x=1  
+**Skipped:** moving the convergence-test examples to Sequences, series tests, and power-series review (outside this batch; retitled instead)  
+**New graphs:** 2 (Fig. 54b, sin x with T1, T3, T5 on [-2pi, 2pi], y in [-3.4, 3.4]; Fig. 55b, |e^x - T4(x)| against the bound e^0.5|x|^5/120 on [-0.5, 0.5] in units of 1e-4; both checked in the JSXGraph harness) · **New animations:** 1 (Fig. 54c, Maclaurin polynomials T1...T15 of sin x transform onto the sine curve, each drawn where |T| <= 3.2; ran to completion in the harness, about 16 s)
 
 ### N0274
 

@@ -3,15 +3,19 @@ title: "Least-squares and numerical calculus review problems"
 ---
 
 > [!TLDR]
-> Review continuous fitting, quadrature, and finite differences through explicit final-exam calculations.
+> Review problems fit a regression line to data and a least-squares line to $e^x$, derive the Newton–Cotes rules, and collect the finite-difference formulas.
 
 ## Worked lecture material
 
+This review covers three topics: least-squares fitting, numerical integration, and numerical differentiation. The derivations for Richardson extrapolation and for the discrete line fit through three points are in other notes. This note links to them and adds worked examples.
+
 ##### Least-squares criterion
 
-The notes attribute this review to PatrickJMT. The sketch motivates a linear model for weight as a function of height. For vertical residuals $d_i$, choose the line that minimizes $D=d_1^2+\cdots+d_m^2$.
+The sketch motivates a linear model for weight as a function of height. For vertical residuals $d_i$, choose the line that minimizes $D=d_1^2+\cdots+d_m^2$.
 
 ![[Kyle Kabasares - Numerical Analysis - Weight versus height regression.png|**Fig. 33** The fitted line is chosen by minimizing squared vertical deviations in the weight measurements.]]
+
+The residuals are vertical because the model predicts $y$ from $x$. Squaring makes positive and negative residuals count equally and gives a smooth function of the coefficients, which is easy to minimize.
 
 For general data $(x_i,y_i)$, $i=1,\ldots,m$, fit $f(x)=a_0+a_1x$ by minimizing
 
@@ -36,9 +40,11 @@ $$
 =\begin{bmatrix}\sum_i y_i\\\sum_i x_i y_i\end{bmatrix}.
 $$
 
-##### PatrickJMT example. Calculating a least-squares regression line
+Equivalently, solve $A^{\mathsf T}A\mathbf a=A^{\mathsf T}\mathbf y$, with $A$ formed from rows $(1,x_i)$ and $\mathbf a=(a_0,a_1)^{\mathsf T}$. The column of sums on the right side is $A^{\mathsf T}\mathbf y$, where $\mathbf y$ is the column of observations. A worked example with the three points $(0,6)$, $(1,0)$ and $(2,0)$, which gives $y=5-3x$, is in [[Chebyshev nodes and least-squares approximation#Linear least-squares approximation|Linear least-squares approximation]].
 
-Fit weight as a function of height with $\mechanical{\widehat y}=b_0+b_1\mechanical{x}$, where $b_0$ is the intercept and $b_1$ is the slope. The handwritten data give no units.
+##### Example: regression line for height and weight
+
+Fit weight as a function of height with $\mechanical{\widehat y}=b_0+b_1\mechanical{x}$, where $b_0$ is the intercept and $b_1$ is the slope. The data give no units. The values fit inches and pounds.
 
 | Observation | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -53,21 +59,87 @@ b_1=\frac{\sum_i(x_i-\bar x)(y_i-\bar y)}{\sum_i(x_i-\bar x)^2}
 {\sum_i x_i^2-(\sum_i x_i)^2/n}.
 $$
 
-Equivalently, solve $A^{\mathsf T}A\mathbf a=A^{\mathsf T}\mathbf y$, with $A$ formed from rows $(1,x_i)$ and $\mathbf a=(a_0,a_1)^{\mathsf T}$. The column of sums on the right side is $A^{\mathsf T}\mathbf y$, where $\mathbf y$ is the column of observations.
+The intercept follows from the first normal equation, which says that the fitted line passes through the point of means: $b_0=\bar y-b_1\bar x$.
 
-Find the least-squares line $y=a_0+a_1x$ for $(0,6)$, $(1,0)$ and $(2,0)$. The design matrix has rows $(1,0)$, $(1,1)$ and $(1,2)$, and its transpose has rows $(1,1,1)$ and $(0,1,2)$. The sums $\sum_i y_i=6$ and $\sum_i x_i y_i=0$ give the right-hand side.
+For the $n=8$ observations, the sums are
 
 $$
-A^{\mathsf T}A=
-\begin{bmatrix}1&1&1\\0&1&2\end{bmatrix}
-\begin{bmatrix}1&0\\1&1\\1&2\end{bmatrix}
-=\begin{bmatrix}3&3\\3&5\end{bmatrix},\qquad
-A^{\mathsf T}\mathbf y=\begin{bmatrix}6\\0\end{bmatrix}.
+\sum_i x_i=521,\qquad \sum_i y_i=960,\qquad \sum_i x_iy_i=62750,\qquad \sum_i x_i^2=33979.
 $$
 
-The normal equations are $3a_0+3a_1=6$ and $3a_0+5a_1=0$. The second gives $a_1=-3a_0/5$. Substituting into the first gives $(15/5-9/5)a_0=6$, so $a_0=5$ and $a_1=-3$.
+The means are $\bar x=521/8=65.125$ and $\bar y=960/8=120$. Then
 
-The best-fitting line in the preceding example is $y=5-3x$.
+$$
+\begin{aligned}
+b_1&=\frac{62750-521\cdot960/8}{33979-521^2/8}=\frac{62750-62520}{33979-33930.125}=\frac{230}{48.875}\approx4.706,\\
+b_0&=\bar y-b_1\bar x=120-4.706\cdot65.125\approx-186.47.
+\end{aligned}
+$$
+
+The regression line is $\mechanical{\widehat y}\approx-186.47+4.706\,\mechanical{x}$. Each additional unit of height adds about $4.7$ units of predicted weight. The intercept has no direct meaning, because a height of $0$ is far outside the data.
+
+```graph
+bounds: [58.6, 150, 71, 83]
+height: 420
+width: 640
+axis: false
+drag: false
+showNavigation: false
+keepAspectRatio: false
+elements: [
+  {type: line, def: [[60, 90], [70.4, 90]], att: {straightFirst: false, straightLast: false, strokeColor: '#555555', strokeWidth: 1.5, fixed: true, lastArrow: true}},
+  {type: line, def: [[60, 90], [60, 146]], att: {straightFirst: false, straightLast: false, strokeColor: '#555555', strokeWidth: 1.5, fixed: true, lastArrow: true}},
+  {type: line, def: [[60, 90], [60, 90.84]], att: {straightFirst: false, straightLast: false, strokeColor: '#555555', strokeWidth: 1, fixed: true}},
+  {type: text, def: [60, 88.04, '60'], att: {fixed: true, fontSize: 12, anchorX: 'middle', anchorY: 'top', strokeColor: '#222222', useMathJax: false}},
+  {type: line, def: [[62, 90], [62, 90.84]], att: {straightFirst: false, straightLast: false, strokeColor: '#555555', strokeWidth: 1, fixed: true}},
+  {type: text, def: [62, 88.04, '62'], att: {fixed: true, fontSize: 12, anchorX: 'middle', anchorY: 'top', strokeColor: '#222222', useMathJax: false}},
+  {type: line, def: [[64, 90], [64, 90.84]], att: {straightFirst: false, straightLast: false, strokeColor: '#555555', strokeWidth: 1, fixed: true}},
+  {type: text, def: [64, 88.04, '64'], att: {fixed: true, fontSize: 12, anchorX: 'middle', anchorY: 'top', strokeColor: '#222222', useMathJax: false}},
+  {type: line, def: [[66, 90], [66, 90.84]], att: {straightFirst: false, straightLast: false, strokeColor: '#555555', strokeWidth: 1, fixed: true}},
+  {type: text, def: [66, 88.04, '66'], att: {fixed: true, fontSize: 12, anchorX: 'middle', anchorY: 'top', strokeColor: '#222222', useMathJax: false}},
+  {type: line, def: [[68, 90], [68, 90.84]], att: {straightFirst: false, straightLast: false, strokeColor: '#555555', strokeWidth: 1, fixed: true}},
+  {type: text, def: [68, 88.04, '68'], att: {fixed: true, fontSize: 12, anchorX: 'middle', anchorY: 'top', strokeColor: '#222222', useMathJax: false}},
+  {type: line, def: [[70, 90], [70, 90.84]], att: {straightFirst: false, straightLast: false, strokeColor: '#555555', strokeWidth: 1, fixed: true}},
+  {type: text, def: [70, 88.04, '70'], att: {fixed: true, fontSize: 12, anchorX: 'middle', anchorY: 'top', strokeColor: '#222222', useMathJax: false}},
+  {type: line, def: [[60, 90], [60.1248, 90]], att: {straightFirst: false, straightLast: false, strokeColor: '#555555', strokeWidth: 1, fixed: true}},
+  {type: text, def: [59.8752, 90, '90'], att: {fixed: true, fontSize: 12, anchorX: 'right', anchorY: 'middle', strokeColor: '#222222', useMathJax: false}},
+  {type: line, def: [[60, 100], [60.1248, 100]], att: {straightFirst: false, straightLast: false, strokeColor: '#555555', strokeWidth: 1, fixed: true}},
+  {type: text, def: [59.8752, 100, '100'], att: {fixed: true, fontSize: 12, anchorX: 'right', anchorY: 'middle', strokeColor: '#222222', useMathJax: false}},
+  {type: line, def: [[60, 110], [60.1248, 110]], att: {straightFirst: false, straightLast: false, strokeColor: '#555555', strokeWidth: 1, fixed: true}},
+  {type: text, def: [59.8752, 110, '110'], att: {fixed: true, fontSize: 12, anchorX: 'right', anchorY: 'middle', strokeColor: '#222222', useMathJax: false}},
+  {type: line, def: [[60, 120], [60.1248, 120]], att: {straightFirst: false, straightLast: false, strokeColor: '#555555', strokeWidth: 1, fixed: true}},
+  {type: text, def: [59.8752, 120, '120'], att: {fixed: true, fontSize: 12, anchorX: 'right', anchorY: 'middle', strokeColor: '#222222', useMathJax: false}},
+  {type: line, def: [[60, 130], [60.1248, 130]], att: {straightFirst: false, straightLast: false, strokeColor: '#555555', strokeWidth: 1, fixed: true}},
+  {type: text, def: [59.8752, 130, '130'], att: {fixed: true, fontSize: 12, anchorX: 'right', anchorY: 'middle', strokeColor: '#222222', useMathJax: false}},
+  {type: line, def: [[60, 140], [60.1248, 140]], att: {straightFirst: false, straightLast: false, strokeColor: '#555555', strokeWidth: 1, fixed: true}},
+  {type: text, def: [59.8752, 140, '140'], att: {fixed: true, fontSize: 12, anchorX: 'right', anchorY: 'middle', strokeColor: '#222222', useMathJax: false}},
+  {type: text, def: [65.2, 86.5, 'height x'], att: {fixed: true, fontSize: 14, anchorX: 'middle', anchorY: 'top', strokeColor: '#222222', useMathJax: false}},
+  {type: text, def: [60.1, 146.5, 'weight y'], att: {fixed: true, fontSize: 14, anchorX: 'left', anchorY: 'bottom', strokeColor: '#222222', useMathJax: false}},
+  {type: functiongraph, def: [f:-186.4706+4.705882*x, 60.5, 70], att: {strokeColor: '#2455e6', strokeWidth: 2.5}},
+  {type: line, def: [[65, 105], [65, 119.4118]], att: {straightFirst: false, straightLast: false, strokeColor: '#d1495b', strokeWidth: 1.5, fixed: true, dash: 2}},
+  {type: line, def: [[65, 125], [65, 119.4118]], att: {straightFirst: false, straightLast: false, strokeColor: '#d1495b', strokeWidth: 1.5, fixed: true, dash: 2}},
+  {type: line, def: [[62, 110], [62, 105.2941]], att: {straightFirst: false, straightLast: false, strokeColor: '#d1495b', strokeWidth: 1.5, fixed: true, dash: 2}},
+  {type: line, def: [[67, 120], [67, 128.8235]], att: {straightFirst: false, straightLast: false, strokeColor: '#d1495b', strokeWidth: 1.5, fixed: true, dash: 2}},
+  {type: line, def: [[69, 140], [69, 138.2353]], att: {straightFirst: false, straightLast: false, strokeColor: '#d1495b', strokeWidth: 1.5, fixed: true, dash: 2}},
+  {type: line, def: [[65, 135], [65, 119.4118]], att: {straightFirst: false, straightLast: false, strokeColor: '#d1495b', strokeWidth: 1.5, fixed: true, dash: 2}},
+  {type: line, def: [[61, 95], [61, 100.5882]], att: {straightFirst: false, straightLast: false, strokeColor: '#d1495b', strokeWidth: 1.5, fixed: true, dash: 2}},
+  {type: line, def: [[67, 130], [67, 128.8235]], att: {straightFirst: false, straightLast: false, strokeColor: '#d1495b', strokeWidth: 1.5, fixed: true, dash: 2}},
+  {type: point, def: [65, 105], att: {size: 3, face: 'o', fixed: true, withLabel: false, fillColor: '#111111', strokeColor: '#111111'}},
+  {type: point, def: [65, 125], att: {size: 3, face: 'o', fixed: true, withLabel: false, fillColor: '#111111', strokeColor: '#111111'}},
+  {type: point, def: [62, 110], att: {size: 3, face: 'o', fixed: true, withLabel: false, fillColor: '#111111', strokeColor: '#111111'}},
+  {type: point, def: [67, 120], att: {size: 3, face: 'o', fixed: true, withLabel: false, fillColor: '#111111', strokeColor: '#111111'}},
+  {type: point, def: [69, 140], att: {size: 3, face: 'o', fixed: true, withLabel: false, fillColor: '#111111', strokeColor: '#111111'}},
+  {type: point, def: [65, 135], att: {size: 3, face: 'o', fixed: true, withLabel: false, fillColor: '#111111', strokeColor: '#111111'}},
+  {type: point, def: [61, 95], att: {size: 3, face: 'o', fixed: true, withLabel: false, fillColor: '#111111', strokeColor: '#111111'}},
+  {type: point, def: [67, 130], att: {size: 3, face: 'o', fixed: true, withLabel: false, fillColor: '#111111', strokeColor: '#111111'}},
+  {type: point, def: [65.125, 120], att: {size: 4, face: 'x', fixed: true, withLabel: false, fillColor: '#2455e6', strokeColor: '#2455e6'}},
+  {type: text, def: [60.6, 140, 'ŷ = −186.47 + 4.706 x'], att: {fixed: true, fontSize: 13, anchorX: 'left', anchorY: 'middle', strokeColor: '#2455e6', useMathJax: false}},
+  {type: text, def: [60.6, 134, 'dashed: residuals yᵢ − ŷᵢ'], att: {fixed: true, fontSize: 13, anchorX: 'left', anchorY: 'middle', strokeColor: '#d1495b', useMathJax: false}},
+  {type: text, def: [65.3, 116.5, '(x̄, ȳ)'], att: {fixed: true, fontSize: 12, anchorX: 'left', anchorY: 'top', strokeColor: '#2455e6', useMathJax: false}}
+]
+```
+
+**Fig. 33a** The height–weight data with the least-squares line $\widehat y=-186.47+4.706x$. The dashed segments are the residuals $y_i-\widehat y_i$, whose squares the line minimizes. The cross marks the point of means $(\bar x,\bar y)=(65.125,120)$, which lies on the line.
 
 ##### Polynomial least-squares approximation review
 
@@ -102,7 +174,38 @@ $$
 \end{aligned}
 $$
 
-The term $a_0x$ integrates to zero because it is odd. For the other term, integration by parts with $u=x$ and $dv=e^x\,dx$ gives $\int xe^x\,dx=xe^x-e^x+C$. The notes leave the coefficient calculation for later.
+The term $a_0x$ integrates to zero because it is odd. For the other term, integration by parts with $u=x$ and $dv=e^x\,dx$ gives $\int xe^x\,dx=xe^x-e^x+C$.
+
+Now evaluate both conditions. The first gives $-2(e-e^{-1})+4a_0=0$. In the second, the bracket is $a_1/3$ at $x=1$ and $-a_1/3+2e^{-1}$ at $x=-1$, so $2a_1/3-2e^{-1}=0$. Thus
+
+$$
+a_0=\frac{e-e^{-1}}2=\sinh1\approx1.1752,\qquad a_1=\frac3e\approx1.1036.
+$$
+
+The least-squares line is $P_1(x)\approx1.1752+1.1036x$. Because the basis functions $1$ and $x$ are orthogonal on $[-1,1]$, the two conditions separate and each gives one coefficient directly.
+
+```graph
+bounds: [-1.25, 3, 1.3, -0.35]
+height: 400
+width: 600
+drag: false
+showNavigation: false
+keepAspectRatio: false
+defaultAxes:
+  x:
+    withLabel: false
+  y:
+    withLabel: false
+elements: [
+  {type: functiongraph, def: [f:exp(x), -1, 1], att: {strokeColor: '#2455e6', strokeWidth: 3}},
+  {type: functiongraph, def: [f:1.175201+1.103638*x, -1, 1], att: {strokeColor: '#d1495b', strokeWidth: 2.5}},
+  {type: text, def: [0.55, 2.35, 'y = eˣ'], att: {fixed: true, fontSize: 13, anchorX: 'left', anchorY: 'middle', strokeColor: '#2455e6', useMathJax: false}},
+  {type: text, def: [0.2, 0.75, 'y = 1.1752 + 1.1036 x'], att: {fixed: true, fontSize: 13, anchorX: 'left', anchorY: 'middle', strokeColor: '#d1495b', useMathJax: false}},
+  {type: text, def: [1.22, 0.04, 'x'], att: {fixed: true, fontSize: 14, anchorX: 'middle', anchorY: 'bottom', strokeColor: '#222222', useMathJax: false}}
+]
+```
+
+**Fig. 33b** The function $e^x$ and its continuous least-squares line $1.1752+1.1036x$ on $[-1,1]$. The line crosses the curve twice, so the error changes sign. The largest error, about $0.44$, occurs at $x=1$.
 
 ##### Numerical integration and differentiation review
 
@@ -116,17 +219,7 @@ Approximate $\int_a^b f(x)\,dx$ by integrating the line $P_1$ through the endpoi
 
 ![[Kyle Kabasares - Numerical Analysis - Linear Lagrange quadrature sketch.png|**Fig. 35** The line through the nodes at $a$ and $b$ bounds the shaded trapezoid.]]
 
-For comparison, the quadratic Lagrange formula is
-
-$$
-\begin{aligned}
-P_2(x)={}&\frac{(x-x_1)(x-x_2)}{(x_0-x_1)(x_0-x_2)}y_0
-+\frac{(x-x_0)(x-x_2)}{(x_1-x_0)(x_1-x_2)}y_1\\
-&+\frac{(x-x_0)(x-x_1)}{(x_2-x_0)(x_2-x_1)}y_2.
-\end{aligned}
-$$
-
-With just $x_0=a$, $x_1=b$ and $y_i=f(x_i)$, the linear expression to integrate is
+With $x_0=a$, $x_1=b$ and $y_i=f(x_i)$, the linear Lagrange interpolant is
 
 $$
 P_1(x)=\frac{x-x_1}{x_0-x_1}f(x_0)+\frac{x-x_0}{x_1-x_0}f(x_1).
@@ -143,7 +236,19 @@ $$
 \end{aligned}
 $$
 
-This is the trapezoidal rule with $n=1$. Simpson's $1/3$ rule with $h=(b-a)/2$ is
+This is the trapezoidal rule with $n=1$.
+
+With three nodes $x_0,x_1,x_2$, the quadratic Lagrange formula is
+
+$$
+\begin{aligned}
+P_2(x)={}&\frac{(x-x_1)(x-x_2)}{(x_0-x_1)(x_0-x_2)}y_0
++\frac{(x-x_0)(x-x_2)}{(x_1-x_0)(x_1-x_2)}y_1\\
+&+\frac{(x-x_0)(x-x_1)}{(x_2-x_0)(x_2-x_1)}y_2.
+\end{aligned}
+$$
+
+Integrating it over $[x_0,x_2]$ with equal spacing gives Simpson's $1/3$ rule with $h=(b-a)/2$:
 
 $$
 \frac h3[f(x_0)+4f(x_1)+f(x_2)]
@@ -157,7 +262,7 @@ $$
 =\frac{b-a}{8}[f(x_0)+3f(x_1)+3f(x_2)+f(x_3)].
 $$
 
-The handwritten $b-a$ form on this page omits the two interior weights of $3$. The boxed $h$ form supplies them.
+In each rule the weights add up to the interval length $b-a$. This makes the rule exact for constant functions.
 
 ##### Composite Newton–Cotes rules
 
@@ -175,6 +280,8 @@ $$
 S_n[f]=\frac h3\left[f(x_0)+4\sum_{j=1}^{n/2}f(x_{2j-1})
 +2\sum_{j=1}^{n/2-1}f(x_{2j})+f(x_n)\right].
 $$
+
+The derivations and error terms of these rules are in [[Trapezoidal, Simpson, and Gaussian quadrature]].
 
 ##### Numerical differentiation review
 
@@ -204,69 +311,11 @@ $$
 \frac{f(x_0+h)-f(x_0-h)}{2h}.
 $$
 
+The first two have error $O(h)$ and the centered formula has error $O(h^2)$.
+
 ##### Richardson extrapolation review
 
-For the first example, the review gives the samples
-
-| $x$ | $1.2$ | $1.225$ | $1.3$ |
-| --- | ---: | ---: | ---: |
-| $f(x)$ | $6.049647$ | $6.280817$ | $7.0286876$ |
-
-The forward difference with $h=0.025$ is reported as $9.24676445$, with absolute error $0.17229325$. Combining it with the forward difference with $h=0.1$ gives
-
-$$
-\frac13\left[4\frac{f(1.225)-f(1.2)}{0.025}
--\frac{f(1.3)-f(1.2)}{0.1}\right]\approx9.06552213
-$$
-
-as written here. The notes give its absolute error as $0.008919$ and ask where the formula comes from. [[Finite differences and Richardson calculations#Richardson extrapolation|the section on Richardson extrapolation]] gives the same formula with a slightly different last part of the decimal estimate.
-
-The second example uses a point on either side of $1.2$.
-
-| $x$ | $1.15$ | $1.2$ | $1.3$ |
-| --- | ---: | ---: | ---: |
-| $f(x)$ | $5.612521$ | $6.049647$ | $7.0286876$ |
-
-Given $[f(1.3)-f(1.2)]/0.1\approx9.790401$ and $[f(1.15)-f(1.2)]/(-0.05)\approx8.742529$, find a higher-accuracy approximation of $f'(1.2)$.
-
-With one more sample, the table becomes
-
-| $x$ | $1.15$ | $1.2$ | $1.3$ | $1.4$ |
-| --- | ---: | ---: | ---: | ---: |
-| $f(x)$ | $5.612521$ | $6.049647$ | $7.0286876$ | $8.166170$ |
-
-This page writes $7.08286876$ in the table at $1.3$. The earlier table and the forward quotient below agree with $7.0286876$. For $M=f'(1.2)$ and $h=0.1$, the notes give these first-order estimates.
-
-$$
-\begin{aligned}
-N(h)&=\frac{f(1.3)-f(1.2)}{0.1}\approx9.790401,\\
-N(-h/2)&=\frac{f(1.15)-f(1.2)}{-0.05}\approx8.742529,\\
-N(2h)&=\frac{f(1.4)-f(1.2)}{0.2}\approx10.582612.
-\end{aligned}
-$$
-
-##### Richardson extrapolation continued, from Burden and Faires
-
-Suppose $M-N_1(h)=K_1h+K_2h^2+K_3h^3+\cdots$ with constants independent of $h$. The first-order model gives $M-N_1(0.1)\approx0.1K_1$ and $M-N_1(0.01)\approx0.01K_1$. Combine first-order approximations to obtain higher-order truncation errors. Write
-
-$$
-\begin{aligned}
-M&=N_1(h)+K_1h+K_2h^2+K_3h^3+\cdots,\\
-M&=N_1(h/2)+K_1h/2+K_2h^2/4+K_3h^3/8+\cdots.
-\end{aligned}
-$$
-
-Taking twice the second equation minus the first gives
-
-$$
-M=2N_1(h/2)-N_1(h)+K_2(h^2/2-h^2)+K_3(h^3/4-h^3)+\cdots.
-$$
-
-Define $N_2(h)=2N_1(h/2)-N_1(h)$. The expansion just derived reads
-
-$$
-M=N_2(h)-\tfrac12K_2h^2-\tfrac34K_3h^3+\cdots.
-$$
+The review repeats the two Richardson examples for $f(x)=e^{1.5x}$ at $x=1.2$: a forward step pair $h=0.1$ and $h/4=0.025$, and a pair on opposite sides with $h=0.1$ and $-h/2=-0.05$. A third sample at $x=1.4$ adds the step $2h$. The data table, the single rule $M\approx[rN(h/r)-N(h)]/(r-1)$ that covers all these cases, the Burden and Faires form $N_2(h)=2N_1(h/2)-N_1(h)$, and the exact errors are in [[Finite differences and Richardson calculations#Richardson extrapolation|the section on Richardson extrapolation]].
 
 ##### Another Richardson extrapolation example
 
@@ -279,7 +328,7 @@ f'(0.8)&\approx0.96851+C(0.1).
 \end{aligned}
 $$
 
-Take twice the second equation minus the first to eliminate $C$. The improved estimate is $2(0.96851)-0.95375=0.98327$.
+Take twice the second equation minus the first to eliminate $C$. The improved estimate is $2(0.96851)-0.95375=0.98327$. This is rule (R) of the linked section with $r=2$.
 
 ##### Numerical differentiation with unequally spaced data
 
@@ -293,5 +342,5 @@ Kyle Kabasares, *Numerical Analysis (Math 130, UC Merced 2016)*.
 
 | Symbol | Unit | Quantity | Description |
 | --- | --- | --- | --- |
-| $\mechanical{x}$ | $\unit{m}$ | Height | Predictor variable in the PatrickJMT regression example. The data give no unit. |
-| $\mechanical{y}$, $\mechanical{\widehat y}$ | $\unit{N}$ | Weight | Observed and fitted response in the PatrickJMT regression example, taken as a force. The data give no unit. |
+| $\mechanical{x}$ | $\unit{in}$ | Height | Predictor variable in the regression example. The data give no unit; the values fit inches. |
+| $\mechanical{y}$, $\mechanical{\widehat y}$ | $\unit{lb}$ | Weight | Observed and fitted body weight in the regression example. The data give no unit; the values fit pounds. |

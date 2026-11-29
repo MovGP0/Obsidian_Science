@@ -1,187 +1,373 @@
+---
+title: "Jones Vectors"
+---
+
+> [!TLDR]
+> A Jones vector is a complex vector with two components. It keeps the amplitudes and phases of the x and y components of a light wave, so one formula describes linear, circular, and elliptical polarization.
+
 ## Electromagnetic Field
 
-The *Electric Field* $\mathbf{E}$ and *Magnetic Field* $\mathbf{B}$ form a **transverse** wave. This means that the electromagnetic wave travelling in an direction $\vec{z}$ can oscillate around the perpendicular (XY) plane, but not in the $\vec{z}$ direction.
+The *electric field* $\electric{\mathbf E}$ and the *magnetic field* $\magnetic{\mathbf B}$ of light form a **transverse** wave. If the wave travels in the $z$ direction, the fields oscillate in the perpendicular xy plane. They do not oscillate in the $z$ direction.
 
-The **Polarization** is the geometric orientation of the of the electric field $\mathbf{E}$.
+The **polarization** is the geometric orientation of the electric field $\electric{\mathbf E}$ in this plane.
 
-- If a vertical polarized electromagnetic wave is rotated by 90°, it becomes a horizontal polarized wave. 
-- If a vertical polarized electromagnetic wave is rotated by 180°, it stays vertically polarized, but becomes phase shifted by $\frac{1}{2}$ cycle.
+- If you turn a vertically polarized wave by 90°, it becomes a horizontally polarized wave.
+- If you turn a vertically polarized wave by 180°, it stays vertically polarized, but $\electric{\mathbf E}$ changes to $-\electric{\mathbf E}$. This is the same as a phase shift of half a cycle.
 
-The field is represented as a *Vector Field*, i.e. the field strength $\mathbf{E}$ in every location $\mathbf{x}$ is represented by an vector at that location:
-$$\vec{E}(x) = E^x e_{x} + E^y e_{y} + E^z e_{z} = \begin{bmatrix}
-E^x \\
-E^y \\
-E^z
-\end{bmatrix}$$
-In an vertically polarized field $\mathbf{E}$ travelling in the z direction, the x-components (horizontal wave component) and z-components (non-transverse oscillation) of the vectors are zero.
+The field is a *vector field*: at each location $\mechanical{\mathbf x}$ there is a vector $\electric{\mathbf E}$:
+
+$$
+\electric{\mathbf E}(\mechanical{\mathbf x}) = \electric{E^x}\,\mathbf e_x + \electric{E^y}\,\mathbf e_y + \electric{E^z}\,\mathbf e_z = \begin{bmatrix}
+\electric{E^x} \\
+\electric{E^y} \\
+\electric{E^z}
+\end{bmatrix}
+$$
+
+For a vertically polarized wave that travels in the $z$ direction, the x component (horizontal oscillation) and the z component (longitudinal oscillation) are zero. Only $\electric{E^y}$ remains.
 
 ## Travelling Wave
 
-The vector $\vec{E_{z}}(t, \mathbf{x})$, at location $(t,\mathbf{x})$ travelling in the $\vec{z}$ direction, is then given by:
+The y component of a vertically polarized wave that travels in the $+z$ direction is
 
-$$E^y(t, z) = A \cos(ω t - k z + φ)$$
-where 
-- $ω$ is the *Angular Frequency*
-- $z$ is the *Location* of the vector on the z-axis
-- $k$ is the *Angular Wavenumber*
-- $φ$ is the *Phase*, which represents the starting value at position $(t, z) = (0, 0)$.
-- $A$ is the *Amplitude* of the wave.
+$$
+\electric{E^y}(\signal{t}, \mechanical{z}) = \electric{A} \cos(\signal{\omega} \signal{t} - \signal{k} \mechanical{z} + \signal{\varphi})
+$$
+
+where
+
+- $\signal{\omega}$ is the *angular frequency*,
+- $\mechanical{z}$ is the *position* on the z axis,
+- $\signal{k}$ is the *angular wavenumber*,
+- $\signal{\varphi}$ is the *phase*, which sets the value at $(\signal{t}, \mechanical{z}) = (0, 0)$, and
+- $\electric{A}$ is the *amplitude* of the wave.
 
 > [!note]
-> - The *frequency* of the wave is $f = \frac{ω}{2π}$.
-> - The *inverse wavelength* (spatial frequency) of the wave is $\frac{1}{λ} = \frac{k}{2π}$.
+> - The *frequency* of the wave is $\signal{f} = \frac{\signal{\omega}}{2\pi}$.
+> - The *inverse wavelength* (spatial frequency) of the wave is $\frac{1}{\signal{\lambda}} = \frac{\signal{k}}{2\pi}$.
 
 ## Phase Shift
 
-The *phase* $φ$ will shift the wave along the travelling direction
+The *phase* $\signal{\varphi}$ moves the wave along the direction of travel.
 
-A phase of $φ = -\frac{π}{2}$ shifts the wave by $\frac{1}{4}$ of a cycle, which is the equivalent of transforming the cosine-wave into a sine-wave:
-$$\sin(θ) = \cos\left(θ - \frac{π}{2}\right)$$
+A phase of $\signal{\varphi} = -\frac{\pi}{2}$ moves the wave by $\frac{1}{4}$ of a cycle. This changes the cosine wave into a sine wave:
+
+$$
+\sin\theta = \cos\left(\theta - \frac{\pi}{2}\right)
+$$
 
 ## Complex Representation of the Electric Field
 
-While the electric field only has real components, we can extend it to a complex field. The added imaginary part has no physical meaning. The physical field is the real part $\mathrm{Re}\,E$:
-$$E = A \cos(ω t - k z + φ) + iA \sin(ω t - k z + φ)$$
+The physical electric field is real. For calculations, we extend it to a complex field. The added imaginary part has no physical meaning, and the physical field is the real part $\mathrm{Re}\,\electric{E}$:
 
-[[Euler's Formula]] allows us to represent the wave in a simplified manner:
-$$E = A e^{i(ω t - k z + φ)}$$
-$$E = A e^{i(ω t - k z) + i φ}$$
-$$E = A e^{i(ω t - k z)} e^{i φ}$$
+$$
+\electric{E} = \electric{A} \cos(\signal{\omega} \signal{t} - \signal{k} \mechanical{z} + \signal{\varphi}) + i\electric{A} \sin(\signal{\omega} \signal{t} - \signal{k} \mechanical{z} + \signal{\varphi})
+$$
+
+[[Euler's Formula]] gives a shorter form:
+
+$$
+\electric{E} = \electric{A}\, e^{i(\signal{\omega} \signal{t} - \signal{k} \mechanical{z} + \signal{\varphi})} = \electric{A}\, e^{i(\signal{\omega} \signal{t} - \signal{k} \mechanical{z})}\, e^{i \signal{\varphi}}
+$$
 
 where
--  $A$ is the *Amplitude* of the wave
-- $e^{i φ}$ represents the *Phase* of the wave
-- $e^{i(ω t - k z)}$ represents the actual travelling wave
 
-With this we can represent Polarization as:
+- $\electric{A}$ is the *amplitude* of the wave,
+- $e^{i \signal{\varphi}}$ holds the *phase* of the wave, and
+- $e^{i(\signal{\omega} \signal{t} - \signal{k} \mechanical{z})}$ is the travelling wave itself.
 
-**Vertical Polarization** (oscillation in y-direction)
-$$E = \begin{bmatrix} 0 \\ A_y e^{i φ_y} e^{i(ω t - k z)} \\ 0 \end{bmatrix}$$
+The advantage: a phase shift is now a multiplication by the complex number $e^{i\signal{\varphi}}$. With this form, we write the two basic polarizations as follows.
 
-**Horizontal Polarization** (oscillation in x-direction)
-$$E = \begin{bmatrix} A_x e^{i φ_x} e^{i(ω t - k z)} \\ 0 \\ 0 \end{bmatrix}$$
+**Vertical polarization** (oscillation in the y direction)
 
-When we superimpose (add) a vertically polarized wave and a horizontally polarized wave together, we get:
+$$
+\electric{\mathbf E} = \begin{bmatrix} 0 \\ \electric{A_y}\, e^{i \signal{\varphi_y}}\, e^{i(\signal{\omega} \signal{t} - \signal{k} \mechanical{z})} \\ 0 \end{bmatrix}
+$$
 
-$$E = \begin{bmatrix}
-A_x\,e^{i φ_x}\,e^{i(ω t - k z)} \\
-A_y\,e^{i φ_y}\,e^{i(ω t - k z)} \\
-0 \\
+**Horizontal polarization** (oscillation in the x direction)
+
+$$
+\electric{\mathbf E} = \begin{bmatrix} \electric{A_x}\, e^{i \signal{\varphi_x}}\, e^{i(\signal{\omega} \signal{t} - \signal{k} \mechanical{z})} \\ 0 \\ 0 \end{bmatrix}
+$$
+
+When we superpose (add) a vertically polarized wave and a horizontally polarized wave with the same frequency, the common travelling-wave factor comes out:
+
+$$
+\electric{\mathbf E} = \begin{bmatrix}
+\electric{A_x}\,e^{i \signal{\varphi_x}}\,e^{i(\signal{\omega} \signal{t} - \signal{k} \mechanical{z})} \\
+\electric{A_y}\,e^{i \signal{\varphi_y}}\,e^{i(\signal{\omega} \signal{t} - \signal{k} \mechanical{z})} \\
+0
 \end{bmatrix} = \begin{bmatrix}
-A_x\,e^{i φ_x} \\
-A_y\,e^{i φ_y} \\
-0 \\
-\end{bmatrix}\,e^{i(ω t - k z)}$$
+\electric{A_x}\,e^{i \signal{\varphi_x}} \\
+\electric{A_y}\,e^{i \signal{\varphi_y}} \\
+0
+\end{bmatrix}\,e^{i(\signal{\omega} \signal{t} - \signal{k} \mechanical{z})}
+$$
+
+All information about the polarization is in the constant vector in front. The last factor is the same for every polarization.
 
 ## Jones Vector
 
-When we choose coordinates, such that the third component of this vector is 0, we get the **Jones Vector** $J$, which represents the „polarization information” of the given wave:
-$$J = \begin{bmatrix}
-A_x\,e^{i φ_x} \\
-A_y\,e^{i φ_y}
-\end{bmatrix}$$
+The third component is always 0, so we drop it. The remaining two components are the **Jones vector** $J$. It holds the polarization information of the wave:
 
-We can re-write this as the linear combination of the *Horizontal Polarization* $H$ and *Vertical Polarization* $V$:
-$$J = 
-A_x\,e^{i φ_x} \begin{bmatrix} 1\\0 \end{bmatrix} +
-A_y\,e^{i φ_y} \begin{bmatrix} 0\\1 \end{bmatrix}$$
+$$
+J = \begin{bmatrix}
+\electric{A_x}\,e^{i \signal{\varphi_x}} \\
+\electric{A_y}\,e^{i \signal{\varphi_y}}
+\end{bmatrix}
+$$
 
-$$\left|J\right> = A_x\,e^{i φ_x} \left|H\right> + A_y\,e^{i φ_y} \left|V\right>$$
+We can write it as a linear combination of the *horizontal polarization* $H$ and the *vertical polarization* $V$:
+
+$$
+J =
+\electric{A_x}\,e^{i \signal{\varphi_x}} \begin{bmatrix} 1\\0 \end{bmatrix} +
+\electric{A_y}\,e^{i \signal{\varphi_y}} \begin{bmatrix} 0\\1 \end{bmatrix}
+$$
+
+$$
+\left|J\right> = \electric{A_x}\,e^{i \signal{\varphi_x}} \left|H\right> + \electric{A_y}\,e^{i \signal{\varphi_y}} \left|V\right>
+$$
+
+Only two things change the shape of the polarization:
+
+- the ratio of the amplitudes $\electric{A_y}/\electric{A_x}$, and
+- the phase difference $\signal{\varphi_y} - \signal{\varphi_x}$.
+
+A common factor in both components (the same amplitude scale or the same phase) does not change the polarization. For this reason, we usually normalize $J$ to length 1 and set $\signal{\varphi_x} = 0$.
 
 ### Diagonal Polarization
 
-With Amplitudes of $A_x = A_y = 1$, and phases $φ_x = φ_y = 0$  with $e^{i\,0} = 1$, we get the diagonal polarization $D$.
-Note that since the diagonal has a length of $\sqrt{2}$, we normalize the diagonal polarization to a length of 1:
+With the amplitudes $\electric{A_x} = \electric{A_y} = 1$ and the phases $\signal{\varphi_x} = \signal{\varphi_y} = 0$ (so $e^{i\,0} = 1$), we get the diagonal polarization $D$. The two components oscillate together, so the field oscillates along the line $y = x$.
+The vector $(1, 1)$ has the length $\sqrt{2}$, so we normalize it to the length 1:
 
-$$\left|D\right> = \frac{1}{\sqrt{2}} \left|H\right> + \frac{1}{\sqrt{2}} \left|V\right>$$
-$$\left|D\right> = \frac{1}{\sqrt{2}} \begin{bmatrix}
+$$
+\left|D\right> = \frac{1}{\sqrt{2}} \left|H\right> + \frac{1}{\sqrt{2}} \left|V\right>
+$$
+
+$$
+\left|D\right> = \frac{1}{\sqrt{2}} \begin{bmatrix}
 1 \\ 1
-\end{bmatrix}$$
+\end{bmatrix}
+$$
 
 > [!note]
-> The expression $\frac{1}{\sqrt{2}}$ is needed for normalization, such that the amplitude is 1.
+> The factor $\frac{1}{\sqrt{2}}$ is needed for normalization, so that the Jones vector has the length 1.
 
 ### Antidiagonal Polarization
 
-With Amplitudes of $A_x = 1$, $A_y = -1$, and phases $φ_x = φ_y = 0$  with $e^{i\,0} = 1$, we get the anti-diagonal polarization $A$.
+With the amplitudes $\electric{A_x} = \electric{A_y} = 1$ and the phases $\signal{\varphi_x} = 0$, $\signal{\varphi_y} = \pi$ (so $e^{i\pi} = -1$), we get the antidiagonal polarization $A$. The two components oscillate in opposite directions, so the field oscillates along the line $y = -x$.
 
-$$\left|A\right> = \frac{1}{\sqrt{2}} \left|H\right> - \frac{1}{\sqrt{2}} \left|V\right>$$
+$$
+\left|A\right> = \frac{1}{\sqrt{2}} \left|H\right> - \frac{1}{\sqrt{2}} \left|V\right>
+$$
 
-$$\left|A\right> = \frac{1}{\sqrt{2}} \begin{bmatrix}
+$$
+\left|A\right> = \frac{1}{\sqrt{2}} \begin{bmatrix}
 1 \\ -1
-\end{bmatrix}$$
+\end{bmatrix}
+$$
 
 ### Left-Circular Polarization
 
-With Amplitudes of $A_x = A_y = 1$, and phases $φ_x = 0$, $φ_y = \frac{π}{2}$ we get:
+With the amplitudes $\electric{A_x} = \electric{A_y} = 1$ and the phases $\signal{\varphi_x} = 0$, $\signal{\varphi_y} = \frac{\pi}{2}$, we get:
 
-$$\left|L\right> = \frac{1}{\sqrt{2}} \left|H\right> + e^{i \frac{π}{2}} \frac{1}{\sqrt{2}} \left|V\right>$$
-$$\left|L\right> = \frac{1}{\sqrt{2}} \left|H\right> + i \frac{1}{\sqrt{2}} \left|V\right>$$
-$$\left|L\right> = \frac{1}{\sqrt{2}} \begin{bmatrix} 1 \\ i \end{bmatrix}$$
+$$
+\left|L\right> = \frac{1}{\sqrt{2}} \left|H\right> + e^{i \frac{\pi}{2}} \frac{1}{\sqrt{2}} \left|V\right>
+$$
 
-which represents a *clockwise* or *left-handed* rotation.
+$$
+\left|L\right> = \frac{1}{\sqrt{2}} \left|H\right> + i \frac{1}{\sqrt{2}} \left|V\right>
+$$
+
+$$
+\left|L\right> = \frac{1}{\sqrt{2}} \begin{bmatrix} 1 \\ i \end{bmatrix}
+$$
+
+Now the y component is a quarter cycle out of step with the x component. When one component is at its maximum, the other component is zero. Thus the field vector keeps a constant length and turns in a circle.
+
+The check below shows that, at a fixed position, the field vector turns **clockwise** when you look toward the source (the wave comes toward you). If you point your **left** thumb in the direction of travel, your fingers curl in the direction of the turn. Thus this note calls this state *left-handed*. See [[#Conventions]] for other names.
 
 > [!note]
-> The expression $e^{i \frac{π}{2}}$ represents a quarter rotation, which we can simply write as $i$.
+> The factor $e^{i \frac{\pi}{2}}$ is a quarter turn in the complex plane, which we write simply as $i$.
 
 > [!check]
-> Switching to column notation and adding the travelling wave:
-> $$ \begin{bmatrix} 1 \\ e^{i(π)/(2)} \end{bmatrix} e^{i(ω t - kz)} $$
-> Assuming position z = 0 and angular frequency ω = 1 we get:
-> $$ \begin{bmatrix} 1 \\ e^{i(π)/(2)} \end{bmatrix} e^{it} = \begin{bmatrix} e^{it} \\ e^{i(t+π/2)} \end{bmatrix}$$
-> Using Euler's formula we get
-> $$\begin{bmatrix} \cos(t) + i \sin(t) \\ \cos(t+π/2) + i \sin(t+π/2) \end{bmatrix}$$
-> Using only the real part of the field we get
-> $$\begin{bmatrix} \cos(t) \\ \cos(t+π/2) \end{bmatrix}$$
-> which is equivalent to
-> $$ \begin{bmatrix} \cos(t) \\ -\sin(t) \end{bmatrix} $$
-> 
-> When we calculate the values for this matrix at different times, we get:
-> $$t = 0; t = 2π \Rightarrow \begin{bmatrix}1 \\ 0 \end{bmatrix}$$
-> $$t = \frac{π}{2} \Rightarrow \begin{bmatrix}0 \\ -1 \end{bmatrix}$$
-> $$t = π \Rightarrow \begin{bmatrix}-1 \\ 0 \end{bmatrix}$$
-> $$t = \frac{3π}{2} \Rightarrow \begin{bmatrix}0 \\ 1 \end{bmatrix}$$
+> Add the travelling wave to the Jones vector:
+> $$ \begin{bmatrix} 1 \\ e^{i\pi/2} \end{bmatrix} e^{i(\signal{\omega} \signal{t} - \signal{k}\mechanical{z})} $$
+> Use the position $\mechanical{z} = 0$ and the angular frequency $\signal{\omega} = 1$:
+> $$ \begin{bmatrix} 1 \\ e^{i\pi/2} \end{bmatrix} e^{i\signal{t}} = \begin{bmatrix} e^{i\signal{t}} \\ e^{i(\signal{t}+\pi/2)} \end{bmatrix}$$
+> Euler's formula gives
+> $$\begin{bmatrix} \cos\signal{t} + i \sin\signal{t} \\ \cos(\signal{t}+\pi/2) + i \sin(\signal{t}+\pi/2) \end{bmatrix}$$
+> The real part of the field is
+> $$\begin{bmatrix} \cos\signal{t} \\ \cos(\signal{t}+\pi/2) \end{bmatrix}$$
+> which is equal to
+> $$ \begin{bmatrix} \cos\signal{t} \\ -\sin\signal{t} \end{bmatrix} $$
+>
+> The values of this vector at different times are:
+> $$\signal{t} = 0,\ 2\pi \Rightarrow \begin{bmatrix}1 \\ 0 \end{bmatrix}$$
+> $$\signal{t} = \frac{\pi}{2} \Rightarrow \begin{bmatrix}0 \\ -1 \end{bmatrix}$$
+> $$\signal{t} = \pi \Rightarrow \begin{bmatrix}-1 \\ 0 \end{bmatrix}$$
+> $$\signal{t} = \frac{3\pi}{2} \Rightarrow \begin{bmatrix}0 \\ 1 \end{bmatrix}$$
+>
+> The vector goes from $+x$ to $-y$ to $-x$ to $+y$. In the xy plane with $z$ toward the viewer, this is a clockwise turn.
+
+The animation below shows the real field vector $(\cos\signal{t}, \cos(\signal{t}+\signal{\varphi_y}))$ at $\mechanical{z} = 0$ while the phase $\signal{\varphi_y}$ increases from $0$ to $\pi$. The path changes from the line $D$ through ellipses and the circle $L$ to the line $A$.
+
+```manim
+const { Line, Arrow, Dot, Text, ParametricFunction, ValueTracker, FadeIn, linear } = manim;
+
+// Real field at z = 0: E(t) = (cos t, cos(t + phi)), amplitude 1 per component.
+const C = [-2.6, -0.3, 0], s = 2.1;
+const tip = (t, ph) => [C[0] + s * Math.cos(t), C[1] + s * Math.cos(t + ph), 0];
+
+const axes = [
+  new Line({ start: [C[0] - 2.8, C[1], 0], end: [C[0] + 2.8, C[1], 0], color: '#888888', strokeWidth: 2 }),
+  new Line({ start: [C[0], C[1] - 2.8, 0], end: [C[0], C[1] + 2.8, 0], color: '#888888', strokeWidth: 2 }),
+  new Text({ text: 'x', fontSize: 26, color: '#bbbbbb' }).moveTo([C[0] + 3.05, C[1] - 0.3, 0]),
+  new Text({ text: 'y', fontSize: 26, color: '#bbbbbb' }).moveTo([C[0] + 0.3, C[1] + 3.0, 0]),
+];
+const title = new Text({ text: 'Real field vector at z = 0', fontSize: 30, color: '#ffffff' }).moveTo([0, 3.5, 0]);
+
+const T = new ValueTracker(0);
+const P = new ValueTracker(0);
+const nameOf = (ph) => {
+  const q = ph / Math.PI;
+  if (q < 0.02) return 'linear: D';
+  if (Math.abs(q - 0.5) < 0.02) return 'circular: L';
+  if (q > 0.98) return 'linear: A';
+  return 'elliptical';
+};
+
+let path = null, arrow = null, info = [], lastKey = '';
+const redraw = () => {
+  const t = T.getValue(), ph = P.getValue();
+  if (path) scene.remove(path);
+  path = new ParametricFunction({ func: (u) => tip(u, ph), tRange: [0, 2 * Math.PI], numSamples: 120, color: '#38bdf8', strokeWidth: 3 });
+  if (arrow) scene.remove(arrow);
+  const p = tip(t, ph);
+  arrow = Math.hypot(p[0] - C[0], p[1] - C[1]) > 0.1
+    ? new Arrow({ start: C, end: p, color: '#f59e0b', buff: 0, strokeWidth: 5 })
+    : new Dot({ point: C, color: '#f59e0b', radius: 0.06 });
+  scene.add(path, arrow);
+  const key = (ph / Math.PI).toFixed(2) + nameOf(ph);
+  if (key !== lastKey) {
+    lastKey = key;
+    if (info.length) scene.remove(...info);
+    info = [
+      new Text({ text: 'φy = ' + (ph / Math.PI).toFixed(2) + ' π', fontSize: 30, color: '#ffffff' }).moveTo([3.6, 1.2, 0]),
+      new Text({ text: nameOf(ph), fontSize: 30, color: '#38bdf8' }).moveTo([3.6, 0.4, 0]),
+    ];
+    scene.add(...info);
+  }
+};
+const dot = new Dot({ point: tip(0, 0), color: '#f59e0b', radius: 0.07 });
+dot.addUpdater((m) => { m.moveTo(tip(T.getValue(), P.getValue())); redraw(); });
+
+scene.add(...axes);
+redraw();
+await scene.play(new FadeIn(title), new FadeIn(dot));
+// 1. phi = 0: the field oscillates along the diagonal.
+await scene.play(T.animateTo(2 * Math.PI, { duration: 2.5, rateFunc: linear }));
+// 2. phi grows to pi/2: the line opens into an ellipse and then a circle.
+await scene.play(P.animateTo(Math.PI / 2, { duration: 4, rateFunc: linear }), T.animateTo(8 * Math.PI, { duration: 4, rateFunc: linear }));
+const turn = new Text({ text: 'L turns clockwise (view toward the source)', fontSize: 22, color: '#a3e635' }).moveTo([3.6, -0.5, 0]);
+await scene.play(new FadeIn(turn), T.animateTo(10 * Math.PI, { duration: 2.5, rateFunc: linear }));
+// 3. phi grows to pi: the circle closes into the antidiagonal line.
+await scene.play(P.animateTo(Math.PI, { duration: 4, rateFunc: linear }), T.animateTo(16 * Math.PI, { duration: 4, rateFunc: linear }));
+dot.clearUpdaters();
+redraw();
+await scene.wait(1);
+```
+
+**Fig. 1** Real electric field vector $(\cos\signal{t}, \cos(\signal{t}+\signal{\varphi_y}))$ at $\mechanical{z} = 0$ (orange arrow) and its full path (blue). As $\signal{\varphi_y}$ increases from $0$ to $\pi$, the path changes from the diagonal line $D$ through ellipses and the circle $L$ to the antidiagonal line $A$.
 
 ### Right-Circular Polarization
 
-With Amplitudes of $A_x = A_y = 1$, and phases $φ_x = 0$, $φ_y = \frac{-π}{2}$ we get:
+With the amplitudes $\electric{A_x} = \electric{A_y} = 1$ and the phases $\signal{\varphi_x} = 0$, $\signal{\varphi_y} = -\frac{\pi}{2}$, we get:
 
-$$\left|R\right> = \frac{1}{\sqrt{2}} \left|H\right> + e^{i \frac{-π}{2}} \frac{1}{\sqrt{2}} \left|V\right>$$
-$$\left|R\right> = \frac{1}{\sqrt{2}} \left|H\right> - i \frac{1}{\sqrt{2}} \left|V\right>$$
-$$\left|R\right> = \frac{1}{\sqrt{2}} \begin{bmatrix} 1 \\ -i \end{bmatrix}$$
+$$
+\left|R\right> = \frac{1}{\sqrt{2}} \left|H\right> + e^{-i \frac{\pi}{2}} \frac{1}{\sqrt{2}} \left|V\right>
+$$
 
-which represents an *anti-clockwise* or *right-handed* rotation.
+$$
+\left|R\right> = \frac{1}{\sqrt{2}} \left|H\right> - i \frac{1}{\sqrt{2}} \left|V\right>
+$$
+
+$$
+\left|R\right> = \frac{1}{\sqrt{2}} \begin{bmatrix} 1 \\ -i \end{bmatrix}
+$$
+
+The same calculation as in the check above gives the real field $(\cos\signal{t}, \sin\signal{t})$. The vector goes from $+x$ to $+y$, so it turns **counterclockwise** when you look toward the source. With the **right** thumb in the direction of travel, the fingers curl in the direction of the turn, so this note calls it *right-handed*.
 
 ## Additional Notes
 
 ### Conventions
 
-We use here the phase convention $e^{i(ω t - k z)}$, with the handedness defined as above, resulting in:
-$$L = \begin{bmatrix} 1 \\ +i \end{bmatrix} \ \ R = \begin{bmatrix} 1 \\ -i \end{bmatrix}$$
+The sign of $i$ in a circular Jones vector depends on two independent choices:
 
-Other texts use the phase convention $e^{i(k z - ω t)}$, or define the handedness from the opposite viewpoint (source or receiver). Then the signs are the other way around:
-$$L = \begin{bmatrix} 1 \\ -i \end{bmatrix} \ \ R = \begin{bmatrix} 1 \\ +i \end{bmatrix}$$
+1. **The time convention.** This note uses $e^{i(\signal{\omega} \signal{t} - \signal{k} \mechanical{z})}$. Many physics texts use $e^{i(\signal{k} \mechanical{z} - \signal{\omega} \signal{t})}$. A change of the time convention changes $i$ to $-i$ for the same physical field.
+2. **The name of the handedness.** This note names the handedness with the thumb rule along the direction of travel (helicity). This agrees with the convention of the source view, as in IEEE engineering texts. Many optics texts (for example Born & Wolf and Hecht) name the handedness from the view of the receiver: they call a field that turns clockwise, when you look toward the source, *right-circular*.
+
+With the choices of this note, the result is:
+
+$$
+L = \frac{1}{\sqrt{2}}\begin{bmatrix} 1 \\ +i \end{bmatrix} \ \ R = \frac{1}{\sqrt{2}}\begin{bmatrix} 1 \\ -i \end{bmatrix}
+$$
+
+If you change exactly one of the two choices, the names are interchanged:
+
+$$
+L = \frac{1}{\sqrt{2}}\begin{bmatrix} 1 \\ -i \end{bmatrix} \ \ R = \frac{1}{\sqrt{2}}\begin{bmatrix} 1 \\ +i \end{bmatrix}
+$$
+
+If you change both choices, the original result is correct again. Always check the convention of a text before you compare the signs.
 
 ### $SU(2)$ Rotation
 
-Note that a full Rotation in Polarization Space ($V \rightarrow D \rightarrow H \rightarrow A \rightarrow V$) is only half a rotation in physical space (with phase-shift).
+Turn a linear polarization in physical space step by step through $V \rightarrow D \rightarrow H \rightarrow A \rightarrow V$. Each step turns the field by 45°. After four steps, the field has turned by only 180°, but the polarization has returned to $V$ (with $J \to -J$, a phase shift of half a cycle).
+
+On the [[Pointcaré Sphere|Poincaré sphere]], each of these steps is a quarter turn, so the same path is a full 360° turn. Thus a full turn in polarization space is only half a turn in physical space. This is the same angle doubling as for [[Spinors]].
 
 ### Jones Matrices
 
-Polarizers (filter linear polarization) and Waveplates (lossless retarders that change the phase difference between the components) can be represented as **Jones Matrices**:
+Optical elements that act linearly on the field are **Jones matrices**. The output Jones vector is the matrix times the input Jones vector. Two examples are polarizers (they let one linear polarization through) and waveplates (lossless retarders that change the phase difference between the components).
 
-**Polarizers**
-$$\begin{bmatrix}
+**Polarizers** (horizontal and vertical)
+
+$$
+\begin{bmatrix}
 1 & 0 \\ 0 & 0
-\end{bmatrix}$$
-$$\begin{bmatrix}
+\end{bmatrix}
+\qquad
+\begin{bmatrix}
 0 & 0 \\ 0 & 1
-\end{bmatrix}$$
+\end{bmatrix}
+$$
 
-**[[Waveplates]]**
-$$\begin{bmatrix}
+**[[Waveplates]]** (quarter-wave plate with axes along x and y, and the same plate turned by 45°, without a global phase factor)
+
+$$
+\begin{bmatrix}
 1 & 0 \\ 0 & i
-\end{bmatrix}$$
-$$\frac{1}{\sqrt{2}} \begin{bmatrix}
+\end{bmatrix}
+\qquad
+\frac{1}{\sqrt{2}} \begin{bmatrix}
 1 & i \\ i & 1
-\end{bmatrix}$$
+\end{bmatrix}
+$$
+
+## Physical quantities
+
+| Symbol | Unit | Quantity | Description |
+| --- | --- | --- | --- |
+| $\electric{\mathbf E}$, $\electric{E^x}$, $\electric{E^y}$, $\electric{E^z}$ | $\unit{V/m}$ | Electric field | The electric field vector of the wave and its components. |
+| $\magnetic{\mathbf B}$ | $\unit{T}$ | Magnetic flux density | The magnetic field of the wave. |
+| $\electric{A}$, $\electric{A_x}$, $\electric{A_y}$ | $\unit{V/m}$ | Amplitude | The amplitude of the field and of its x and y components. |
+| $J$ | $\unit{V/m}$ | Jones vector | The complex amplitudes of the x and y components; dimensionless ($1$) after normalization. |
+| $\signal{\omega}$ | $\unit{rad/s}$ | Angular frequency | The rate of the oscillation in time. |
+| $\signal{f}$ | $\unit{Hz}$ | Frequency | The number of cycles per second, $\signal{\omega}/2\pi$. |
+| $\signal{k}$ | $\unit{rad/m}$ | Angular wavenumber | The rate of the oscillation in space. |
+| $\signal{\lambda}$ | $\unit{m}$ | Wavelength | The length of one spatial cycle, $2\pi/\signal{k}$. |
+| $\signal{\varphi}$, $\signal{\varphi_x}$, $\signal{\varphi_y}$ | $\unit{rad}$ | Phase | The phase of the wave and of its x and y components. |
+| $\signal{t}$ | $\unit{s}$ | Time | The time at which the field is evaluated. |
+| $\mechanical{z}$, $\mechanical{\mathbf x}$ | $\unit{m}$ | Position | The position along the direction of travel and the position vector. |

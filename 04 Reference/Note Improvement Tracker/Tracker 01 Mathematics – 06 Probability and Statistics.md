@@ -25,7 +25,7 @@ The review found 11 possible errors or notation conflicts. 11 of them are verifi
 
 ## Tracking table
 
-Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
+Legend: **Status** is Rewritten when the suggestions were applied to the note. **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
 
 | ID | Note | Status | Priority | Graph | Manim | Suggestions |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -37,12 +37,12 @@ Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and *
 | N0330 | [[Discrete and continuous probability distributions\|02 Random Variables and Distributions/Discrete and continuous probability distributions]] | Analyzed | medium | yes | no | [[#N0330\|View]] |
 | N0331 | [[Discrete probability models\|02 Random Variables and Distributions/Discrete probability models]] | Analyzed | low | yes | no | [[#N0331\|View]] |
 | N0332 | [[Gaussian bell shapes\|02 Random Variables and Distributions/Gaussian bell shapes]] | Analyzed | low | yes | yes | [[#N0332\|View]] |
-| N0333 | [[Moments and transformations of random variables\|02 Random Variables and Distributions/Moments and transformations of random variables]] | Analyzed | high | yes | yes | [[#N0333\|View]] |
+| N0333 | [[Moments and transformations of random variables\|02 Random Variables and Distributions/Moments and transformations of random variables]] | Rewritten | high | yes | yes | [[#N0333\|View]] |
 | N0334 | [[Random variables and joint distributions\|02 Random Variables and Distributions/Random variables and joint distributions]] | Analyzed | low | yes | no | [[#N0334\|View]] |
-| N0335 | [[Bootstrap intervals and likelihood examples\|03 Sampling, Estimation, and Inference/Bootstrap intervals and likelihood examples]] | Analyzed | high | yes | yes | [[#N0335\|View]] |
+| N0335 | [[Bootstrap intervals and likelihood examples\|03 Sampling, Estimation, and Inference/Bootstrap intervals and likelihood examples]] | Rewritten | high | yes | yes | [[#N0335\|View]] |
 | N0336 | [[Confidence intervals and hypothesis tests\|03 Sampling, Estimation, and Inference/Confidence intervals and hypothesis tests]] | Analyzed | low | yes | yes | [[#N0336\|View]] |
-| N0337 | [[Joint distributions, covariance, and sampling\|03 Sampling, Estimation, and Inference/Joint distributions, covariance, and sampling]] | Analyzed | high | yes | no | [[#N0337\|View]] |
-| N0338 | [[Large numbers and normal approximation problems\|03 Sampling, Estimation, and Inference/Large numbers and normal approximation problems]] | Analyzed | high | yes | yes | [[#N0338\|View]] |
+| N0337 | [[Joint distributions, covariance, and sampling\|03 Sampling, Estimation, and Inference/Joint distributions, covariance, and sampling]] | Rewritten | high | yes | no | [[#N0337\|View]] |
+| N0338 | [[Large numbers and normal approximation problems\|03 Sampling, Estimation, and Inference/Large numbers and normal approximation problems]] | Rewritten | high | yes | yes | [[#N0338\|View]] |
 | N0339 | [[Likelihood and validation\|03 Sampling, Estimation, and Inference/Likelihood and validation]] | Analyzed | low | yes | no | [[#N0339\|View]] |
 | N0340 | [[Measurement uncertainty\|03 Sampling, Estimation, and Inference/Measurement uncertainty]] | Analyzed | low | yes | no | [[#N0340\|View]] |
 | N0341 | [[Propagation and uncertainty budgets\|03 Sampling, Estimation, and Inference/Propagation and uncertainty budgets]] | Analyzed | low | yes | no | [[#N0341\|View]] |
@@ -50,8 +50,8 @@ Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and *
 | N0343 | [[Sampling distributions\|03 Sampling, Estimation, and Inference/Sampling distributions]] | Analyzed | low | yes | no | [[#N0343\|View]] |
 | N0344 | [[Correlation and regression models\|04 Regression, Simulation, and Stochastic Models/Correlation and regression models]] | Analyzed | low | yes | no | [[#N0344\|View]] |
 | N0345 | [[Large numbers and stochastic processes\|04 Regression, Simulation, and Stochastic Models/Large numbers and stochastic processes]] | Analyzed | low | yes | yes | [[#N0345\|View]] |
-| N0346 | [[Likelihood estimation and Monte Carlo modeling problems\|04 Regression, Simulation, and Stochastic Models/Likelihood estimation and Monte Carlo modeling problems]] | Analyzed | high | yes | yes | [[#N0346\|View]] |
-| N0347 | [[Markov models and population dynamics\|04 Regression, Simulation, and Stochastic Models/Markov models and population dynamics]] | Analyzed | high | yes | yes | [[#N0347\|View]] |
+| N0346 | [[Likelihood estimation and Monte Carlo modeling problems\|04 Regression, Simulation, and Stochastic Models/Likelihood estimation and Monte Carlo modeling problems]] | Rewritten | high | yes | yes | [[#N0346\|View]] |
+| N0347 | [[Markov models and population dynamics\|04 Regression, Simulation, and Stochastic Models/Markov models and population dynamics]] | Rewritten | high | yes | yes | [[#N0347\|View]] |
 | N0348 | [[Monte Carlo simulation\|04 Regression, Simulation, and Stochastic Models/Monte Carlo simulation]] | Analyzed | low | yes | yes | [[#N0348\|View]] |
 | N0349 | [[Regression, validation, and goodness of fit\|04 Regression, Simulation, and Stochastic Models/Regression, validation, and goodness of fit]] | Analyzed | medium | yes | no | [[#N0349\|View]] |
 
@@ -162,6 +162,10 @@ Broad and mostly correct transcription of expectation, MGFs, and transformations
 - [Graph] Add a 2D plot of the maximum and minimum densities $nx^{n-1}$ and $n(1-x)^{n-1}$ for $n=1,2,5$ on $[0,1]$ (supplementing Figs. 44–45), and a plot of the Bernoulli entropy $-p\ln p-(1-p)\ln(1-p)$ on $[0,1]$.
 - [Manim] Animate $Y=-\ln X$: uniform samples on $(0,1)$ travel along the curve $y=-\ln x$ and pile up into an $\operatorname{Exp}(1)$ histogram, illustrating the CDF method in "Logarithm of a uniform variable".
 
+**Rewrite applied:** removed the Jensen self-link; Pareto remark now says plainly that smaller alpha moves the mean out (worked values) and that the handwritten "alpha small" label is reversed; added Bernoulli entropy endpoint/maximum values; added max/min symmetry and means n/(n+1), 1/(n+1); added chip-example check of Jensen (1/x convex, 4 <= 13/3) with intuition; added intuition paragraph for Y=-ln X; Cauchy CDF branches verified correct (already fixed)  
+**Skipped:** none  
+**New graphs:** 2 (Fig. 32a Bernoulli entropy; Fig. 45a max/min densities for n=1,2,5) · **New animations:** 1 (Fig. 53a uniform samples mapped by -ln x into an Exp(1) histogram)
+
 ### N0334
 
 Note: [[Random variables and joint distributions|Random variables and joint distributions]]  
@@ -186,6 +190,10 @@ Calculations are correct and several handwriting errors are already fixed, but t
 - [Structure] "Introduction to hypothesis testing" sets up the fair-coin test $H_0:p=1/2$ but never completes it, and "3a" leaves its integrals unevaluated; either finish them (for 3a: $E[XY]=1/3$, $E[X]=1/2$, $E[Y]=2/3$, so $\operatorname{Cov}=0$, consistent with the factorized density) or remove the fragments.
 - [Graph] Add a 2D plot of the uniform-endpoint likelihood $L(\theta)=\theta^{-3}$ for $\theta\ge1.57$ and $0$ below, on $0\le\theta\le4$, replacing the Fig. 74 sketch and showing the boundary maximum.
 - [Manim] Animate bootstrap resampling for a small dataset: draw $n$ values with replacement, compute the mean, drop it into a growing histogram, and finally mark the 2.5th and 97.5th percentiles as the percentile interval.
+
+**Rewrite applied:** replaced broken "##### )" and "**)**" headings (Confidence intervals and the bootstrap; Smoking and the number of cycles to pregnancy; Exponential maximum likelihood; Normal mean with known variance); renamed A/B/C subheadings; added bootstrap intuition; derived the censored geometric MLE (93/415=0.2241, 474/1429=0.3317) and checked the CIs (nonsmoker upper limit 0.356 rounded down in notes); added continuity correction (0.085) and exact binomial (0.0804) to the chip problem and replaced the duplicate in Practice midterm 2 by a short pointer; finished 3a (E[XY]=1/3, E[X]=1/2, E[Y]=2/3, Cov=0, independence); completed the fair-coin test with a z-test and an illustrative example; explained the boundary maximum; updated TLDR  
+**Skipped:** none  
+**New graphs:** 1 (Fig. 74 computed likelihood theta^-3, replaces the Fig. 74 sketch image embed) · **New animations:** 1 (Fig. 69a bootstrap resampling with percentile interval)
 
 ### N0336
 
@@ -212,6 +220,10 @@ Correct individual calculations, but the note jumps between unrelated topics, re
 - [Graph] Add a 3D surface plot of the joint density $f(x,y)=x+y$ on $[0,1]^2$, and a 2D plot of its marginal $x+1/2$, so the "Linear marginal density" figure has a computed counterpart.
 - [Structure] Units $\unit{min}$ appear in the call-center and phone-booth examples; add a physical-quantities table entry for $T$ and $X$ (waiting time, min) and $\lambda$ (rate, min$^{-1}$) per the vault convention.
 
+**Rewrite applied:** removed "##### )" (now "Normalizing a radially symmetric density") and "**)**" (now "Transformation exercises", with a note that numbering skips 2 to 4); merged the duplicate "Joint continuous distributions" definitions and removed the stray bold line with its self-link (survey means moved to the discrete section); finished the f=x+y covariance (E[XY]=1/3, E[X]=E[Y]=7/12, Cov=-1/144) with an interpretation; named the Weibull result (shape alpha, scale 1/lambda) with link to \[\[Continuous probability models#Weibull distribution\]\]; descriptive phone-booth subheadings; added Physical quantities table (T, X, mu in min; lambda in min^-1)  
+**Skipped:** none  
+**New graphs:** 2 (Fig. 55a graph3d surface of f=x+y; Fig. 56a marginal x+1/2) · **New animations:** 0
+
 ### N0338
 
 Note: [[Large numbers and normal approximation problems|Large numbers and normal approximation problems]]  
@@ -225,6 +237,10 @@ Mostly correct worked problems on Chebyshev, the LLN, and the CLT, but the note 
 - [Structure] The practice-midterm items 1a–1c, 2, and 3 duplicate "Practice midterm 2" in \[\[Bootstrap intervals and likelihood examples\]\], and item 2 here has no solution; keep one copy and link to it.
 - [Graph] Add a 2D plot comparing the $\operatorname{Bin}(41,0.55)$ PMF with the $N(22.55,10.1475)$ density on $10\le x\le35$, shading the region $x\ge20.5$, to illustrate the continuity correction in "Approximating binomial probabilities".
 - [Manim] Animate the CLT with the uniform-population example: histograms of means of $n=1,2,5,30$ uniform draws morph into a bell centred at $0.5$ with width shrinking as $1/\sqrt{12n}$.
+
+**Rewrite applied:** roulette exact P(S_34>0)=1-(37/38)^34=0.596 vs normal 0.48 with explanation of skew; replaced the five broken headings (Weak law of large numbers; Description and inference; Empirical cumulative distribution function; Practice midterm problems; Review of Chebyshev's inequality and the law of large numbers); removed the duplicated WLLN sentence; replaced the duplicated practice-midterm items 1a-1c, 2, 3 by a summary and link to \[\[Bootstrap intervals and likelihood examples#Practice midterm 2\]\] (kept the handwriting correction for item 3); explained the continuity correction with the figure; added uniform-population CLT explanation  
+**Skipped:** temperature-unit relabel (41-58 hourly readings are plausible in degrees Fahrenheit; kept as is)  
+**New graphs:** 1 (Fig. 62a Bin(41,0.55) bars vs N(22.55,10.1475), shaded X>=21 at 20.5) · **New animations:** 1 (Fig. 68a exact distribution of the mean of n=1,2,5,30 uniforms morphing to the normal)
 
 ### N0339
 
@@ -312,6 +328,10 @@ The likelihood and Monte Carlo derivations are correct, but the physical-quantit
 - [Graph] Add a 2D log-log-style plot of error versus $N$ for Monte Carlo ($N^{-1/2}$) and trapezoidal rule in $d=1,2,4,8$ ($N^{-2/d}$), on $10\le N\le10^6$, illustrating the crossover at $d=4$.
 - [Manim] Animate Monte Carlo estimation of $\pi$: random points fill the square of side 2, points inside the unit disk are coloured, and the running estimate $4m/N$ settles with fluctuations of order $N^{-1/2}$.
 
+**Rewrite applied:** rewrote the variance-derivative step as (1/2)(2pi/(2pi k))=1/(2k); replaced content-free fragments (plot command, crossed-out list, outcome 1/2/3/100 table, margin Bayes rule, N>=m / N(n-1)/2 note) by one source callout and a short bias explanation; removed the remaining self-link; explained the downward bias of the ML variance and the n/(n-1) correction; added RMSE scaling remarks and pi-estimate error size; added Lagrange-condition intuition, a unit-circle example, and the two-team solution p1=w1/(w1+w2) with a numeric example; linked the pairwise-ratings section to it  
+**Skipped:** none  
+**New graphs:** 1 (Fig. 50a log-log error vs N for Monte Carlo and trapezoid d=1,2,4,8) · **New animations:** 1 (Fig. 49a Monte Carlo estimate of pi with running estimate and 2-sigma band)
+
 ### N0347
 
 Note: [[Markov models and population dynamics|Markov models and population dynamics]]  
@@ -325,6 +345,10 @@ The Markov, logistic, competition, and predator-prey calculations are correct, b
 - [Structure] Remove the stray "probability calculation at the top of the page" ($E(p_1)$ with uniform $p_1,p_2$) in the logistic section, and reduce the many "the handwritten line..." remarks to a single source callout.
 - [Graph] Add a 2D plot of the logistic solution $M/(1+e^{-\alpha(t-t_0)})$ with $M=1,\alpha=1,t_0=0$ on $-6\le t\le6$, marking the inflection point $(t_0,M/2)$, and a vector-field phase-plane plot of the predator-prey system with $\alpha=\delta=1$, $\beta=\gamma=1$ on $0\le R,W\le3$ showing closed orbits around $(1,1)$.
 - [Manim] Animate the predator-prey phase plane: a point traces a closed orbit around $(1/\gamma,1/\beta)$ while a linked time plot shows $R(t)$ and $W(t)$ oscillating with a phase lag.
+
+**Rewrite applied:** six-state model conclusion (state 6 absorbing and reachable, unique stationary distribution (0,0,0,0,0,1), with check); removed the stray E(p1) calculation; collected the handwriting remarks into one source callout; explained why the column product is wrong (entries sum to 1.2); interpretation of hitting times; logistic fastest growth at M/2 with slope alpha M/4; conserved quantity H for predator-prey (general and alpha=delta=1), closed orbits, cycle narrative, period 2 pi/sqrt(alpha delta); physical-quantities table already matched the note's symbols (no change)  
+**Skipped:** none  
+**New graphs:** 2 (Fig. 55a logistic solution with inflection point; Fig. 58a phase plane with normalized vector field and level-curve orbits) · **New animations:** 1 (Fig. 58b phase-plane orbit with linked R(t), W(t) time plot)
 
 ### N0348
 

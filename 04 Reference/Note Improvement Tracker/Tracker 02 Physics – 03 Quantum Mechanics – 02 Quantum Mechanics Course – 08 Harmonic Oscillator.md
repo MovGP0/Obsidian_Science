@@ -16,7 +16,7 @@ The review found 2 possible errors or notation conflicts. 2 of them are verified
 
 ## Tracking table
 
-Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
+Legend: **Status** is Rewritten when the suggestions were applied to the note. **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
 
 | ID | Note | Status | Priority | Graph | Manim | Suggestions |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -28,7 +28,7 @@ Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and *
 | N2079 | [[08.05 Coherent States\|08.05 Coherent States]] | Analyzed | low | yes | yes | [[#N2079\|View]] |
 | N2080 | [[08.06 Oscillator in Two and Three Dimensions\|08.06 Oscillator in Two and Three Dimensions]] | Analyzed | low | no | no | [[#N2080\|View]] |
 | N2081 | [[08.07 Harmonic Oscillator Exercises\|08.07 Harmonic Oscillator Exercises]] | Analyzed | low | no | no | [[#N2081\|View]] |
-| N2082 | [[Harmonic oscillator wavefunctions and ladder calculations\|Harmonic oscillator wavefunctions and ladder calculations]] | Analyzed | high | yes | no | [[#N2082\|View]] |
+| N2082 | [[Harmonic oscillator wavefunctions and ladder calculations\|Harmonic oscillator wavefunctions and ladder calculations]] | Rewritten | high | yes | no | [[#N2082\|View]] |
 
 ## Suggestions
 
@@ -124,3 +124,7 @@ The ladder-operator algebra, normalization, Hermite table, and delta-jump condit
 - [Simplify] Under "Harmonic-oscillator asymptotics" finish the argument: the series must terminate, so $\lambda=2n+1$, which gives $E_n=(n+\tfrac12)\hbar\omega$ and $f=H_n$; currently the recurrence is left hanging and the result appears only earlier, without derivation.
 - [Structure] The oscillator angular frequency is written $\signal{\omega}$ here but $\mechanical{\omega}$ in the 08.0x course notes; use one macro consistently.
 - [Graph] Plot $\psi_n(x)$ and $|\psi_n|^2$ for $n=0..3$ against $y=\alpha x$, with $V=\tfrac12y^2$ and the classical turning points $y=\pm\sqrt{2n+1}$, to support the comparison table (or embed the 08.02 figure).
+
+**Rewrite applied:** restructured into "Harmonic oscillator" (setup, curvature, Approach 1 asymptotics + power series, Approach 2 ladder operators, figure, comparison table) and "Related one-dimensional problems" (infinite well, finite well, delta, strategy) with links to 06.03/06.04/06.05 and the square-well problems note; completed the series argument (non-terminating series grows like e^{y^2}, termination gives lambda=2n+1, E_n=(n+1/2)hbar omega, Hermite equation, n=2 example); merged the duplicate lowering derivation as the exercise solution; switched the oscillator frequency to \mechanical{\omega} to match the 08.0x notes; removed office hours, midterm topic list, handwriting remarks and the color/size operator analogy; gave Homework problem 4 a statement and solution (A=1/sqrt2, Psi(x,t)); finished the open centered-well energy line; stated the odd-state condition z0>pi/2; added intuition (zero-point energy, turning-point amplitude, equal spacing); rewrote the physical-quantities table (added m, x, p, F, y, lambda, z, a/L, uncertainties; omega now mechanical); renumbered the existing image captions 28-40 to follow the new section order.  
+**Skipped:** moving the well/delta/power-series material into the 06 notes (brief allows editing only batch notes); kept it in a clearly separated "Related one-dimensional problems" section with links instead. The power-series warm-up stays inside Approach 1 because the oscillator series uses it.  
+**New graphs:** 1 (Fig. 29: psi_n and |psi_n|^2 for n=0..3 against y with V=y^2/2 and turning points y=±sqrt(2n+1)) · **New animations:** 0

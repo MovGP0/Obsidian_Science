@@ -3,19 +3,17 @@ title: "Electric potential, capacitors, and Kirchhoff calculations"
 ---
 
 > [!TLDR]
-> Compute potential from the charge distribution and use voltage relations, capacitance, and Kirchhoff equations in circuits.
+> Electric potential is potential energy per unit charge, and the field points downhill in potential. The note applies this to capacitors, dielectrics, Kirchhoff's rules, and the exponential charging and discharging of an RC circuit.
 
 ## Worked lecture material
 
-The top margin contains decorative STEM lettering.
-
-The year is written as 2013, between surrounding lectures dated 2014. The first question asks how to show that something oscillates. The mathematical test is
+The lecture starts with a short question: how do you show that a quantity oscillates? The mathematical test is
 
 $$
-\frac{\mathrm{d}^2 f}{\mathrm{d}x^2}=-C f
+\frac{\mathrm{d}^2 f}{\mathrm{d}x^2}=-\signal{\omega}^2 f,
 $$
 
-for a positive constant $C$ related to the frequency. The margin suggests that the variable could be $\theta$ or another coordinate. The conceptual test starts with a stable equilibrium and a small displacement from it. The handwritten line ends after “will result in.”
+where $\signal{\omega}^2>0$ is a constant. Its solutions are $f=a\cos(\signal{\omega}x)+b\sin(\signal{\omega}x)$, so $f$ repeats with period $2\pi/\signal{\omega}$ in the variable $x$. The variable can be time, an angle $\theta$, or another coordinate. The physical test starts at a stable equilibrium: a small displacement causes a restoring effect that is proportional to the displacement, and this gives the equation above.
 
 ##### Electric potential
 
@@ -29,14 +27,16 @@ $$
 
 Electric potential is $\electric{V}=\energy{U}_{\mathrm{source}}/\electric{q}$, measured in volts. A charge moving through a potential difference changes its potential energy by $\Delta\energy{U}=\electric{q}\,\Delta\electric{V}$. To integrate over a distribution, express $\mathrm{d}\electric{q}$ in terms of a line, area, or volume element.
 
-The bottom sketch shows the electric field pointing from high potential to low potential, with a positive charge in the field. The first line says that a positive charge moves toward lower potential. The second line repeats that direction for a negative charge.
+The electric field points from high potential to low potential. A positive charge that starts at rest moves toward lower potential and loses potential energy.
 
 > [!note]
-> The electric force on a negative charge is opposite the field, so the force points toward higher potential.
+> The electric force on a negative charge is opposite the field, so a negative charge moves toward higher potential. Its potential energy $\electric{q}\electric{V}$ still decreases, because $\electric{q}<0$.
 
 ##### Potential on the axis of a charged disk
 
-The sketch shows a disk of radius $\mechanical{R}$ with total charge $\electric{Q}$. Point P is at axial coordinate $\mechanical{z}$. A ring of radius $\mechanical{r}$ and thickness $\mathrm{d}\mechanical{r}$ has area $2\pi\mechanical{r}\,\mathrm{d}\mechanical{r}$. Its distance to P is $\sqrt{\mechanical{r}^2+\mechanical{z}^2}$.
+This is a short version of the derivation. The full derivation, with the field and the limiting cases, is in [[Electric potential on the axis of a charged disk]].
+
+The disk of radius $\mechanical{R}$ with total charge $\electric{Q}$. Point P is at axial coordinate $\mechanical{z}$. A ring of radius $\mechanical{r}$ and thickness $\mathrm{d}\mechanical{r}$ has area $2\pi\mechanical{r}\,\mathrm{d}\mechanical{r}$. Its distance to P is $\sqrt{\mechanical{r}^2+\mechanical{z}^2}$.
 
 $$
 \electric{\eta}=\frac{\electric{Q}}{\pi\mechanical{R}^2}
@@ -61,15 +61,17 @@ $$
 \left(\sqrt{\mechanical{R}^2+\mechanical{z}^2}-|\mechanical{z}|\right)}.
 $$
 
-The electric field points from a positive charge toward a negative one. The point-charge example starts with $\electric{E}=\electric{k}\electric{q}/\mechanical{r}^2$. Its radial antiderivative is $-\electric{k}\electric{q}/\mechanical{r}$. The faint substitution appears to show bounds $-1$ and $1$. The point-charge expression is singular at zero, so these bounds cannot be used across the origin in that integral.
+Two limits check the result. Far from the disk, $|\mechanical{z}|\gg\mechanical{R}$, the bracket is about $\mechanical{R}^2/(2|\mechanical{z}|)$ and $\electric{V}\to\electric{k}\electric{Q}/|\mechanical{z}|$, the point-charge potential. At the center, $\mechanical{z}=0$, the potential is finite: $\electric{V}=2\electric{k}\electric{Q}/\mechanical{R}$.
 
-The notes give $\Delta\electric{V}_{ab}=0$ and conclude that $\Delta\electric{V}_{bc}=\Delta\electric{V}_{ac}$ because $\electric{V}_a=\electric{V}_b$. When the final potential is lower than the initial potential, the change is negative.
+For a point charge, $\electric{E}=\electric{k}\electric{q}/\mechanical{r}^2$ and its radial antiderivative is $-\electric{k}\electric{q}/\mechanical{r}$. This expression is singular at $\mechanical{r}=0$, so a potential integral must not cross the charge.
+
+If points $a$ and $b$ are on the same equipotential, $\Delta\electric{V}_{ab}=0$. The notes conclude that $\Delta\electric{V}_{bc}=\Delta\electric{V}_{ac}$ because $\electric{V}_a=\electric{V}_b$. When the final potential is lower than the initial potential, the change is negative.
 
 ##### Field and potential
 
-The electric field is perpendicular to equipotentials and points in the direction of steepest decrease of potential. The sketch uses hills and valleys with a downhill arrow labeled “tuck & roll.” The handwriting appears to label both positive and negative charges “hills.” In the point-charge potential of [[#Electric potential|the section on Electric potential]], positive charges give hills and negative charges give wells.
+The electric field is perpendicular to equipotentials and points in the direction of steepest decrease of potential. Think of the potential as a landscape: a positive test charge rolls downhill. In the point-charge potential of [[#Electric potential|the section on Electric potential]], positive charges give hills and negative charges give wells.
 
-In one dimension, $\electric{E}_x=-\mathrm{d}\electric{V}/\mathrm{d}\mechanical{x}$. The page labels the minus sign “downhill” and the derivative “steepest.” In three dimensions,
+In one dimension, $\electric{E}_x=-\mathrm{d}\electric{V}/\mathrm{d}\mechanical{x}$. The derivative gives the steepness, and the minus sign makes the field point downhill. In three dimensions,
 
 $$
 \begin{aligned}
@@ -84,9 +86,9 @@ $$
 \end{aligned}
 $$
 
-Hold the other two coordinates constant in each partial derivative. The margin reads “It's so beautiful.”
+Hold the other two coordinates constant in each partial derivative.
 
-The worked line-integral example writes $\electric{\vec E}=(500\mechanical{x}\mechanical{y}^2\hat{\imath}+30\hat{\jmath})\,\unit{V\,m^{-1}}$ and writes the displacement as $5\,\mathrm{d}\mechanical{x}\,\hat{\imath}+3\,\mathrm{d}\mechanical{y}\,\hat{\jmath}+\mathrm{d}\mechanical{z}\,\hat{k}$. That is not a displacement element. The correct element is $\mathrm{d}\mechanical{\vec s}=\mathrm{d}\mechanical{x}\,\hat{\imath}+\mathrm{d}\mechanical{y}\,\hat{\jmath}+\mathrm{d}\mechanical{z}\,\hat{k}$, so $\mathrm{d}\electric{V}=-\electric{\vec E}\cdot\mathrm{d}\mechanical{\vec s}=-500\mechanical{x}\mechanical{y}^2\,\mathrm{d}\mechanical{x}-30\,\mathrm{d}\mechanical{y}$. This field has $\nabla\times\electric{\vec E}=-1000\mechanical{x}\mechanical{y}\,\hat{k}\neq0$. Thus it is not an electrostatic field, and $\Delta\electric{V}$ depends on the path. The final line treats $\mechanical{y}$ as fixed during the $x$ integral. For the path that first goes from $x_i$ to $x_f$ at $\mechanical{y}=y_i$ and then from $y_i$ to $y_f$ at fixed $\mechanical{x}$,
+The worked line-integral example uses $\electric{\vec E}=(500\mechanical{x}\mechanical{y}^2\hat{\imath}+30\hat{\jmath})\,\unit{V\,m^{-1}}$. The displacement element is $\mathrm{d}\mechanical{\vec s}=\mathrm{d}\mechanical{x}\,\hat{\imath}+\mathrm{d}\mechanical{y}\,\hat{\jmath}+\mathrm{d}\mechanical{z}\,\hat{k}$, so $\mathrm{d}\electric{V}=-\electric{\vec E}\cdot\mathrm{d}\mechanical{\vec s}=-500\mechanical{x}\mechanical{y}^2\,\mathrm{d}\mechanical{x}-30\,\mathrm{d}\mechanical{y}$. This field has $\nabla\times\electric{\vec E}=-1000\mechanical{x}\mechanical{y}\,\hat{k}\neq0$. Thus it is not an electrostatic field, and $\Delta\electric{V}$ depends on the path. The final line treats $\mechanical{y}$ as fixed during the $x$ integral. For the path that first goes from $x_i$ to $x_f$ at $\mechanical{y}=y_i$ and then from $y_i$ to $y_f$ at fixed $\mechanical{x}$,
 
 $$
 \Delta\electric{V}
@@ -94,11 +96,11 @@ $$
 -30\int_{y_i}^{y_f}\mathrm{d}\mechanical{y}.
 $$
 
-The intermediate handwriting gives a positive line integral for $\Delta\electric{V}$. The last line uses the minus sign consistent with $\electric{\vec E}=-\nabla\electric{V}$. The notes say to determine the additive constant from the initial conditions. It cancels in $\Delta\electric{V}=\electric{V}(x_f)-\electric{V}(x_i)$.
+The minus sign comes from $\electric{\vec E}=-\nabla\electric{V}$. An additive constant in $\electric{V}$ cancels in $\Delta\electric{V}=\electric{V}(x_f)-\electric{V}(x_i)$.
 
 ##### Charge separation and a parallel-plate capacitor
 
-The opening sketches show separate charges and then two plates connected to a source. The left plate is at zero potential and the right is at $+\electric{V}$. The electric field points left, from the positive plate to the negative plate. A plate and its connected source terminal are at the same potential.
+Connect two separate plates to a source. The source moves charge from one plate to the other. The left plate is at zero potential and the right is at $+\electric{V}$. The electric field points left, from the positive plate to the negative plate. A plate and its connected source terminal are at the same potential.
 
 For a displacement along the uniform field between the plates,
 
@@ -109,7 +111,7 @@ $$
 =-\frac{\electric{Q}}{\mechanical{A}\electric{\varepsilon}_0}\mechanical{d},
 $$
 
-where $\mechanical{d}$ is the plate separation. The notes call capacitance a positive quantity.
+where $\mechanical{d}$ is the plate separation. Capacitance is defined as a positive quantity, so it uses the magnitude of the voltage.
 
 $$
 \circuit{C}=\frac{\electric{Q}}{|\Delta\electric{V}|},
@@ -118,7 +120,7 @@ $$
 \quad\text{for parallel plates}.
 $$
 
-Capacitance depends on the size, shape, and geometric arrangement. The notes also distinguish series and parallel connections.
+Capacitance depends only on the size, shape, and arrangement of the conductors and on the material between them. It does not depend on the charge.
 
 The potential difference at an intermediate charge $\electric{q}$ during charging is $\electric{q}/\circuit{C}$. The change in stored energy is
 
@@ -144,7 +146,7 @@ The last factor is the volume between the plates.
 
 ##### Dielectrics
 
-A dielectric is a nonconducting material with dielectric constant $\electric{K}$ and permittivity $\electric{\varepsilon}=\electric{K}\electric{\varepsilon}_0$. The notes give $\electric{E}>3\times10^5\,\unit{V\,m^{-1}}$ as the air breakdown threshold. The accepted value for dry air is about $3\times10^6\,\unit{V\,m^{-1}}$. They describe ionization and conduction during breakdown, and say that dielectric materials can withstand a stronger field before they break down.
+A dielectric is a nonconducting material with dielectric constant $\electric{K}$ and permittivity $\electric{\varepsilon}=\electric{K}\electric{\varepsilon}_0$. Dry air breaks down at a field of about $3\times10^6\,\unit{V\,m^{-1}}$. Above this field, free electrons gain enough energy to ionize air molecules, and the air conducts. Good dielectric materials can withstand a stronger field before they break down, so they also raise the maximum voltage of a capacitor.
 
 ##### Molecular view
 
@@ -153,9 +155,9 @@ A dielectric is a nonconducting material with dielectric constant $\electric{K}$
 3. Insert a dielectric between the plates.
 4. Determine whether the field changes.
 
-The free plate charge stays constant after disconnection. The field in the capacitor becomes smaller. The sketch shows leftward field arrows from the positive plate on the right to the negative plate on the left. The molecule diagram shows dipole moments aligned left, with positive bound charge on the left dielectric face and negative bound charge on the right.
+The free plate charge stays constant after disconnection, because the charge has no path to leave. The field in the capacitor becomes smaller. Take the positive plate on the right, so the field points left. The molecules align their dipole moments with the field (to the left). This puts positive bound charge on the left dielectric face, next to the negative plate, and negative bound charge on the right face, next to the positive plate.
 
-The field without the dielectric is written $\electric{E}_0=\electric{\eta}/\electric{\varepsilon}_0$. The separate entry for the induced field is written with $\electric{\varepsilon}$ in the denominator. The bound surface charge makes its field in the same way as free charge in vacuum, so the correct form is $\electric{E}_{\mathrm{induced}}=\electric{\eta}_{\mathrm{induced}}/\electric{\varepsilon}_0$. The arrows point $\electric{\vec E}_0$ left and $\electric{\vec E}_{\mathrm{induced}}$ right.
+The field of the free charge alone is $\electric{E}_0=\electric{\eta}/\electric{\varepsilon}_0$. The bound surface charge makes its field in the same way as free charge in vacuum, so $\electric{E}_{\mathrm{induced}}=\electric{\eta}_{\mathrm{induced}}/\electric{\varepsilon}_0$. The field $\electric{\vec E}_0$ points left and $\electric{\vec E}_{\mathrm{induced}}$ points right, so the bound charge partly cancels the field.
 
 $$
 \electric{\vec E}_{\mathrm{net}}
@@ -169,11 +171,11 @@ $$
 =\tfrac12\circuit{C}(\electric{E}\mechanical{d})^2.
 $$
 
-The comparison is $\energy{U}_0=\tfrac12\circuit{C}\electric{E}_0^2\mechanical{d}^2$ before insertion and $\energy{U}_{\mathrm{now}}=\tfrac12\circuit{C}\electric{E}_{\mathrm{net}}^2\mechanical{d}^2$ afterward. The source uses the same capacitance symbol in both lines. Each energy uses the capacitance of its respective configuration.
+Before insertion, $\energy{U}_0=\tfrac12\circuit{C}_0\electric{E}_0^2\mechanical{d}^2$. After insertion, $\energy{U}_{\mathrm{now}}=\tfrac12\circuit{C}\electric{E}_{\mathrm{net}}^2\mechanical{d}^2$, with $\circuit{C}=\electric{K}\circuit{C}_0$ and $\electric{E}_{\mathrm{net}}=\electric{E}_0/\electric{K}$. Thus $\energy{U}_{\mathrm{now}}=\energy{U}_0/\electric{K}$. The same result follows from $\energy{U}=\electric{Q}^2/(2\circuit{C})$ at constant $\electric{Q}$. The stored energy decreases because the field pulls the dielectric into the gap and does work on it.
 
 ##### Capacitors in series and parallel
 
-The series sketch places $\circuit{C}_1$ and $\circuit{C}_2$ in one loop with the battery. The notes identify equal charge magnitudes, $\electric{Q}_1=\electric{Q}_2=\electric{Q}$. The voltage differences add.
+In a series connection, $\circuit{C}_1$ and $\circuit{C}_2$ are in one loop with the battery. The inner plates form an isolated conductor with zero net charge, so both capacitors carry equal charge magnitudes, $\electric{Q}_1=\electric{Q}_2=\electric{Q}$. The voltage differences add.
 
 $$
 \Delta\electric{V}_{\mathrm{bat}}
@@ -187,7 +189,7 @@ $$
 =\frac1{\circuit{C}_1}+\frac1{\circuit{C}_2}.
 $$
 
-One intermediate line equates the battery voltage to $1/\circuit{C}_{\mathrm{eq}}$. The underbrace identifies that reciprocal with the parenthesized factor alone.
+The equivalent capacitor stores the same charge $\electric{Q}$ at the battery voltage, so $\Delta\electric{V}_{\mathrm{bat}}=\electric{Q}/\circuit{C}_{\mathrm{eq}}$. Comparison with the sum above gives the reciprocal rule. The equivalent capacitance is smaller than each individual capacitance.
 
 For a parallel connection,
 
@@ -197,11 +199,11 @@ $$
 \circuit{C}_{\mathrm{eq}}=\circuit{C}_1+\circuit{C}_2+\cdots.
 $$
 
-The parallel entry also copies the series voltage sum. Each parallel capacitor is connected across the same two nodes and has the battery's voltage.
+Each parallel capacitor is connected across the same two nodes, so each has the battery voltage. The voltages do not add; the charges add.
 
-##### Current and conductivity. Example problem
+##### Energy in two parallel capacitors. Example problem
 
-The sketch shows two capacitors in parallel across a battery. The notes give an air-gap capacitor and a dielectric constant $\electric{K}_E=\electric{\varepsilon}/\electric{\varepsilon}_0=2.50$. The calculation uses $\electric{V}=\quantity{12}{V}$ and $\circuit{C}=\quantity{2}{\mu F}$ for one capacitor.
+Two capacitors are connected in parallel across a battery. Each is an air-gap capacitor with $\circuit{C}=\quantity{2}{\mu F}$, and the battery voltage is $\electric{V}=\quantity{12}{V}$.
 
 $$
 \electric{Q}=\electric{V}\circuit{C}
@@ -215,7 +217,7 @@ $$
 =\circuit{C}\electric{V}^2=\quantity{288}{\mu J}.
 $$
 
-The example is marked “To be cont.”
+The problem also gives a dielectric constant $\electric{K}_E=\electric{\varepsilon}/\electric{\varepsilon}_0=2.50$, but the part shown in the lecture stops here. As an extension, suppose the dielectric fills one capacitor while the battery stays connected. Its capacitance becomes $\electric{K}_E\circuit{C}=\quantity{5}{\mu F}$ and its charge becomes $\quantity{60}{\mu C}$. The total energy becomes $\tfrac12(2+5)\,\unit{\mu F}\,(12\,\unit{V})^2=\quantity{504}{\mu J}$.
 
 ##### Electrostatic equilibrium and current
 
@@ -252,7 +254,7 @@ Current $\electric{I}$ is measured in amperes, or coulombs per second. The elect
 
 ##### Macroscopic circuits
 
-The component list includes wires, resistors, capacitors, batteries, and inductors. The sketch groups the first four under DC and includes inductors in the AC grouping.
+Circuit elements include wires, resistors, capacitors, batteries, and inductors. DC circuits in this note use the first four. Inductors matter mainly when currents change, as in AC circuits.
 
 ##### Ohm's law and power
 
@@ -273,16 +275,23 @@ $$
 \qquad\text{in series}.
 $$
 
-The source gives the reciprocal sum $1/\circuit{R}_1+1/\circuit{R}_2+1/\circuit{R}_3+\cdots$ for parallel resistors. The handwritten equality puts $\circuit{R}_{\mathrm{eq}}$ on the left. The sum is $1/\circuit{R}_{\mathrm{eq}}$.
+For parallel resistors, the reciprocals add:
+
+$$
+\frac{1}{\circuit{R}_{\mathrm{eq}}}=\frac{1}{\circuit{R}_1}+\frac{1}{\circuit{R}_2}+\frac{1}{\circuit{R}_3}+\cdots
+\qquad\text{in parallel}.
+$$
+
+Resistors and capacitors follow opposite rules: series resistances add, but parallel capacitances add.
 
 ##### Kirchhoff's rules
 
-The “Doc Physics” sketch shows one loop with two batteries and two resistors. The batteries are drawn with their positive terminals at the top.
+Kirchhoff's two rules are enough to find every current in a DC network.
 
 - Junction rule. $\sum\electric{I}=0$, with entering current positive and leaving current negative. This is conservation of charge.
 - Loop rule. $\sum\Delta\electric{V}=0$. This is conservation of energy, with $\electric{q}\Delta\electric{V}=\Delta\energy{U}$.
 
-The loop sketch shows a $\quantity{12}{V}$ source, one resistor on the upper wire, and two return branches with a resistor in each. The top left node is marked $\quantity{12}{V}$ and the bottom node $\quantity{0}{V}$. The notes label the drop across a resistor $\electric{I}\circuit{R}$.
+Sign rule for the loop sum: crossing a resistor in the direction of its current gives a drop $-\electric{I}\circuit{R}$. Crossing a battery from its negative to its positive terminal gives a rise $+\electric{\mathcal{E}}$. For example, if a $\quantity{12}{V}$ source sets the top node at $\quantity{12}{V}$ and the bottom node at $\quantity{0}{V}$, the resistor drops along any return path add up to $\quantity{12}{V}$.
 
 ##### Kirchhoff's rules. Worked example
 
@@ -320,11 +329,21 @@ $$
 \electric{I}_3=\frac{9\,\unit{V}}{\circuit{R}}.
 $$
 
-The handwritten boxes give $\electric{I}_3=\quantity{0.40}{A}$, $\electric{I}_1=\quantity{0.145}{A}$, and $\electric{I}_2=-0.28\,\unit{A}$. Keeping the exact ratios until the end gives about $\quantity{0.409}{A}$, $\quantity{0.136}{A}$, and $-0.273\,\unit{A}$, respectively.
+With $\circuit{R}=\quantity{22}{\Omega}$, keep the exact ratios until the end:
+
+$$
+\electric{I}_3=\frac{9\,\unit{V}}{22\,\unit{\Omega}}\simeq\quantity{0.409}{A},
+\qquad
+\electric{I}_1=\frac{3\,\unit{V}}{22\,\unit{\Omega}}\simeq\quantity{0.136}{A},
+\qquad
+\electric{I}_2=-\frac{6\,\unit{V}}{22\,\unit{\Omega}}\simeq-0.273\,\unit{A}.
+$$
+
+Check the junction rule: $0.136-(-0.273)-0.409=0$. The negative sign of $\electric{I}_2$ means that this current flows opposite to the arrow in Fig. 4.
 
 ##### Discharging a capacitor
 
-Initially $\electric{Q}_0=\electric{Q}_{\max}$ and $\Delta\electric{V}_0=\Delta\electric{V}_{\max}$. Closing the switch connects the charged capacitor across the resistor. The sketch labels the upper capacitor plate positive and the lower plate negative.
+Initially $\electric{Q}_0=\electric{Q}_{\max}$ and $\Delta\electric{V}_0=\Delta\electric{V}_{\max}$. Closing the switch connects the charged capacitor across the resistor. The capacitor then drives current through the resistor until its charge is gone. Prediction: the current is largest at the start, because the capacitor voltage is largest then, and it decreases as the charge decreases.
 
 $$
 \Delta\electric{V}_C+\Delta\electric{V}_R=0,
@@ -355,7 +374,7 @@ The current is opposite to the charging direction.
 
 ##### Charging a capacitor
 
-The lower circuit sketch puts an emf source, switch, resistor, and capacitor in series. The charging loop gives $\electric{\mathcal{E}}-\electric{I}\circuit{R}-\electric{V}_C=0$. Differentiate at constant emf and use $\electric{I}=\mathrm{d}\electric{Q}/\mathrm{d}t$.
+An emf source, a switch, a resistor, and an initially empty capacitor are in series. The charging loop gives $\electric{\mathcal{E}}-\electric{I}\circuit{R}-\electric{V}_C=0$. Differentiate at constant emf and use $\electric{I}=\mathrm{d}\electric{Q}/\mathrm{d}t$.
 
 $$
 -\circuit{R}\frac{\mathrm{d}\electric{I}}{\mathrm{d}t}
@@ -370,7 +389,47 @@ $$
 \electric{I}(t)=\electric{I}_0\mathrm{e}^{-t/\signal{\tau}}.
 $$
 
-The margin uses $\electric{V}_C=\electric{\mathcal{E}}-\electric{I}_{\max}\circuit{R}\mathrm{e}^{-t/\signal{\tau}}$. For an initially empty capacitor, $\electric{I}_{\max}\circuit{R}=\electric{\mathcal{E}}$, so $\electric{Q}=\circuit{C}\electric{V}_C=\circuit{C}\electric{\mathcal{E}}(1-\mathrm{e}^{-t/\signal{\tau}})$. The first term in that handwritten charge relation looks like $\electric{Q}/\circuit{C}$, which is a voltage.
+The loop rule then gives $\electric{V}_C=\electric{\mathcal{E}}-\electric{I}\circuit{R}=\electric{\mathcal{E}}-\electric{I}_{\max}\circuit{R}\mathrm{e}^{-t/\signal{\tau}}$, with $\electric{I}_0=\electric{I}_{\max}$. For an initially empty capacitor the full emf is across the resistor at $t=0$, so $\electric{I}_{\max}\circuit{R}=\electric{\mathcal{E}}$ and
+
+$$
+\electric{Q}(t)=\circuit{C}\electric{V}_C=\circuit{C}\electric{\mathcal{E}}\left(1-\mathrm{e}^{-t/\signal{\tau}}\right).
+$$
+
+##### Time constant
+
+The time constant $\signal{\tau}=\circuit{R}\circuit{C}$ sets the time scale of both processes. After one time constant, a discharging capacitor keeps $\mathrm{e}^{-1}\simeq37\,\%$ of its charge, and a charging capacitor reaches $1-\mathrm{e}^{-1}\simeq63\,\%$ of its final charge. After $5\signal{\tau}$, the process is more than $99\,\%$ complete. A larger resistance limits the current, and a larger capacitance needs more charge, so both make the process slower.
+
+```graph
+bounds: [-0.55, 1.18, 5.3, -0.14]
+height: 340
+width: 660
+drag: false
+showNavigation: false
+keepAspectRatio: false
+defaultAxes:
+  x:
+    withLabel: false
+  y:
+    withLabel: false
+elements: [
+  {type: line, def: [[0, 1], [5, 1]], att: {straightFirst: false, straightLast: false, fixed: true, dash: 2, strokeColor: '#9ca3af', strokeWidth: 1}},
+  {type: functiongraph, def: ['f:exp(-x)', 0, 5], att: {fixed: true, strokeColor: '#2563eb', strokeWidth: 3}},
+  {type: functiongraph, def: ['f:1-exp(-x)', 0, 5], att: {fixed: true, strokeColor: '#dc2626', strokeWidth: 3}},
+  {type: line, def: [[1, 0], [1, 0.632]], att: {straightFirst: false, straightLast: false, fixed: true, dash: 2, strokeColor: '#6b7280', strokeWidth: 1}},
+  {type: line, def: [[0, 0.368], [1, 0.368]], att: {straightFirst: false, straightLast: false, fixed: true, dash: 2, strokeColor: '#2563eb', strokeWidth: 1}},
+  {type: line, def: [[0, 0.632], [1, 0.632]], att: {straightFirst: false, straightLast: false, fixed: true, dash: 2, strokeColor: '#dc2626', strokeWidth: 1}},
+  {type: point, def: [1, 0.368], att: {size: 3, fixed: true, withLabel: false, fillColor: '#2563eb', strokeColor: '#2563eb'}},
+  {type: point, def: [1, 0.632], att: {size: 3, fixed: true, withLabel: false, fillColor: '#dc2626', strokeColor: '#dc2626'}},
+  {type: text, def: [1.12, 0.42, '37 % at t = τ'], att: {fixed: true, fontSize: 13, anchorX: 'left', anchorY: 'middle', strokeColor: '#2563eb'}},
+  {type: text, def: [1.12, 0.6, '63 % at t = τ'], att: {fixed: true, fontSize: 13, anchorX: 'left', anchorY: 'middle', strokeColor: '#dc2626'}},
+  {type: text, def: [2.6, 0.2, 'discharging: Q/Q_max = e^(−t/τ)'], att: {fixed: true, fontSize: 14, anchorX: 'left', anchorY: 'middle', strokeColor: '#2563eb'}},
+  {type: text, def: [2.6, 0.8, 'charging: Q/(Cℰ) = 1 − e^(−t/τ)'], att: {fixed: true, fontSize: 14, anchorX: 'left', anchorY: 'middle', strokeColor: '#dc2626'}},
+  {type: text, def: [5.25, -0.08, 't / τ'], att: {fixed: true, fontSize: 15, anchorX: 'right', anchorY: 'middle'}},
+  {type: text, def: [-0.45, 1.12, 'Q (normalized)'], att: {fixed: true, fontSize: 15, anchorX: 'left', anchorY: 'middle'}}
+]
+```
+
+**Fig. 4a** Normalized capacitor charge for discharging (blue) and charging (red) through a resistor. At $t=\signal{\tau}$ the discharging charge has fallen to $37\,\%$ and the charging charge has risen to $63\,\%$. The two curves add to one at every time.
 
 ## Source
 
@@ -405,6 +464,8 @@ Kyle Kabasares, *Electricity and Magnetism (Physics 9H, UC Merced 2014)*.
 | $\electric{\eta}$ | $\unit{C\,m^{-2}}$ | Surface charge density | The free charge per unit area on the disk or plate. |
 | $\mechanical{R}$ | $\unit{m}$ | Disk radius | The radius of the charged disk. |
 | $\mathrm{d}\mechanical{\vec s}$ | $\unit{m}$ | Path displacement | The directed displacement element in the field integral. |
+| $\signal{\omega}$ | $\unit{rad\,s^{-1}}$ | Angular frequency | The constant in the oscillation test $f''=-\signal{\omega}^2f$; its unit is the inverse unit of the variable $x$ (shown here for time). |
+| $\circuit{C}_0$ | $\unit{F}$ | Capacitance without dielectric | The capacitance of the empty capacitor before the dielectric is inserted. |
 | $\circuit{C}$, $\circuit{C}_1$, $\circuit{C}_2$ | $\unit{F}$ | Capacitance | The charge magnitude per unit voltage across a capacitor. |
 | $\circuit{C}_{\mathrm{eq}}$ | $\unit{F}$ | Equivalent capacitance | The capacitance of a single element that gives the same terminal charge–voltage relation. |
 | $\electric{K}$, $\electric{K}_E$ | 1 | Dielectric constant | The permittivity of the dielectric relative to vacuum. |

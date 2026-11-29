@@ -47,7 +47,7 @@ The review found 33 possible errors or notation conflicts. 33 of them are verifi
 
 ## Tracking table
 
-Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
+Legend: **Status** is Rewritten when the suggestions were applied to the note. **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
 
 | ID | Note | Status | Priority | Graph | Manim | Suggestions |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -68,26 +68,26 @@ Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and *
 | N0427 | [[Differential equations - Catalogue Guide\|01 Ordinary Differential Equations/Differential equations - Catalogue Guide]] | Analyzed | low | no | no | [[#N0427\|View]] |
 | N0428 | [[First-order initial value problems\|01 Ordinary Differential Equations/First-order initial value problems]] | Analyzed | low | yes | no | [[#N0428\|View]] |
 | N0429 | [[First-order solution methods\|01 Ordinary Differential Equations/First-order solution methods]] | Analyzed | low | yes | no | [[#N0429\|View]] |
-| N0430 | [[Higher-order equations and initial-value data\|01 Ordinary Differential Equations/Higher-order equations and initial-value data]] | Analyzed | high | no | no | [[#N0430\|View]] |
+| N0430 | [[Higher-order equations and initial-value data\|01 Ordinary Differential Equations/Higher-order equations and initial-value data]] | Rewritten | high | no | no | [[#N0430\|View]] |
 | N0431 | [[Implicit equations and singular solutions\|01 Ordinary Differential Equations/Implicit equations and singular solutions]] | Analyzed | low | yes | no | [[#N0431\|View]] |
 | N0432 | [[Linear equations and order reduction\|01 Ordinary Differential Equations/Linear equations and order reduction]] | Analyzed | low | no | no | [[#N0432\|View]] |
 | N0433 | [[Ordinary differential equations - Overview\|01 Ordinary Differential Equations/Ordinary differential equations - Overview]] | Analyzed | low | no | no | [[#N0433\|View]] |
-| N0434 | [[Power-series solutions and forcing methods\|01 Ordinary Differential Equations/Power-series solutions and forcing methods]] | Analyzed | high | yes | no | [[#N0434\|View]] |
+| N0434 | [[Power-series solutions and forcing methods\|01 Ordinary Differential Equations/Power-series solutions and forcing methods]] | Rewritten | high | yes | no | [[#N0434\|View]] |
 | N0435 | [[14.06 Linear systems\|02 Linear Systems, Stability, and Phase Portraits/14.06 Linear systems]] | Analyzed | low | yes | yes | [[#N0435\|View]] |
 | N0436 | [[14.07 Equilibria and stability\|02 Linear Systems, Stability, and Phase Portraits/14.07 Equilibria and stability]] | Analyzed | low | yes | no | [[#N0436\|View]] |
 | N0437 | [[Constant-coefficient equations and systems\|02 Linear Systems, Stability, and Phase Portraits/Constant-coefficient equations and systems]] | Analyzed | medium | yes | no | [[#N0437\|View]] |
 | N0438 | [[Dynamical systems and chaos - Catalogue Guide\|02 Linear Systems, Stability, and Phase Portraits/Dynamical systems and chaos - Catalogue Guide]] | Analyzed | low | no | no | [[#N0438\|View]] |
 | N0439 | [[Flows and linear stability\|02 Linear Systems, Stability, and Phase Portraits/Flows and linear stability]] | Analyzed | low | yes | yes | [[#N0439\|View]] |
 | N0440 | [[Iteration and invariant sets\|02 Linear Systems, Stability, and Phase Portraits/Iteration and invariant sets]] | Analyzed | medium | yes | yes | [[#N0440\|View]] |
-| N0441 | [[Linear systems and matrix exponential calculations\|02 Linear Systems, Stability, and Phase Portraits/Linear systems and matrix exponential calculations]] | Analyzed | high | yes | no | [[#N0441\|View]] |
-| N0442 | [[Linearization, phase portraits, and nonlinear maps\|02 Linear Systems, Stability, and Phase Portraits/Linearization, phase portraits, and nonlinear maps]] | Analyzed | high | yes | yes | [[#N0442\|View]] |
+| N0441 | [[Linear systems and matrix exponential calculations\|02 Linear Systems, Stability, and Phase Portraits/Linear systems and matrix exponential calculations]] | Rewritten | high | yes | no | [[#N0441\|View]] |
+| N0442 | [[Linearization, phase portraits, and nonlinear maps\|02 Linear Systems, Stability, and Phase Portraits/Linearization, phase portraits, and nonlinear maps]] | Rewritten | high | yes | yes | [[#N0442\|View]] |
 | N0443 | [[15.05 Eigenvalue problems\|03 Boundary-Value Problems and Eigenfunctions/15.05 Eigenvalue problems]] | Analyzed | low | yes | no | [[#N0443\|View]] |
 | N0444 | [[15.07 Orthogonality and coefficients\|03 Boundary-Value Problems and Eigenfunctions/15.07 Orthogonality and coefficients]] | Analyzed | low | yes | yes | [[#N0444\|View]] |
 | N0445 | [[Boundary eigenvalue problems\|03 Boundary-Value Problems and Eigenfunctions/Boundary eigenvalue problems]] | Analyzed | medium | yes | no | [[#N0445\|View]] |
 | N0446 | [[Box central-field and oscillator eigenfunctions\|03 Boundary-Value Problems and Eigenfunctions/Box central-field and oscillator eigenfunctions]] | Analyzed | medium | yes | no | [[#N0446\|View]] |
-| N0447 | [[Endpoint eigenvalues and Fourier orthogonality\|03 Boundary-Value Problems and Eigenfunctions/Endpoint eigenvalues and Fourier orthogonality]] | Analyzed | high | yes | no | [[#N0447\|View]] |
-| N0448 | [[Fourier convergence and Sturm–Liouville examples\|03 Boundary-Value Problems and Eigenfunctions/Fourier convergence and Sturm–Liouville examples]] | Analyzed | high | yes | yes | [[#N0448\|View]] |
-| N0449 | [[Weighted eigenfunctions and Rayleigh bounds\|03 Boundary-Value Problems and Eigenfunctions/Weighted eigenfunctions and Rayleigh bounds]] | Analyzed | high | yes | no | [[#N0449\|View]] |
+| N0447 | [[Endpoint eigenvalues and Fourier orthogonality\|03 Boundary-Value Problems and Eigenfunctions/Endpoint eigenvalues and Fourier orthogonality]] | Rewritten | high | yes | no | [[#N0447\|View]] |
+| N0448 | [[Fourier convergence and Sturm–Liouville examples\|03 Boundary-Value Problems and Eigenfunctions/Fourier convergence and Sturm–Liouville examples]] | Rewritten | high | yes | yes | [[#N0448\|View]] |
+| N0449 | [[Weighted eigenfunctions and Rayleigh bounds\|03 Boundary-Value Problems and Eigenfunctions/Weighted eigenfunctions and Rayleigh bounds]] | Rewritten | high | yes | no | [[#N0449\|View]] |
 | N0450 | [[15.01 Basic language\|04 Partial Differential Equations/15.01 Basic language]] | Analyzed | low | no | no | [[#N0450\|View]] |
 | N0451 | [[15.02 Model equations\|04 Partial Differential Equations/15.02 Model equations]] | Analyzed | low | yes | yes | [[#N0451\|View]] |
 | N0452 | [[15.03 Initial and boundary data\|04 Partial Differential Equations/15.03 Initial and boundary data]] | Analyzed | low | yes | no | [[#N0452\|View]] |
@@ -96,20 +96,20 @@ Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and *
 | N0455 | [[15.08 Well-posedness\|04 Partial Differential Equations/15.08 Well-posedness]] | Analyzed | low | yes | no | [[#N0455\|View]] |
 | N0456 | [[15.09 Checks\|04 Partial Differential Equations/15.09 Checks]] | Analyzed | low | no | no | [[#N0456\|View]] |
 | N0457 | [[Characteristics for first-order PDEs\|04 Partial Differential Equations/Characteristics for first-order PDEs]] | Analyzed | medium | yes | yes | [[#N0457\|View]] |
-| N0458 | [[Classification and heat-equation examples\|04 Partial Differential Equations/Classification and heat-equation examples]] | Analyzed | high | yes | no | [[#N0458\|View]] |
+| N0458 | [[Classification and heat-equation examples\|04 Partial Differential Equations/Classification and heat-equation examples]] | Rewritten | high | yes | no | [[#N0458\|View]] |
 | N0459 | [[Classification of second-order PDEs\|04 Partial Differential Equations/Classification of second-order PDEs]] | Analyzed | low | yes | no | [[#N0459\|View]] |
-| N0460 | [[Fourier extensions and forced heat modes\|04 Partial Differential Equations/Fourier extensions and forced heat modes]] | Analyzed | high | yes | yes | [[#N0460\|View]] |
-| N0461 | [[Heat equation, boundary data, and separation\|04 Partial Differential Equations/Heat equation, boundary data, and separation]] | Analyzed | high | yes | yes | [[#N0461\|View]] |
-| N0462 | [[Insulated, periodic, and forced heat problems\|04 Partial Differential Equations/Insulated, periodic, and forced heat problems]] | Analyzed | high | yes | yes | [[#N0462\|View]] |
+| N0460 | [[Fourier extensions and forced heat modes\|04 Partial Differential Equations/Fourier extensions and forced heat modes]] | Rewritten | high | yes | yes | [[#N0460\|View]] |
+| N0461 | [[Heat equation, boundary data, and separation\|04 Partial Differential Equations/Heat equation, boundary data, and separation]] | Rewritten | high | yes | yes | [[#N0461\|View]] |
+| N0462 | [[Insulated, periodic, and forced heat problems\|04 Partial Differential Equations/Insulated, periodic, and forced heat problems]] | Rewritten | high | yes | yes | [[#N0462\|View]] |
 | N0463 | [[Laplace and Poisson boundary problems\|04 Partial Differential Equations/Laplace and Poisson boundary problems]] | Analyzed | low | yes | no | [[#N0463\|View]] |
-| N0464 | [[Model error, random walks, and continuum limits\|04 Partial Differential Equations/Model error, random walks, and continuum limits]] | Analyzed | high | yes | yes | [[#N0464\|View]] |
+| N0464 | [[Model error, random walks, and continuum limits\|04 Partial Differential Equations/Model error, random walks, and continuum limits]] | Rewritten | high | yes | yes | [[#N0464\|View]] |
 | N0465 | [[Partial differential equations - Overview\|04 Partial Differential Equations/Partial differential equations - Overview]] | Analyzed | low | no | no | [[#N0465\|View]] |
 | N0466 | [[Point sources and superposition\|04 Partial Differential Equations/Point sources and superposition]] | Analyzed | low | yes | no | [[#N0466\|View]] |
-| N0467 | [[Rectangular and circular membrane eigenmodes\|04 Partial Differential Equations/Rectangular and circular membrane eigenmodes]] | Analyzed | high | yes | yes | [[#N0467\|View]] |
+| N0467 | [[Rectangular and circular membrane eigenmodes\|04 Partial Differential Equations/Rectangular and circular membrane eigenmodes]] | Rewritten | high | yes | yes | [[#N0467\|View]] |
 | N0468 | [[Schrödinger evolution and probability\|04 Partial Differential Equations/Schrödinger evolution and probability]] | Analyzed | low | yes | yes | [[#N0468\|View]] |
 | N0469 | [[Separation of variables on a circular membrane\|04 Partial Differential Equations/Separation of variables on a circular membrane]] | Analyzed | low | yes | no | [[#N0469\|View]] |
 | N0470 | [[Source and vortex reconstruction\|04 Partial Differential Equations/Source and vortex reconstruction]] | Analyzed | low | yes | no | [[#N0470\|View]] |
-| N0471 | [[The wave equation on a line and a finite string\|04 Partial Differential Equations/The wave equation on a line and a finite string]] | Analyzed | high | yes | yes | [[#N0471\|View]] |
+| N0471 | [[The wave equation on a line and a finite string\|04 Partial Differential Equations/The wave equation on a line and a finite string]] | Rewritten | high | yes | yes | [[#N0471\|View]] |
 | N0472 | [[Travelling solitary waves\|04 Partial Differential Equations/Travelling solitary waves]] | Analyzed | low | yes | yes | [[#N0472\|View]] |
 | N0473 | [[Wave diffusion and potential equations\|04 Partial Differential Equations/Wave diffusion and potential equations]] | Analyzed | low | yes | yes | [[#N0473\|View]] |
 | N0474 | [[17.01 Functions and functionals\|05 Calculus of Variations/17.01 Functions and functionals]] | Analyzed | low | no | no | [[#N0474\|View]] |
@@ -130,14 +130,14 @@ Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and *
 | N0489 | [[Higher derivatives and coupled curves\|05 Calculus of Variations/Higher derivatives and coupled curves]] | Analyzed | low | yes | no | [[#N0489\|View]] |
 | N0490 | [[Physical action and equations of motion\|05 Calculus of Variations/Physical action and equations of motion]] | Analyzed | low | yes | no | [[#N0490\|View]] |
 | N0491 | [[Tests with first and second variations\|05 Calculus of Variations/Tests with first and second variations]] | Analyzed | low | yes | no | [[#N0491\|View]] |
-| N0492 | [[Variational modeling of paths and surfaces\|05 Calculus of Variations/Variational modeling of paths and surfaces]] | Analyzed | high | yes | no | [[#N0492\|View]] |
+| N0492 | [[Variational modeling of paths and surfaces\|05 Calculus of Variations/Variational modeling of paths and surfaces]] | Rewritten | high | yes | no | [[#N0492\|View]] |
 | N0493 | [[Chaos in interval maps\|06 Bifurcations and Chaos/Chaos in interval maps]] | Analyzed | low | yes | yes | [[#N0493\|View]] |
 | N0494 | [[Conjugacy and structural stability\|06 Bifurcations and Chaos/Conjugacy and structural stability]] | Analyzed | low | yes | no | [[#N0494\|View]] |
 | N0495 | [[Dimensions of attractors\|06 Bifurcations and Chaos/Dimensions of attractors]] | Analyzed | low | yes | no | [[#N0495\|View]] |
 | N0496 | [[Entropy and Lyapunov exponents\|06 Bifurcations and Chaos/Entropy and Lyapunov exponents]] | Analyzed | low | yes | no | [[#N0496\|View]] |
 | N0497 | [[Invariant measures and ergodic averages\|06 Bifurcations and Chaos/Invariant measures and ergodic averages]] | Analyzed | low | yes | no | [[#N0497\|View]] |
 | N0498 | [[Local and global bifurcations\|06 Bifurcations and Chaos/Local and global bifurcations]] | Analyzed | medium | yes | yes | [[#N0498\|View]] |
-| N0499 | [[Logistic-map bifurcations and numerical dynamics\|06 Bifurcations and Chaos/Logistic-map bifurcations and numerical dynamics]] | Analyzed | high | yes | yes | [[#N0499\|View]] |
+| N0499 | [[Logistic-map bifurcations and numerical dynamics\|06 Bifurcations and Chaos/Logistic-map bifurcations and numerical dynamics]] | Rewritten | high | yes | yes | [[#N0499\|View]] |
 | N0500 | [[Manifolds and return maps\|06 Bifurcations and Chaos/Manifolds and return maps]] | Analyzed | low | yes | yes | [[#N0500\|View]] |
 | N0501 | [[Markov chains and the logistic map\|06 Bifurcations and Chaos/Markov chains and the logistic map]] | Analyzed | low | yes | no | [[#N0501\|View]] |
 | N0502 | [[Nonlinear evolution patterns and chaos\|06 Bifurcations and Chaos/Nonlinear evolution patterns and chaos]] | Analyzed | low | yes | yes | [[#N0502\|View]] |
@@ -342,6 +342,10 @@ Mathematically mostly correct, but it reads as a raw lecture transcription with 
 - [Structure] Empty heading "Intervals of validity" and the heading "Systems and the matrix exponential" with no matrix exponential; also substantial overlap with Linear equations and order reduction; merge or cross-link.
 - [Links] Add links to \[\[14.04 Constant-coefficient equations\]\] and \[\[Linear equations and order reduction\]\] where the characteristic-equation and Wronskian material repeats.
 
+**Rewrite applied:** removed course logistics and all source/handwriting meta-commentary; TLDR and intro with links to 14.04 Constant-coefficient equations and Linear equations and order reduction; restructured into classification, IVPs (why n data values, linear vs nonlinear existence theorems, Examples 1-3 renumbered, a_n != 0 shown necessary with check), BVPs (one clean trio for y''+4y=0: unique y(pi/4)=10, infinitely many with equal endpoint values, none with y(2pi)=3, plus the period-pi explanation; merged the duplicate and contradictory paragraphs), homogeneous BVP vs IVP, linear independence and Wronskian (why the test works), operator factoring, repeated and complex roots, forced equations; finished variation of parameters for x^2y''-3xy'+3y=4x^7 (W=2x^3, v1'=-2x^5, v2'=2x^3, y_p=x^7/6, check); renamed "Systems and the matrix exponential" to "First-order systems" and added the order-n to system reduction with a link; removed the empty heading "Intervals of validity"  
+**Skipped:** none  
+**New graphs:** 0 · **New animations:** 0
+
 ### N0431
 
 Note: [[Implicit equations and singular solutions|Implicit equations and singular solutions]]  
@@ -384,6 +388,10 @@ The worked calculations are correct (recurrences, undetermined coefficients, Air
 - [Intuition] State the radius guarantee explicitly: the series about an ordinary point converges at least up to the distance to the nearest (possibly complex) singular point, and use example 3 ($x=\pm i$, radius at least $1$ about $0$) to illustrate why complex singularities matter.
 - [Simplify] Undetermined coefficients is introduced for $y''+p(x)y'+q(x)y=g(x)$; say it is a constant-coefficient method with forcing of exponential, polynomial, or sinusoidal type.
 - [Graph] Plot the Airy-type solutions $y_1,y_2$ of $y''+xy=0$ on $x\in[-6,6]$ (oscillatory for $x>0$, monotone for $x<0$), computed from partial sums or numerically.
+
+**Rewrite applied:** removed all handwriting meta-commentary; merged the two y'+y=0 series sections and the two Airy sections; reordered as Taylor review, ordinary/singular points, radius theorem (stated explicitly: converges at least to the nearest complex singular point; examples 2 and 3 with radius 1 about 0, sqrt2 about 1), method steps, examples y'+y=0, y''+y=0, Airy-type y''+xy=0 (independence via W(0)=1, intuition for oscillation vs growth), then forced equations; undetermined coefficients restated as a constant-coefficient method for exponential/polynomial/sinusoidal forcing (with the x-multiplier rule); variation of parameters noted as the general method; system rewrite of u''+11u'+24u=t^2 moved to the end with a link  
+**Skipped:** none  
+**New graphs:** 1 (Fig. 1, Airy-type y1, y2 from a numerical solution that matches the series; x range [-3.5, 6.6] instead of [-6, 6] because the x<0 growth reaches about 10^4 at x=-6 and would flatten the oscillations; curves leave the frame on the left; checked in the JSXGraph harness) · **New animations:** 0
 
 ### N0435
 
@@ -465,6 +473,10 @@ Calculations are correct (Ex. 14, eigenpairs, diagonalization, adjugate, variati
 - [Graph] Plot the phase portrait of $x'=4x-2y$, $y'=x+y$ on $[-3,3]^2$ (unstable node, eigenlines $y=x$ for $\lambda=2$ and $y=x/2$ for $\lambda=3$) with the trajectory $(3e^{2t}-2e^{3t},3e^{2t}-e^{3t})$ from $(1,2)$.
 - [Intuition] In the repeated-eigenvalue example $\begin{pmatrix}4&1\\-1&2\end{pmatrix}$, show $e^{At}=e^{3t}(I+t(A-3I))$ since $(A-3I)^2=0$, so the reader sees the exponential still works without diagonalization.
 
+**Rewrite applied:** stated Example 1 explicitly (with link) and renumbered Examples 1-7 so each name is unique (the variation-of-constants problem is now Example 7); merged the three passes over A=\[\[4,-2],[1,1\]\] into one derivation (Example 5) with the eigenvector-coordinate reading T^-1 x0=(3,-1); replaced the margin adjugate of the -1 matrix with the adjugate used for T^-1; completed Exercise 25 (eigenvector check, W(0)=20, Abel W(t)=20); added Abel's formula to the Wronskian section; repeated-eigenvalue example now shows e^{At}=e^{3t}(I+t(A-3I)) with N^2=0; derivation sketch of the variation-of-constants formula and integration-by-parts detail; removed handwriting remarks; removed the off-topic Laplace transform and ratio-test fragments and the forced second-order section (its example kept as one sentence), with links in a Related notes section (Laplace Transform Example, Power-series solutions and forcing methods)  
+**Skipped:** none  
+**New graphs:** 1 (Fig. 1, phase portrait of x'=4x-2y, y'=x+y on [-3.3, 3.3]^2 with eigenlines y=x and y=x/2, trajectories with arrows, red solution through (1,2); legend moved to the empty lower right after the harness check) · **New animations:** 0
+
 ### N0442
 
 Note: [[Linearization, phase portraits, and nonlinear maps|Linearization, phase portraits, and nonlinear maps]]  
@@ -478,6 +490,10 @@ The linearizations, Jacobians, nondimensionalization, and logistic-map algebra a
 - [Graph] Replace the scanned case figures 63–70 with native phase portraits of canonical matrices (e.g. $\operatorname{diag}(-1,-2)$, $\operatorname{diag}(1,2)$, $\begin{pmatrix}-0.2&-1\\1&-0.2\end{pmatrix}$, $\begin{pmatrix}0&-1\\1&0\end{pmatrix}$), and plot the dimensionless predator–prey orbits as level curves of the conserved quantity $H=\epsilon(\bar R-\ln\bar R)+(\bar W-\ln\bar W)$ for $\epsilon=0.5$ on $(0,3]^2$.
 - [Manim] Animate a cobweb for the logistic map $x_n=\beta x_{n-1}(1-x_{n-1})$ at $\beta=1$ (slow decay to $0$, the note's example), then $\beta=2.5$ (fixed point $0.6$) and $\beta=3.2$ (two-cycle), to show why discrete Euler steps can behave unlike the continuous logistic curve.
 - [Structure] Remove the unfinished fragments (age-group population model, "$dp_1/dt=\alpha p_1+\beta p_2-r\ldots$", Fibonacci reminder) and the sentences describing handwriting errors, and order the material as Jacobian linearization, linear 2D classification, predator–prey analysis, difference equations.
+
+**Rewrite applied:** reordered as Jacobian linearization, linear 2D classification, predator-prey analysis, difference equations; finished Example B (lambda^2-3=0, lambda=+-sqrt3, saddle, eigenvectors); added the hyperbolic/center caveat and the trace-determinant test; predator-prey model stated before its analysis, counterclockwise direction explained, conserved quantity H derived and checked to show that the nonlinear orbits are closed; logistic-map fixed points and stability |g'|<1 (mu=1 marginal, 1<mu<3 stable, mu>3 two-cycle) linked to too-large Euler steps; Fibonacci closed form; removed the age-group model, the unfinished dp1/dt line, the Fibonacci/Canvas reminders, the RK2 "goals" sentence, and all handwriting-error sentences; removed the age-group row and added an H row in the quantities table; figures renumbered 59-76 in the new order (no other note references them)  
+**Skipped:** none  
+**New graphs:** 8 (Figs. 60, 61, 62, 63, 65, 66, 67: native canonical portraits replacing scanned Figs. 63-66 and 68-70 for diag(-1,-2), diag(1,2), diag(0,-1), diag(0,1), \[\[-0.2,-1],[1,-0.2\]\], \[\[0.2,-1],[1,0.2\]\], \[\[0,-1],[1,0\]\]; Fig. 73: numerically computed orbits (level curves of H) for epsilon=0.5 replacing the scanned dimensionless sketch; all checked in the JSXGraph harness). Replaced image files kept on disk: "Kyle Kabasares - Mathematical Modeling - Sink with two negative eigenvalues.png", "... - Source with two positive eigenvalues.png", "... - Equilibrium line with negative transverse eigenvalue.png", "... - Equilibrium line with positive transverse eigenvalue.png", "... - Spiral sink phase portrait.png", "... - Spiral source phase portrait.png", "... - Center phase portrait.png", "... - Dimensionless predator prey phase curves.png". The zero-matrix image (now Fig. 64) is kept as an image. · **New animations:** 1 (Fig. 76, cobweb of the logistic map for mu=1, 2.5, 3.2 with the two-cycle 0.513/0.799 marked; uses the note's mu instead of the review's beta; ran to completion in the manim-web 0.3.24 harness, about 17 s)
 
 ### N0443
 
@@ -536,6 +552,10 @@ The eigenvalue cases and Fourier coefficients are correct, but the transcription
 - [Graph] Plot $f(x)=x$ on $[-3,3]$ with its periodic extension and the Fourier partial sums for $N=2$ and $N=10$, showing convergence inside $(-1,1)$ and the midpoint value $0$ at $x=\pm1$; also replace the scanned Fig. 1 with a native plot of $\sin(\pi x/L)$.
 - [Simplify] Remove the sentences about the handwriting ("The handwritten denominators still show $n\pi$", "The distinction between $m$ and $n$ is implicit...") and the forced-vibration paragraph, which is unrelated to the eigenvalue topic.
 
+**Rewrite applied:** finished the IVP/BVP comparison for y''+25y=cos t (y_p=cos t/24; IVP C1=23/24, C2=1 unique; BVP fixes only C2=1, C1 arbitrary); solved the systems review (eigenvalues +-4, full solution) as the matrix analogy; completed the zero-derivative case (lambda_n=(n pi/L)^2, cosine modes, n=0 included); worked the four test equations explicitly; product-to-sum proof of sine orthogonality; merged the two Fourier-coefficient sections; added periodic extension, the convergence theorem, and a link to the Fourier convergence note; removed the handwriting sentences and the unrelated forced-vibration paragraph, and with it the physical-quantities table (no physical quantities remain)  
+**Skipped:** none  
+**New graphs:** 2 (Fig. 1: native plot of sin(n pi x/L), n=1..3, L=1, replacing the scanned sketch; image file "Kyle Kabasares - Intermediate Ordinary Differential Equations - Zero endpoint eigenfunction.png" kept on disk. Fig. 2: periodic extension of f(x)=x on [-3,3] with partial sums N=2 and N=10 and midpoint 0 at x=+-1, +-3. Both checked in the JSXGraph harness) · **New animations:** 0
+
 ### N0448
 
 Note: [[Fourier convergence and Sturm–Liouville examples|Fourier convergence and Sturm–Liouville examples]]  
@@ -550,6 +570,10 @@ All computed coefficients are correct (step, piecewise, $|x|$, Bessel and Cauchy
 - [Intuition] Point out that Legendre ($p=1-x^2$ on $[-1,1]$) and Bessel ($p=x$ at $x=0$) are singular Sturm–Liouville problems because $p$ vanishes at an endpoint, which is why boundedness replaces boundary values there.
 - [Structure] Fix the heading "4 on Sturm–Liouville problems" (presumably "Section 11.4") and the property list that starts at "2."; merge the duplicated conversion formulas for $p,q,r$.
 
+**Rewrite applied:** finished the Cauchy-Euler problem (self-adjoint form p=x, r=1/x; t=ln x; lambda_n=n^2, y_n=sin(n ln x); weighted orthogonality shown); finished the even examples (5-|x|: a0=8, a_n=8/(n^2 pi^2) for odd n; 6-|x|: same a_n, a0=10); finished the piecewise example (series and values at the jumps); Gibbs section (limit 1.0895, 9% of the jump, why it does not contradict pointwise convergence); Legendre and Bessel explained as singular problems (p vanishes at an endpoint, boundedness replaces boundary values); heading fixed to "Sturm–Liouville problems (Section 11.4)"; property lists merged into one list numbered 1-4; duplicated conversion formulas and operator definitions merged; self-adjoint operator linked to symmetric/Hermitian matrices; mixed-condition cases completed; removed handwriting remarks  
+**Skipped:** none  
+**New graphs:** 1 (Fig. 5, step-function partial sums N=1, 5, 25 with midpoint 1/2 and a dashed overshoot level 1.09; checked in the JSXGraph harness) · **New animations:** 1 (Fig. 6, odd harmonics added one at a time up to N=55 with the constant 1.09 overshoot line; ran to completion in the manim-web 0.3.24 harness, about 12 s)
+
 ### N0449
 
 Note: [[Weighted eigenfunctions and Rayleigh bounds|Weighted eigenfunctions and Rayleigh bounds]]  
@@ -563,6 +587,10 @@ The Rayleigh-quotient derivations, trial values ($12$, $10$, $\pi^2$), and densi
 - [Example] Note that the tent $u_{T1}=2u_{T2}$, so its quotient is also $12$ (the quotient is scale invariant), and finish the mixed example $\phi''+(\lambda-1)\phi=0$, $\phi(0)=\phi'(1)=0$: $\lambda_n=1+(n+\tfrac12)^2\pi^2$, so $\lambda_1=1+\pi^2/4\approx3.47$.
 - [Graph] Plot the trial functions normalized to unit $L^2$ norm (tent, $x(1-x)$, $\sin\pi x$) on $[0,1]$ with their quotients $12$, $10$, $9.87$ in the legend, showing that trials closer to the true mode give tighter upper bounds.
 - [Structure] Merge the three restatements of the regular Sturm–Liouville problem and Rayleigh quotient into one, fix the dangling "and 68" after the two wiki links, and make the property list start at 1.
+
+**Rewrite applied:** merged the three restatements of the regular Sturm-Liouville problem and the Rayleigh quotient into one; fixed the dangling "and 68" after the wiki link; property list now numbered 1-6 from 1, each with the Dirichlet illustration; finished the c^2=1+4x^2(x-1/2)^2 exercise (rho in [1/2,1], pi <= omega_1 <= sqrt2 pi, 3.14 to 4.44); tent quotient computed and scale invariance noted (u_T1=2u_T2 also gives 12); finished the mixed example (lambda_n=1+(n+1/2)^2 pi^2, lowest 1+pi^2/4=3.47) plus a Rayleigh trial x(2-x) giving 3.5; added why the minimum is lambda_1 (weighted average of eigenvalues) and an energy interpretation; Exercise 4.4.2 derivation moved into the examples; removed handwriting remarks; renamed the duplicate equation tags (2), (3) in the quotient section to (2'), (3'); quantities table: removed the broken section link in the Q row and added an omega_n row  
+**Skipped:** none  
+**New graphs:** 1 (Fig. 32, unit-L2-normalized tent, x(1-x), and sin(pi x) with quotients 12, 10, 9.87; legend moved right after the harness check) · **New animations:** 0
 
 ### N0450
 
@@ -665,6 +693,10 @@ A transcription that mixes Laplace-transform ODE material with PDE classificatio
 - [Graph] Plot the partial sums $\sum_{n=1}^{N}A_n\sin(n\pi x/4)$ for $N=1,3,10,40$ against $\sin x$ on $[0,4]$, showing interior convergence and the Gibbs overshoot near $x=4$ where $\sin4\ne0$.
 - [Links] The PDE table here uses $B^2-4AC$ with mixed coefficient $B$, while \[\[Classification of second-order PDEs\]\] uses $2B$ and $B^2-AC$; add a one-line cross-reference noting the two conventions agree.
 
+**Rewrite applied:** restructured into Introduction, Classification, Separation, Deriving the heat equation, Solving the heat equation on a rod; Laplace-transform sections collected (not deleted) in a final section "Laplace-transform examples from the same lectures" with links to \[\[Solve equations with Laplace transforms\]\] and \[\[Invert Laplace transforms\]\]; deleted the unheaded course-objectives list; finished Example 1 (Y=1/(s-1)+3/(s-1)^3, y=e^t(1+3t^2/2), checked) and Practice problem 4 (partial fractions, y=e^t/2-cos t/2-sin t/2-t sin t/2, checked); finished practice final problem 5 (A_n=(-1)^n 2n pi sin4/(16-n^2 pi^2), values, full series solution); added note callout reconciling B^2-4AC with \[\[Classification of second-order PDEs\]\] (2B, B^2-AC); added zero and negative eigenvalue cases, orthogonality explanation, intuition for u_t=k u_xx, general solution g(x+y) remark; removed handwriting remarks; renumbered the forcing figure Fig. 8 -> Fig. 16 because it now follows Fig. 15; TLDR updated  
+**Skipped:** moving the Laplace sections into the Laplace-transform notes (those notes are outside this batch; content kept in a clearly labeled final section instead)  
+**New graphs:** 1 (Fig. 15 partial sums N=1,3,10,40 vs sin x with Gibbs overshoot at x=4) · **New animations:** 0
+
 ### N0459
 
 Note: [[Classification of second-order PDEs|Classification of second-order PDEs]]  
@@ -690,6 +722,10 @@ Mathematically sound transcription (coefficients and integrations verified), but
 - [Graph] Plot partial sums of the odd-extension series $\sum_{n\ \mathrm{odd}\le N}\frac{400}{n\pi}\sin(n\pi x/L)$ for $N=1,5,25$ on $[-L,2L]$ ($L=1$) with the square wave, showing the zero values at jumps and the Gibbs overshoot; beside it, the cosine series of $x$ (triangular wave) converging uniformly.
 - [Manim] Animate the heat solution with $\thermal{f}=100$ on $(0,1)$: the square profile with its Gibbs ripples smooths quickly as high modes decay, leaving the $\frac{400}{\pi}e^{-\thermal{k}\pi^2t}\sin(\pi x)$ mode.
 
+**Rewrite applied:** replaced "##### )" and both "**)**" with real sections; deleted the March 7-23 schedule table; merged the three Dirichlet sine-series heat presentations into one (Eq. 1) and the two eigenfunction-expansion derivations into one stepwise derivation; renamed the source Q'(x) to q(x) (with a note that it is not a derivative) and moved the forced problem into its own section with a check of u_E; finished the periodic step example (a0=1/4, a_n=-sin(n pi/2)/(n pi), b_n=(cos(n pi/2)-cos n pi)/(n pi)) and the ring heat solution with long-time mean; added x^3 sine coefficients, why differentiation fails (1/n coefficients), decay-rate intuition, insulated-rod mean, coefficient-decay comparison, cosine-series continuity condition; added g row to the table; TLDR updated  
+**Skipped:** wrong internal link (both remaining internal links resolve to existing headings; nothing to fix)  
+**New graphs:** 2 (Fig. 21a odd square-wave partial sums N=1,5,25 on [-L,2L] with Gibbs; Fig. 23a cosine series of x / triangular wave) · **New animations:** 1 (Fig. 21b heat solution for f=100 smoothing to the first mode)
+
 ### N0461
 
 Note: [[Heat equation, boundary data, and separation|Heat equation, boundary data, and separation]]  
@@ -705,6 +741,10 @@ Correct derivations and numbers (variable-conductivity profile and mode ratio $e
 - [Graph] Plot the two steady profiles of the 100 cm rod, $20+x/10$ and $20+10\ln(1+x/600)/\ln(7/6)$, on $x\in[0,100]$, and in a second panel the partial sums of the $\thermal{u}(x,0)=100$ series at $\thermal{k}(\pi/L)^2t=0,0.05,0.5$.
 - [Manim] Animate the uniform-initial-temperature solution decaying toward zero while a bar chart of the mode amplitudes $\frac{400}{n\pi}e^{-\thermal{k}(n\pi/L)^2t}$ ($n=1,3,5,7$) shrinks, showing why only the first mode matters once $\thermal{k}(\pi/L)^2t\gtrsim0.5$.
 
+**Rewrite applied:** removed course admin ("Math 126" date, quizzes, quantifier margin note); replaced "##### )", "##### B", "##### D" and "**)**" fragments with real headings (Exercise 2.3.1 (b)/(d)); merged the two passes of the heat-equation derivation (conservation, Fourier law, e=c rho u); renamed Q' to q; grouped boundary conditions with Robin limiting cases; merged the eigenvalue cases (incl. Exercise 2.3.3 duplicate) into one eigenvalue section; replaced the misnamed "Steady-state temperatures" section by "Nonzero end temperatures and a source", which now computes u_E=alpha+(beta-alpha)x/L+q x(L-x)/(2k) and reduces to the homogeneous problem (keeps k throughout); merged the two procedure lists; added intuition (flux balance, mode decay, 0.6% third-mode share); fixed misdirected self-links by removing them; renumbered figures so they appear in order (old 4->2, 5->3, 6->4, 7->5, 8->6, 2->7, 3->8); table updated (u0, uL, u_E, v, q); TLDR updated  
+**Skipped:** none  
+**New graphs:** 2 (Fig. 4a steady profiles 20+x/10 and logarithmic profile of the 100 cm rod; Fig. 9a partial sums of the u(x,0)=100 series at tau=0, 0.05, 0.5) · **New animations:** 1 (Fig. 9b decaying solution with bar chart of mode amplitudes n=1,3,5,7)
+
 ### N0462
 
 Note: [[Insulated, periodic, and forced heat problems|Insulated, periodic, and forced heat problems]]  
@@ -718,6 +758,10 @@ The mathematics is correct, but the note is a page-by-page transcription with or
 - [Intuition] Under "Zero eigenvalue" add that $A_0=\frac1L\int_0^L f\,dx$ is the conserved average temperature of an insulated rod (total heat cannot leave), so $u\to A_0$ as $t\to\infty$.
 - [Graph] Plot the Neumann solution for $f(x)=x$ on $[0,1]$, $k=1$: $u=\tfrac12-\sum_{n\,\text{odd}}\frac{4}{n^2\pi^2}\cos(n\pi x)e^{-n^2\pi^2t}$ (20 terms) at $t=0,0.01,0.05,0.2$, relaxing to the mean $1/2$; overlay the Dirichlet case $A=0$, $B=1$ relaxing to the line $u_E=x$.
 - [Manim] Animate the insulated rod profile flattening to its mean while the shaded area stays constant, then the Dirichlet rod relaxing to the equilibrium line $u_E(x)$, to contrast conserved heat with boundary-driven equilibrium.
+
+**Rewrite applied:** removed orphan "##### )" and "**)**" lines, the February schedule, and handwriting commentary; gave each problem its own heading (Neumann rod, ring, periodic on [0,L], Cases 1-3); merged the two ring coefficient derivations into one with a0, am, bm; moved the f(x)=x example to the ring section (a0=am=0, b_n=2L(-1)^(n+1)/(n pi), solution); added conserved-mean intuition with d/dt of total heat = 0 under "Zero eigenvalue"; added negative-eigenvalue case for Neumann; coefficients for periodic [0,L]; added Dirichlet example f=0, A=0, B=1; added "Eigenfunction expansion for a forced problem" moved from the wave-equation note, with the Duhamel solution of the modal ODE; renamed Q' to q; table updated; TLDR updated  
+**Skipped:** none  
+**New graphs:** 2 (Fig. 12a Neumann solution for f=x relaxing to 1/2; Fig. 12b Dirichlet A=0, B=1 relaxing to u_E=x) · **New animations:** 1 (Fig. 12c insulated rod flattening with constant area, then fixed-end rod relaxing to u_E with growing heat)
 
 ### N0463
 
@@ -743,6 +787,10 @@ The random-walk derivations of advection, diffusion, and advection–diffusion a
 - [Structure] "Properties of the fundamental solution" starts its list at 2; make $f_t=(D/2)f_{xx}$ item 1. "Measuring dimension" stops before the result: add $d=\lim_{L\to0}\log N/\log(1/L)$ and the typical 2D DLA value $d\approx1.71$.
 - [Graph] Plot the advection–diffusion kernel $C=e^{-(x-Ut)^2/(2Dt)}/\sqrt{2\pi Dt}$ for $U=1$, $D=1$ at $t=0.25,1,2$ on $-2\le x\le6$, and a log-log plot of $|s_n-3|$ for $s_n=(3n^2+2n)/(n^2+2)$, $n=1..1000$, with reference slope $-1$.
 - [Manim] Animate a few hundred unbiased, then biased, walkers on a 1D grid with their histogram converging to the spreading (and drifting) Gaussian, showing where $D=(\Delta x)^2/\Delta t$ and $U=2Dz/\Delta x$ come from.
+
+**Rewrite applied:** removed office hours, Homework 2 team note, surname and other handwriting remarks; split into "Measuring model error" (metrics, norms, relative errors, convergence rates) and "From walkers to PDEs" plus a DLA section; kept the homework forecasting models as a short example; added exact deviation s_n-3=(2n-6)/(n^2+2) (zero at n=3); numbered fundamental-solution properties from 1 with f_t=(D/2)f_xx as item 1; finished "Measuring dimension" with d=lim log N/log(1/L) and d~1.71 for 2D DLA; added walker-rule summary table, sqrt(n) intuition for (dx)^2~dt, mean-step derivation of U=2Dz/dx; added d row to the table; TLDR updated  
+**Skipped:** moving the norms part to its own note (would create a new file; split by headings instead)  
+**New graphs:** 2 (Fig. 2a log-log |s_n-3| for n=1..1000 with slope -1 reference; Fig. 18a advection-diffusion kernel U=D=1 at t=0.25,1,2) · **New animations:** 1 (Fig. 18b 300 unbiased then biased walkers with histogram vs Gaussian)
 
 ### N0465
 
@@ -777,6 +825,10 @@ The separation and Bessel material is correct, but the rectangular membrane is d
 - [Example] Finish "Quarter membrane": $g(0)=g(\pi/2)=0$ gives $g=\sin(2k\theta)$, $\mu=(2k)^2$, radial factor $J_{2k}(z_{2k,n}r/a)$; then compare disk frequency ratios $z_{mn}/z_{01}$ (1, 1.59, 2.14, 2.30, ...) with the string's integers to explain why drums sound inharmonic.
 - [Graph] Plot $J_0,J_1,J_2$ on $0\le z\le15$ with zeros $z_{01}\approx2.405$, $z_{11}\approx3.832$, $z_{02}\approx5.520$ marked, plus 3D surfaces of disk modes $(0,1),(1,1),(0,2)$ and the square-membrane mode $(2,1)$ with $L=H=1$.
 - [Manim] Animate disk modes $(0,1)$, $(1,1)$, $(0,2)$ as surfaces $J_m(z_{mn}r)\cos m\theta\cos(z_{mn}t)$ with nodal circles and diameters highlighted.
+
+**Rewrite applied:** merged the three rectangular-membrane passes (incl. initial-velocity coefficients and final-exam study) into one derivation and the circular-membrane passes (review, final exam study, Bessel reduction twice, eigenvalue problem twice) into one; dropped the agenda table, reused Eq. (2) labels (now R1-R5, C1), and handwriting remarks; gave full circular coefficients A_0n (1/(2 pi) factor), A_mn, B_mn with norm a^2/2 J_(m+1)^2(z_mn); finished the quarter membrane (g=sin 2k theta, mu=(2k)^2, J_2k(z_2k,n r/a)); added the drum-vs-string frequency-ratio table (1, 1.59, 2.14, 2.30, 2.65, 2.92) and the inharmonic explanation; moved the dr/dx chain-rule step to the polar Laplacian; renumbered figures to keep order (final-exam rectangle sketch -> Fig. 33, then 34-38); added omega_mn to the table; TLDR updated  
+**Skipped:** none  
+**New graphs:** 3 (Fig. 33a graph3d square mode (2,1); Fig. 37a J0, J1, J2 on [0,15] with z01, z11, z02; Fig. 37b graph3d disk modes (0,1), (1,1), (0,2) with nodal lines) · **New animations:** 1 (Fig. 37c disk modes (0,1), (1,1), (0,2) oscillating as wireframes with nodal lines)
 
 ### N0468
 
@@ -824,6 +876,10 @@ Correct core results (modal coefficients, amplitude–phase form, d'Alembert) ar
 - [Structure] Move "Modal equation for the forced heat problem" to \[\[Insulated, periodic, and forced heat problems\]\], and merge the repeated fixed-end derivations (first derivation, boxed restatement, two "Midterm study" sections) into one.
 - [Graph] Plot the plucked string ($f$ a triangle peaked at $x=1/2$ with height 1, $g=0$, $L=c=1$, 30 terms) at $t=0,0.125,0.25,0.5$, plus the first three mode shapes $\sin(n\pi x)$.
 - [Manim] Animate d'Alembert's solution: a Gaussian bump splitting into two half-height pulses, then the plucked string as two traveling halves reflecting (inverted) at the fixed ends.
+
+**Rewrite applied:** removed the misdirected Bessel link and the midterm remark; moved "Modal equation for the forced heat problem" (and its lead-in) to \[\[Insulated, periodic, and forced heat problems\]\] and left a pointer; merged the four fixed-end derivations (first derivation, boxed restatement, two midterm-study sections) into one; merged the two units passages; added the plucked-string example (A_n=8 sin(n pi/2)/(n^2 pi^2)); cleaned the damping passage (one consistent model, note on the handwritten factor); simplified the amplitude-phase derivation (square-and-add first, handwritten route kept); linked d'Alembert to reflection at fixed ends; removed temperature rows no longer used from the table; TLDR updated  
+**Skipped:** none  
+**New graphs:** 2 (Fig. 27a plucked string at t=0, 0.125, 0.25, 0.5; Fig. 27b mode shapes n=1,2,3) · **New animations:** 1 (Fig. 29a Gaussian splitting into two pulses, then plucked string as two travelling halves reflecting inverted)
 
 ### N0472
 
@@ -1036,6 +1092,10 @@ The Euler–Lagrange, straight-line, and catenary derivations are correct, but t
 - [Intuition] Explain the $(0,0)$–$(1,1)$ failure and the existence threshold: $C\cosh(1/C)$ has minimum $\approx1.509$ (at $C\approx0.834$), so for half-separation 1 no catenoid exists if the end radius is below about $1.51$; the film then breaks into the Goldschmidt solution (two discs joined by an axis segment).
 - [Graph] Plot the two catenary profiles $C\cosh(t/C)$ for $C=1.697$ and $C=0.470$ on $-1\le t\le1$ with end radius 2, and the function $C\cosh(1/C)$ against $C$ on $0.3\le C\le3$ with the horizontal line at 2 showing the two intersections.
 
+**Rewrite applied:** [Structure] moved the rover-arm / finite-time Lyapunov / MATLAB project notes to an end section "Related project notes" with a link to \[\[Entropy and Lyapunov exponents\]\]; removed the presentation and grading remarks and pure handwriting-transcription remarks. [Example] finished the symmetric catenoid: two roots C≈1.697 and C≈0.470, area formula 2πC(1+(C/2)sinh(2/C)), comparison table 23.97 / 27.38 / 8π≈25.13, shallow catenoid is the minimizer, deep one only stationary. [Intuition] explained the (0,0)-(1,1) failure (no catenary reaches the axis; infimum π from a degenerate disc shape) and the existence threshold min C cosh(1/C)≈1.509 at C≈0.834 with the three cases and the Goldschmidt solution. Also added: an idea paragraph before the Euler–Lagrange derivation, why integration by parts is used, a short justification of the fundamental lemma, the note that EL is only necessary, the band-area derivation of the surface functional, the soap-film model, the meaning of C (neck radius), and an endpoint check for the variation example. TLDR updated.  
+**Skipped:** Moving the project notes into \[\[Entropy and Lyapunov exponents\]\] itself was not done, because the brief limits edits to batch notes; the material is kept in a separate end section with the link instead. Physical-quantities table unchanged (still matches the kept Lyapunov section; catenoid lengths are geometric, not physical).  
+**New graphs:** 2 (Fig. 107a catenary profiles for C=1.697 and C=0.470; Fig. 107b C cosh(1/C) against C with the line at 2 and the minimum) · **New animations:** 0
+
 ### N0493
 
 Note: [[Chaos in interval maps|Chaos in interval maps]]  
@@ -1112,6 +1172,10 @@ The logistic fixed-point and stability analysis is correct, but the note mixes i
 - [Example] Under "Example with $\beta=3.2$", give the explicit two-cycle $x_\pm=(\beta+1\pm\sqrt{(\beta-3)(\beta+1)})/(2\beta)\approx0.5130,0.7995$, its multiplier $-\beta^2+2\beta+4=0.16$, and the next doubling at $1+\sqrt6\approx3.449$, linking \[\[Routes to chaos\]\] where these are derived; quote the accumulation point as $3.5699$.
 - [Graph] Plot the logistic bifurcation diagram ($2.5\le\beta\le4$, 1000 parameter values, last 200 of 1000 iterates) and cobwebs for $\beta=0.5,2,3.2,3.9$ from $x_0=0.1$.
 - [Manim] Animate the cobweb for $\beta$ sweeping from 2.8 to 3.6, showing the fixed point losing stability, the 2-cycle and then the 4-cycle appearing, synchronized with a marker moving along the bifurcation diagram.
+
+**Rewrite applied:** [Structure] removed the project schedule, meeting, birthday, and date-handwriting remarks; moved the age-structured model, Newton's method, Fibonacci, the Lorenz system, and gradient ascent to an end section "Other topics from the same lectures" with links (\[\[Markov models and population dynamics\]\], \[\[Bisection, fixed-point, Newton, and secant iterations\]\], \[\[Divisibility primes and Fibonacci numbers\]\], \[\[Linear programming and gradient-search problems\]\]); kept fixed points, cobwebs, the two-cycle, and the Lyapunov sampling idea in the main part. [Example] explicit two-cycle x±=(β+1±√((β−3)(β+1)))/(2β)≈0.5130, 0.7995 with a numerical check, multiplier −β²+2β+4=0.16, next doubling at 1+√6≈3.449, link to \[\[Routes to chaos\]\], doubling values 3.449/3.544/3.564 and accumulation point 3.5699. Also added: motivation of the model, the Taylor-error explanation of the stability test, how to read a cobweb, superstable fixed point at β=2, why a 1D map cannot have a Hopf bifurcation, a recipe for computing the bifurcation diagram, why the logistic map can be chaotic while the logistic ODE cannot, and a link to \[\[Entropy and Lyapunov exponents\]\]. TLDR updated.  
+**Skipped:** Moving the side topics into separate notes was not done (edits limited to batch notes); they are grouped at the end instead. Physical-quantities table kept as is, because the moved population and Lorenz material still uses those symbols. The bifurcation diagram uses 400 parameter values instead of 1000 (last 200 of 1000 iterates as suggested) to keep rendering fast; points are generated in the graph block by a cached function, not stored as data.  
+**New graphs:** 2 (Fig. 78a 2x2 cobweb panels for β=0.5, 2, 3.2, 3.9 from x0=0.1; Fig. 79a computed bifurcation diagram 2.5≤β≤4) · **New animations:** 1 (Fig. 79b cobweb for β=2.8, 3.2, 3.4, 3.5, 3.56 synchronized with a marker and the attracting-cycle points on the bifurcation diagram; about 19 s)
 
 ### N0500
 

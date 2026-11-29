@@ -30,7 +30,7 @@ The review found 16 possible errors or notation conflicts. 16 of them are verifi
 
 ## Tracking table
 
-Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
+Legend: **Status** is Rewritten when the suggestions were applied to the note. **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
 
 | ID | Note | Status | Priority | Graph | Manim | Suggestions |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -72,7 +72,7 @@ Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and *
 | N2434 | [[04.08.04 The CPT Theorem\|04.08.04 The CPT Theorem]] | Analyzed | medium | no | no | [[#N2434\|View]] |
 | N2435 | [[04.09 Covariant Bilinear Forms\|04.09 Covariant Bilinear Forms]] | Analyzed | low | no | no | [[#N2435\|View]] |
 | N2436 | [[04.09.01 Classification by the Lorentz Group\|04.09.01 Classification by the Lorentz Group]] | Analyzed | low | no | no | [[#N2436\|View]] |
-| N2437 | [[04.09.02 Fierz Identities\|04.09.02 Fierz Identities]] | Analyzed | high | no | no | [[#N2437\|View]] |
+| N2437 | [[04.09.02 Fierz Identities\|04.09.02 Fierz Identities]] | Rewritten | high | no | no | [[#N2437\|View]] |
 | N2438 | [[04.09.03 Current Density and Global Symmetries\|04.09.03 Current Density and Global Symmetries]] | Analyzed | low | no | no | [[#N2438\|View]] |
 | N2439 | [[04.10 Chirality, Helicity, and Weyl Spinors\|04.10 Chirality, Helicity, and Weyl Spinors]] | Analyzed | low | no | no | [[#N2439\|View]] |
 | N2440 | [[04.10.01 Chiral Projectors\|04.10.01 Chiral Projectors]] | Analyzed | low | no | no | [[#N2440\|View]] |
@@ -90,7 +90,7 @@ Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and *
 | N2452 | [[04.13.03 Wick's Theorem for Fermions\|04.13.03 Wick's Theorem for Fermions]] | Analyzed | low | no | no | [[#N2452\|View]] |
 | N2453 | [[04.14 Connection to Quantum Electrodynamics\|04.14 Connection to Quantum Electrodynamics]] | Analyzed | low | no | no | [[#N2453\|View]] |
 | N2454 | [[04.15 The Dirac Field as a Dirac–Bergmann System\|04.15 The Dirac Field as a Dirac–Bergmann System]] | Analyzed | low | no | no | [[#N2454\|View]] |
-| N2455 | [[04.15.01 Constrained Structure of the Hamiltonian Operator\|04.15.01 Constrained Structure of the Hamiltonian Operator]] | Analyzed | high | no | no | [[#N2455\|View]] |
+| N2455 | [[04.15.01 Constrained Structure of the Hamiltonian Operator\|04.15.01 Constrained Structure of the Hamiltonian Operator]] | Rewritten | high | no | no | [[#N2455\|View]] |
 | N2456 | [[04.15.02 Dirac Brackets and Quantization\|04.15.02 Dirac Brackets and Quantization]] | Analyzed | medium | no | no | [[#N2456\|View]] |
 | N2457 | [[04.16 Gordon Identity\|04.16 Gordon Identity]] | Analyzed | low | no | no | [[#N2457\|View]] |
 | N2458 | [[04.17 Summary of Rules and Fundamental Relations\|04.17 Summary of Rules and Fundamental Relations]] | Analyzed | low | no | no | [[#N2458\|View]] |
@@ -489,6 +489,10 @@ The displayed identity (4.61) is incorrect as printed (missing tensor weight $\t
 - [Simplify] Derive it from the completeness relation $\delta_{ab}\delta_{cd}=\tfrac14\sum_A(\Gamma_A)_{ad}(\Gamma^A)_{cb}$ with $\mathrm{tr}(\Gamma_A\Gamma^B)=4\delta_A^B$; this makes the weights and signs (dual of $\gamma^\mu\gamma^5$ is $-\gamma_\mu\gamma^5$) follow in two lines and replaces the three caveat paragraphs.
 - [Example] Add the classic application: $(V-A)\times(V-A)$ is Fierz invariant, $(\bar\psi_1\gamma^\mu P_L\psi_2)(\bar\psi_3\gamma_\mu P_L\psi_4)=+(\bar\psi_1\gamma^\mu P_L\psi_4)(\bar\psi_3\gamma_\mu P_L\psi_2)$ for anticommuting fields, used to rewrite muon decay in charge-retention form.
 
+**Rewrite applied:** rewrote around the completeness relation δ_ab δ_cd = ¼Σ(Γ_A)_ad(Γ^A)_cb with the dual basis (axial dual −γ_μγ⁵), so the weights 1,1,½,−1,1 of (4.61) follow directly (the printed (4.61) was already correct and was verified numerically); replaced the three caveat paragraphs with a short statistics-sign paragraph (odd permutation); added the (V−A)×(V−A) Fierz-invariance example (verified numerically: −1 for commuting spinors, +1 for fields) and the muon-decay charge-retention application; motivation section; updated TLDR and table  
+**Skipped:** none  
+**New graphs:** 0 · **New animations:** 0
+
 ### N2438
 
 Note: [[04.09.03 Current Density and Global Symmetries|04.09.03 Current Density and Global Symmetries]]  
@@ -669,6 +673,10 @@ The note repeatedly refers to a "missing companion momentum relation" and a seco
 - [Example] Compute the mixed constraint bracket $\{\phi_\alpha(\mathbf x),\chi_\beta(\mathbf y)\}_{\mathrm{PB}}\propto i(\gamma^0)_{\beta\alpha}\delta^{(3)}(\mathbf x-\mathbf y)$ (graded bracket, sign per convention) and show the constraint matrix is invertible; this is the actual reason the constraints are second class.
 - [Structure] Remove the paragraph beginning "The missing companion momentum relation in the note above matters operationally" once the constraint is written out; it duplicates the callout.
 - [Simplify] Note that the symmetric Lagrangian $\frac i2(\bar\psi\gamma^\mu\partial_\mu\psi-\partial_\mu\bar\psi\gamma^\mu\psi)$ gives $\bar\pi\neq0$; state which form of $\mathcal L$ is used, since the statement $\bar\pi=0$ depends on it.
+
+**Rewrite applied:** wrote both momenta and the full primary set φ_α = π_ψ − i(ψ̄γ⁰)_α ≈ 0, χ_α = π̄_α ≈ 0 as (4.103); computed the mixed graded bracket ±i(γ⁰)_{βα}δ³ and the constraint matrix, showing invertibility (second class); explained multiplier fixing and no secondary constraints; added the Dirac bracket {ψ,ψ†}_D = −iδ and the resulting anticommutator; stated the Lagrangian used and that the symmetric Lagrangian gives π̄ ≠ 0 with the same classification; removed the duplicated "missing companion momentum relation" paragraph and the callout; updated TLDR and table  
+**Skipped:** none  
+**New graphs:** 0 · **New animations:** 0
 
 ### N2456
 

@@ -23,15 +23,15 @@ The review found 9 possible errors or notation conflicts. 9 of them are verified
 
 ## Tracking table
 
-Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
+Legend: **Status** is Rewritten when the suggestions were applied to the note. **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
 
 | ID | Note | Status | Priority | Graph | Manim | Suggestions |
 | --- | --- | --- | --- | --- | --- | --- |
-| N3266 | [[Centenary Einstein Equation\|Centenary Einstein Equation]] | Analyzed | high | no | no | [[#N3266\|View]] |
+| N3266 | [[Centenary Einstein Equation\|Centenary Einstein Equation]] | Rewritten | high | no | no | [[#N3266\|View]] |
 | N3267 | [[Christoffel Symbols\|Christoffel Symbols]] | Analyzed | low | no | yes | [[#N3267\|View]] |
 | N3268 | [[General Relativity (MIT 8.962 self-study)\|General Relativity (MIT 8.962 self-study)]] | Analyzed | medium | yes | yes | [[#N3268\|View]] |
 | N3269 | [[Killing Vector\|Killing Vector]] | Analyzed | low | no | yes | [[#N3269\|View]] |
-| N3270 | [[Schwarzschild Metric\|Schwarzschild Metric]] | Analyzed | high | yes | no | [[#N3270\|View]] |
+| N3270 | [[Schwarzschild Metric\|Schwarzschild Metric]] | Rewritten | high | yes | no | [[#N3270\|View]] |
 
 ## Suggestions
 
@@ -46,6 +46,10 @@ This presents a nonstandard modification of the field equations as if it were ma
 - [Correctness] The "Centenary Einstein Equation" with a separate $T_{ik(U)}$ is not standard GR. Moved to the right-hand side, it is just the EFE with total source $T+T_U$. State its origin and status (author, year), and say that a cosmological constant term is normally written $\Lambda g_{ik}$, not as part of a "universe" stress tensor.
 - [Correctness] The "Empty space" section sets $T_{ik(U)}=0$, which contradicts the earlier description of $T_{ik(U)}$ as a universal background present everywhere. Clarify when, if ever, it vanishes.
 - [Structure] Add frontmatter, a TLDR, semantic macros and a physical-quantities table. Link to the standard field equation in \[\[General Relativity (MIT 8.962 self-study)#The Einstein field equation\]\] for comparison.
+
+**Rewrite applied:** frontmatter, TLDR, macros, physical-quantities table; comparison with the standard field equation and link to \[\[General Relativity (MIT 8.962 self-study)#The Einstein field equation\]\]; value of the coupling constant; Bianchi-identity remark (only the total source must be conserved); headings in sentence case; link to \[\[Schwarzschild Metric\]\]  
+**Skipped:** none  
+**New graphs:** 0 · **New animations:** 0
 
 ### N3267
 
@@ -96,3 +100,7 @@ Very short stub with inconsistent units and a misleading description of $r$; it 
 - [Graph] Plot $-g_{tt}=1-r_s/r$ and $g_{rr}=(1-r_s/r)^{-1}$ against $r/r_s$ for $r/r_s\in[1.05,6]$, marking $r=r_s$ where $g_{tt}\to0$ and $g_{rr}\to\infty$ (a coordinate, not a curvature, singularity).
 - [Example] Add worked numbers: $r_s\approx2.95$ km for the Sun and $8.87$ mm for the Earth, and the clock-rate factor $\sqrt{1-r_s/r}\approx1-7\times10^{-10}$ at the Earth's surface.
 - [Links] Link to \[\[5.1 Schwarzschild black hole\]\], \[\[5.1.1 Birkhoff's theorem\]\], and \[\[Killing Vector\]\] (static and spherical symmetries) instead of only a video source.
+
+**Rewrite applied:** frontmatter, TLDR, table, macros; metric rewritten in consistent SI units with r_s (c = 1 and G = c = 1 forms stated); theta/phi made consistent; symmetry section with Killing vectors; coordinate vs curvature singularity with Kretschmann scalar 12 r_s^2/r^6; worked numbers (Sun 2.95 km, Earth 8.87 mm, clock factor 1 - 7e-10, about 60 us per day); links to \[\[5.1 Schwarzschild black hole\]\], \[\[5.1.1 Birkhoff's theorem\]\], \[\[Killing Vector\]\]  
+**Skipped:** none  
+**New graphs:** 1 (Fig. 1, -g_tt and g_rr against r/r_s; g_rr drawn from r/r_s = 1.2 so that it stays inside the plot, r = r_s marked) · **New animations:** 0

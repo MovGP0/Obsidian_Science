@@ -18,11 +18,11 @@ The review found 4 possible errors or notation conflicts. 4 of them are verified
 
 ## Tracking table
 
-Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
+Legend: **Status** is Rewritten when the suggestions were applied to the note. **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
 
 | ID | Note | Status | Priority | Graph | Manim | Suggestions |
 | --- | --- | --- | --- | --- | --- | --- |
-| N3850 | [[SI Base Units\|SI Base Units]] | Analyzed | high | no | no | [[#N3850\|View]] |
+| N3850 | [[SI Base Units\|SI Base Units]] | Rewritten | high | no | no | [[#N3850\|View]] |
 
 ## Suggestions
 
@@ -37,3 +37,7 @@ A short table in which almost every "Derivation" entry and one constant are wron
 - [Correctness] "$1\mathrm{mol}=N_A\cdot1\,\mathrm{Hz}$" is dimensionally wrong (mol vs Hz/mol); it should be $1\,\mathrm{mol}=\frac{6.022\,140\,76\times10^{23}}{N_A}$.
 - [Correctness] "$ℏ=\frac{2\pi}{h}$" is inverted; it is $\hbar=\frac{h}{2\pi}$.
 - [Correctness] The table omits the candela (7th base unit) and the defining constants $\Delta\nu_{\mathrm{Cs}}=9\,192\,631\,770\,\mathrm{Hz}$ (needed for the empty "s" row), $e=1.602\,176\,634\times10^{-19}\,\mathrm C$ (used for the ampere but not listed) and $K_{\mathrm{cd}}=683\,\mathrm{lm/W}$; also fix "Avogrado" → Avogadro.
+
+**Rewrite applied:** quoted title and TLDR; short intro that explains how a definition by a fixed constant reads (metre example) and which units depend on which; all seven derivations and the constants re-checked dimensionally and numerically - correct, so not changed  
+**Skipped:** physical quantities table - the existing constants table already lists every constant, and a second table would duplicate it  
+**New graphs:** 0 · **New animations:** 0

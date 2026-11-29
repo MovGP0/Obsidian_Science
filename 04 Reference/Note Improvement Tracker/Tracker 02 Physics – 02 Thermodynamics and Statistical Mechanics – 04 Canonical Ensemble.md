@@ -24,7 +24,7 @@ The review found 10 possible errors or notation conflicts. 10 of them are verifi
 
 ## Tracking table
 
-Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
+Legend: **Status** is Rewritten when the suggestions were applied to the note. **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
 
 | ID | Note | Status | Priority | Graph | Manim | Suggestions |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -66,7 +66,7 @@ Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and *
 | N1329 | [[04.03 Quantum Rotation of a Diatomic Gas\|99 Exercises/04.03 Quantum Rotation of a Diatomic Gas]] | Analyzed | medium | yes | no | [[#N1329\|View]] |
 | N1330 | [[04.04 Ideal-Gas Pressure in Two and Three Dimensions\|99 Exercises/04.04 Ideal-Gas Pressure in Two and Three Dimensions]] | Analyzed | low | no | no | [[#N1330\|View]] |
 | N1331 | [[04.05 Adiabatic Demagnetization\|99 Exercises/04.05 Adiabatic Demagnetization]] | Analyzed | medium | yes | no | [[#N1331\|View]] |
-| N1332 | [[Canonical density matrices and imaginary-time kernels\|Canonical density matrices and imaginary-time kernels]] | Analyzed | high | yes | no | [[#N1332\|View]] |
+| N1332 | [[Canonical density matrices and imaginary-time kernels\|Canonical density matrices and imaginary-time kernels]] | Rewritten | high | yes | no | [[#N1332\|View]] |
 | N1333 | [[Classical canonical gases and spin magnetization\|Classical canonical gases and spin magnetization]] | Analyzed | medium | yes | no | [[#N1333\|View]] |
 
 ## Suggestions
@@ -473,6 +473,10 @@ Lecture transcription with correct kernels and partition functions, but with wro
 - [Correctness] The physical-quantity table lists symbols the note never uses or with wrong meanings: $\mechanical{x},\mechanical{h}$ "lifting example", $P_{\mathrm{int}},P_{\mathrm{ext}}$ "piston", $n$ twice (moles and density), $\theta,\phi$ orientation angles, $g$ Landé factor and internal degeneracy, $q$ coordination number, and $\energy{H}$ as enthalpy; trim it to the symbols used.
 - [Structure] Move the Liouville/continuity paragraph (Poisson bracket and von Neumann equation) to the microcanonical or ensemble-foundations note, or add one sentence explaining why stationarity $[\hat\rho,\hat H]=0$ motivates $\hat\rho=f(\hat H)$.
 - [Graph] Plot the diagonal oscillator density $\rho(x,x)/Z=\sqrt{B/\pi}\,e^{-Bx^2}$ with $B=(m\omega/\hbar)\tanh(\beta\hbar\omega/2)$ for $k_{\mathrm B}T/\hbar\omega=0.1,1,3$, in units of $\sqrt{\hbar/m\omega}$, showing the crossover from the ground-state Gaussian to the classical Boltzmann width.
+
+**Rewrite applied:** kept the Liouville/von Neumann opening but added the motivation that stationarity [ρ,H] = 0 allows ρ = f(H) and the canonical choice e^(−βH); removed transcription commentary (page citations, handwritten sign/kernel/box remarks, "the notebook drops the subscript") and moved the references to the Source section; merged the duplicate free-particle trace (Canonical ensemble kernels section now summarizes and links back); added intuition (imaginary-time/diffusion picture, kernel width = λ_th/√(2π), Z1 = L/λ_th, ω→0 limit of the oscillator kernel, derivation of B via (cosh2f−1)/sinh2f = tanh f, normalized ρ(x,x)/Z and <x²> = (ħ/2mω)coth f with low/high-T limits, potential energy = half of <E>); internal links now use plain \[\[#heading\]\] form; added links to \[\[04.06 ...\]\], \[\[04.07 ...\]\], \[\[Phase-space counting, ideal gases, and Liouville’s theorem\]\]; updated TLDR and quantity table (E_i, τ, h, λ_th, f, B, N, λ, w_n, p̂)  
+**Skipped:** moving the Liouville paragraph to the microcanonical note (outside the batch; the suggested alternative, a motivating sentence, was applied)  
+**New graphs:** 1 (Fig. 1, ρ(x,x)/Z for k_BT/ħω = 0.1, 1, 3 in units of √(ħ/mω), with the classical Boltzmann curve at 3 dashed) · **New animations:** 0
 
 ### N1333
 

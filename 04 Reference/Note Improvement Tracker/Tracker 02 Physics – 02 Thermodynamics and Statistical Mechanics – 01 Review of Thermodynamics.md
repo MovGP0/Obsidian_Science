@@ -17,7 +17,7 @@ The review found 3 possible errors or notation conflicts. 3 of them are verified
 
 ## Tracking table
 
-Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
+Legend: **Status** is Rewritten when the suggestions were applied to the note. **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
 
 | ID | Note | Status | Priority | Graph | Manim | Suggestions |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -50,7 +50,7 @@ Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and *
 | N1211 | [[01.07.02 Inequalities between Susceptibilities\|01.07.02 Inequalities between Susceptibilities]] | Analyzed | medium | no | no | [[#N1211\|View]] |
 | N1212 | [[01.08 Worked Examples\|01.08 Worked Examples]] | Analyzed | medium | yes | yes | [[#N1212\|View]] |
 | N1213 | [[01.09 Summary and Connection to Statistical Mechanics\|01.09 Summary and Connection to Statistical Mechanics]] | Analyzed | low | no | no | [[#N1213\|View]] |
-| N1214 | [[Thermodynamic equilibrium, work, and the fundamental postulates\|Thermodynamic equilibrium, work, and the fundamental postulates]] | Analyzed | high | yes | yes | [[#N1214\|View]] |
+| N1214 | [[Thermodynamic equilibrium, work, and the fundamental postulates\|Thermodynamic equilibrium, work, and the fundamental postulates]] | Rewritten | high | yes | yes | [[#N1214\|View]] |
 
 ## Suggestions
 
@@ -363,3 +363,7 @@ The isothermal and adiabatic derivations are correct and well checked, but the n
 - [Links] The Postulate II link "\[\[#Statistical thermodynamics with C. Martens|the section on · Statistical thermodynamics ...\]\]" has a stray "·" and should point to \[\[#Second law of thermodynamics\]\]; the link at the end of "Isothermal and adiabatic compression" points to its own section and can be replaced by "above".
 - [Structure] Cut transcription narration and trivia ("The sketch shows ...", room NS2-2208, GitHub reference, the missed January 12 lecture, the Cuba Libre sketch, $\exists/\forall$ reminder) and merge the duplicate isothermal compression (worked twice) and repeated steady-state Earth paragraphs; in "Enthalpy and a Maxwell relation" actually state the resulting relation $(\partial T/\partial V)_S=-(\partial P/\partial S)_V$ instead of only the equal mixed derivatives, and say explicitly in "State functions" that there is no $\Delta Q$ or $\Delta W$.
 - [Graph] Add a $P/P_0$ versus $V/V_0$ plot on $[0.5,1]$ with the isotherm $1/x$ and the adiabat $x^{-5/3}$, shading the areas under each so the reader sees $W_{\mathrm{iso}}=\ln 2\,P_0V_0\approx0.693\,P_0V_0$ versus $W_{\mathrm{ad}}=\tfrac32(2^{2/3}-1)P_0V_0\approx0.881\,P_0V_0$; optional Manim of a piston compressing slowly while a state point traces the isotherm and then the adiabat on the same $PV$ diagram.
+
+**Rewrite applied:** fixed the Postulate II link (now \[\[#Second law of thermodynamics\]\]) and replaced the self-link in the adiabatic section; removed transcription narration and trivia (sketch narration, room NS2-2208, GitHub reference, missed-lecture margin, Cuba Libre brand, exists/for-all reminder, "the notebook" phrasing); merged the duplicate isothermal compression into one "Isothermal compression" section with stated assumptions and entropy bookkeeping, and the adiabatic section now refers back to it; merged the two steady-state Earth paragraphs and explained why a steady state is not equilibrium; stated the Maxwell relation (dT/dV)_S = -(dP/dS)_V (plus the enthalpy one) with link to \[\[01.06 Maxwell Relations\]\]; said explicitly that there is no ΔQ or ΔW; added intuition (why heat flows hot to cold, counting argument for the arrow of time, 10^-11 fluctuation estimate) and a work comparison paragraph (0.693 vs 0.881 P0V0, T_f = 1.59 T0); updated TLDR and quantity table (W_iso, W_ad, F, ξ; enthalpy row no longer mixed with the Hamiltonian; removed stray rows)  
+**Skipped:** none (the Gibbs margin formula had already been corrected in the earlier pass)  
+**New graphs:** 1 (Fig. 5, P/P0 against V/V0 on [0.5, 1] with isotherm 1/x and adiabat x^(-5/3), shaded isothermal work and the extra adiabatic work) · **New animations:** 1 (Fig. 6, piston compressing V0 -> V0/2 while the state point follows the isotherm and then the adiabat, with live V/V0, P/P0, T/T0 readouts and final W values)

@@ -3,101 +3,20 @@ title: "Weighted eigenfunctions and Rayleigh bounds"
 ---
 
 > [!TLDR]
-> Place nonuniform strings and diffusion in a Sturm–Liouville framework and estimate the lowest eigenvalue with trial functions.
+> Nonuniform strings and rods lead to Sturm–Liouville problems whose eigenfunctions are orthogonal with a weight. The Rayleigh quotient gives each eigenvalue from its eigenfunction, and any trial function gives an upper bound for the lowest eigenvalue.
 
-## Worked lecture material
+A uniform string has sine modes and eigenvalues $(n\pi/L)^2$ that can be written down exactly. A string with variable density, or a rod with variable conductivity, usually has no closed-form modes. This note shows what can still be said: the modes are orthogonal with a weight, all the general properties of the uniform case remain true, and the lowest eigenvalue (the fundamental frequency) can be bounded from above and below without solving the equation. The key tool is the Rayleigh quotient, an energy ratio that is smallest for the true lowest mode.
 
-The third example is vibration of a nonuniform string.
+## The regular Sturm–Liouville problem
 
-$$
-\mechanical{T}_0\phi''+\alpha\phi+\lambda\mechanical{\rho}_0(x)\phi=0.
-$$
-
-The coefficients are $p(x)=\mechanical{T}_0$, $q(x)=\alpha$, and $\sigma(x)=\mechanical{\rho}_0(x)$.
-
-##### Properties illustrated by the Dirichlet problem
-
-Recall $\phi''+\lambda\phi=0$ with $\phi(0)=\phi(L)=0$. The notes refer to Section 5.5 for the first property and illustrate the next three with this example.
-
-2. **Ordering of eigenvalues.** The eigenvalues increase without bound.
-
-   $$
-   \lambda_1=\left(\frac{\pi}{L}\right)^2
-   <\lambda_2=\left(\frac{2\pi}{L}\right)^2
-   <\cdots<\lambda_n=\left(\frac{n\pi}{L}\right)^2<\cdots.
-   $$
-
-3. **Zeros of eigenfunctions.** The second eigenfunction $\phi_2(x)=\sin(2\pi x/L)$ has one interior zero at $x=L/2$.
-
-   ![[Kyle Kabasares - Partial Differential Equations - Interior zero of the second Dirichlet eigenfunction.png|**Fig. 30** The second Dirichlet eigenfunction crosses the axis at the midpoint and vanishes at both endpoints.]]
-
-4. **Convergence of the eigenfunction expansion.** For piecewise smooth $f$, the sine expansion converges at each interior point to the average of the two one-sided limits.
-
-   $$
-   \sum_{n=1}^{\infty}a_n\sin\left(\frac{n\pi x}{L}\right)
-   =\frac{f(x^+)+f(x^-)}{2},
-   \qquad 0<x<L.
-   $$
-
-At a point of continuity the eigenfunction expansion on [[#Properties illustrated by the Dirichlet problem|the section on Properties illustrated by the Dirichlet problem]] converges to $f(x)$.
-
-5. **Orthogonality.** Distinct eigenfunctions are orthogonal with respect to the weight $\sigma(x)$.
-
-   $$
-   \int_a^b\phi_n(x)\phi_m(x)\sigma(x)\,dx=0,\qquad n\ne m.
-   $$
-
-   In the Dirichlet example, $\sigma(x)=1$, $a=0$, $b=L$, and $\phi_n(x)=\sin(n\pi x/L)$. Thus
-
-   $$
-   \int_0^L\sin\left(\frac{n\pi x}{L}\right)
-   \sin\left(\frac{m\pi x}{L}\right)\,dx
-   =\begin{cases}0,&n\ne m,\\ L/2,&n=m.\end{cases}
-   $$
-
-   To find the coefficients of $f(x)=\sum_{n=1}^{\infty}a_n\phi_n(x)$, multiply by $\phi_m(x)\sigma(x)$ and integrate. The terms with $n\ne m$ vanish.
-
-   $$
-   \int_0^L f(x)\phi_m(x)\sigma(x)\,dx
-   =\sum_{n=1}^{\infty}a_n\int_0^L\phi_n(x)\phi_m(x)\sigma(x)\,dx
-   =a_m\int_0^L\phi_m^2(x)\sigma(x)\,dx.
-   $$
-
-   Therefore
-
-   $$
-   a_n=\frac{\displaystyle\int_0^L f(x)\phi_n(x)\sigma(x)\,dx}
-   {\displaystyle\int_0^L\phi_n^2(x)\sigma(x)\,dx},\qquad n=1,2,\ldots.
-   $$
-
-6. **Rayleigh quotient.** For an eigenfunction $\phi$ of the Sturm–Liouville equation,
-
-   $$
-   \lambda=
-   \frac{\displaystyle-[p\phi\phi']_a^b
-   +\int_a^b\bigl[p(\phi')^2-q\phi^2\bigr]\,dx}
-   {\displaystyle\int_a^b\phi^2\sigma\,dx}.
-   $$
-
-   In the Dirichlet example, $p=1$, $q=0$, and $\sigma=1$. The endpoint term vanishes, leaving
-
-   $$
-   \lambda=\frac{\displaystyle\int_0^L(\phi')^2\,dx}
-   {\displaystyle\int_0^L\phi^2\,dx}.
-   $$
-
-   The numerator is nonnegative. It vanishes only if $\phi'=0$, in which case $\phi$ is constant. The square on the derivative is carried through from the preceding line of the handwritten calculation.
-
-##### Self-adjoint operators and Sturm–Liouville eigenvalue problems
-
-The regular Sturm–Liouville problem is
+The regular Sturm–Liouville problem on $[a,b]$ is
 
 $$
 \frac{d}{dx}\left[p(x)\frac{d\phi}{dx}\right]+q(x)\phi+\lambda\sigma(x)\phi=0,
 \tag{1a}
 $$
 
-with the boundary conditions
+with the separated boundary conditions
 
 $$
 \begin{aligned}
@@ -106,9 +25,47 @@ $$
 \end{aligned}
 $$
 
-The goal is to prove properties of the regular eigenvalue problem. The $\beta_i$ are real scalar coefficients. The functions $p$, $q$, and $\sigma$ are real and continuous, and $p(x)>0$ and $\sigma(x)>0$ for all $x\in[a,b]$.
+The $\beta_i$ are real coefficients (not both zero at each end). The functions $p$, $q$, and $\sigma$ are real and continuous, and $p(x)>0$ and $\sigma(x)>0$ for all $x\in[a,b]$, including the endpoints. The function $\sigma$ is the weight. The same problem is also treated in [[The wave equation on a line and a finite string#Sturm–Liouville eigenvalue problems|the wave-equation note]] and, with $r$ for the weight, in [[Fourier convergence and Sturm–Liouville examples]].
 
-Define the linear differential operator on a function $y$ by
+### Examples
+
+- **Uniform string or rod.** The simplest case is $\phi''+\lambda\phi=0$, with $p=1$, $q=0$, and $\sigma=1$.
+- **Heat flow in a nonuniform rod.** The spatial equation is
+
+  $$
+  (\thermal{k}_0\phi')'+\alpha\phi+\lambda\thermal{c}\mechanical{\rho}\phi=0,
+  $$
+
+  so $p=\thermal{k}_0$, $q=\alpha$, and $\sigma=\thermal{c}\mechanical{\rho}$. The heat capacity per volume is the weight.
+- **Nonuniform string with a load.** A string with tension $\mechanical{T}_0$, density $\mechanical{\rho}_0(x)$, and a load per unit length $\mechanical{Q}=\alpha(x)\mechanical{u}$ proportional to its displacement (Exercise 4.4.2) obeys
+
+  $$
+  \mechanical{\rho}_0(x)\mechanical{u}_{tt}
+  =\mechanical{T}_0\mechanical{u}_{xx}+\alpha(x)\mechanical{u}.
+  $$
+
+  Set $\mechanical{u}(x,t)=X(x)h(t)$ and divide by $\mechanical{\rho}_0(x)X(x)h(t)$:
+
+  $$
+  \frac{h''(t)}{h(t)}
+  =\frac{\mechanical{T}_0}{\mechanical{\rho}_0(x)}\frac{X''(x)}{X(x)}+\frac{\alpha(x)}{\mechanical{\rho}_0(x)}
+  =-\lambda.
+  $$
+
+  The left side depends only on $t$ and the middle only on $x$, so both equal a constant $-\lambda$. The temporal equation is $h''=-\lambda h$. Multiplying the spatial equation by $\mechanical{\rho}_0(x)X(x)$ gives
+
+  $$
+  \mechanical{T}_0 X''+\alpha(x)X
+  +\lambda\mechanical{\rho}_0(x)X=0,
+  $$
+
+  a Sturm–Liouville equation with $p=\mechanical{T}_0$, $q=\alpha(x)$, and $\sigma=\mechanical{\rho}_0(x)$. The density is the weight.
+
+## Self-adjointness and orthogonality
+
+### The operator
+
+Define the linear differential operator
 
 $$
 \mathcal{L}(y)=\frac{d}{dx}\left(p(x)\frac{dy}{dx}\right)+q(x)y(x).
@@ -122,30 +79,18 @@ $$
 \tag{3}
 $$
 
-where $\lambda$ is the eigenvalue and $\phi(x)$ is the associated eigenfunction. Linearity gives
+where $\lambda$ is the eigenvalue and $\phi(x)$ is the associated eigenfunction. The operator is linear: $\mathcal{L}(C_1\phi_1+C_2\phi_2)=C_1\mathcal{L}(\phi_1)+C_2\mathcal{L}(\phi_2)$.
 
-$$
-\mathcal{L}(C_1\phi_1+C_2\phi_2)
-=C_1\mathcal{L}(\phi_1)+C_2\mathcal{L}(\phi_2).
-$$
+### Lagrange's identity and Green's formula
 
-##### Lagrange's identity
+For sufficiently smooth functions $u$ and $v$,
 
 $$
 u\mathcal{L}(v)-v\mathcal{L}(u)
 =\frac{d}{dx}\left[p(x)\left(u\frac{dv}{dx}-v\frac{du}{dx}\right)\right].
 $$
 
-##### Derivation of Lagrange's identity
-
-For sufficiently smooth functions $u$ and $v$,
-
-$$
-\mathcal{L}(u)=(pu')'+qu,\qquad
-\mathcal{L}(v)=(pv')'+qv.
-$$
-
-In $u\mathcal{L}(v)-v\mathcal{L}(u)$ the two terms involving $q$ cancel. Apply the product rule $(fg)'=f'g+fg'$ to write
+**Derivation.** In $u\mathcal{L}(v)-v\mathcal{L}(u)$ the two terms with $q$ cancel. The product rule gives
 
 $$
 (upv')'=u'pv'+u(pv')',\qquad
@@ -163,33 +108,33 @@ u\mathcal{L}(v)-v\mathcal{L}(u)
 \end{aligned}
 $$
 
-This is the differential form of Lagrange's formula.
+The terms $u'pv'$ and $v'pu'$ cancel. This is the reason for writing the equation in the form $(p\phi')'$.
 
-##### Green's formula
-
-Integrate the identity over $[a,b]$.
+Integrate the identity over $[a,b]$ (for $u,v$ with continuous first derivatives) to get **Green's formula**:
 
 $$
 \int_a^b\bigl[u\mathcal{L}(v)-v\mathcal{L}(u)\bigr]\,dx
 =\bigl[p(x)(uv'-vu')\bigr]_a^b.
 $$
 
-The notes specify continuous first derivatives for $u$ and $v$. When $p=1$ and $q=0$, the operator reduces to $\mathcal{L}(u)=u''$, so
+For $p=1$ and $q=0$, $\mathcal{L}(u)=u''$ and
 
 $$
 \int_a^b(uv''-vu'')\,dx=[uv'-vu']_a^b.
 $$
 
-##### Self-adjointness of $\mathcal{L}$
+### Self-adjointness
 
-If $u$ and $v$ satisfy the same homogeneous separated boundary conditions of the regular Sturm–Liouville problem, then
+If $u$ and $v$ satisfy the same homogeneous separated boundary conditions, the boundary term vanishes and
 
 $$
 \boxed{\int_a^b\bigl[u\mathcal{L}(v)-v\mathcal{L}(u)\bigr]\,dx=0.}
 \tag{6}
 $$
 
-The notes call $\mathcal{L}$ self-adjoint when this identity holds. The example uses a Dirichlet condition at $a$ and a Robin condition at $b$.
+An operator with this property is called self-adjoint. It is the function analogue of a symmetric matrix, for which $\mathbf u\cdot A\mathbf v=\mathbf v\cdot A\mathbf u$.
+
+**Example.** Take a Dirichlet condition at $a$ and a Robin condition at $b$:
 
 $$
 \begin{aligned}
@@ -209,17 +154,15 @@ $$
 \end{aligned}
 $$
 
-The contribution at $a$ vanishes since $u(a)=v(a)=0$. At $b$, substitute $u'(b)=-\beta u(b)$ and $v'(b)=-\beta v(b)$ to obtain
+The contribution at $a$ vanishes since $u(a)=v(a)=0$. At $b$, substitute $u'(b)=-\beta u(b)$ and $v'(b)=-\beta v(b)$:
 
 $$
 p(b)\bigl[-\beta u(b)v(b)+\beta v(b)u(b)\bigr]=0.
 $$
 
-This gives Eq. (6) for these boundary conditions.
+### Orthogonal eigenfunctions
 
-##### Orthogonal eigenfunctions
-
-Eigenfunctions $\phi_n$ and $\phi_m$ corresponding to distinct eigenvalues $\lambda_n$ and $\lambda_m$ are orthogonal with weight $\sigma(x)$. Both satisfy the same homogeneous boundary conditions, and their equations are
+Eigenfunctions $\phi_n$ and $\phi_m$ for distinct eigenvalues $\lambda_n\ne\lambda_m$ are orthogonal with weight $\sigma(x)$. Both satisfy the same homogeneous boundary conditions, and
 
 $$
 \begin{aligned}
@@ -228,26 +171,24 @@ $$
 \end{aligned}
 $$
 
-Set $u=\phi_n$ and $v=\phi_m$ in Green's formula.
+Put $u=\phi_n$ and $v=\phi_m$ in Eq. (6). Replace $\mathcal{L}(\phi_m)=-\lambda_m\sigma\phi_m$ and $\mathcal{L}(\phi_n)=-\lambda_n\sigma\phi_n$:
 
 $$
-\int_a^b\bigl[\phi_n\mathcal{L}(\phi_m)-\phi_m\mathcal{L}(\phi_n)\bigr]\,dx
-=\bigl[p(x)(\phi_n\phi_m'-\phi_m\phi_n')\bigr]_a^b=0.
+0=\int_a^b\bigl[\phi_n\mathcal{L}(\phi_m)-\phi_m\mathcal{L}(\phi_n)\bigr]\,dx
+=(\lambda_n-\lambda_m)\int_a^b \sigma(x)\phi_n(x)\phi_m(x)\,dx.
 $$
 
-The last equality follows from the common boundary conditions. Substituting Eqs. (7) and (8) gives
-
-$$
-(\lambda_n-\lambda_m)\int_a^b \sigma(x)\phi_n(x)\phi_m(x)\,dx=0.
-$$
-
-The handwritten substitution reverses the two terms, which changes the overall sign but gives the same equality to zero. Since $\lambda_n\ne\lambda_m$, it follows that
+Since $\lambda_n\ne\lambda_m$,
 
 $$
 \int_a^b\phi_n(x)\phi_m(x)\sigma(x)\,dx=0.
 $$
 
-Consider the fourth-order linear differential operator $\mathcal{L}=d^4/dx^4$. Part (a) asks to express $u\mathcal{L}(v)-v\mathcal{L}(u)$ as an exact derivative. The fourth-order version of Lagrange's identity is
+The weight appears because the eigenvalue multiplies $\sigma\phi$ in the equation.
+
+### A fourth-order operator
+
+The same idea works for higher-order operators. For $\mathcal{L}=d^4/dx^4$ (the beam operator), the fourth-order Lagrange identity is
 
 $$
 u\mathcal{L}(v)-v\mathcal{L}(u)
@@ -255,7 +196,7 @@ u\mathcal{L}(v)-v\mathcal{L}(u)
 =\frac{d}{dx}\bigl[uv^{(3)}-vu^{(3)}-u'v''+v'u''\bigr].
 $$
 
-The product rule verifies the equality.
+The product rule verifies the equality:
 
 $$
 \begin{aligned}
@@ -266,67 +207,115 @@ $$
 \end{aligned}
 $$
 
-The Rayleigh quotient attains its minimum at the lowest eigenvalue when minimized over nonzero admissible functions satisfying the boundary conditions. The notes refer to continuous functions, with the regularity needed to define the quotient understood.
+## Theorems for regular Sturm–Liouville problems
 
-##### Rayleigh quotient
+For a regular Sturm–Liouville problem with separated boundary conditions, the following hold. The Dirichlet problem $\phi''+\lambda\phi=0$, $\phi(0)=\phi(L)=0$, illustrates each one.
 
-Start with the Sturm–Liouville equation on $[a,b]$.
+1. **Real eigenvalues.** All eigenvalues $\lambda$ are real.
+2. **Ordering.** There are infinitely many eigenvalues, $\lambda_1<\lambda_2<\cdots$, with no largest one. In the example,
 
-$$
-\frac{d}{dx}\bigl(p(x)\phi'(x)\bigr)+q(x)\phi(x)+\lambda\sigma(x)\phi(x)=0.
-\tag{1}
-$$
+   $$
+   \lambda_1=\left(\frac{\pi}{L}\right)^2
+   <\lambda_2=\left(\frac{2\pi}{L}\right)^2
+   <\cdots<\lambda_n=\left(\frac{n\pi}{L}\right)^2<\cdots.
+   $$
 
-Multiply Eq. (1) by $\phi$ and integrate.
+3. **Zeros of eigenfunctions.** The eigenfunction $\phi_n$ is unique up to a nonzero constant factor and has exactly $n-1$ zeros in $a<x<b$. In the example, $\phi_2(x)=\sin(2\pi x/L)$ has one interior zero at $x=L/2$.
+
+   ![[Kyle Kabasares - Partial Differential Equations - Interior zero of the second Dirichlet eigenfunction.png|**Fig. 30** The second Dirichlet eigenfunction crosses the axis at the midpoint and vanishes at both endpoints.]]
+
+4. **Completeness and convergence.** A piecewise smooth $f$ has the generalized Fourier expansion $f(x)\sim\sum_{n=1}^{\infty}a_n\phi_n(x)$. With the coefficients below, the series converges to $\bigl[f(x^+)+f(x^-)\bigr]/2$ at each interior point $a<x<b$, and to $f(x)$ at points of continuity. In the example,
+
+   $$
+   \sum_{n=1}^{\infty}a_n\sin\left(\frac{n\pi x}{L}\right)
+   =\frac{f(x^+)+f(x^-)}{2},
+   \qquad 0<x<L.
+   $$
+
+5. **Orthogonality.** Eigenfunctions for different eigenvalues are orthogonal with weight $\sigma(x)$:
+
+   $$
+   \int_a^b\phi_n(x)\phi_m(x)\sigma(x)\,dx=0,\qquad \lambda_n\ne\lambda_m.
+   $$
+
+   In the example, $\sigma=1$, $a=0$, $b=L$, and
+
+   $$
+   \int_0^L\sin\left(\frac{n\pi x}{L}\right)
+   \sin\left(\frac{m\pi x}{L}\right)\,dx
+   =\begin{cases}0,&n\ne m,\\ L/2,&n=m.\end{cases}
+   $$
+
+   To find the coefficients of $f=\sum a_n\phi_n$, multiply by $\phi_m\sigma$ and integrate. The terms with $n\ne m$ vanish:
+
+   $$
+   \int_a^b f\phi_m\sigma\,dx
+   =\sum_{n=1}^{\infty}a_n\int_a^b\phi_n\phi_m\sigma\,dx
+   =a_m\int_a^b\phi_m^2\sigma\,dx,
+   \qquad
+   a_n=\frac{\displaystyle\int_a^b f(x)\phi_n(x)\sigma(x)\,dx}
+   {\displaystyle\int_a^b\phi_n^2(x)\sigma(x)\,dx}.
+   $$
+
+6. **Rayleigh quotient.** Each eigenvalue is related to its eigenfunction by
+
+   $$
+   \lambda=\frac{\displaystyle-[p\phi\phi']_a^b
+   +\int_a^b\bigl[p(\phi')^2-q\phi^2\bigr]\,dx}
+   {\displaystyle\int_a^b\phi^2\sigma\,dx}.
+   $$
+
+   In the example, $p=1$, $q=0$, $\sigma=1$, and the endpoint term vanishes, leaving $\lambda=\int_0^L(\phi')^2\,dx\big/\int_0^L\phi^2\,dx$. The numerator is nonnegative, and it vanishes only for constant $\phi$. A constant that vanishes at the ends is zero, so every eigenvalue is positive.
+
+## The Rayleigh quotient
+
+### Derivation
+
+Multiply Eq. (1a) by $\phi$ and integrate over $[a,b]$:
 
 $$
 \int_a^b\bigl[(p\phi')'\phi+q\phi^2\bigr]\,dx
 +\lambda\int_a^b\phi^2\sigma\,dx=0.
 $$
 
-The last integral is strictly positive since $\sigma>0$ and $\phi$ is a nonzero eigenfunction. Solving for $\lambda$ gives
-
-$$
-\lambda=-\frac{\displaystyle\int_a^b\bigl[(p\phi')'\phi+q\phi^2\bigr]\,dx}
-{\displaystyle\int_a^b\phi^2\sigma\,dx}.
-$$
-
-For integration by parts in the first term, take $u=\phi$ and $dv=(p\phi')'\,dx$.
-
-Integration by parts gives
+The last integral is strictly positive, since $\sigma>0$ and $\phi$ is a nonzero eigenfunction. So we can solve for $\lambda$. First integrate the term with $(p\phi')'$ by parts, with $u=\phi$ and $dv=(p\phi')'\,dx$:
 
 $$
 \int_a^b(p\phi')'\phi\,dx
 =[p\phi'\phi]_a^b-\int_a^b p(\phi')^2\,dx.
 $$
 
-Substitution gives the Rayleigh quotient.
+Substitution gives the Rayleigh quotient
 
 $$
 \boxed{\lambda=
 \frac{\displaystyle-[p\phi'\phi]_a^b+
 \int_a^b\bigl[p(\phi')^2-q\phi^2\bigr]\,dx}
 {\displaystyle\int_a^b\sigma\phi^2\,dx}.}
-\tag{2}
+\tag{2'}
 $$
 
-##### Nonnegative eigenvalues
+For a string, $\int p(\phi')^2\,dx$ is proportional to the potential (stretching) energy of the mode shape and $\int\sigma\phi^2\,dx$ to its kinetic energy factor. The quotient is their ratio, which is the squared frequency.
 
-Equation (2) gives $\lambda\ge 0$ when $-[p\phi'\phi]_a^b\ge 0$ and $q(x)\le 0$ throughout $[a,b]$, since $p$ and $\sigma$ are positive. The handwritten boundary-term inequality appears strict, but the examples use equality.
+### Nonnegative eigenvalues
 
-- For $\phi(a)=\phi(b)=0$, each endpoint term vanishes.
-- For $\phi(a)=0$ and $\phi'(b)=0$, each endpoint term also vanishes. The page labels this pair Robin conditions. The displayed equations give a Dirichlet condition at $a$ and a Neumann condition at $b$.
+Since $p$ and $\sigma$ are positive, Eq. (2') gives $\lambda\ge0$ when $-[p\phi'\phi]_a^b\ge0$ and $q(x)\le0$ throughout $[a,b]$. The boundary term is zero for the common conditions:
+
+- For $\phi(a)=\phi(b)=0$ (Dirichlet), each endpoint term vanishes.
+- For $\phi(a)=0$ and $\phi'(b)=0$ (Dirichlet at $a$, Neumann at $b$), each endpoint term also vanishes.
 - For periodic conditions $\phi(a)=\phi(b)$ and $\phi'(a)=\phi'(b)$, the boundary term is
+
   $$
-  -[p\phi'\phi]_a^b=-\bigl[p(b)\phi'(b)\phi(b)-p(a)\phi'(a)\phi(a)\bigr].
+  -[p\phi'\phi]_a^b=-\bigl[p(b)\phi'(b)\phi(b)-p(a)\phi'(a)\phi(a)\bigr],
   $$
-  The handwritten example drops the factor $p$, as in the constant-$p$ case. With $p(a)=p(b)$, the periodic conditions give zero.
 
-The periodic endpoint contribution on [[#Nonnegative eigenvalues|the section on Nonnegative eigenvalues]] is $-[\phi'\phi]_a^b=0$ for $p=1$.
+  which is zero when $p(a)=p(b)$, in particular for constant $p$.
 
-##### Minimization principle
+## Minimization principle
 
-For a nonzero admissible function $u$ satisfying the boundary conditions, define
+### Statement
+
+For a nonzero admissible function $u$, that is, a function with the regularity needed for the integrals and the same boundary conditions as $\phi$, define
 
 $$
 R[u]=
@@ -335,32 +324,31 @@ R[u]=
 {\displaystyle\int_a^b u^2\sigma\,dx}.
 $$
 
-The smallest eigenvalue satisfies $\lambda_1=\min_u R[u]$, labeled Eq. (3) in the notes. The minimum occurs at $u=\phi_1$ and at its nonzero scalar multiples because the quotient is unchanged by scaling.
+The smallest eigenvalue is the minimum of this quotient:
 
-Any admissible trial function $u_T$ gives the upper bound
+$$
+\lambda_1=\min_u R[u]. \tag{3'}
+$$
+
+The minimum occurs at $u=\phi_1$ and at its nonzero multiples, because $R[cu]=R[u]$ for every constant $c\ne0$. Hence any admissible trial function $u_T$ gives an upper bound
 
 $$
 \lambda_1\le R[u_T].
 $$
 
-For example, consider
+Why does the minimum occur at $\phi_1$? Expand $u=\sum c_n\phi_n$ in eigenfunctions. Orthogonality turns the quotient into a weighted average of the eigenvalues, $R[u]=\sum\lambda_nc_n^2\|\phi_n\|_\sigma^2\big/\sum c_n^2\|\phi_n\|_\sigma^2$, and an average is never below the smallest value $\lambda_1$. A trial function close to $\phi_1$ has small coefficients for the higher modes and therefore a quotient close to $\lambda_1$.
+
+### Example: trial functions for the Dirichlet problem
+
+Consider
 
 $$
 \phi''+\lambda\phi=0,\qquad 0\le x\le 1,\qquad \phi(0)=\phi(1)=0.
 $$
 
-Its eigenvalues and eigenfunctions are $\lambda_n=(n\pi)^2$ and $\phi_n(x)=\sin(n\pi x)$. In particular, $\lambda_1=\pi^2\approx 9.87$ and $\phi_1(x)=\sin(\pi x)$. The handwritten decimal is $9.86$.
+Its eigenvalues and eigenfunctions are $\lambda_n=(n\pi)^2$ and $\phi_n(x)=\sin(n\pi x)$. In particular, $\lambda_1=\pi^2\approx 9.87$ and $\phi_1(x)=\sin(\pi x)$.
 
-For an admissible $u_T$, the Dirichlet conditions give $u_T(0)=u_T(1)=0$. With $p=\sigma=1$ and $q=0$,
-
-$$
-R[u_T]=
-\frac{\displaystyle-u_T(1)u_T'(1)+u_T(0)u_T'(0)+\int_0^1(u_T')^2\,dx}
-{\displaystyle\int_0^1 u_T^2\,dx}
-=\frac{\displaystyle\int_0^1(u_T')^2\,dx}{\displaystyle\int_0^1 u_T^2\,dx}.
-$$
-
-For the Dirichlet problem on $[0,1]$, the upper bound is
+An admissible $u_T$ satisfies $u_T(0)=u_T(1)=0$. With $p=\sigma=1$ and $q=0$, the boundary terms vanish and
 
 $$
 \lambda_1\le R[u_T]
@@ -376,11 +364,9 @@ u_{T1}(x)=\begin{cases}
 \end{cases}
 $$
 
-The decreasing branch is read as $2-2x$ from the sketch and the boundary value at $x=1$. The page asks the reader to compute its quotient.
-
 ![[Kyle Kabasares - Partial Differential Equations - Triangular Rayleigh trial function and exact sine mode.png|**Fig. 31** The triangular trial function and $\sin(\pi x)$ share the endpoint zeros and midpoint peak.]]
 
-Other trial functions give the following values. The notes denote the quotient by $A$.
+The tent with peak $1/2$, $u_{T2}$ below, gives $\int_0^1(u_{T2}')^2\,dx=1$ and $\int_0^1u_{T2}^2\,dx=2\int_0^{1/2}x^2\,dx=1/12$, so $R[u_{T2}]=12$. Since $u_{T1}=2u_{T2}$ and the quotient does not change under scaling, also $R[u_{T1}]=12$. For the parabola, $\int_0^1(1-2x)^2\,dx=1/3$ and $\int_0^1x^2(1-x)^2\,dx=1/30$, so $R=10$:
 
 $$
 \begin{aligned}
@@ -396,7 +382,64 @@ u_{T4}(x)&=\phi_1(x)=\sin(\pi x),
 \end{aligned}
 $$
 
-##### Vibrations of a nonuniform string
+All three values are upper bounds for $\lambda_1=\pi^2$. The smooth parabola is already within $1.3\%$; the tent, with its corner, is $22\%$ too high.
+
+```graph
+bounds: [-0.08, 2.05, 1.12, -0.22]
+height: 360
+width: 600
+drag: false
+showNavigation: false
+keepAspectRatio: false
+defaultAxes:
+  x:
+    withLabel: false
+  y:
+    withLabel: false
+elements: [
+  {type: functiongraph, def: [f:sqrt(12)*(0.5-abs(x-0.5)), 0, 1], att: {strokeColor: '#e9a03b', strokeWidth: 2.5, fixed: true}},
+  {type: functiongraph, def: [f:sqrt(30)*x*(1-x), 0, 1], att: {strokeColor: '#2a9d8f', strokeWidth: 2.5, fixed: true}},
+  {type: functiongraph, def: [f:sqrt(2)*sin(PI*x), 0, 1], att: {strokeColor: '#2455e6', strokeWidth: 3, fixed: true}},
+  {type: text, def: [0.6, 1.93, 'tent: R = 12'], att: {fixed: true, fontSize: 15, anchorX: 'left', anchorY: 'middle', strokeColor: '#e9a03b'}},
+  {type: text, def: [0.6, 1.78, 'x(1 − x): R = 10'], att: {fixed: true, fontSize: 15, anchorX: 'left', anchorY: 'middle', strokeColor: '#2a9d8f'}},
+  {type: text, def: [0.6, 1.63, 'sin(πx): R = π² ≈ 9.87 = λ₁'], att: {fixed: true, fontSize: 15, anchorX: 'left', anchorY: 'middle', strokeColor: '#2455e6'}},
+  {type: text, def: [1.08, -0.04, 'x'], att: {fixed: true, fontSize: 17, anchorX: 'middle', anchorY: 'top'}}
+]
+```
+
+**Fig. 32** The trial functions normalized to $\int_0^1u^2\,dx=1$: the tent, the parabola $x(1-x)$, and the exact mode $\sin(\pi x)$, with their Rayleigh quotients. The closer the trial function is to the true mode, the lower and tighter its upper bound for $\lambda_1=\pi^2$.
+
+### Example with mixed boundary conditions
+
+Consider
+
+$$
+\phi''+(\lambda-1)\phi=0,\qquad
+\phi(0)=0,\qquad \phi'(1)=0.
+$$
+
+The Sturm–Liouville coefficients are $p=1$, $q=-1$, and $\sigma=1$.
+
+**Exact eigenvalues.** If $\lambda-1\le0$, only the zero solution remains: for $\lambda=1$, $\phi=Ax$ and $\phi'(1)=A=0$; for $\lambda<1$, $\phi=A\sinh(\mu x)$ with $\mu=\sqrt{1-\lambda}$, and $\phi'(1)=A\mu\cosh\mu\ne0$ unless $A=0$. If $\lambda-1=\mu^2>0$, then $\phi(0)=0$ gives $\phi=\sin(\mu x)$, and $\phi'(1)=\mu\cos\mu=0$ gives $\mu=(n+\tfrac12)\pi$. Hence
+
+$$
+\lambda_n=1+\left(n+\tfrac12\right)^2\pi^2,\qquad
+\phi_n(x)=\sin\left(\left(n+\tfrac12\right)\pi x\right),\qquad n=0,1,2,\ldots,
+$$
+
+and the lowest eigenvalue is $\lambda=1+\pi^2/4\approx3.47$.
+
+**Rayleigh check.** The boundary term $-[uu']_0^1$ vanishes, and $-q=1$, so
+
+$$
+R[u]=\frac{\int_0^1\bigl[(u')^2+u^2\bigr]\,dx}{\int_0^1u^2\,dx}=1+\frac{\int_0^1(u')^2\,dx}{\int_0^1u^2\,dx}.
+$$
+
+The trial function $u_T=x(2-x)$ satisfies $u_T(0)=0$ and $u_T'(1)=0$. With $\int_0^1(2-2x)^2\,dx=4/3$ and $\int_0^1x^2(2-x)^2\,dx=8/15$, $R[u_T]=1+5/2=3.5$. This is an upper bound only $1\%$ above the exact value $3.47$.
+
+## Vibrations of a nonuniform string
+
+### Separation of variables
 
 For linear mass density $\mechanical{\rho}(x)$ and constant tension $\mechanical{T}_0$, the problem on $0\le x\le L$, $t>0$ is
 
@@ -417,7 +460,17 @@ h''=-\lambda h,\qquad
 \qquad \phi(0)=\phi(L)=0.
 $$
 
-For the nonuniform string, $p(x)=\mechanical{T}_0$, $q(x)=0$, and $\sigma(x)=\mechanical{\rho}(x)$. The fixed endpoints make the boundary term zero, so
+This is a Sturm–Liouville problem with $p=\mechanical{T}_0$, $q=0$, and $\sigma=\mechanical{\rho}(x)$. For a positive eigenvalue $\lambda_n$, the time factor is
+
+$$
+h(t)=C_1\cos(\sqrt{\lambda_n}\,t)+C_2\sin(\sqrt{\lambda_n}\,t),
+$$
+
+so $\signal{\omega}_n=\sqrt{\lambda_n}$ is the natural angular frequency of mode $n$.
+
+### Bounds for the lowest frequency
+
+The fixed endpoints make the boundary term zero, so
 
 $$
 \lambda=
@@ -425,7 +478,7 @@ $$
 {\displaystyle\int_0^L\phi^2\mechanical{\rho}(x)\,dx}>0.
 $$
 
-The denominator is positive for a nonzero eigenfunction and positive density. The numerator is positive since a nonzero function vanishing at both endpoints cannot be constant. The lowest eigenvalue is
+The denominator is positive for a nonzero eigenfunction and positive density. The numerator is positive, since a nonzero function that vanishes at both endpoints cannot be constant. The lowest eigenvalue is
 
 $$
 \lambda_1=\min_u
@@ -438,10 +491,10 @@ Assume $0<\mechanical{\rho}_{\min}\le\mechanical{\rho}(x)\le\mechanical{\rho}_{\
 $$
 \mechanical{\rho}_{\min}\int_0^L u^2\,dx
 \le\int_0^L u^2\mechanical{\rho}(x)\,dx
-\le\mechanical{\rho}_{\max}\int_0^L u^2\,dx.
+\le\mechanical{\rho}_{\max}\int_0^L u^2\,dx,
 $$
 
-This gives the quotient bounds
+which gives, for every admissible $u$,
 
 $$
 \frac{\mechanical{T}_0}{\mechanical{\rho}_{\max}}
@@ -454,113 +507,23 @@ $$
 \frac{\displaystyle\int_0^L(u')^2\,dx}{\displaystyle\int_0^L u^2\,dx}.
 $$
 
-Take the minimum of each quotient over admissible $u$. For the unweighted quotient the minimum is $(\pi/L)^2$, the first eigenvalue of the Dirichlet problem on $[0,L]$.
-
-The resulting bounds for the lowest eigenvalue of the nonuniform string are
+Take the minimum of each quotient over admissible $u$. For the unweighted quotient the minimum is $(\pi/L)^2$, the first eigenvalue of the uniform Dirichlet problem on $[0,L]$. Hence
 
 $$
 \boxed{\frac{\mechanical{T}_0}{\mechanical{\rho}_{\max}}
 \left(\frac{\pi}{L}\right)^2
 \le\lambda_1\le
 \frac{\mechanical{T}_0}{\mechanical{\rho}_{\min}}
-\left(\frac{\pi}{L}\right)^2.}
-$$
-
-##### Sturm–Liouville review
-
-The general form on $x\in[a,b]$ is
-
-$$
-(p\phi')'+q\phi+\lambda\sigma\phi=0,
-$$
-
-where $\lambda$ is the eigenvalue. The simplest case is $\phi''+\lambda\phi=0$, with $p=1$, $q=0$, and $\sigma=1$.
-
-For heat flow in a nonuniform rod,
-
-$$
-(\thermal{k}_0\phi')'+\alpha\phi+\lambda\thermal{c}\mechanical{\rho}\phi=0.
-$$
-
-In this case $p=\thermal{k}_0$, $q=\alpha$, and $\sigma=\thermal{c}\mechanical{\rho}$.
-
-The separated boundary conditions have real coefficients $\beta_i$.
-
-$$
-\begin{aligned}
-\beta_1\phi(a)+\beta_2\phi'(a)&=0,\\
-\beta_3\phi(b)+\beta_4\phi'(b)&=0.
-\end{aligned}
-$$
-
-The second condition repeats $\beta_3$ in the handwriting. The derivative coefficient is given as $\beta_4$ on [[The wave equation on a line and a finite string#Sturm–Liouville eigenvalue problems|the section on Sturm–Liouville eigenvalue problems]] and 68.
-
-For the regular problem, $p$, $q$, and $\sigma$ are real and continuous throughout $[a,b]$. Both $p$ and $\sigma$ are positive, including at the endpoints.
-
-##### Theorems for regular Sturm–Liouville problems with separated boundary conditions
-
-1. All eigenvalues $\lambda$ are real.
-2. There are infinitely many eigenvalues, and there is no largest eigenvalue.
-3. The eigenfunction $\phi_n(x)$ associated with the $n$th eigenvalue is unique up to multiplication by a nonzero constant. It has $n-1$ zeros in $a<x<b$.
-4. The eigenfunctions form a complete set. A piecewise smooth function has the generalized Fourier expansion
-
-   $$
-   f(x)\sim\sum_{n=1}^{\infty}a_n\phi_n(x).
-   $$
-
-   With the coefficients chosen by weighted projection, the series converges to $\bigl[f(x^+)+f(x^-)\bigr]/2$ at each interior point $a<x<b$.
-
-5. Eigenfunctions belonging to different eigenvalues are orthogonal with respect to the weight $\sigma(x)$.
-
-   $$
-   \int_a^b\phi_n(x)\phi_m(x)\sigma(x)\,dx=0
-   \qquad\text{if }\lambda_n\ne\lambda_m.
-   $$
-
-6. An eigenvalue and its eigenfunction are related by the Rayleigh quotient.
-
-   $$
-   \lambda=\frac{\displaystyle-[p\phi\phi']_a^b
-   +\int_a^b\bigl[p(\phi')^2-q\phi^2\bigr]\,dx}
-   {\displaystyle\int_a^b\phi^2\sigma\,dx}.
-   $$
-
-The heading on the page says “for any” Sturm–Liouville problem. The separated regular problem specified on the preceding page is the setting for this list.
-
-**Section 5.3.1 exercises. Exercise 4.4.2**
-
-The notes start with a string subject to a load per unit length $\mechanical{Q}$ proportional to its displacement.
-
-$$
-\mechanical{\rho}_0(x)\mechanical{u}_{tt}
-=\mechanical{T}_0\mechanical{u}_{xx}+\mechanical{Q},
+\left(\frac{\pi}{L}\right)^2,}
 \qquad
-\mechanical{Q}=\alpha(x)\mechanical{u}.
+\frac{\pi}{L}\sqrt{\frac{\mechanical{T}_0}{\mechanical{\rho}_{\max}}}
+\le\signal{\omega}_1\le
+\frac{\pi}{L}\sqrt{\frac{\mechanical{T}_0}{\mechanical{\rho}_{\min}}}.
 $$
 
-Set $\mechanical{u}(x,t)=X(x)h(t)$ to obtain
+The nonuniform string vibrates between a uniform string made entirely of its heaviest part and one made entirely of its lightest part. This is the intuitive result, and the Rayleigh quotient turns it into a proof.
 
-$$
-\mechanical{\rho}_0(x)X(x)h''(t)
-=\mechanical{T}_0 X''(x)h(t)+\alpha(x)X(x)h(t).
-$$
-
-Divide by $\mechanical{\rho}_0(x)X(x)h(t)$. Then
-
-$$
-\frac{h''(t)}{h(t)}
-=\frac{\mechanical{T}_0}{\mechanical{\rho}_0(x)}\frac{X''(x)}{X(x)}+\frac{\alpha(x)}{\mechanical{\rho}_0(x)}
-=-\lambda.
-$$
-
-The temporal equation is $h''=-\lambda h$. Multiplying the spatial equation by $\mechanical{\rho}_0(x)X(x)$ gives
-
-$$
-\mechanical{T}_0 X''(x)+\alpha(x)X(x)
-+\lambda\mechanical{\rho}_0(x)X(x)=0.
-$$
-
-This is a Sturm–Liouville equation with $p=\mechanical{T}_0$, $q=\alpha(x)$, and $\sigma=\mechanical{\rho}_0(x)$. The handwriting uses $\alpha$ both before and after division by the density and writes $q=\mechanical{\rho}_0\alpha$ with the divided coefficient. This note uses $\alpha$ only for the coefficient before division, so $q=\alpha$ as in the opening string equation.
+### Exercise: a given wave speed
 
 Find upper and lower bounds for the lowest natural angular frequency of a nonuniform string fixed at $x=0$ and $x=1$, with
 
@@ -568,74 +531,22 @@ $$
 \mechanical{c}^{\,2}(x)=1+4x^2\left(x-\tfrac12\right)^2.
 $$
 
-The fixed-end wave equation is $\mechanical{u}_{tt}=\mechanical{c}^{\,2}\mechanical{u}_{xx}$. For the nonuniform string it is written as $\mechanical{\rho}(x)\mechanical{u}_{tt}=\mechanical{T}_0\mechanical{u}_{xx}$. Set $\mechanical{u}=h(t)\phi(x)$ to obtain
+The wave equation $\mechanical{u}_{tt}=\mechanical{c}^{\,2}\mechanical{u}_{xx}$ has the form $\mechanical{\rho}(x)\mechanical{u}_{tt}=\mechanical{T}_0\mechanical{u}_{xx}$ with $\mechanical{T}_0=1$ and $\mechanical{\rho}(x)=1/\mechanical{c}^{\,2}(x)$ in normalized units, and $L=1$.
+
+On $[0,1]$, the function $x(x-\tfrac12)$ takes values between $-1/16$ (at $x=1/4$) and $1/2$ (at $x=1$), so $0\le x^2(x-\tfrac12)^2\le\tfrac14$. Hence
 
 $$
-h''(t)=-\lambda h(t),\qquad
-\mechanical{T}_0\phi''(x)=-\lambda\mechanical{\rho}(x)\phi(x).
+1\le\mechanical{c}^{\,2}(x)\le2,\qquad
+\frac12\le\mechanical{\rho}(x)\le1.
 $$
 
-For a positive eigenvalue $\lambda_n$, the time solution is
+With $\mechanical{\rho}_{\max}=1$ and $\mechanical{\rho}_{\min}=1/2$,
 
 $$
-h(t)=C_1\cos(\sqrt{\lambda_n}\,t)+C_2\sin(\sqrt{\lambda_n}\,t).
+\pi\le\sqrt{\lambda_1}\le\sqrt2\,\pi,
+\qquad\text{that is,}\qquad
+3.14\le\signal{\omega}_1\le4.44.
 $$
-
-The lowest angular frequency is $\sqrt{\lambda_1}$. Taking square roots of the bounds from the preceding example gives
-
-$$
-\frac{\pi}{L}\sqrt{\frac{\mechanical{T}_0}{\mechanical{\rho}_{\max}}}
-\le\sqrt{\lambda_1}\le
-\frac{\pi}{L}\sqrt{\frac{\mechanical{T}_0}{\mechanical{\rho}_{\min}}}.
-$$
-
-The notes use $\mechanical{\rho}(x)=1/\mechanical{c}^{\,2}(x)$, corresponding to $\mechanical{T}_0=1$ in the normalized equation.
-
-Recall the regular Sturm–Liouville problem
-
-$$
-(p\phi')'+(\lambda\sigma+q)\phi=0,\qquad
-\beta_1\phi(a)+\beta_2\phi'(a)=0,\qquad
-\beta_3\phi(b)+\beta_4\phi'(b)=0.
-$$
-
-The derivative coefficient at $b$ is transcribed as $\beta_4$ using the same convention as [[The wave equation on a line and a finite string#Sturm–Liouville eigenvalue problems|the section on Sturm–Liouville eigenvalue problems]] and 68. Multiply the differential equation by $\phi$ and integrate to derive
-
-$$
-\lambda=
-\frac{\displaystyle-[p\phi\phi']_a^b
-+\int_a^b\bigl[p(\phi')^2-q\phi^2\bigr]\,dx}
-{\displaystyle\int_a^b\sigma\phi^2\,dx}.
-$$
-
-Minimizing the quotient gives a way to bound the lowest eigenvalue.
-
-The first eigenvalue is the minimum of the Rayleigh quotient over nonzero admissible functions $u$ that satisfy the same boundary conditions as $\phi$.
-
-$$
-\lambda_1=\min_u
-\frac{\displaystyle-[puu']_a^b+\int_a^b\bigl[p(u')^2-qu^2\bigr]\,dx}
-{\displaystyle\int_a^b\sigma u^2\,dx}.
-$$
-
-Any such trial function $u_T$ gives
-
-$$
-\lambda_1\le
-\frac{\displaystyle-[pu_Tu_T']_a^b+\int_a^b\bigl[p(u_T')^2-qu_T^2\bigr]\,dx}
-{\displaystyle\int_a^b\sigma u_T^2\,dx}.
-$$
-
-The notes describe the trial functions as continuous. The derivatives and integrals in the quotient must also be defined.
-
-##### Example with mixed boundary conditions
-
-$$
-\phi''+(\lambda-1)\phi=0,\qquad
-\phi(0)=0,\qquad \phi'(1)=0.
-$$
-
-The Sturm–Liouville coefficients are $p=1$, $q=-1$, and $\sigma=1$.
 
 ## Source
 
@@ -648,14 +559,15 @@ Kyle Kabasares, *Partial Differential Equations (Math 126, UC Merced 2017)*.
 | $\thermal{c}$ | $\unit{J/(kg\,K)}$ | Specific heat capacity | Thermal energy per unit mass per unit temperature rise in the nonuniform rod. |
 | $\mechanical{\rho}$ | $\unit{kg/m^3}$ | Mass density | Mass per unit volume of the rod. |
 | $\thermal{k}_0$ | $\unit{W/(m\,K)}$ | Thermal conductivity | Material coefficient in Fourier's law. |
-| $\alpha$ | $\unit{N\,m^{-2}}$ | Load coefficient | Coefficient $q$ of the displacement-proportional load in the string equation and in Exercise 4.4.2. |
+| $\alpha$ | $\unit{N\,m^{-2}}$ | Load coefficient | Coefficient $q$ of the displacement-proportional load in the string equation of Exercise 4.4.2. |
 | $\alpha$ | $\unit{W/(m^3\,K)}$ | Heat-source coefficient | Coefficient $q$ in the heat equation for the nonuniform rod. |
 | $\mechanical{u}(x,t)$ | $\unit{m}$ | Wave displacement | Scalar displacement at position $x$ and time $t$ in the one-dimensional wave model. |
 | $\mechanical{c}$ | $\unit{m\,s^{-1}}$ | Wave speed | Local propagation speed in the wave equation of the nonuniform string. |
-| $\mechanical{\rho}_0(x)$ | $\unit{kg\,m^{-1}}$ | Linear mass density | Mass per unit length of the string near $x$. |
+| $\mechanical{\rho}_0(x)$ | $\unit{kg\,m^{-1}}$ | Linear mass density | Mass per unit length of the loaded string near $x$. |
 | $\mechanical{T}_0$ | $\unit{N}$ | String tension | Constant tension in the idealized model. |
 | $\mechanical{f}(x)$ | $\unit{m}$ | Initial string displacement | Transverse displacement at $t=0$. |
 | $\mechanical{g}(x)$ | $\unit{m\,s^{-1}}$ | Initial string velocity | Transverse velocity at $t=0$. |
 | $\mechanical{\rho}(x)$, $\mechanical{\rho}_{\min}$, $\mechanical{\rho}_{\max}$ | $\unit{kg\,m^{-1}}$ | Nonuniform string density and its bounds | Mass per unit length and the lower and upper bounds used in the Rayleigh quotient. |
-| $\mechanical{Q}$ | $\unit{N\,m^{-1}}$ | Load per unit length | Displacement-proportional load added directly to the string equation in Exercise 4.4.2 on [[#Theorems for regular Sturm–Liouville problems with separated boundary conditions\|the section on Theorems for regular Sturm–Liouville problems with separated boundary conditions]]. |
+| $\mechanical{Q}$ | $\unit{N\,m^{-1}}$ | Load per unit length | Displacement-proportional load added to the string equation in Exercise 4.4.2. |
+| $\signal{\omega}_n$, $\signal{\omega}_1$ | $\unit{rad\,s^{-1}}$ | Natural angular frequency | Angular frequency $\sqrt{\lambda_n}$ of mode $n$ of the string, and its lowest value. |
 | $L$ | $\unit{m}$ | String length | Length of the interval $0\le x\le L$ between the fixed ends. |

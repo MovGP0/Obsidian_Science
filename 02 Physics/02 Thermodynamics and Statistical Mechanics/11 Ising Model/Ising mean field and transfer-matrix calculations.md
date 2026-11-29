@@ -3,11 +3,14 @@ title: "Ising mean field and transfer-matrix calculations"
 ---
 
 > [!TLDR]
-> Compare mean-field ordering and susceptibility with the exact one-dimensional transfer-matrix calculation.
+> The mean-field Ising model orders below a finite critical temperature, with a heat-capacity jump of $\tfrac32N\thermal{k}_{\mathrm B}$. The exact transfer-matrix solution of the one-dimensional chain shows no spontaneous order at any positive temperature.
 
 ## Worked lecture material
 
-##### Ising model
+##### Lecture opening: ensembles and ideal-gas entropy
+
+> [!note]
+> This part of the lecture is not about the Ising model. It compares the microcanonical and canonical entropy of the classical ideal gas. For the full derivation, see [[03.06 Sackur–Tetrode Formula]]. The Ising model starts at [[#Mean-field approximation to the Ising model|the mean-field section]].
 
 The lecture opens by comparing the microcanonical and canonical ensembles. A reversible adiabatic process has $\Delta\thermal{S}=0$. The microcanonical ensemble fixes $\energy{E}$ through isolation and fixed external parameters, while the canonical ensemble fixes $\thermal{T}$ through contact with a heat reservoir. The corresponding phase-space weights are
 
@@ -76,9 +79,17 @@ $$
 Z=\sum_{\{\sigma_i\}}e^{-\thermal{\beta}\energy{H}(\{\sigma_i\})}.
 $$
 
-Here $\langle ij\rangle$ runs over neighboring pairs. Replace neighboring spins by their mean $\bar{\sigma}$. The lattice sketch shows four nearest neighbors around one spin on a square lattice. The coordination number $q$ is the number of neighbors, and the approximation works best when $q$ is large.
+Here $\langle ij\rangle$ runs over neighboring pairs. The idea of the mean-field approximation is simple: one spin does not see the exact, fluctuating values of its neighbors. It sees only their average. Thus replace neighboring spins by their mean $\bar{\sigma}$. The lattice sketch shows four nearest neighbors around one spin on a square lattice. The coordination number $q$ is the number of neighbors. The approximation works best when $q$ is large, because the average over many neighbors fluctuates less.
 
-Each spin has $q$ neighbors, and each pair occurs once in the sum. The mean field on one spin is therefore $q\energy{J}\bar{\sigma}+\energy{h}$, so $\bar{\sigma}=\tanh[\thermal{\beta}(q\energy{J}\bar{\sigma}+\energy{h})]$ and $\thermal{T}_{\mathrm c}=\energy{J}q/\thermal{k}_{\mathrm B}$. The notebook uses the effective coupling $\energy{J}q/2$ and writes $\thermal{T}_{\mathrm c}=\energy{J}q/(2\thermal{k}_{\mathrm B})$; the factor $1/2$ belongs only in the internal energy below. At zero applied field, the ordered phase below $\thermal{T}_{\mathrm c}$ has $\bar{\sigma}\ne0$. The disordered phase above $\thermal{T}_{\mathrm c}$ has $\bar{\sigma}=0$. In the positive branch near the transition,
+Each spin has $q$ neighbors, and each pair occurs once in the sum. The mean field on one spin is therefore $q\energy{J}\bar{\sigma}+\energy{h}$. A single spin in this field has the mean value $\tanh$ of $\thermal{\beta}$ times the field. Self-consistency requires that this mean value is again $\bar{\sigma}$:
+
+$$
+\bar{\sigma}=\tanh\bigl[\thermal{\beta}(q\energy{J}\bar{\sigma}+\energy{h})\bigr],
+\qquad
+\thermal{T}_{\mathrm c}=\frac{q\energy{J}}{\thermal{k}_{\mathrm B}}.
+$$
+
+At zero field, the equation is $\bar{\sigma}=\tanh(\bar{\sigma}\thermal{T}_{\mathrm c}/\thermal{T})$. The slope of the right side at $\bar{\sigma}=0$ is $\thermal{T}_{\mathrm c}/\thermal{T}$. For $\thermal{T}>\thermal{T}_{\mathrm c}$, this slope is less than one, and $\bar{\sigma}=0$ is the only solution. For $\thermal{T}<\thermal{T}_{\mathrm c}$, the slope is more than one, and two additional solutions $\pm\bar{\sigma}\ne0$ appear. Thus the ordered phase below $\thermal{T}_{\mathrm c}$ has $\bar{\sigma}\ne0$, and the disordered phase above $\thermal{T}_{\mathrm c}$ has $\bar{\sigma}=0$. Expand $\tanh y\approx y-y^3/3$ for small $\bar{\sigma}$. In the positive branch near the transition, this gives
 
 $$
 \bar{\sigma}\sim\sqrt{3}\left(1-\frac{\thermal{T}}{\thermal{T}_{\mathrm c}}\right)^{1/2}.
@@ -94,9 +105,51 @@ $$
 \energy{U}(\thermal{T})=-N\frac{\energy{J}q}{2}\bar{\sigma}^{\,2}.
 $$
 
-The heat capacity is $\thermal{C}_V=(\partial\energy{U}/\partial\thermal{T})_{\mechanical{V},N}$. With the critical temperature and near-critical spin on [[#Mean-field approximation to the Ising model|the section on Mean-field approximation to the Ising model]], the ordered-side limit is $\tfrac32N\thermal{k}_{\mathrm B}$. The mean-field energy is zero above $\thermal{T}_{\mathrm c}$, so the heat capacity drops to zero there.
+The heat capacity is $\thermal{C}_V=(\partial\energy{U}/\partial\thermal{T})_{\mechanical{V},N}$. With the critical temperature and near-critical spin on [[#Mean-field approximation to the Ising model|the section on Mean-field approximation to the Ising model]], the ordered-side limit is $\tfrac32N\thermal{k}_{\mathrm B}$. The calculation is short. Near the transition, $\bar{\sigma}^{\,2}\approx3(1-\thermal{T}/\thermal{T}_{\mathrm c})$ and $q\energy{J}=\thermal{k}_{\mathrm B}\thermal{T}_{\mathrm c}$, so
+
+$$
+\energy{U}\approx-\frac32N\thermal{k}_{\mathrm B}\thermal{T}_{\mathrm c}\left(1-\frac{\thermal{T}}{\thermal{T}_{\mathrm c}}\right),
+\qquad
+\thermal{C}_V\to\frac32N\thermal{k}_{\mathrm B}\quad(\thermal{T}\to\thermal{T}_{\mathrm c}^-).
+$$
+
+The mean-field energy is zero above $\thermal{T}_{\mathrm c}$, so the heat capacity drops to zero there. The mean-field heat capacity therefore has a finite jump, not a divergence. In the language of critical exponents, this jump corresponds to $\alpha=0$.
 
 ![[Kyle Kabasares - Thermodynamics and Statistical Mechanics - Ising heat capacity.png|**Fig. 17** Mean-field heat capacity with a jump at the transition.]]
+
+```graph
+bounds: [-0.2, 1.85, 1.65, -0.25]
+height: 420
+width: 700
+drag: false
+showNavigation: false
+keepAspectRatio: false
+axis: false
+elements: [
+  {type: line, def: [[0, 0], [1.58, 0]], att: {straightFirst: false, straightLast: false, lastArrow: true, strokeColor: '#68737d', strokeWidth: 1.5, fixed: true}},
+  {type: line, def: [[0, 0], [0, 1.75]], att: {straightFirst: false, straightLast: false, lastArrow: true, strokeColor: '#68737d', strokeWidth: 1.5, fixed: true}},
+  {type: curve, def: [f:tanh(x)/x, f:tanh(x), 0.01, 30], att: {strokeColor: '#1f5e99', strokeWidth: 2.5, fixed: true}},
+  {type: line, def: [[0, 1], [0.034, 1]], att: {straightFirst: false, straightLast: false, strokeColor: '#1f5e99', strokeWidth: 2.5, fixed: true}},
+  {type: curve, def: [f:tanh(x)/x, f:-tanh(x)*x*x/(cosh(x)**2)/(x/(cosh(x)**2)-tanh(x)), 0.01, 30], att: {strokeColor: '#bb2836', strokeWidth: 2.5, fixed: true}},
+  {type: line, def: [[1, 0], [1.5, 0]], att: {straightFirst: false, straightLast: false, strokeColor: '#6a3d9a', strokeWidth: 3.5, fixed: true}},
+  {type: line, def: [[1, 1.5], [1, 0]], att: {straightFirst: false, straightLast: false, strokeColor: '#bb2836', strokeWidth: 1.5, dash: 2, fixed: true}},
+  {type: line, def: [[0, 1.5], [1, 1.5]], att: {straightFirst: false, straightLast: false, strokeColor: '#68737d', strokeWidth: 1, dash: 2, fixed: true}},
+  {type: point, def: [1, 1.5], att: {size: 3, fixed: true, withLabel: false, fillColor: '#bb2836', strokeColor: '#bb2836'}},
+  {type: text, def: [0, -0.1, '0'], att: {fixed: true, fontSize: 14, strokeColor: '#68737d', anchorX: 'middle', anchorY: 'middle', useMathJax: false}},
+  {type: text, def: [0.5, -0.1, '0.5'], att: {fixed: true, fontSize: 14, strokeColor: '#68737d', anchorX: 'middle', anchorY: 'middle', useMathJax: false}},
+  {type: text, def: [1, -0.1, '1'], att: {fixed: true, fontSize: 14, strokeColor: '#68737d', anchorX: 'middle', anchorY: 'middle', useMathJax: false}},
+  {type: text, def: [1.5, -0.1, '1.5'], att: {fixed: true, fontSize: 14, strokeColor: '#68737d', anchorX: 'middle', anchorY: 'middle', useMathJax: false}},
+  {type: text, def: [1.6, -0.18, 'T / T꜀'], att: {fixed: true, fontSize: 15, strokeColor: '#68737d', anchorX: 'right', anchorY: 'middle', useMathJax: false}},
+  {type: text, def: [-0.04, 1, '1'], att: {fixed: true, fontSize: 14, strokeColor: '#68737d', anchorX: 'right', anchorY: 'middle', useMathJax: false}},
+  {type: text, def: [-0.04, 1.5, '3/2'], att: {fixed: true, fontSize: 14, strokeColor: '#68737d', anchorX: 'right', anchorY: 'middle', useMathJax: false}},
+  {type: text, def: [0.12, 1.08, 'Mean spin σ̄'], att: {fixed: true, fontSize: 15, strokeColor: '#1f5e99', anchorX: 'left', anchorY: 'middle', useMathJax: false}},
+  {type: text, def: [1.05, 1.0, 'C_V / (N k_B)'], att: {fixed: true, fontSize: 15, strokeColor: '#bb2836', anchorX: 'left', anchorY: 'middle', useMathJax: false}},
+  {type: text, def: [1.05, 1.5, 'Jump of 3/2'], att: {fixed: true, fontSize: 15, strokeColor: '#bb2836', anchorX: 'left', anchorY: 'middle', useMathJax: false}},
+  {type: text, def: [1.05, 0.12, 'σ̄ = 0 and C_V = 0'], att: {fixed: true, fontSize: 15, strokeColor: '#6a3d9a', anchorX: 'left', anchorY: 'middle', useMathJax: false}}
+]
+```
+
+**Fig. 17a** Numerical mean-field solution at zero field. The mean spin $\bar{\sigma}$ (blue) solves $\bar{\sigma}=\tanh(\bar{\sigma}\thermal{T}_{\mathrm c}/\thermal{T})$ and falls from one at zero temperature to zero at $\thermal{T}_{\mathrm c}$. The heat capacity $\thermal{C}_V/(N\thermal{k}_{\mathrm B})$ (red) rises to $3/2$ just below $\thermal{T}_{\mathrm c}$ and jumps to zero above it. Above $\thermal{T}_{\mathrm c}$, both quantities are zero (purple).
 
 ##### Magnetic susceptibility
 
@@ -113,7 +166,7 @@ $$
 \end{aligned}
 $$
 
-The mean-field susceptibility has a simple pole near the transition. The notebook writes the approach from below as $\magnetic{\chi}\propto(1-\thermal{T}/\thermal{T}_{\mathrm c})^{-1}$.
+The mean-field susceptibility has a simple pole near the transition. From below, $\magnetic{\chi}\propto(1-\thermal{T}/\thermal{T}_{\mathrm c})^{-1}$. From above, $\bar{\sigma}=0$ and the formula reduces to the Curie–Weiss law $\magnetic{\chi}=N\magnetic{\mu}^{\,2}/[\thermal{k}_{\mathrm B}(\thermal{T}-\thermal{T}_{\mathrm c})]$.
 
 ![[Kyle Kabasares - Thermodynamics and Statistical Mechanics - Ising susceptibility.png|**Fig. 18** Magnetic susceptibility near the critical temperature.]]
 
@@ -152,7 +205,7 @@ $$
 
 ##### Transfer matrix
 
-The configuration sum means summing each $\sigma_i$ independently over $\{-1,1\}$. The notebook labels the method “Ising 1920.” The four possible neighboring pairs give a $2\times 2$ transfer matrix,
+The configuration sum means summing each $\sigma_i$ independently over $\{-1,1\}$. Each bond factor depends only on the two spins $\sigma_i$ and $\sigma_{i+1}$. Thus write it as a matrix element $\mathsf{T}_{\sigma_i\sigma_{i+1}}$. The sum over each intermediate spin is then a matrix product, and the periodic chain closes into a trace. The four possible neighboring pairs give a $2\times 2$ transfer matrix,
 
 $$
 \mathsf{T}=
@@ -173,7 +226,7 @@ $$
 \right].
 $$
 
-The expression under the square root follows by diagonalizing the displayed matrix. The handwritten radical differs in both this line and the mean-spin line below it. Using the two eigenvalues,
+The expression under the square root follows by diagonalizing the displayed matrix. Using the two eigenvalues,
 
 $$
 Z_N=\lambda_+^N+\lambda_-^N
@@ -191,11 +244,46 @@ $$
 \end{aligned}
 $$
 
-At fixed positive temperature, $\bar{\sigma}\to0$ as $\energy{h}\to0$.
+At fixed positive temperature, $\bar{\sigma}\to0$ as $\energy{h}\to0$. The mean spin is an odd, smooth function of $\energy{h}$ that passes through zero. Stronger coupling makes the rise near $\energy{h}=0$ steeper, because the slope there is $\thermal{\beta}e^{2\thermal{\beta}\energy{J}}$. It does not produce a jump.
+
+```graph
+bounds: [-2.35, 1.35, 2.35, -1.35]
+height: 420
+width: 700
+drag: false
+showNavigation: false
+keepAspectRatio: false
+axis: false
+elements: [
+  {type: line, def: [[-2.1, 0], [2.15, 0]], att: {straightFirst: false, straightLast: false, lastArrow: true, strokeColor: '#68737d', strokeWidth: 1.5, fixed: true}},
+  {type: line, def: [[0, -1.2], [0, 1.25]], att: {straightFirst: false, straightLast: false, lastArrow: true, strokeColor: '#68737d', strokeWidth: 1.5, fixed: true}},
+  {type: line, def: [[-2, 1], [2, 1]], att: {straightFirst: false, straightLast: false, strokeColor: '#68737d', strokeWidth: 1, dash: 2, fixed: true}},
+  {type: line, def: [[-2, -1], [2, -1]], att: {straightFirst: false, straightLast: false, strokeColor: '#68737d', strokeWidth: 1, dash: 2, fixed: true}},
+  {type: functiongraph, def: [f:sinh(x)/sqrt(sinh(x)**2+exp(-2)), -2, 2], att: {strokeColor: '#2a9d8f', strokeWidth: 2.5, fixed: true}},
+  {type: functiongraph, def: [f:sinh(x)/sqrt(sinh(x)**2+exp(-4)), -2, 2], att: {strokeColor: '#1f5e99', strokeWidth: 2.5, fixed: true}},
+  {type: functiongraph, def: [f:sinh(x)/sqrt(sinh(x)**2+exp(-8)), -2, 2], att: {strokeColor: '#bb2836', strokeWidth: 2.5, fixed: true}},
+  {type: point, def: [0, 0], att: {size: 3, fixed: true, withLabel: false, fillColor: '#222222', strokeColor: '#222222'}},
+  {type: text, def: [2.2, -0.1, 'βh'], att: {fixed: true, fontSize: 15, strokeColor: '#68737d', anchorX: 'right', anchorY: 'top', useMathJax: false}},
+  {type: text, def: [0.06, 1.25, 'σ̄'], att: {fixed: true, fontSize: 15, strokeColor: '#68737d', anchorX: 'left', anchorY: 'middle', useMathJax: false}},
+  {type: text, def: [-0.06, 1, '1'], att: {fixed: true, fontSize: 14, strokeColor: '#68737d', anchorX: 'right', anchorY: 'bottom', useMathJax: false}},
+  {type: text, def: [0.06, -1, '−1'], att: {fixed: true, fontSize: 14, strokeColor: '#68737d', anchorX: 'left', anchorY: 'top', useMathJax: false}},
+  {type: text, def: [-2, -0.1, '−2'], att: {fixed: true, fontSize: 14, strokeColor: '#68737d', anchorX: 'middle', anchorY: 'top', useMathJax: false}},
+  {type: text, def: [-1, -0.1, '−1'], att: {fixed: true, fontSize: 14, strokeColor: '#68737d', anchorX: 'middle', anchorY: 'top', useMathJax: false}},
+  {type: text, def: [1, -0.1, '1'], att: {fixed: true, fontSize: 14, strokeColor: '#68737d', anchorX: 'middle', anchorY: 'top', useMathJax: false}},
+  {type: text, def: [-2, 0.45, 'βJ = 0.5'], att: {fixed: true, fontSize: 14, strokeColor: '#2a9d8f', anchorX: 'left', anchorY: 'middle', useMathJax: false}},
+  {type: text, def: [-2, 0.6, 'βJ = 1'], att: {fixed: true, fontSize: 14, strokeColor: '#1f5e99', anchorX: 'left', anchorY: 'middle', useMathJax: false}},
+  {type: text, def: [-2, 0.75, 'βJ = 2'], att: {fixed: true, fontSize: 14, strokeColor: '#bb2836', anchorX: 'left', anchorY: 'middle', useMathJax: false}},
+  {type: text, def: [0.12, -0.45, 'σ̄ = 0 at h = 0'], att: {fixed: true, fontSize: 14, strokeColor: '#222222', anchorX: 'left', anchorY: 'middle', useMathJax: false}}
+]
+```
+
+**Fig. 19a** Mean spin of the one-dimensional Ising chain against the field parameter, $\bar{\sigma}(\thermal{\beta}\energy{h})$, for $\thermal{\beta}\energy{J}=0.5$, $1$, and $2$. All curves are smooth and pass through $\bar{\sigma}=0$ at $\energy{h}=0$. Stronger coupling makes the curve steeper near the origin, but no curve has a jump, so the chain has no spontaneous magnetization at positive temperature.
 
 ##### Ordering in one and two dimensions
 
-The one-dimensional nearest-neighbor Ising model has zero spontaneous magnetization at every positive temperature. The disordered phase persists down to zero temperature from above. Differentiating the mean spin on [[#Transfer matrix|the section on Transfer matrix]] gives the zero-field susceptibility per site, measured with respect to the energy parameter $\energy{h}$,
+The one-dimensional nearest-neighbor Ising model has zero spontaneous magnetization at every positive temperature. The disordered phase persists down to zero temperature from above. A simple energy–entropy estimate shows why. Start from a fully ordered periodic chain and reverse one segment of spins. This needs two domain walls, and each wall costs the energy $2\energy{J}$. The two walls can be at about $N^2/2$ pairs of positions, so the free-energy change is about $4\energy{J}-\thermal{k}_{\mathrm B}\thermal{T}\ln(N^2/2)$. For a long chain at any positive temperature, this change is negative. Thus domain walls form spontaneously and destroy the long-range order.
+
+Differentiating the mean spin on [[#Transfer matrix|the section on Transfer matrix]] gives the zero-field susceptibility per site, measured with respect to the energy parameter $\energy{h}$,
 
 $$
 \magnetic{\chi}_h
@@ -214,11 +302,17 @@ $$
 =\frac12\ln(1+\sqrt{2}).
 $$
 
-The notebook labels the logarithm $\thermal{T}_{\mathrm c}$. In the Hamiltonian convention used here, it is the inverse reduced critical temperature.
+In the Hamiltonian convention used here, the right side is the inverse reduced critical temperature, so $\thermal{k}_{\mathrm B}\thermal{T}_{\mathrm c}\approx2.269\,\energy{J}$. Mean-field theory with $q=4$ gives $\thermal{k}_{\mathrm B}\thermal{T}_{\mathrm c}=4\energy{J}$. It overestimates the critical temperature because it ignores fluctuations.
 
 ## Source
 
 Kyle Kabasares, *Thermodynamics and Statistical Mechanics (Chem 232A - Physics 214A, UC Irvine 2018)*.
+
+> [!note] Source remarks
+> - The notebook uses the effective coupling $\energy{J}q/2$ and writes $\thermal{T}_{\mathrm c}=\energy{J}q/(2\thermal{k}_{\mathrm B})$. With the Hamiltonian above, where each pair occurs once, the correct value is $\thermal{T}_{\mathrm c}=\energy{J}q/\thermal{k}_{\mathrm B}$. The factor $1/2$ belongs only in the internal energy.
+> - The notebook labels the transfer-matrix method “Ising 1920.”
+> - The handwritten square-root expressions in the eigenvalues and in the mean spin of the chain differ from the result of the diagonalization. This note gives the corrected expressions.
+> - The notebook labels the Onsager logarithm $\thermal{T}_{\mathrm c}$. It is the inverse reduced critical temperature.
 
 ## Physical quantities
 
@@ -249,6 +343,7 @@ Kyle Kabasares, *Thermodynamics and Statistical Mechanics (Chem 232A - Physics 2
 | $\energy{J}$ | $\unit{J}$ | Ising coupling | Energy coefficient of the neighboring-spin interaction. |
 | $\energy{h}$ | $\unit{J}$ | Ising field parameter | Energy coefficient of the single-spin term. |
 | $\sigma_i$, $\bar{\sigma}$ | $1$ | Ising spin and mean spin | Individual orientation and its average in the mean-field approximation. |
+| $\alpha$ | $1$ | Heat-capacity critical exponent | Exponent of the heat-capacity singularity. The mean-field jump corresponds to $\alpha=0$. |
 | $q$ | $1$ | Coordination number | Number of neighboring lattice sites. |
 | $\energy{f}$ | $\unit{J}$ | Free energy per site | Thermodynamic-limit free energy of the Ising chain divided by the site count. |
 | $\magnetic{\chi}_h$ | $\unit{J^{-1}}$ | Ising spin susceptibility | Change in mean spin per unit change in the field energy parameter. |

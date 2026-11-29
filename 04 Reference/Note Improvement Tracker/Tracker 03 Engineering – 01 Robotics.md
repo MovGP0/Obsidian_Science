@@ -27,16 +27,16 @@ The review found 13 possible errors or notation conflicts. 13 of them are verifi
 
 ## Tracking table
 
-Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
+Legend: **Status** is Rewritten when the suggestions were applied to the note. **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
 
 | ID | Note | Status | Priority | Graph | Manim | Suggestions |
 | --- | --- | --- | --- | --- | --- | --- |
-| N3827 | [[Configuration Space\|Configuration Space]] | Analyzed | high | yes | no | [[#N3827\|View]] |
-| N3828 | [[Degrees of Freedom\|Degrees of Freedom]] | Analyzed | high | no | yes | [[#N3828\|View]] |
-| N3829 | [[Holonomic and Pfaffian constraints\|Holonomic and Pfaffian constraints]] | Analyzed | high | no | no | [[#N3829\|View]] |
+| N3827 | [[Configuration Space\|Configuration Space]] | Rewritten | high | yes | no | [[#N3827\|View]] |
+| N3828 | [[Degrees of Freedom\|Degrees of Freedom]] | Rewritten | high | no | yes | [[#N3828\|View]] |
+| N3829 | [[Holonomic and Pfaffian constraints\|Holonomic and Pfaffian constraints]] | Rewritten | high | no | no | [[#N3829\|View]] |
 | N3830 | [[Reference Frame\|Reference Frame]] | Analyzed | low | no | no | [[#N3830\|View]] |
 | N3831 | [[Task Space\|Task Space]] | Analyzed | low | no | no | [[#N3831\|View]] |
-| N3832 | [[Unicycle Model\|Unicycle Model]] | Analyzed | high | yes | yes | [[#N3832\|View]] |
+| N3832 | [[Unicycle Model\|Unicycle Model]] | Rewritten | high | yes | yes | [[#N3832\|View]] |
 | N3833 | [[Unified Robot Description Format\|Unified Robot Description Format]] | Analyzed | low | no | no | [[#N3833\|View]] |
 | N3834 | [[Work Space\|Work Space]] | Analyzed | low | yes | no | [[#N3834\|View]] |
 
@@ -56,6 +56,10 @@ A terse list and topology table whose definition and set notation contain severa
 - [Intuition] In the explicit/implicit example, the pole singularity of $(θ,φ)$ is a coordinate singularity of the sphere chart; gimbal lock is the analogous effect for Euler angles on $SO(3)$, so say "analogous to gimbal lock" and add one sentence on why the poles are bad (longitude is undefined there).
 - [Graph] Add a 3D plot of a torus parametrized by $(φ_1,φ_2)\in[0,2\pi)^2$ (radii $R=2$, $r=0.7$) with a sample 2R-arm path drawn on it next to the same path on the flat square with opposite edges identified.
 
+**Rewrite applied:** quoted frontmatter title and TLDR; intro that defines a configuration with the 2R-arm example; explanation of topology (periodic coordinates -> S1); new subsection "Example: the torus of a 2R arm" (flat square with identified edges vs torus, one path drawn on both); fixed the sphere example: (θ, φ) are polar angle and longitude (was "longitude, latitude"); pole singularity explained as a chart singularity (longitude undefined at the poles), "analogous to gimbal lock" of Euler angles on SO(3); table: "3D Configuration Tube" -> ℝ² × S¹, SO(2) has the shape of S¹, SE(3) notation; physical quantities table  
+**Skipped:** none  
+**New graphs:** 2 (Fig. 1 flat square [0,2π)² with identified edges and the wrapped path; Fig. 2 graph3d torus R = 2, r = 0.7 with the same path and the glued seams) · **New animations:** 0
+
 ### N3828
 
 Note: [[Degrees of Freedom|Degrees of Freedom]]  
@@ -69,6 +73,10 @@ The joint table and Grübler formula are right, but the definition and the depen
 - [Correctness] The definition "required to describe the stationary state of a system" is wrong: DoF is the minimum number of real coordinates needed to specify the configuration (velocities not included); "stationary" should go. Also fix the "Wikpedia" typo in See also.
 - [Manim] Animate the parallelogram linkage of the second image: show it moving with 1 DoF while a counter displays the Grübler prediction 0, then remove the middle link and show that the count becomes 1.
 
+**Rewrite applied:** quoted title, TLDR, short motivation (door, sliding coin, link to C-space); derivation of Grübler's formula as freedoms minus constraints; sentence on how the constraint counts c in the joint table follow from m - f; captions Fig. 1-3 and Fig. 5 for the existing images (images kept); explanation of why the third parallel link is redundant (adds one body and two joints, net -1 in the count, removes no motion)  
+**Skipped:** physical quantities table - the note has only counts (DoF, m, N, J, f), no physical quantities; its variable table is kept  
+**New graphs:** 0 · **New animations:** 1 (Fig. 4 parallelogram linkage moving with 1 DoF while the counter shows Grübler 0; the middle link is removed and the count becomes 1)
+
 ### N3829
 
 Note: [[Holonomic and Pfaffian constraints|Holonomic and Pfaffian constraints]]  
@@ -80,6 +88,10 @@ The intuitive car example is good, but the matrix form contradicts its own claim
 - [Correctness] "Pfaffian (non-integrable)" and the closing bullet equate Pfaffian with nonholonomic; Pfaffian only means linear in velocities, $A(\theta)\dot\theta=0$, and it is holonomic iff integrable (Frobenius). Rewrite the note callout to say this.
 - [Example] Give one integrable and one non-integrable Pfaffian example side by side: a wheel rolling on a line, $\dot x - r\dot\theta=0$ (integrates to $x-r\theta=c$), versus the \[\[Unicycle Model\]\] constraint $\dot x\sin\phi-\dot y\cos\phi=0$.
 - [Structure] The note starts at H3 with no definition of configuration $\theta$ or TLDR; add a short intro that defines $\theta\in\mathbb{R}^n$ and $k$ constraints, and fix the misaligned callout markers (" >-" lines 24–28) so the example renders as one callout.
+
+**Rewrite applied:** quoted title and TLDR; intro that defines θ ∈ ℝⁿ and k constraints (where vs how); holonomic constraints written as g_i(θ) = 0 with dimension n - k; nonholonomic defined as non-integrable; fixed the misaligned " >-" callout lines so the car example is one callout; chain-rule reason for the Jacobian rows; side-by-side table: rolling wheel ẋ - rβ̇ = 0 (integrates to x - rβ = c) vs unicycle ẋ sinφ - ẏ cosφ = 0, with the reachability argument; physical quantities table  
+**Skipped:** none (wheel angle written as β instead of θ, because θ is the configuration vector in this note)  
+**New graphs:** 0 · **New animations:** 0
 
 ### N3830
 
@@ -112,6 +124,10 @@ A clear verbal explanation, but the key matrix equations are broken, the model i
 - [Simplify] In "Eliminating the Speed" the division by $\cos\phi$ and $\sin\phi$ fails at $\phi=0,\pi/2$; derive the constraint directly as $\dot x\sin\phi-\dot y\cos\phi = v\cos\phi\sin\phi - v\sin\phi\cos\phi = 0$.
 - [Intuition] "You can reach the same position with different orientations" is also true for a holonomic planar body; the real point is that only 2 velocity directions are allowed at each instant, yet every configuration in the 3-D space $(x,y,\phi)$ can be reached (Lie bracket of drive and turn gives sideways motion).
 - [Manim] Animate a parallel-parking sequence (forward-left arc, backward-right arc, repeat) showing the heading arrow and forbidden lateral direction $\mathbf n$, ending with a net sideways displacement; add a static graph of trajectories for $v=1$ and $\omega\in\{0,\pm0.5,\pm1\}$ over $t\in[0,6]$.
+
+**Rewrite applied:** quoted title and TLDR; intro now separates unicycle / differential drive from a steered car (bicycle model, minimum turning radius); reference point corrected (contact point / axle midpoint); closed-form constant-input trajectories; "Eliminating the speed" derived without division by cos φ or sin φ; non-holonomy argument rewritten: 2 allowed velocity directions, Lie bracket gives sideways motion, every (x, y, φ) reachable, note that "same position with different orientations" is not the point; semantic macros; see-also link; physical quantities table  
+**Skipped:** none  
+**New graphs:** 1 (Fig. 1 paths for v = 1 m/s, ω ∈ {0, ±0.5, ±1} rad/s, t ∈ [0, 6] s) · **New animations:** 1 (Fig. 2 parallel parking with four arcs - forward-left, forward-right, backward-right, backward-left - with heading t and forbidden lateral n arrows, ending in a pure sideways shift with heading 0; maneuver checked numerically)
 
 ### N3833
 

@@ -60,7 +60,7 @@ The equation of a curve does not specify its direction or number of traversals. 
 
 For $z=r e^{i\theta}$ with $r>0$, a continuous choice of $\theta$ on the plane cut along the nonpositive real axis is $-\pi<\theta<\pi$. This gives $\operatorname{Log}z=\ln r+i\theta$. At a negative real point $-r$, limits from the upper and lower half-planes are $\ln r+i\pi$ and $\ln r-i\pi$. Their difference is $2\pi i$. A full circuit around the origin adds the same amount to a continuously tracked logarithm, so there is no single-valued holomorphic logarithm on the entire punctured plane. On the cut domain, differentiating $\exp(\operatorname{Log}z)=z$ gives $(\operatorname{Log}z)'=1/z$.
 
-Source material from Kyle Kabasares’s UC Merced notes. [[Branches of complex elementary functions#Logarithm in polar coordinates|Math 122]], [[Complex line integrals and primitives#Path independence|Math 122]].
+Source material from Kyle Kabasares’s UC Merced notes. [[Branches of complex elementary functions#The logarithm|Math 122]], [[Complex line integrals and primitives#Path independence|Math 122]].
 
 ## Practice
 

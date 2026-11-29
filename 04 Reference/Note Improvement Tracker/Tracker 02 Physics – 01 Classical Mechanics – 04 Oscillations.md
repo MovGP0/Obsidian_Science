@@ -22,7 +22,7 @@ The review found 8 possible errors or notation conflicts. 8 of them are verified
 
 ## Tracking table
 
-Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
+Legend: **Status** is Rewritten when the suggestions were applied to the note. **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
 
 | ID | Note | Status | Priority | Graph | Manim | Suggestions |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -40,12 +40,12 @@ Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and *
 | N0890 | [[04.11 Frequency Response and Quality Factor\|04.11 Frequency Response and Quality Factor]] | Analyzed | medium | yes | no | [[#N0890\|View]] |
 | N0891 | [[04.12 Energy Balance of the Driven Oscillator\|04.12 Energy Balance of the Driven Oscillator]] | Analyzed | medium | yes | no | [[#N0891\|View]] |
 | N0892 | [[04.13 Overview of Nonlinear Oscillators\|04.13 Overview of Nonlinear Oscillators]] | Analyzed | medium | yes | no | [[#N0892\|View]] |
-| N0893 | [[04.14 Introduction to Coupled Oscillations\|04.14 Introduction to Coupled Oscillations]] | Analyzed | high | yes | yes | [[#N0893\|View]] |
+| N0893 | [[04.14 Introduction to Coupled Oscillations\|04.14 Introduction to Coupled Oscillations]] | Rewritten | high | yes | yes | [[#N0893\|View]] |
 | N0894 | [[04.15 Oscillators in Multiple Dimensions\|04.15 Oscillators in Multiple Dimensions]] | Analyzed | medium | yes | no | [[#N0894\|View]] |
 | N0895 | [[04.16 Coupled Oscillators with Multiple Degrees of Freedom\|04.16 Coupled Oscillators with Multiple Degrees of Freedom]] | Analyzed | medium | yes | yes | [[#N0895\|View]] |
 | N0896 | [[04.17 Oscillations Exercises\|04.17 Oscillations Exercises]] | Analyzed | low | no | no | [[#N0896\|View]] |
-| N0897 | [[Free, damped, and driven oscillator calculations\|Free, damped, and driven oscillator calculations]] | Analyzed | high | yes | no | [[#N0897\|View]] |
-| N0898 | [[Small oscillations and complex amplitudes\|Small oscillations and complex amplitudes]] | Analyzed | high | yes | no | [[#N0898\|View]] |
+| N0897 | [[Free, damped, and driven oscillator calculations\|Free, damped, and driven oscillator calculations]] | Rewritten | high | yes | no | [[#N0897\|View]] |
+| N0898 | [[Small oscillations and complex amplitudes\|Small oscillations and complex amplitudes]] | Rewritten | high | yes | no | [[#N0898\|View]] |
 
 ## Suggestions
 
@@ -224,6 +224,10 @@ The normal modes are stated without derivation, and the beat behaviour, the most
 - [Manim] Animate two masses between three springs, the middle spring drawn thinner. Start with only mass 1 displaced, and let the motion pass back and forth while bar meters show $E_1$ and $E_2$.
 - [Intuition] Explain why the symmetric mode has frequency $\sqrt{k/m}$ (the middle spring is never stretched) and the antisymmetric mode is stiffer (the middle spring is stretched by twice the displacement on each side).
 
+**Rewrite applied:** derived the normal modes by adding and subtracting the equations; explained the symmetric-mode frequency (middle spring never stretched) and the stiffer antisymmetric mode (stretch 2x1); explicit beat solution x1 = a cos(Δt) cos(ω̄t), x2 = a sin(Δt) sin(ω̄t) with full transfer at π/(2Δ); weak-coupling estimate Δ ≈ ω+ k'/(2k); intro with the physical observation; new TLDR; extended the quantities table  
+**Skipped:** none  
+**New graphs:** 1 (Fig. 4.2 x1 and x2 with envelopes for k'/k = 0.1 over two full exchange cycles) · **New animations:** 1 (Fig. 4.3 two masses between three springs, thin middle spring, energy bars cos²(Δt) and sin²(Δt), k'/k = 0.25)
+
 ### N0894
 
 Note: [[04.15 Oscillators in Multiple Dimensions|04.15 Oscillators in Multiple Dimensions]]  
@@ -271,6 +275,10 @@ The algebra is correct, but the notation keeps switching and a damping conventio
 - [Structure] Drop the transcription asides (the date discrepancy, the margin note about $c=\lambda f$ and $4\unit{m/s}$), and remove the self-link in "Response when the force is switched on".
 - [Graph] Replace the scanned "Resonant buildup" and "Slow modulation and beats" images with native plots. Plot $x_T=C[\cos\omega t-\cos\omega_0t]$ for $\omega=0.9\omega_0$, and $A\sin(\omega_0t)(1-e^{-\gamma t/2})$ for $\gamma=0.1\omega_0$, each with its envelope.
 
+**Rewrite applied:** one complex-frequency notation p = ω1 + jη from the start (η = γ/2 decay rate, ω1 damped frequency), δ kept only as the phase lag; removed the date discrepancy, the c = λf margin note and other transcription asides; removed the self-link in "Response when the force is switched on"; added short explanations (energy decays at γ, slow overdamped mode, critical damping, why sin α = 0, phase lag π/2 at resonance, cancellation of free and driven terms at t = 0); new TLDR; removed table rows for quantities from other notes and added p, η, x_T, B, C  
+**Skipped:** none  
+**New graphs:** 2 (Fig. 9 x_T/C = cos ωt − cos ω0t for ω = 0.9ω0 with envelope, replacing the scanned beats image; Fig. 11 sin(ω0t)(1 − e^{−γt/2}) for γ = 0.1ω0 with envelope, replacing the scanned resonant-buildup image; both image files stay on disk) · **New animations:** 0
+
 ### N0898
 
 Note: [[Small oscillations and complex amplitudes|Small oscillations and complex amplitudes]]  
@@ -283,3 +291,7 @@ Correct calculations buried among unrelated electromagnetism and coordinate-curl
 - [Example] Finish the cube-on-cylinder example. $U''(0)=mg(r-b)$, so the upright cube is stable only if $r>b$, that is, if the cylinder radius exceeds half the cube side. This is the physical result, and the note never says it.
 - [Structure] Move "Curl in cylindrical coordinates", "Electric circulation and induced emf", "Circular loop and changing flux", "Expanding the cylindrical basis", "Differentiating a vector field in cylindrical coordinates" and "Virtual work and the shortest path" to electromagnetism, vector-calculus or variational notes. Clean the Physical quantities table, which lists $\mechanical{k}$, $\mechanical{b}$, $\mechanical{R}$ and $T$ several times with different meanings and includes projectile and brachistochrone entries.
 - [Graph] Plot $U(\theta)/(mg)=(r+b)\cos\theta+r\theta\sin\theta$ for $\theta\in[-1,1]$, with $b=0.5$ and $r=1$ (minimum) against $r=0.3$ (maximum), to show the stability criterion.
+
+**Rewrite applied:** intro paragraph and new TLDR; regrouped into "Small oscillations near equilibrium" (pendulum, Hooke, quadratic approximation, cube, radial potential) and "Harmonic oscillator and complex amplitudes"; stability test from the sign of U''(x0) (stable / unstable / undecided); finished the cube example: U''(0)=mg(r-b), upright cube stable only if r>b (cylinder radius larger than half the cube side), physical explanation (rolling raises the center by r theta^2, rotation lowers it by (r+b) theta^2/2), validity limit r|theta|<=b, rocking frequency omega^2=3g(r-b)/(5b^2) from I about the contact point = 5mb^2/3; radial potential: stability and omega=sqrt(2U0/(m lambda R^2)); physical-quantities table cleaned (removed drag, projectile range, flight time, brachistochrone, polar-integral and duplicate k/b/R/T rows; added cylinder radius, r0, velocity, F_tan, I)  
+**Skipped:** moving the curl, emf, flux, cylindrical-basis and virtual-work sections to other notes (editing other notes is outside this batch; they are collected in a final section "Related material from the same lecture pages" with a pointer to the vector-calculus, electromagnetism and variational notes); the review's "broken internal links" (the three remaining section links resolve; no other links found)  
+**New graphs:** 1 (Fig. 6, U(theta)/(mg) for b=0.5 with r=1 minimum and r=0.3 maximum; Fig. 5 image kept; checked in the JSXGraph harness) · **New animations:** 0

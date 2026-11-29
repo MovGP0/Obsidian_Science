@@ -20,7 +20,7 @@ The review found 6 possible errors or notation conflicts. 6 of them are verified
 
 ## Tracking table
 
-Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
+Legend: **Status** is Rewritten when the suggestions were applied to the note. **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
 
 | ID | Note | Status | Priority | Graph | Manim | Suggestions |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -28,8 +28,8 @@ Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and *
 | N3539 | [[05.00 Simultaneity and the Synchronisation of Time\|05.00 Simultaneity and the Synchronisation of Time]] | Analyzed | low | no | no | [[#N3539\|View]] |
 | N3540 | [[05.01 Introduction\|05.01 Introduction]] | Analyzed | low | no | no | [[#N3540\|View]] |
 | N3541 | [[05.02 Galilean Simultaneity\|05.02 Galilean Simultaneity]] | Analyzed | medium | yes | yes | [[#N3541\|View]] |
-| N3542 | [[05.03 Einstein's Discussion of Simultaneity in the STR\|05.03 Einstein's Discussion of Simultaneity in the STR]] | Analyzed | high | yes | yes | [[#N3542\|View]] |
-| N3543 | [[05.04 Einstein's Fallacy on the Relativity of Simultaneity\|05.04 Einstein's Fallacy on the Relativity of Simultaneity]] | Analyzed | high | yes | yes | [[#N3543\|View]] |
+| N3542 | [[05.03 Einstein's Discussion of Simultaneity in the STR\|05.03 Einstein's Discussion of Simultaneity in the STR]] | Rewritten | high | yes | yes | [[#N3542\|View]] |
+| N3543 | [[05.04 Einstein's Fallacy on the Relativity of Simultaneity\|05.04 Einstein's Fallacy on the Relativity of Simultaneity]] | Rewritten | high | yes | yes | [[#N3543\|View]] |
 | N3544 | [[05.05 H. Bergson's Critique of Einstein's Relativity of Simultaneity\|05.05 H. Bergson's Critique of Einstein's Relativity of Simultaneity]] | Analyzed | medium | no | no | [[#N3544\|View]] |
 | N3545 | [[05.06 The Synchronisation of Time\|05.06 The Synchronisation of Time]] | Analyzed | medium | yes | yes | [[#N3545\|View]] |
 | N3546 | [[05.07 Summary\|05.07 Summary]] | Analyzed | low | no | no | [[#N3546\|View]] |
@@ -88,6 +88,10 @@ The lecture's central STR deduction contradicts the invariance of event coincide
 - [Graph] Add a Minkowski diagram ($\mechanical{x}$, $\mechanical{c}t$, β = 0.5): emission events at $(\pm\mechanical{L}/2,0)$, light lines meeting on O's worldline at $\mechanical{c}t=\mechanical{L}/2$, and O′'s worldline $\mechanical{x}=\beta\mechanical{c}t$ crossing the B ray first. Overlay the $t'=0$ line to show that the emissions are not simultaneous for O′.
 - [Manim] Animate the same flashes twice, in the platform frame and in the train frame, with Lorentz-transformed event times. In both, the B ray reaches O′ before the A ray, so the arrival order agrees.
 
+**Rewrite applied:** TLDR now states the standard resolution; short three-point intuition (events vs. frame times, relativity of simultaneity) in "Physical question and model"; "Reading guide" note callout at the start of the lecture account saying the argument is contested and that STR resolves it by the relativity of simultaneity of the emissions; new worked example in "Interpretation and checks": Lorentz transformation (5.3a), train-frame emission events (5.3b), arrival times on the clock of O′ (5.3c), cross-check with time dilation (1/(γ(1+β)) = γ(1-β)), event table for β = 0.5; Minkowski diagram and two-frame animation; quantities table gains β, t/t′, x/x′, emission and arrival times  
+**Skipped:** none  
+**New graphs:** 1 (Fig. 5.3a, Minkowski diagram β = 0.5 with emission events, light rays meeting on O at ct = L/2, O′ worldline x = 0.5ct hitting the B ray first, t′ = 0 line and constant-t′ lines through both flashes) · **New animations:** 1 (Fig. 5.3b, the flashes in the platform frame and then in the train frame with Lorentz-transformed event times; B reaches O′ first in both; about 15 s)
+
 ### N3543
 
 Note: [[05.04 Einstein's Fallacy on the Relativity of Simultaneity|05.04 Einstein's Fallacy on the Relativity of Simultaneity]]  
@@ -100,6 +104,10 @@ The note states as proven an inconsistency in special relativity that rests on a
 - [Structure] The title states the source's claim as fact. Keep the title for the source structure, but add a top callout stating that this is the author's contested reading and that the standard analysis finds no fallacy.
 - [Graph] Add a spacetime diagram with platform and train axes (β = 0.6): the two flashes on the platform $t=0$ line, their positions on the train's $t'$ axis, and the reception events on O and O′. This shows directly that the emissions are not simultaneous in the train frame.
 - [Manim] Animate Fig. 5.5 (light from the room centre to both walls) in both frames, with detectors at the walls that stamp local clock times. Show that each frame's synchronised clocks record the stamps consistently.
+
+**Rewrite applied:** title kept; TLDR now says the standard analysis finds no fallacy; "Reading guide" note callout at the top of the lecture account (contested reading, emissions not simultaneous in the train frame, Einstein's conclusion follows); new subsection "The train example in one spacetime diagram" (emission times ct′ = ∓γβL/2, reception events agreed by all frames, both frame explanations give the same measured order); new subsection "The room example with recorded stamps" with wall detectors and clocks, Eq. (5.5a) t′_A, t′_B = γL/(2c)(1 ± β), and the statement that stamps are agreed and only the order of distant events is frame-dependent; quantities table gains β, t/t′, x, t′_A/t′_B  
+**Skipped:** none  
+**New graphs:** 1 (Fig. 5.4a, platform and train axes for β = 0.6: flashes on t = 0, dotted constant-t′ lines to the O′ worldline at ct′ = ∓0.75, reception events on O and O′) · **New animations:** 1 (Fig. 5.5a, light from the room centre to both walls in the room frame and in the frame of O′, wall detectors stamp room-clock readings 1.00, O′ clocks give 0.50 and 2.00; about 13 s)
 
 ### N3544
 

@@ -38,7 +38,7 @@ The review found 24 possible errors or notation conflicts. 24 of them are verifi
 
 ## Tracking table
 
-Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
+Legend: **Status** is Rewritten when the suggestions were applied to the note. **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
 
 | ID | Note | Status | Priority | Graph | Manim | Suggestions |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -49,7 +49,7 @@ Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and *
 | N3610 | [[09.03 Time Dilation in Einstein's STR\|09.03 Time Dilation in Einstein's STR]] | Analyzed | medium | yes | no | [[#N3610\|View]] |
 | N3611 | [[09.04 Langevin's Twin-Paradox\|09.04 Langevin's Twin-Paradox]] | Analyzed | medium | no | yes | [[#N3611\|View]] |
 | N3612 | [[09.05 The Real Twin-Paradox in the STR\|09.05 The Real Twin-Paradox in the STR]] | Analyzed | medium | no | yes | [[#N3612\|View]] |
-| N3613 | [[09.06 The Predictions for Motional Time Dilation\|09.06 The Predictions for Motional Time Dilation]] | Analyzed | high | yes | no | [[#N3613\|View]] |
+| N3613 | [[09.06 The Predictions for Motional Time Dilation\|09.06 The Predictions for Motional Time Dilation]] | Rewritten | high | yes | no | [[#N3613\|View]] |
 | N3614 | [[09.07 Experiments on Motional Time Dilation\|09.07 Experiments on Motional Time Dilation]] | Analyzed | low | no | no | [[#N3614\|View]] |
 | N3615 | [[09.07.01 Time Dilation of Unstable Particles\|09.07.01 Time Dilation of Unstable Particles]] | Analyzed | medium | yes | no | [[#N3615\|View]] |
 | N3616 | [[09.07.02 Experiments on Atomic Systems\|09.07.02 Experiments on Atomic Systems]] | Analyzed | medium | yes | no | [[#N3616\|View]] |
@@ -149,6 +149,10 @@ The numerical examples recompute correctly (0.43 ps/s, 10.8 ns, 3.2 ns, 1.8 ns/s
 - [Correctness] Fix in the text the items kept with callouts: $0.78\,\mathrm{s}$ should be $0.0785\,\mathrm{s}$ ($720\,\mathrm{ns/s}\times30.3\,\mathrm{h}$), $\cos\omega t+\theta$ should be $\cos(\omega t+\theta)$ in (9.9), and (9.11) needs $\cos\phi$ in its last term. State the $\cos\phi$ used for the "19 ns" outward gain (with $\cos\phi=1$, $u_rvT/c^2-v^2T/(2c^2)=35-10.8\approx24\,\mathrm{ns}$).
 - [Correctness] "Mumbai's laboratory moves through the Universe at about $u=390\,\mathrm{km/s}$" conflicts with the CMB dipole speed of $370\,\mathrm{km/s}$ quoted in 08.05 for the solar system; use 370 km/s and give the annual modulation $\pm30\,\mathrm{km/s}$ around it.
 - [Graph] Plot the accumulated time offset of an equatorial circumnavigating clock against ground speed $v\in[0,300]\,\mathrm{m/s}$ for eastward and westward trips, $\Delta T=-L(v\pm2u_r)/(2c^2)$ with $u_r=465\,\mathrm{m/s}$ and $L=40{,}000\,\mathrm{km}$, showing that the westward clock gains in standard relativity (gravitational term omitted).
+
+**Rewrite applied:** added a short derivation of the equatorial-circuit offset DeltaT = -L(v ± 2u_r)/(2c^2) in the Earth-centred inertial frame, with the factor L/(2c^2) = 0.223 ns per m/s, and a graph of the result  
+**Skipped:** none  
+**New graphs:** 1 (Fig. 9.1a, eastward and westward DeltaT for v from 0 to 300 m/s with u_r = 465 m/s, L = 40,000 km, gravitational term omitted; values checked in Python, 207 to 274 ns loss eastward and 207 to 140 ns gain westward; labels moved off the curves after the JSXGraph harness check. Numbered 9.1a because the next chapter figure, Fig. 9.2, is in 09.08) · **New animations:** 0
 
 ### N3614
 

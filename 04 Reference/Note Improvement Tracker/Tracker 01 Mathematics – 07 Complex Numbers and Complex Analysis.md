@@ -22,7 +22,7 @@ The review found 8 possible errors or notation conflicts. 8 of them are verified
 
 ## Tracking table
 
-Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
+Legend: **Status** is Rewritten when the suggestions were applied to the note. **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
 
 | ID | Note | Status | Priority | Graph | Manim | Suggestions |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -37,21 +37,21 @@ Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and *
 | N0358 | [[All roots of complex numbers\|01 Complex Arithmetic, Polar Form, and Roots/All roots of complex numbers]] | Analyzed | low | no | no | [[#N0358\|View]] |
 | N0359 | [[Complex Numbers\|01 Complex Arithmetic, Polar Form, and Roots/Complex Numbers]] | Analyzed | medium | no | no | [[#N0359\|View]] |
 | N0360 | [[Complex arithmetic and conjugates\|01 Complex Arithmetic, Polar Form, and Roots/Complex arithmetic and conjugates]] | Analyzed | low | no | no | [[#N0360\|View]] |
-| N0361 | [[Complex arithmetic and polar form problems\|01 Complex Arithmetic, Polar Form, and Roots/Complex arithmetic and polar form problems]] | Analyzed | high | no | no | [[#N0361\|View]] |
+| N0361 | [[Complex arithmetic and polar form problems\|01 Complex Arithmetic, Polar Form, and Roots/Complex arithmetic and polar form problems]] | Rewritten | high | no | no | [[#N0361\|View]] |
 | N0362 | [[Complex numbers - Overview\|01 Complex Arithmetic, Polar Form, and Roots/Complex numbers - Overview]] | Analyzed | low | no | no | [[#N0362\|View]] |
 | N0363 | [[Complex numbers and the plane\|01 Complex Arithmetic, Polar Form, and Roots/Complex numbers and the plane]] | Analyzed | low | no | no | [[#N0363\|View]] |
-| N0364 | [[Euler's Formula\|01 Complex Arithmetic, Polar Form, and Roots/Euler's Formula]] | Analyzed | high | yes | no | [[#N0364\|View]] |
+| N0364 | [[Euler's Formula\|01 Complex Arithmetic, Polar Form, and Roots/Euler's Formula]] | Rewritten | high | yes | no | [[#N0364\|View]] |
 | N0365 | [[Exponential form of complex numbers\|01 Complex Arithmetic, Polar Form, and Roots/Exponential form of complex numbers]] | Analyzed | low | no | no | [[#N0365\|View]] |
 | N0366 | [[Integer powers of complex numbers\|01 Complex Arithmetic, Polar Form, and Roots/Integer powers of complex numbers]] | Analyzed | low | yes | no | [[#N0366\|View]] |
 | N0367 | [[Polar form of complex numbers\|01 Complex Arithmetic, Polar Form, and Roots/Polar form of complex numbers]] | Analyzed | low | no | no | [[#N0367\|View]] |
-| N0368 | [[Branches of complex elementary functions\|02 Holomorphic Functions and Contour Integration/Branches of complex elementary functions]] | Analyzed | high | yes | yes | [[#N0368\|View]] |
+| N0368 | [[Branches of complex elementary functions\|02 Holomorphic Functions and Contour Integration/Branches of complex elementary functions]] | Rewritten | high | yes | yes | [[#N0368\|View]] |
 | N0369 | [[Cauchy theorems and integral formulas\|02 Holomorphic Functions and Contour Integration/Cauchy theorems and integral formulas]] | Analyzed | medium | no | yes | [[#N0369\|View]] |
-| N0370 | [[Cauchy’s theorem and integral formula problems\|02 Holomorphic Functions and Contour Integration/Cauchy’s theorem and integral formula problems]] | Analyzed | high | no | yes | [[#N0370\|View]] |
+| N0370 | [[Cauchy’s theorem and integral formula problems\|02 Holomorphic Functions and Contour Integration/Cauchy’s theorem and integral formula problems]] | Rewritten | high | no | yes | [[#N0370\|View]] |
 | N0371 | [[Complex analysis - Catalogue Guide\|02 Holomorphic Functions and Contour Integration/Complex analysis - Catalogue Guide]] | Analyzed | low | no | no | [[#N0371\|View]] |
 | N0372 | [[Complex branches and elementary functions\|02 Holomorphic Functions and Contour Integration/Complex branches and elementary functions]] | Analyzed | medium | yes | yes | [[#N0372\|View]] |
 | N0373 | [[Complex limits and derivatives\|02 Holomorphic Functions and Contour Integration/Complex limits and derivatives]] | Analyzed | low | yes | no | [[#N0373\|View]] |
-| N0374 | [[Complex limits, derivatives, and analyticity\|02 Holomorphic Functions and Contour Integration/Complex limits, derivatives, and analyticity]] | Analyzed | high | yes | yes | [[#N0374\|View]] |
-| N0375 | [[Complex line integrals and primitives\|02 Holomorphic Functions and Contour Integration/Complex line integrals and primitives]] | Analyzed | high | yes | no | [[#N0375\|View]] |
+| N0374 | [[Complex limits, derivatives, and analyticity\|02 Holomorphic Functions and Contour Integration/Complex limits, derivatives, and analyticity]] | Rewritten | high | yes | yes | [[#N0374\|View]] |
+| N0375 | [[Complex line integrals and primitives\|02 Holomorphic Functions and Contour Integration/Complex line integrals and primitives]] | Rewritten | high | yes | no | [[#N0375\|View]] |
 | N0376 | [[Contour integrals and primitives\|02 Holomorphic Functions and Contour Integration/Contour integrals and primitives]] | Analyzed | low | no | no | [[#N0376\|View]] |
 | N0377 | [[Holomorphic functions and their consequences\|02 Holomorphic Functions and Contour Integration/Holomorphic functions and their consequences]] | Analyzed | low | yes | no | [[#N0377\|View]] |
 | N0378 | [[Complex series and analytic continuation\|03 Laurent Series, Residues, and Conformal Maps/Complex series and analytic continuation]] | Analyzed | low | yes | no | [[#N0378\|View]] |
@@ -59,8 +59,8 @@ Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and *
 | N0380 | [[Elliptic integrals and Jacobi functions\|03 Laurent Series, Residues, and Conformal Maps/Elliptic integrals and Jacobi functions]] | Analyzed | medium | yes | no | [[#N0380\|View]] |
 | N0381 | [[Laurent series and residues\|03 Laurent Series, Residues, and Conformal Maps/Laurent series and residues]] | Analyzed | low | no | no | [[#N0381\|View]] |
 | N0382 | [[Real integrals by contour methods\|03 Laurent Series, Residues, and Conformal Maps/Real integrals by contour methods]] | Analyzed | low | yes | no | [[#N0382\|View]] |
-| N0383 | [[Residues and real integrals by contour deformation\|03 Laurent Series, Residues, and Conformal Maps/Residues and real integrals by contour deformation]] | Analyzed | high | yes | yes | [[#N0383\|View]] |
-| N0384 | [[Taylor expansions and Laurent annuli\|03 Laurent Series, Residues, and Conformal Maps/Taylor expansions and Laurent annuli]] | Analyzed | high | yes | no | [[#N0384\|View]] |
+| N0383 | [[Residues and real integrals by contour deformation\|03 Laurent Series, Residues, and Conformal Maps/Residues and real integrals by contour deformation]] | Rewritten | high | yes | yes | [[#N0383\|View]] |
+| N0384 | [[Taylor expansions and Laurent annuli\|03 Laurent Series, Residues, and Conformal Maps/Taylor expansions and Laurent annuli]] | Rewritten | high | yes | no | [[#N0384\|View]] |
 | N0385 | [[Theta and Weierstrass functions\|03 Laurent Series, Residues, and Conformal Maps/Theta and Weierstrass functions]] | Analyzed | medium | yes | no | [[#N0385\|View]] |
 
 ## Suggestions
@@ -189,6 +189,10 @@ The mathematics rechecks correctly ($(1+2i)(-2+i)$, $(-\sqrt3-i)^{-6}=-1/64$, $(
 - [Simplify] Delete the handwriting meta-comments ("appears to repeat $y_2$", "appears to write a plus sign", "appears to omit the $i$", "The handwritten line ... reads $r_1r_2$") and state only the correct expression; collapse the duplicate inverse derivations (start of note and "Additive and multiplicative inverses") into one.
 - [Structure] Move "Sets of numbers", "Limits of sequences", "Proof by induction" and "Induction example" to the foundations/sequence notes, or group them under one "Background" heading, so the note matches its title.
 
+**Rewrite applied:** removed instructor names, e-mail addresses, office hours, grading, homework and exam dates, CatCourses and date remarks; removed all handwriting meta-comments and kept only the correct expressions; merged the two inverse derivations into one (linear-system solution without division, cross-checked with the conjugate formula); reorganized into Why complex variables -> arithmetic -> conjugate -> modulus -> polar form -> regions, with sets of numbers, sequence limits and induction grouped under one "Background" section at the end; completed the open steps (sqrt(2) irrationality proof, induction for the conjugate of a product, Exercise 3 product of unit exponentials, quadrant warning for arctan); added short intuition (multiplication by i as 90 degree turn, equality case of triangle inequality); figures renumbered 1-15 in reading order (all 15 images kept); TLDR extended  
+**Skipped:** moving sets/limits/induction to other notes (edit scope is this batch only; grouped under "Background" instead, as the suggestion allows)  
+**New graphs:** 0 · **New animations:** 0
+
 ### N0362
 
 Note: [[Complex numbers - Overview|Complex numbers - Overview]]  
@@ -218,6 +222,10 @@ Legacy stub without frontmatter or TLDR, with a broken image embed and a mislead
 - [Correctness] The image line "[![obsidian|300](https://upload.wikimedia.org/...)]" is malformed (extra outer brackets, alt text used as size) and does not render as intended; use a valid embed, preferably a local file in `Attachements`.
 - [Structure] Add quoted-title frontmatter and a TLDR, write $\theta$, $\varphi$ as LaTeX macros instead of Unicode θ, φ inside math, and give the "Rotation by 45°" headings in radians to match the formulas; or replace the note by a link to \[\[06.05 Euler’s formula\]\].
 - [Graph] Replace the external Wikimedia image with a native 2D plot: unit circle, the point $e^{i\theta}$ for $\theta=1$ rad with $\cos\theta$ and $\sin\theta$ drawn as projections, and the six listed special values marked.
+
+**Rewrite applied:** added quoted frontmatter title "Euler’s formula – exponential notation" and a TLDR; replaced Unicode theta/phi in math by \theta and \varphi; special-value labels now give the angle in radians with degrees in brackets; added geometric reading of the formula and a link to \[\[06.05 Euler’s formula\]\] for the derivation; replaced the external Wikimedia image embed (no local file existed, nothing deleted on disk) with a native unit-circle graph  
+**Skipped:** replacing the note by a link only (kept the note, since other notes link to \[\[Euler's Formula\]\])  
+**New graphs:** 1 (Fig. 1: unit circle, e^{i theta} for theta = 1 rad with cos/sin projections, six special values marked) · **New animations:** 0
 
 ### N0365
 
@@ -261,6 +269,10 @@ All computations check out (harmonic conjugate, CR exercises 1(a)-2(b), $\operat
 - [Graph] 3D surface plot of $v=\operatorname{Arg}(x+iy)$ over $-2\le x,y\le2$, showing the jump of $2\pi$ across the negative real axis (the principal cut); optionally overlay the shifted sheet $\operatorname{Arg}+2\pi$ to suggest the helicoid of $\operatorname{Im}\log z$.
 - [Manim] Animate a point moving once around the unit circle in the $z$-plane while the corresponding value $\log z=\ln r+i\theta$ moves continuously upward in the $w$-plane, ending at $\operatorname{Log}z+2\pi i$; then show the principal branch forcing a jump when the path crosses the negative real axis.
 
+**Rewrite applied:** restructured so the branch material comes first (exponential -> logarithm -> branches/cuts/branch points -> powers -> sine/cosine -> inverse trig) and moved harmonic functions, harmonic conjugate, CR exercises 1-3 and sufficient conditions into a "Related exercises" section at the end with links to the CR and harmonic notes; operational branch-point definition (log changes by 2 pi i, z^{1/2} by a sign); derivative d/dz Log z = 1/z from the polar CR equations; comparison table of the 0<=theta<2pi branch and the principal branch (log(-1), log(-i)); principal branch of z^{1/2} with its sign jump, number of values of z^c; new inverse sine formula with its two sources of multivaluedness; primitive z log z - z for the integral example; harmonic conjugate result f(z)=iz^2+2z; completed 2(a) (f=(3-i)z), 2(b) and 3 (polar Laplace derivation); deleted the stray integral-reversal reminder and all handwriting commentary; figures renumbered within 57-61 in reading order, new figures use suffixes 59a/59b to avoid collisions with the global sequence  
+**Skipped:** moving the harmonic/CR material to other notes (out of batch scope; collected in an end section instead)  
+**New graphs:** 1 (Fig. 59a: graph3d of Arg z over |z|<=2 with the next sheet Arg z + 2 pi, cut marked) · **New animations:** 1 (Fig. 59b: point once around the unit circle; continuous log z climbs to 2 pi i, principal Log jumps from pi i to -pi i at the cut)
+
 ### N0369
 
 Note: [[Cauchy theorems and integral formulas|Cauchy theorems and integral formulas]]  
@@ -285,6 +297,10 @@ All rechecked results are correct (Green example $-24\pi$, $8\pi i$, $-4\pi/(3e)
 - [Example] Complete the dangling problems: Discussion problem 1 ($|z-1|\ge2$ on $|z|=3$ gives the ML bound $\tfrac32\cdot6\pi=9\pi$, while CIF gives the exact value $2\pi i$, a good comparison), 3(a) (name the contour), 3(b) ($\tan z$ has its poles at $\pm\pi/2,\dots$), and finish Liouville by letting $R\to\infty$ to get $f'\equiv0$.
 - [Intuition] In Example 1 ($\int dz/(z^2-z)$ on a figure-eight), state the orientation of loop $C_2$ explicitly: the two lobes of one traversed figure-eight usually have opposite senses, and the result $-2\pi i$ assumes $C_2$ is counterclockwise.
 - [Manim] Animate contour deformation: an outer contour $C_2$ shrinks continuously onto a small circle around $z_0$ while staying in the analytic region, with the integral value $2\pi i f(z_0)$ held fixed on screen. Also show the keyhole cut with the two connecting segments that cancel.
+
+**Rewrite applied:** merged the duplicates into one sequence (path independence -> Cauchy-Goursat with Green proof and Goursat remark -> ML -> one contour-deformation derivation -> several singular points -> multiply connected formula -> int dz/(z-z0)^n -> CIF and proof -> derivative formula and lemma -> Cauchy inequality -> Liouville -> linear growth -> fundamental theorem of algebra -> mean value); deleted empty headings, exam/guest-speaker/office-hours lines and all transcription meta-comments; completed Discussion problem 1 (ML bound 9 pi vs exact 2 pi i), 3(a) (contour not recorded in source; stated for |z|=1), 3(b) (poles of tan at pi/2 + k pi), Liouville with R -> infinity, and a proof sketch of the fundamental theorem of algebra; added the figure-eight orientation note for Example 1 and a partial-fraction check; key statements in note callouts; figures renumbered within 101-119 in reading order (all 19 images kept), new animation uses suffix 105a  
+**Skipped:** none  
+**New graphs:** 0 · **New animations:** 1 (Fig. 105a: contour C shrinks onto a small circle around z0 with 2 pi i f(z0) held fixed, then the keyhole cut with two cancelling segments)
 
 ### N0371
 
@@ -332,6 +348,10 @@ The mathematics checks out (affine image circle center $-3+8i$ radius 5, $(z+i)^
 - [Graph] 3D surface of $\operatorname{Re}(z/\bar z)=\cos2\theta=(x^2-y^2)/(x^2+y^2)$ on $[-1,1]^2$, showing the different values along different rays toward $0$ (no limit); optionally a 2D plot of the circle $|z-(1+i)|=1$ and its image $|w-(-3+8i)|=5$.
 - [Manim] Animate $w=(3+4i)z+(-2+i)$ acting on the circle centered at $1+i$ as rotate by $\arg(3+4i)\approx53.13^\circ$, scale by 5, then translate by $-2+i$, landing on the circle of radius 5 centered at $-3+8i$.
 
+**Rewrite applied:** reordered into distance -> sets (neighborhoods, interior/boundary, open/closed, accumulation, connected/bounded/domains, worksheet 4, sequences) -> functions and mappings -> limits (real, complex, epsilon-delta proofs, nonexistence, uniqueness, components, infinity) -> continuity -> derivative and rules -> Cauchy-Riemann (derivation, Jacobian meaning, examples, sufficient conditions, polar form) -> analytic/entire/singular; merged the three limit-at-infinity listings, the two z-bar quotients and the two z/z-bar examples; moved the Arg-product proof to an appendix (with a counterexample); removed office-hours and handwriting remarks; finished the epsilon-delta estimate for g (delta = min(1, eps/2)), completed f = ln r + i theta with polar CR and f' = 1/z, added the polar derivative formula, the Jacobian rotation-scaling sentence tied to the 3x+2y+i(2x+5y) example, the extra-credit proof that |z|^2 is differentiable at 0, and the geometric decomposition of the affine map; figures renumbered within 16-56 in reading order (all 41 images kept), new figures use suffixes 39a/46a  
+**Skipped:** optional 2D plot of the circle and its affine image (the existing Fig. 39 and the new animation show it); moving the Arg-product proof to the complex-numbers note (out of batch scope; appendix instead)  
+**New graphs:** 1 (Fig. 46a: graph3d of Re(z/z-bar) = cos 2 theta over the punctured unit disk with the rays theta = 0, pi/4, pi/2 marked) · **New animations:** 1 (Fig. 39a: w = (3+4i)z + (-2+i) on the circle about 1+i as rotate 53.13 deg, scale 5, translate, ending on |w-(-3+8i)|=5)
+
 ### N0375
 
 Note: [[Complex line integrals and primitives|Complex line integrals and primitives]]  
@@ -344,6 +364,10 @@ The rechecked integrals are correct ($2+3i$, $4\pi i$, $-2\sqrt3(1+i)$, $-8i/3$,
 - [Example] In the antiderivative section, cross-check the $(z+2)/z$ semicircle result with the primitive $F=z+2\log z$ on a branch containing the upper half plane: $F(-2)-F(2)=-4+2\pi i$. This shows why the section is titled "Antiderivative". Likewise check the quarter-circle $z^2$ result with $[z^3/3]_{-2}^{-2i}=\tfrac83(1+i)$.
 - [Simplify] In "Theorem" the hypothesis "open and simply connected" is stronger than needed: the three-way equivalence holds on any domain, and simple connectivity only enters through Cauchy–Goursat. State it as in the companion note and add the counterexample $1/z$ on $\mathbb C\setminus\{0\}$, with $\oint dz/z=2\pi i$ and no global primitive. Also delete the handwriting remarks ("drops the factor $e^x$", "instead gives $i(8\pi/3-1)$", "Under Pretend") and finish Problems 3 and 5 with their final statements.
 - [Graph] 2D plot of the ML example: the bound $g(R)=\pi R(2R^2+1)/((R^2-1)(R^2-4))$ for $R\in(2,20]$ together with the numerically computed $|\int_{C_R}|$, showing that both decay like $1/R$ (bound $\approx2\pi/R$, true value $\approx4/R$).
+
+**Rewrite applied:** ordered the integral material as real-parameter integrals (with FTC, Problem 3 and the e^{2it} example) -> modulus inequality -> curves -> contour integral and properties -> ML -> antiderivatives/path independence; kept one copy of the z-bar semicircle example (both images kept); moved exp/Log/branches/i^i/trig, Discussion 1-2, Homework 5 and Problem 5 into a "Related exercises" section at the end with a link to the branches note; theorem now stated for any domain with the 1/z counterexample and the remark that simple connectivity enters through Cauchy-Goursat; added the primitive check z + 2 log z (branch with cut on the negative imaginary axis) giving -4 + 2 pi i and the lower-semicircle contrast, and the [z^3/3] check of the quarter-circle result; finished the square-root example (both methods), Problem 3 (both methods agree), Problem 5 (harmonic), dz vs ds note; removed handwriting remarks ("drops e^x", "i(8 pi/3 - 1)", "Pretend" typo); figures renumbered within 62-100 in reading order (all 39 images kept), new graph uses suffix 79a  
+**Skipped:** moving the elementary-function material to other notes (out of batch scope; collected in an end section instead)  
+**New graphs:** 1 (Fig. 79a: ML bound g(R) and numerically computed |integral over C_R| for 2<R<=20, both ~1/R) · **New animations:** 0
 
 ### N0376
 
@@ -430,6 +454,10 @@ The individual computations are correct (rechecked: table residues, $\pi/3$, $\p
 - [Graph] 2D plot of $x/(x^3-8)$ on $-6\le x\le10$ (y clipped to $[-3,3]$) with the vertical asymptote at $x=2$, shading the symmetric interval $[2-\rho,2+\rho]$ removed in the principal value, to show why the positive and negative spikes cancel.
 - [Manim] Animate the contour for the PV example: $[-R,R]$ plus $C_R$ with the indentation $C_\rho$ around $2$, then let $R$ grow and $\rho$ shrink while the arc contributions are displayed tending to $0$ and $-\pi i\operatorname{Res}[f,2]$; a second short scene can shrink the outer contour $C$ onto small circles $C_k$ around the poles for the residue-theorem proof.
 
+**Rewrite applied:** reordered as Laurent series (theorem, forms (1)/(4), examples incl. D1/D2/D3, z^2 sin(1/z^2), e^z/(z+1)^2) -> isolated singularities (classification, boundedness test, infinite-limit test, poles and zeros, p/q theorem) -> residue and one residue theorem with one proof -> computing residues (one H^{(m-1)}/(m-1)! formula with proof and limit form, p/q' rule) -> real integrals (rational, double pole, boundary-pole lemma, principal value); deleted the duplicated restatements, the orphan 1/sin(pi/z) opener (now used as the non-isolated example in the definition), the dangling "(1+z)^3" fragment (now an example of a zero of order 3) and the "Residue at z0" stub, and all handwriting-error remarks; finished Res_{-2i} sin z/(z^2+4)^2 = (sinh 2 - 2 cosh 2)/32 ~ -0.1218, the PV value pi/(2 sqrt 3) ~ 0.907 (checked numerically), 7(b) = 2 pi i sin 1, 7(c) = -(pi i/3) cosh 1; added the half-circle intuition sentence and a boxed principal-value rule; figures renumbered within 135-147 in reading order (all 13 images kept), new figures use suffixes 145a/147a  
+**Skipped:** second animation (shrinking C onto small circles C_k), because the Cauchy note already animates contour deformation  
+**New graphs:** 1 (Fig. 145a: x/(x^3-8) on -6<=x<=10, clipped to |y|<=3, asymptote x=2 and the removed interval [2-rho, 2+rho] shaded) · **New animations:** 1 (Fig. 147a: indented PV contour with R growing and rho shrinking; numerically computed arc integrals tend to 0 and -pi i/6)
+
 ### N0384
 
 Note: [[Taylor expansions and Laurent annuli|Taylor expansions and Laurent annuli]]  
@@ -443,6 +471,10 @@ The mathematics is correct (rechecked Examples 1-3, the Taylor remainder bound, 
 - [Example] Worksheet 3 stops after expanding the product; finish it in one line: $\cos(\cos\theta)\cosh(\sin\theta)=\operatorname{Re}\cos(e^{i\theta})$, so the mean value theorem gives $\int_0^{2\pi}\ldots\,d\theta=2\pi\cos0=2\pi$; also state the contour for 1(b) (for example $|z|=2$, inside which $\tan(z/2)$ is analytic since its poles are at $\pm\pi,\pm3\pi,\ldots$).
 - [Intuition] Under "Remarks" add one sentence tying the rule to the examples: the series about $z_0$ converges up to the nearest singularity, which is why $1/(1-z)$ has radius $1$ about $0$ and radius $2$ about $3$, and why $-1/((z-1)(z-2))$ needs three different series about $0$.
 - [Graph] 2D plot on $-1\le x\le 6$ of $1/(1-x)$ together with Taylor partial sums $N=2,5,10$ about $0$ and about $3$ (y clipped to $[-4,4]$), showing convergence on $(-1,1)$ and $(1,5)$ and divergence beyond the distance to the pole at $1$.
+
+**Rewrite applied:** regrouped the note into five numbered parts (sequences and series; power series; Taylor series; consequences of the Cauchy formula; Laurent series) with a short roadmap intro and links to \[\[Cauchy theorems and integral formulas\]\] and \[\[Laurent series and residues\]\]; merged the two Laurent-theorem statements and the two coefficient statements into one section (both figures kept); merged the duplicate Taylor statement into the proof section; moved the 1/(1-z) coefficient paragraph and the expansion about z0=3 into the Taylor section, so Regions D1, D2, D3 now form one continuous worked example, followed by a summary table of the three series; moved Example 3 and the exterior 1/(1-z) series into the Laurent section; collected all handwriting-correction remarks and the placeholder worksheet problem 2 into one collapsed note callout; finished worksheet 3 via Re cos(e^{iθ}) and the mean value theorem (=2π, checked numerically); stated the contour |z|=2 for 1(b) with the pole locations of tan(z/2); added the intuition sentence under Remarks (radius 1 about 0, radius 2 about 3, three regions for -1/((z-1)(z-2))); added short proof-strategy sentences, radius explanations for Examples 1 and 3, explicit closed form in D2, large-|z| check in D3; updated TLDR; renumbered image captions Fig. 120-134 to follow the new order (no image removed). All three regional series rechecked numerically.  
+**Skipped:** moving the sequences section, the Liouville/FTA/mean-value bullets and the worksheet into other notes - the brief allows editing only this note and forbids deleting content, so they stay here, grouped under their own headings instead.  
+**New graphs:** 1 (Fig. 129a: 1/(1-x) with Taylor partial sums N=2,5,10 about 0 and about 3, convergence intervals marked; numbered 129a because the next note in the folder starts at Fig. 135; render-checked in headless Edge with the graphcheck page) · **New animations:** 0
 
 ### N0385
 

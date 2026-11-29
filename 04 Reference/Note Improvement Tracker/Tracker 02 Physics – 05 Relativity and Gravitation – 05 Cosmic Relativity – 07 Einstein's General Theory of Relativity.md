@@ -38,19 +38,19 @@ The review found 24 possible errors or notation conflicts. 24 of them are verifi
 
 ## Tracking table
 
-Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
+Legend: **Status** is Rewritten when the suggestions were applied to the note. **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
 
 | ID | Note | Status | Priority | Graph | Manim | Suggestions |
 | --- | --- | --- | --- | --- | --- | --- |
 | N3565 | [[07 References\|07 References]] | Analyzed | low | no | no | [[#N3565\|View]] |
 | N3566 | [[07.00 Einstein's General Theory of Relativity\|07.00 Einstein's General Theory of Relativity]] | Analyzed | low | no | no | [[#N3566\|View]] |
 | N3567 | [[07.01 The Genesis and Its Salient Points\|07.01 The Genesis and Its Salient Points]] | Analyzed | low | no | yes | [[#N3567\|View]] |
-| N3568 | [[07.02 General Theory of Relativity as a Theory of Gravity\|07.02 General Theory of Relativity as a Theory of Gravity]] | Analyzed | high | no | no | [[#N3568\|View]] |
+| N3568 | [[07.02 General Theory of Relativity as a Theory of Gravity\|07.02 General Theory of Relativity as a Theory of Gravity]] | Rewritten | high | no | no | [[#N3568\|View]] |
 | N3569 | [[07.03 The GTR from an Action Principle\|07.03 The GTR from an Action Principle]] | Analyzed | medium | no | no | [[#N3569\|View]] |
-| N3570 | [[07.04 The GTR as the Geometric Theory of Gravity\|07.04 The GTR as the Geometric Theory of Gravity]] | Analyzed | high | no | yes | [[#N3570\|View]] |
+| N3570 | [[07.04 The GTR as the Geometric Theory of Gravity\|07.04 The GTR as the Geometric Theory of Gravity]] | Rewritten | high | no | yes | [[#N3570\|View]] |
 | N3571 | [[07.05 Einstein's Hole Argument\|07.05 Einstein's Hole Argument]] | Analyzed | medium | no | yes | [[#N3571\|View]] |
 | N3572 | [[07.05.01 Revisiting the Hole Argument\|07.05.01 Revisiting the Hole Argument]] | Analyzed | medium | no | no | [[#N3572\|View]] |
-| N3573 | [[07.06 The GTR and Its Galilean Metrics\|07.06 The GTR and Its Galilean Metrics]] | Analyzed | high | no | yes | [[#N3573\|View]] |
+| N3573 | [[07.06 The GTR and Its Galilean Metrics\|07.06 The GTR and Its Galilean Metrics]] | Rewritten | high | no | yes | [[#N3573\|View]] |
 | N3574 | [[07.07 Gravitation and Electrodynamics - A Comparison\|07.07 Gravitation and Electrodynamics - A Comparison]] | Analyzed | low | no | no | [[#N3574\|View]] |
 | N3575 | [[07.08 The Achievements of the GTR\|07.08 The Achievements of the GTR]] | Analyzed | low | no | no | [[#N3575\|View]] |
 | N3576 | [[07.09 The GTR and Gravitomagnetism\|07.09 The GTR and Gravitomagnetism]] | Analyzed | medium | yes | yes | [[#N3576\|View]] |
@@ -107,6 +107,10 @@ Valuable historical route to the field equations, but the weak-field part mixes 
 - [Simplify] The 9 + 3 + 4 = 16 → 10 component count is heuristic and conflicts with the next paragraph's 20 Riemann components; label it explicitly as a counting of metric potentials, not of curvature components.
 - [Structure] Put the weak-field derivation (7.6)–(7.11) in its own subsection with a one-line statement of the sign convention, separate from the history of November 1915.
 
+**Rewrite applied:** TLDR updated (route to 1915 equation and weak-field Newtonian limit); three-part overview; lecture account split into subsections (gravity from coordinate transformations; why second derivatives; Einstein's route 1913–1915; weak-field limit); note callout labels 9+3+4 = 16 → 10 as a count of metric potentials, not of curvature (Riemann 20 = Ricci 10 + Weyl 10); weak-field subsection starts with a sign-convention callout (+,−,−,−), g^ij ≈ −δ^ij, g00 ≈ 1+2φ/c², a three-step plan, the slow-motion argument for keeping only Γ^i_00, the explicit step Γ^i_00 ≈ +½∂_i h00, and a numerical check at the Earth's surface (h00 ≈ −1.4×10⁻⁹, field points inward); re-derived (7.7)–(7.11), signs consistent  
+**Skipped:** none  
+**New graphs:** 0 · **New animations:** 0
+
 ### N3569
 
 Note: [[07.03 The GTR from an Action Principle|07.03 The GTR from an Action Principle]]  
@@ -132,6 +136,10 @@ Rich and mostly sound geometric discussion, but the Baez–Bunn volume equation 
 - [Simplify] Eqs. (7.14)–(7.15) reuse $\alpha$ and $u$ with changed meanings (flagged in the callout); rewrite with the standard geodesic-deviation equation $D^2\xi^i/d\tau^2=-R^i{}_{jkl}u^j\xi^ku^l$ and its Newtonian limit $\ddot\xi^i=-(\partial_i\partial_j\phi)\xi^j$, which is shorter and dimensionally clean.
 - [Example] Add the Earth tidal example from Fig. 7.1: for separation $\xi$, radial stretching $2GM\xi/r^3$ and transverse squeezing $GM\xi/r^3$ in each of two directions; the trace is zero in vacuum, which is the content of $R_{00}=0$ and connects directly to (7.16).
 - [Manim] Animate a small spherical cloud of free particles falling towards Earth, deforming into a prolate ellipsoid with unchanged volume (vacuum, Weyl) and, in a second scene inside a uniform dust ball, shrinking in volume at rate $\ddot V/V=-4\pi G\rho$ (Ricci).
+
+**Rewrite applied:** replaced the source's dimensionally inconsistent (7.15) by the standard geodesic-deviation equation D²ξ^i/dτ² = −R^i_jkl u^j ξ^k u^l (7.15) and its Newtonian limit ξ̈^i = −(∂i∂jφ)ξ^j (7.15a); the note callout now records the source's construction and the dimensions; Earth tidal example (7.15b) with radial +2GMξ/r³, transverse −GMξ/r³ (twice), zero trace ↔ ∇²φ = 0 ↔ R00 = 0, Weyl interpretation, numbers at the Earth's surface (GM/r³ ≈ 1.5×10⁻⁶ s⁻², ≈3×10⁻⁶ m/s² per metre); uniform dust-ball example (V̈/V = −4πGρ, Ricci) and explicit dust check of (7.16); TLDR updated; quantities table: removed rows for symbols no longer used (v′, v1, v2, a_rel), added u,v unit directions, four-velocity u^j, separation ξ, proper time τ  
+**Skipped:** none  
+**New graphs:** 0 · **New animations:** 1 (Fig. 7.2a, left: free cloud falling to the Earth stretches radially and squeezes transversely at leading-order constant volume; right: cloud at the centre of a uniform dust ball shrinks isotropically; about 11 s)
 
 ### N3571
 
@@ -169,6 +177,10 @@ The Painlevé-to-Schwarzschild algebra is mostly right, but the Langevin cross-t
 - [Simplify] Replace (7.25)–(7.26), which mix $dt$ and $dT$, by completing the square: with $dt=dT+\beta\,dr$, $\beta=v/(c^2-v^2)$, the cross term vanishes and the $dr^2$ coefficient becomes $1+v^2/(c^2-v^2)=1/(1-2GM/c^2r)$, giving (7.27) in two lines.
 - [Correctness] Notation: the text uses $R,\Omega$ while the Fig. 7.4 caption uses $r,\omega$, and (7.22) contains $dR^2$ although $R$ is constant on the loop; use one set and drop $dR^2$ or explain it as the radial coordinate.
 - [Manim] Animate infalling "raindrop" observers in Painlevé coordinates: light cones tilting inward as $r$ decreases and crossing $r=2GM/c^2$ smoothly, contrasting with Schwarzschild coordinates where the cones close up at the horizon.
+
+**Rewrite applied:** replaced the split expansion (7.25)–(7.26), which mixed dt and dT, by completing the square: (7.25) −A dt² + 2v dr dt = −A(dt − v dr/A)² + v²dr²/A with A = c² − v², dt = dT + β dr, β = v/(c² − v²) (integrable, depends only on r), and (7.26) dr² coefficient 1 + v²/(c² − v²) = 1/(1 − 2GM/c²r), leading to (7.27); checked that the Langevin cross terms (7.21)–(7.22) and the ingoing Painlevé sign in (7.23) are correct; added a paragraph on radial light cones in both charts (dr/dt = −v ± c vs. dr/dT = ±c(1 − 2GM/c²r)) and infinite Schwarzschild time to the horizon; TLDR updated; quantities table gains A and β  
+**Skipped:** none  
+**New graphs:** 0 · **New animations:** 1 (Fig. 7.4a, radial light cones and an infalling raindrop observer in Painlevé coordinates (cones tilt and cross r_s smoothly) and in Schwarzschild coordinates (cones close up, worldline bends towards the horizon); about 14 s)
 
 ### N3574
 

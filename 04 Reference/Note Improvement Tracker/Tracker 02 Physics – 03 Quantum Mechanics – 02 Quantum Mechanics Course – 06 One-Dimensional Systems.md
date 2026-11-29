@@ -19,7 +19,7 @@ The review found 5 possible errors or notation conflicts. 5 of them are verified
 
 ## Tracking table
 
-Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
+Legend: **Status** is Rewritten when the suggestions were applied to the note. **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
 
 | ID | Note | Status | Priority | Graph | Manim | Suggestions |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -32,8 +32,8 @@ Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and *
 | N2061 | [[06.06 General Theorems in One Dimension\|06.06 General Theorems in One Dimension]] | Analyzed | low | no | no | [[#N2061\|View]] |
 | N2062 | [[06.07 Overview\|06.07 Overview]] | Analyzed | low | no | no | [[#N2062\|View]] |
 | N2063 | [[06.08 One-Dimensional Systems Exercises\|06.08 One-Dimensional Systems Exercises]] | Analyzed | low | no | no | [[#N2063\|View]] |
-| N2064 | [[Free particles, finite barriers, and point interactions\|Free particles, finite barriers, and point interactions]] | Analyzed | high | yes | yes | [[#N2064\|View]] |
-| N2065 | [[Square-well, oscillator, and tunneling problems\|Square-well, oscillator, and tunneling problems]] | Analyzed | high | yes | no | [[#N2065\|View]] |
+| N2064 | [[Free particles, finite barriers, and point interactions\|Free particles, finite barriers, and point interactions]] | Rewritten | high | yes | yes | [[#N2064\|View]] |
+| N2065 | [[Square-well, oscillator, and tunneling problems\|Square-well, oscillator, and tunneling problems]] | Rewritten | high | yes | no | [[#N2065\|View]] |
 
 ## Suggestions
 
@@ -144,6 +144,10 @@ The physics checks out (penetration depth 0.20 nm, delta-well R and T, barrier $
 - [Graph] Under "Finite barrier" plot $T(E/V)$ from the given $T^{-1}$ formula for $z=\sqrt{2mV}L/\hbar=3$ over $0<E/V<1$ (log y-axis), and under "Even functions" plot $\tan z$ and $\sqrt{z_0^2/z^2-1}$ for $z_0=8$ on $0<z<8$ with intersections marked, replacing the hand-sketched Fig. 24.
 - [Manim] After Eq. (3), animate a Gaussian packet's $|\Psi(x,t)|^2$ spreading as the $k$ components dephase, to motivate the $\Psi(x,0)\to\phi(k)\to\Psi(x,t)$ recipe.
 
+**Rewrite applied:** removed transcript artifacts (") —" heading, margin note, "OH means office hours", homework problem numbers, handwriting remarks); added one general five-step recipe and merged the twice-stated finite-barrier setup into one pass that follows it; explained tunneling and the thick-barrier limit; restated the problem 2/3 material as a worked example and an identity; finished the centered infinite well (P cos = 0, Q sin = 0, k_n = nπ/a, E_n = n²π²ħ²/(2ma²)) with a link to \[\[06.03 Infinite Potential Well\]\]; fixed the quantity table (Ψ in m^-1/2; added m, x, p, v, φ(k), k', L, a, z, z0, σ0); applied mechanical macros to m, x, p̂_x  
+**Skipped:** none  
+**New graphs:** 2 (Fig. 18a, log T(E/V) for z = 3; Fig. 24, tan z and √(z0²/z² − 1) for z0 = 8 with intersections, which replaces the hand-sketched Fig. 24) · **New animations:** 1 (Fig. 13a, free Gaussian |Ψ(x,t)|² moving and spreading)
+
 ### N2065
 
 Note: [[Square-well, oscillator, and tunneling problems|Square-well, oscillator, and tunneling problems]]  
@@ -156,3 +160,7 @@ The infinite-well derivation is correct and readable, but the note has a broken 
 - [Structure] Delete the duplicated cat-norm sentence ("Each diagonal integral...") and the handwriting remarks ("The handwritten box omits...", "The red note says..."); the "Expectation values" section is a single question, so either complete it (e.g. $\langle x\rangle=L/2$, $\langle x^2\rangle$ for the infinite well) or remove it.
 - [Simplify] The paragraph linking $\Delta x\,\Delta p_y\ge0$ to $\hat{\mathbf x}\cdot\hat{\mathbf y}=0$ is misleading; replace by the statement that $[\hat x,\hat p_y]=0$, so there is no lower bound.
 - [Graph] Under "Infinite square well" plot $\psi_n(x)=\sqrt{2/L}\sin(n\pi x/L)$ and $|\psi_n|^2$ for $n=1,2,3$ offset at $E_n\propto n^2$ on $0\le x\le L$.
+
+**Rewrite applied:** deleted the duplicated cat-norm sentence and the handwriting, red-note, "the notes" and "the source" remarks; replaced the Δx Δp_y / orthogonality paragraph with [x̂, p̂_y] = 0 and no lower bound; completed Expectation values (<x> = L/2, <x²>, Δx, <p> = 0, Δp, ΔxΔp = (ħ/2)√(n²π²/3 − 2)); explained why both barrier exponentials and the B term are kept; updated TLDR and quantity table (p, Δp, Δx, ħ)  
+**Skipped:** none  
+**New graphs:** 1 (Fig. 20a, ψ_n and |ψ_n|² for n = 1, 2, 3 offset at E_n ∝ n²) · **New animations:** 0

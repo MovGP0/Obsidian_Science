@@ -30,21 +30,21 @@ The review found 16 possible errors or notation conflicts. 16 of them are verifi
 
 ## Tracking table
 
-Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
+Legend: **Status** is Rewritten when the suggestions were applied to the note. **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
 
 | ID | Note | Status | Priority | Graph | Manim | Suggestions |
 | --- | --- | --- | --- | --- | --- | --- |
 | N3511 | [[03 References\|03 References]] | Analyzed | low | no | no | [[#N3511\|View]] |
 | N3512 | [[03.00 Electrodynamics, Light and Relativity\|03.00 Electrodynamics, Light and Relativity]] | Analyzed | low | no | no | [[#N3512\|View]] |
 | N3513 | [[03.01 Experiments to Determine the Speed of Light\|03.01 Experiments to Determine the Speed of Light]] | Analyzed | low | no | no | [[#N3513\|View]] |
-| N3514 | [[03.01.01 Roemer's Method\|03.01.01 Roemer's Method]] | Analyzed | high | yes | yes | [[#N3514\|View]] |
+| N3514 | [[03.01.01 Roemer's Method\|03.01.01 Roemer's Method]] | Rewritten | high | yes | yes | [[#N3514\|View]] |
 | N3515 | [[03.01.02 Michelson's Measurements\|03.01.02 Michelson's Measurements]] | Analyzed | medium | no | yes | [[#N3515\|View]] |
 | N3516 | [[03.02 The Ether - The Medium for the Propagation of the EM Waves\|03.02 The Ether - The Medium for the Propagation of the EM Waves]] | Analyzed | low | no | no | [[#N3516\|View]] |
 | N3517 | [[03.03 Stellar Aberration\|03.03 Stellar Aberration]] | Analyzed | medium | yes | yes | [[#N3517\|View]] |
-| N3518 | [[03.04 The Speed of Light in Moving Media - Fresnel Drag\|03.04 The Speed of Light in Moving Media - Fresnel Drag]] | Analyzed | high | yes | yes | [[#N3518\|View]] |
-| N3519 | [[03.05 The Doppler Effect\|03.05 The Doppler Effect]] | Analyzed | high | yes | yes | [[#N3519\|View]] |
-| N3520 | [[03.06 Experiments Designed to Detect the Stationary Ether\|03.06 Experiments Designed to Detect the Stationary Ether]] | Analyzed | high | yes | yes | [[#N3520\|View]] |
-| N3521 | [[03.07 The Trouton-Noble Experiment\|03.07 The Trouton-Noble Experiment]] | Analyzed | high | no | yes | [[#N3521\|View]] |
+| N3518 | [[03.04 The Speed of Light in Moving Media - Fresnel Drag\|03.04 The Speed of Light in Moving Media - Fresnel Drag]] | Rewritten | high | yes | yes | [[#N3518\|View]] |
+| N3519 | [[03.05 The Doppler Effect\|03.05 The Doppler Effect]] | Rewritten | high | yes | yes | [[#N3519\|View]] |
+| N3520 | [[03.06 Experiments Designed to Detect the Stationary Ether\|03.06 Experiments Designed to Detect the Stationary Ether]] | Rewritten | high | yes | yes | [[#N3520\|View]] |
+| N3521 | [[03.07 The Trouton-Noble Experiment\|03.07 The Trouton-Noble Experiment]] | Rewritten | high | no | yes | [[#N3521\|View]] |
 | N3522 | [[03.08 The Birth of a New Theory of Relativity\|03.08 The Birth of a New Theory of Relativity]] | Analyzed | low | no | no | [[#N3522\|View]] |
 | N3523 | [[03.09 Experiments on the Unipolar Induction\|03.09 Experiments on the Unipolar Induction]] | Analyzed | medium | no | yes | [[#N3523\|View]] |
 | N3524 | [[03.10 The Principle of Relativity and the Theories of Relativity\|03.10 The Principle of Relativity and the Theories of Relativity]] | Analyzed | low | no | no | [[#N3524\|View]] |
@@ -93,6 +93,10 @@ The geometric idea is explained well, but the numerical estimate mixes the one-s
 - [Example] Add Roemer's actual observable: the shifts accumulate to about 16–22 minutes over half a year, which is the light-travel time across Earth's orbit ($2\,\unit{AU}/\mechanical{c}\approx1000\,\unit{s}$). This gives a more robust estimate than a single 30 s interval.
 - [Graph] Plot the predicted eclipse-time residual $\delta t(\tau)=[d(\tau)-d_0]/\mechanical{c}$ over one synodic year, with $d(\tau)=|\mathbf r_J-\mathbf r_E|$ for circular orbits (1 AU and 5.2 AU). Overlay the per-interval shift $\mathrm{d}\delta t/\mathrm{d}\tau\cdot T$, so the reader sees the maximum near quadrature.
 - [Manim] Animate Earth and Jupiter orbiting, with Io eclipses as flashes whose light fronts travel to Earth. A running clock shows the intervals getting shorter while Earth approaches and longer while it recedes.
+
+**Rewrite applied:** TLDR updated; intuitive "distant clock" picture; split the long lecture paragraphs; new section on the accumulated delay (2 AU/c = 998 s = 16.6 min, Roemer's own ~22 min, inverse estimate c = 3.0e8 m/s); checks section (sum of ~113 shifts of ~9 s gives ~1000 s; why the accumulated delay is more robust); note that the true maximum single shift is ~14 s, not 15 s; table rows for the new symbols. The source estimate c = 2vT/DeltaT (3.1e8 m/s) was already consistent and was kept  
+**Skipped:** none  
+**New graphs:** 1 (Fig. 3.1a, accumulated delay delta t(tau) in min and per-interval shift in s over one synodic period, 1 AU / 5.2 AU circular orbits, quadratures marked) · **New animations:** 1 (Fig. 3.1b, Earth and Jupiter orbiting, Io eclipse flashes with light fronts travelling to Earth, chart of observed interval minus Io period building up: longer while receding, shorter while approaching)
 
 ### N3515
 
@@ -143,6 +147,10 @@ The drag formula (3.3) and its relativistic check are correct, but the figure ca
 - [Graph] Plot the predicted fringe shift against flow speed (0–8 m/s) for no drag, Fresnel drag and complete drag, with Fizeau's 1851 point and the Michelson–Morley 1886 water result.
 - [Manim] Animate the Sagnac-type loop: two counter-propagating wave trains pass through flowing water and come back out of step. A slider switches the drag coefficient between 0, 0.44 and 1.
 
+**Rewrite applied:** TLDR updated; new worked derivation with general drag coefficient f (0, 1 - 1/n^2, 1), Delta t = 4 L n^2 f v / c^2 for two tubes, Delta N = 4 L n^2 f v/(lambda c), link to the caption formulas; numerical example near Fizeau's values (0, 0.21, 0.47 fringe vs reported 0.23); table rows for f and Delta t  
+**Skipped:** Michelson-Morley 1886 water point in the graph (I could not verify their tube length/speed/fringe values; not plotted to avoid invented data). The interactive slider of the animation replaced by three sequential runs with f = 0, 0.44, 1 (sliders are not supported in the plugin lifecycle)  
+**New graphs:** 1 (Fig. 3.4a, predicted fringe shift vs flow speed 0-8 m/s for no, Fresnel and complete drag, with Fizeau's 1851 point) · **New animations:** 1 (Fig. 3.4b, pulses with and against the flow in a water tube for f = 0, 0.44, 1, with the resulting delays listed)
+
 ### N3519
 
 Note: [[03.05 The Doppler Effect|03.05 The Doppler Effect]]  
@@ -157,6 +165,10 @@ A rich derivation, but it is dense and many formulas carry printed errors that a
 - [Graph] Plot $\signal{\nu}'/\signal{\nu}$ against $\beta=u/c$ in $[-0.9,0.9]$ for the classical moving source $1/(1+\beta)$, the classical moving observer $1-\beta$, and the relativistic $\sqrt{(1-\beta)/(1+\beta)}$. Add the transverse curves $\sqrt{1-\beta^2}$ and $1/\sqrt{1-\beta^2}$.
 - [Manim] Animate circular wavefronts from a moving source (bunched in front, stretched behind), then the same for a moving observer in a medium. Finish with the relativistic case, where the time-dilation factor scales the emission period.
 
+**Rewrite applied:** TLDR updated; moving-source / moving-observer pictures and an explicit sign convention; corrected forms in place of the printed errors: Eq. (3.5) c_w, Eq. (3.8) u_s, Eq. (3.9) nu(1 - u_s/c + u_s^2/2c^2), Eq. (3.11) with |u_o|, Eq. (3.12) with the factor nu, Hubble law cz = Hd, 1 Mpc = 3.26e6 ly, standard z = (nu - nu')/nu'; check that Eq. (3.12) depends only on the relativistic relative velocity w; small Hubble example (z = 0.01 -> 43 Mpc); the three source-error callouts merged into one "Corrections to the printed source" callout listing the printed forms; table updated (z, H, w)  
+**Skipped:** none (the existing callout on the outdated "observer motion untested" claim was kept)  
+**New graphs:** 1 (Fig. 3.5a, nu'/nu vs beta in [-0.9, 0.9]: classical source, classical observer, relativistic, transverse source and transverse observer) · **New animations:** 1 (Fig. 3.5b, wavefronts of a moving source in a medium, then a moving vs a resting observer with crest-arrival flashes, then a light source at 0.6c with the gamma-stretched emission period)
+
 ### N3520
 
 Note: [[03.06 Experiments Designed to Detect the Stationary Ether|03.06 Experiments Designed to Detect the Stationary Ether]]  
@@ -169,6 +181,10 @@ A long but careful Michelson–Morley analysis whose numbers check out; it lacks
 - [Simplify] Put the corrected leading term $(\mechanical{L}/\mechanical{c})(\mechanical{v}^2/\mechanical{c}^2)$ directly as the result of Eq. (3.19), and keep the source form only in the callout. As it stands, the reader meets the wrong factor 2 first.
 - [Graph] Plot the predicted fringe shift $N(\alpha)=(\mechanical{L}\mechanical{v}^2/\signal{\lambda}\mechanical{c}^2)\cos2\alpha$ against the apparatus angle α (0–360°) for $\mechanical{v}=30\,\unit{km/s}$. Overlay the observed band of about ±0.01 fringe.
 - [Manim] Animate the interferometer moving through the ether frame: the longitudinal beam lags then catches up, and the transverse beam follows a zig-zag. Then rotate the apparatus 90° and show the predicted fringe motion, followed by the contracted arm that cancels it.
+
+**Rewrite applied:** TLDR updated; Eq. (3.19) now gives the correct leading term (L/c)(v^2/c^2), with the expansions shown and a plain-words explanation; the source's factor 2 kept only in the callout; average speed written (c-> + c<-)/2 = c; return time renamed delta t_b with grouped denominator; rotation paragraph explains that the source's (4L/c)(v^2/2c^2) is the total change between orientations; worked example with the 1887 numbers (L = 11 m, lambda = 550 nm, v/c = 1e-4 -> 0.4 fringe; observed < 1/20 and probably < 1/40, i.e. v < ~5 km/s); interpretation section updated; table rows for lambda, Delta N/N, alpha, delta t_b  
+**Skipped:** unifying the frame labels that change mid-note (not a tagged suggestion; would need rewording of the source's lecture text); the 90-degree rotation part of the animation (covered by Fig. 3.6a, keeps run time under 20 s)  
+**New graphs:** 1 (Fig. 3.6a, predicted N(alpha) = (L v^2/lambda c^2) cos 2alpha over 0-360 degrees with the +-0.01 fringe observed band) · **New animations:** 1 (Fig. 3.6b, interferometer moving through the ether frame at 0.5c: longitudinal pulse lags, transverse zig-zag; rigid arms give 0.36 s lag, contracted arm gives simultaneous return)
 
 ### N3521
 
@@ -183,6 +199,10 @@ A useful historical account, but the energy and torque argument contains several
 - [Correctness] $\mechanical{V}$ (volume, caption) and $\electric{V}$ (voltage, body) are both used. Rename the integration volume, for example to $d\tau$, so that one letter has one meaning.
 - [Example] Give one order-of-magnitude torque estimate with explicit geometry, for example $\mechanical{T}\sim\tfrac12\electric{\epsilon}_0\electric{E}^2\mechanical{A}\mechanical{d}(\mechanical{v}^2/\mechanical{c}^2)$ for plausible plate values. Then compare it with the torsion-fibre sensitivity of the original experiment.
 - [Manim] Animate the suspended capacitor rotating with Earth: the predicted torque $\propto\sin2\mechanical{\theta}$ would make it oscillate at twice the rotation frequency, while the observed orientation stays fixed.
+
+**Rewrite applied:** TLDR updated; induced field written B = v x E / c^2 (SI); magnetic energy derived with the full coefficient E_m = E_0 (v^2/c^2) sin^2 theta, E_0 = eps0 E^2 A d / 2; Eq. (3.29) now has energy units; explanation of the factor 2 in the twice-daily signal; order-of-magnitude section (example capacitor 1.8e-4 J, T_max 1.8e-12 N m at 30 km/s and 2.7e-10 N m at 370 km/s; quartz-fibre torsion constant 1.6e-9 N m/rad gives 1e-3 rad; source's 10 km/s sensitivity corresponds to ~2e-13 N m), clearly labelled as example values, not the original apparatus; callout rewritten to list the printed source forms; interpretation section with unit check and the standard resolution (field angular momentum and stresses); table rows for E_0, T_max, kappa, r, l, G  
+**Skipped:** comparison with the actual torsion-fibre constant of the original 1903 apparatus (value not available to me; replaced by a labelled plausibility estimate)  
+**New graphs:** 0 · **New animations:** 1 (Fig. 3.8a, lab top view with the velocity direction turning once per sidereal day; predicted capacitor swinging as sin 2theta vs observed fixed capacitor; deflection-vs-time chart)
 
 ### N3522
 

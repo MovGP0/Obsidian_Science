@@ -37,7 +37,7 @@ The review found 23 possible errors or notation conflicts. 23 of them are verifi
 
 ## Tracking table
 
-Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
+Legend: **Status** is Rewritten when the suggestions were applied to the note. **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
 
 | ID | Note | Status | Priority | Graph | Manim | Suggestions |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -72,7 +72,7 @@ Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and *
 | N1175 | [[02 The Kinematics of Rolling Motion\|07 Combining Translation and Rotation - A First Look/02 The Kinematics of Rolling Motion]] | Analyzed | medium | yes | yes | [[#N1175\|View]] |
 | N1176 | [[03 The Dynamics of Rolling Motion\|07 Combining Translation and Rotation - A First Look/03 The Dynamics of Rolling Motion]] | Analyzed | medium | yes | yes | [[#N1176\|View]] |
 | N1177 | [[04 Energy of Objects Executing both Translational and Rotational Motion\|07 Combining Translation and Rotation - A First Look/04 Energy of Objects Executing both Translational and Rotational Motion]] | Analyzed | low | yes | yes | [[#N1177\|View]] |
-| N1178 | [[01 Gyroscopic Precession\|08 Garden of Delights/01 Gyroscopic Precession]] | Analyzed | high | yes | yes | [[#N1178\|View]] |
+| N1178 | [[01 Gyroscopic Precession\|08 Garden of Delights/01 Gyroscopic Precession]] | Rewritten | high | yes | yes | [[#N1178\|View]] |
 | N1179 | [[02 Angular Momentum Revisited\|08 Garden of Delights/02 Angular Momentum Revisited]] | Analyzed | medium | yes | yes | [[#N1179\|View]] |
 | N1180 | [[03 Rotation Matrices\|08 Garden of Delights/03 Rotation Matrices]] | Analyzed | medium | yes | yes | [[#N1180\|View]] |
 | N1181 | [[09 Further Reading\|09 Further Reading]] | Analyzed | low | no | no | [[#N1181\|View]] |
@@ -477,6 +477,10 @@ Qualitative and directionally correct, but it never derives the precession rate,
 - [Graph] Add a 2D graph of $\mechanical\omega_P=\mechanical m\mechanical g\mechanical r/(\mechanical I\mechanical\omega)$ versus $\mechanical\omega\in[5,100]\,\unit{rad\,s^{-1}}$ for the example wheel, with the line $\mechanical\omega_P=\mechanical\omega$ shown to mark where the fast-spin approximation breaks down.
 - [Manim] Animate the top view: $\mechanical{\vec L}$ along the axle, $\mechanical{\vec\tau}$ perpendicular to it, a small $\Delta\mechanical{\vec L}=\mechanical{\vec\tau}\,\Delta t$ added head-to-tail each step, so the axle and $\mechanical{\vec L}$ sweep a horizontal circle while the torque turns with it; place it beside the non-spinning wheel that simply swings down.
 - [Links] Link the angular impulse-momentum theorem before Eq. (8.2) to note 5.7 (Eq. 5.39), the linear analogy before Eq. (8.1) to Eq. (5.33), and the centripetal-force statement to the uniform-circular-motion note.
+
+**Rewrite applied:** derived omega_P = tau/L = m g r/(I omega) as Eq. (8.3) with validity condition; bicycle-wheel example (omega_P ~ 0.74 rad/s, ratio 0.018); reworded the orbital-angular-momentum paragraph into a new section that states the L_z = 0 argument explicitly and quantifies the dip (~0.5 deg); linked Eq. 5.33, Eq. 5.39 (note 5.7) and 01.06 Circular Motion; momentum-analogy sentence; updated TLDR and physical-quantities table (m, g, I, r, phi, L_z)  
+**Skipped:** none  
+**New graphs:** 1 (Fig. 8.4 omega_P vs omega with omega_P = omega and omega_P = 0.1 omega lines) · **New animations:** 1 (Fig. 8.5 top view of L turning by head-to-tail dL = tau dt, beside the non-spinning wheel swinging down)
 
 ### N1179
 

@@ -3,17 +3,17 @@ title: "Matter waves, diffraction, and early quantum problems"
 ---
 
 > [!TLDR]
-> Use matter wavelengths, diffraction, uncertainty, and normalization in worked problems from the early quantum experiments.
+> Matter has a de Broglie wavelength $\signal{\lambda}=h/\mechanical{p}$, which electron and neutron diffraction confirm. Worked problems use this wavelength, wave packets, normalized probability densities, and the early photon experiments.
 
 ## Worked lecture material
 
 ##### The wave nature of matter
 
-The handwritten date reads 2015. If light behaves like particles, can particles behave like waves? The de Broglie wavelength is $\signal{\lambda}=h/\mechanical{p}$, where $\mechanical{p}$ is the momentum magnitude.
+If light behaves like particles, can particles behave like waves? The de Broglie wavelength is $\signal{\lambda}=h/\mechanical{p}$, where $\mechanical{p}$ is the momentum magnitude.
 
 ##### Davisson–Germer experiment
 
-The notes describe this as the first experimental evidence of electron waves. The atomic spacing is $\mechanical{D}$ and the Bragg plane spacing is $\mechanical{d}=\mechanical{D}\sin\alpha$.
+This experiment gave the first direct evidence of electron waves. The atomic spacing is $\mechanical{D}$ and the Bragg plane spacing is $\mechanical{d}=\mechanical{D}\sin\alpha$.
 
 ![[Kyle Kabasares - Modern Physics - Davisson–Germer geometry.png|**Fig. 5** An incident electron beam scatters from the crystal into an intense reflected beam. The drawing relates the plane spacing to the interatomic spacing.]]
 
@@ -42,15 +42,15 @@ $$
 \simeq\quantity{0.17}{nm}.
 $$
 
-The numerical substitution uses $hc\simeq\quantity{1240}{eV\,nm}$ and $\mechanical{m}_{\mathrm e}c^2\simeq\quantity{0.511\times10^6}{eV}$. The unit attached to 1240 in the handwriting appears to be $\unit{eV\,m}$, but the boxed result uses nanometers.
+The numerical substitution uses $hc\simeq\quantity{1240}{eV\,nm}$ and $\mechanical{m}_{\mathrm e}c^2\simeq\quantity{0.511\times10^6}{eV}$.
 
 ##### Interference of neutrons
 
-Gähler and Zeilinger performed interference experiments at low intensities with very cold neutrons of wavelength about $\quantity{1.85}{nm}$, which move at about $\quantity{200}{m/s}$. The notes give about $\quantity{2}{km/s}$, which is the typical speed of thermal neutrons. Photons, electrons, and neutrons can all produce interference patterns in a double-slit experiment.
+Gähler and Zeilinger performed interference experiments at low intensities with very cold neutrons of wavelength about $\quantity{1.85}{nm}$, which move at about $\quantity{200}{m/s}$. For comparison, thermal neutrons move at about $\quantity{2}{km/s}$. Photons, electrons, and neutrons can all produce interference patterns in a double-slit experiment.
 
 ##### Probability and its role
 
-Integrating probability density over a region gives probability, just as integrating mass density over a region gives mass. The wave function extends de Broglie's wave description of matter. The notes give a separated wave function $\Psi(\mathbf r,t)=\psi(\mathbf r)\chi(t)$ and distinguish the uppercase $\Psi$ from the lowercase $\psi$ and $\chi$.
+Integrating probability density over a region gives probability, just as integrating mass density over a region gives mass. The wave function extends de Broglie's wave description of matter. A separated wave function is $\Psi(\mathbf r,t)=\psi(\mathbf r)\chi(t)$ where the uppercase $\Psi$ is the full wave function and the lowercase $\psi$ and $\chi$ are its spatial and time factors.
 
 The product $\Psi^*\Psi$ is real. Integrate it over all space using the volume element $d\tau$ to get a probability of one for finding the particle somewhere.
 
@@ -91,9 +91,57 @@ $$
 \end{aligned}
 $$
 
-The phase velocity is $\signal{v}_{\mathrm{ph}}=\signal{\omega}/\signal{k}=\signal{\lambda}\signal{f}$ and may exceed $c$. The packet envelope travels at the group velocity, $\signal{v}_{\mathrm{gr}}=\Delta\signal{\omega}/\Delta\signal{k}$ for these two waves. The handwritten group-velocity line uses the average ratio, which gives the phase velocity of the carrier in the product above.
+The phase velocity is $\signal{v}_{\mathrm{ph}}=\signal{\omega}/\signal{k}=\signal{\lambda}\signal{f}$ and may exceed $c$. The packet envelope travels at the group velocity, $\signal{v}_{\mathrm{gr}}=\Delta\signal{\omega}/\Delta\signal{k}$ for these two waves. The average ratio $\signal{\omega}_{\mathrm{avg}}/\signal{k}_{\mathrm{avg}}$ is the phase velocity of the carrier, not the group velocity.
 
 ![[Kyle Kabasares - Modern Physics - Phase and group velocity.png|**Fig. 6** The oscillations within the packet propagate at the phase velocity, while the envelope propagates at the group velocity.]]
+
+In Fig. 6a, the two speeds differ because the wave speed $\signal{\omega}/\signal{k}$ depends on $\signal{k}$ (dispersion). With $\signal{k}_1=4$, $\signal{k}_2=4.6$, $\signal{\omega}_1=4$, and $\signal{\omega}_2=5.2$ (arbitrary units), the carrier moves at $\signal{v}_{\mathrm{ph}}=4.6/4.3\simeq1.07$ and the envelope at $\signal{v}_{\mathrm{gr}}=1.2/0.6=2$.
+
+```manim
+const { Axes, Dot, Text, Create, FadeIn, ValueTracker, linear } = manim;
+
+const k1 = 4, k2 = 4.6, w1 = 4, w2 = 5.2;
+const kA = (k1 + k2) / 2, wA = (w1 + w2) / 2, dk = k2 - k1, dw = w2 - w1;
+const vph = wA / kA, vgr = dw / dk, x0 = 1.5;
+
+const axes = new Axes({ xRange: [0, 20, 2], yRange: [-2.4, 2.4, 1], xLength: 12, yLength: 4.2, tips: false });
+axes.shift([0, -0.6, 0]);
+const env = (x, t) => 2 * Math.cos((dk / 2) * (x - x0) - (dw / 2) * t);
+const wave = (x, t) => env(x, t) * Math.cos(kA * (x - x0) - wA * t);
+
+const tr = new ValueTracker(0);
+const draw = (fn, color, width) => axes.plot((x) => fn(x, tr.getValue()), { color: color, strokeWidth: width });
+const envUp = draw((x, t) => env(x, t), "#9ca3af", 2);
+const envDown = draw((x, t) => -env(x, t), "#9ca3af", 2);
+const sum = draw(wave, "#38bdf8", 3);
+envUp.addUpdater((m) => m.become(draw((x, t) => env(x, t), "#9ca3af", 2)));
+envDown.addUpdater((m) => m.become(draw((x, t) => -env(x, t), "#9ca3af", 2)));
+sum.addUpdater((m) => m.become(draw(wave, "#38bdf8", 3)));
+
+const crest = new Dot({ point: axes.c2p(x0, wave(x0, 0)), color: "#facc15", radius: 0.12 });
+crest.addUpdater((m) => {
+    const x = x0 + vph * tr.getValue();
+    m.moveTo(axes.c2p(x, wave(x, tr.getValue())));
+});
+const peak = new Dot({ point: axes.c2p(x0, 2), color: "#f87171", radius: 0.12 });
+peak.addUpdater((m) => m.moveTo(axes.c2p(x0 + vgr * tr.getValue(), 2)));
+
+const l1 = new Text({ text: "carrier crest: v_ph ≈ 1.07", fontSize: 26, color: "#facc15" }).moveTo([-3.2, 3.3, 0]);
+const l2 = new Text({ text: "envelope peak: v_gr = 2", fontSize: 26, color: "#f87171" }).moveTo([3.2, 3.3, 0]);
+
+scene.add(axes);
+await scene.play(new Create(sum), new Create(envUp), new Create(envDown));
+await scene.play(new FadeIn(crest), new FadeIn(peak), new FadeIn(l1), new FadeIn(l2));
+await scene.play(tr.animateTo(8, { duration: 10, rateFunc: linear }));
+crest.clearUpdaters();
+peak.clearUpdaters();
+sum.clearUpdaters();
+envUp.clearUpdaters();
+envDown.clearUpdaters();
+await scene.wait(1.5);
+```
+
+**Fig. 6a** Sum of two cosine waves with dispersion. The yellow dot follows a point of constant carrier phase (a crest at $t=0$) at $\signal{v}_{\mathrm{ph}}$. When it enters the next envelope lobe, the envelope sign changes and the point appears as a trough. The red dot follows the peak of the envelope (gray) at $\signal{v}_{\mathrm{gr}}$. Both start together. The envelope moves almost twice as fast, so the crest falls back through the packet: new crests appear at the front and old crests vanish at the rear.
 
 A wave packet can be represented by a Fourier series of components,
 
@@ -101,11 +149,7 @@ $$
 \Psi(x,t)=\sum_i^\infty A_i\cos(\signal{k}_ix-\signal{\omega}_it).
 $$
 
-The midterm study list names Niels Bohr, Robert Millikan, Albert Einstein, Max Planck, Ernest Rutherford, Arthur Compton, and J. J. Thomson as key figures in the quantum revolution.
-
 ##### The wave nature of matter and the role of probability
-
-The notes remind students to print the crib sheet for the Friday midterm, which covers the lectures, photoelectric lab, and homework.
 
 The probability of an outcome $A$ is the limiting fraction of trials that produce it. For disjoint outcomes $A$ and $B$,
 
@@ -133,13 +177,13 @@ dP=\frac{dN}{N_{\mathrm{tot}}}
 \propto\lvert\text{amplitude}(x)\rvert^2\,dx.
 $$
 
-Thus the photon detection probability density is proportional to the squared magnitude of the light-wave amplitude. The notes use the same fixed one-second interval for all counts.
+Thus the photon detection probability density is proportional to the squared magnitude of the light-wave amplitude. All counts use the same fixed one-second interval.
 
 For a normalized wave function, the probability density is $P(x)=\lvert\Psi(x)\rvert^2$. Normalization fixes the overall proportionality constant, since $\int_{-\infty}^{\infty}P(x)\,dx=1$ when all positions are included.
 
 ![[Kyle Kabasares - Modern Physics - Wave function nodes.png|**Fig. 9** The sketched wave function has nodes at the circled positions, where the probability density is zero.]]
 
-The notes use the sinusoidal example $\Psi=A\sin(\signal{k}x-\signal{\omega}t+\delta)$, with $A$ an overall normalization constant when the domain permits normalization. A separable spatial wave function in three dimensions is $\Psi(\mathbf r)=X(x)Y(y)Z(z)$.
+A sinusoidal example is $\Psi=A\sin(\signal{k}x-\signal{\omega}t+\delta)$, with $A$ an overall normalization constant when the domain permits normalization. A separable spatial wave function in three dimensions is $\Psi(\mathbf r)=X(x)Y(y)Z(z)$.
 
 ##### Normalizing a wave function
 
@@ -164,7 +208,7 @@ A blackbody absorbs incident light. A cavity with a small hole approximates a bl
 
 ![[Kyle Kabasares - Modern Physics - Blackbody cavity.png|**Fig. 11** The sketch shows light entering through a small opening and reflecting inside the cavity.]]
 
-The Rayleigh–Jeans spectral radiance is $\energy{I}=2\signal{f}^2 k_{\mathrm B}\thermal{T}/c^2$. Its high-frequency rise is the **ultraviolet catastrophe**. The notes illustrate the contradiction by observing that this prediction would expose an eye looking into the cavity to arbitrarily intense high-frequency radiation. The measured spectrum falls at high frequencies. Color and temperature are related.
+The Rayleigh–Jeans spectral radiance is $\energy{I}=2\signal{f}^2 k_{\mathrm B}\thermal{T}/c^2$. Its high-frequency rise is the **ultraviolet catastrophe**. This prediction would expose an eye looking into the cavity to arbitrarily intense high-frequency radiation, which is not observed. The measured spectrum falls at high frequencies. Color and temperature are related.
 
 ![[Kyle Kabasares - Modern Physics - Ultraviolet catastrophe.png|**Fig. 12** The classical prediction continues upward as frequency increases, while the measured spectrum peaks and falls.]]
 
@@ -182,8 +226,6 @@ $$
 \signal{\lambda}=\frac h{\mechanical{p}}.
 $$
 
-The handwritten intermediate line inverts the wavelength relation.
-
 ##### Compton scattering
 
 ![[Kyle Kabasares - Modern Physics - Compton momentum components.png|**Fig. 13** An incident X-ray travels along $x$. The scattered photon makes angle $\theta$ above the incident direction and the recoil electron makes angle $\phi$ below it.]]
@@ -197,7 +239,7 @@ $$
 0=\frac{h}{\signal{\lambda}'}\sin\theta-\mechanical{p}_{\mathrm e}\sin\phi.
 $$
 
-The incident energy is $hc/\signal{\lambda}_0$. The notes write the outgoing energy above the electron rest energy as $hc/\signal{\lambda}'+\mechanical{p}_{\mathrm e}^2/(2\mechanical{m}_{\mathrm e})$, using the nonrelativistic recoil approximation. The boxed wavelength shift is the relativistic result,
+The incident energy is $hc/\signal{\lambda}_0$. The outgoing energy above the electron rest energy is approximately $hc/\signal{\lambda}'+\mechanical{p}_{\mathrm e}^2/(2\mechanical{m}_{\mathrm e})$, using the nonrelativistic recoil approximation. The exact wavelength shift comes from the relativistic electron energy,
 
 $$
 \Delta\signal{\lambda}=\signal{\lambda}'-\signal{\lambda}_0
@@ -208,9 +250,9 @@ The shift depends on the angle at which the photon emerges.
 
 Louis de Broglie extended wave–particle duality to matter. If light can act like a particle, a particle can act like a wave with wavelength $\signal{\lambda}=h/\mechanical{p}$.
 
-##### Blackbody radiation problems
+##### Radiation momentum: light absorbed by a mass
 
-Given $\mechanical{m}=\quantity{2\times10^{-3}}{kg}$, $\energy{P}=\quantity{100}{W}$, and $\mechanical{t}=\quantity{10^4}{s}$, the power is $\energy{P}=\energy{W}/\mechanical{t}=\energy{E}/\mechanical{t}$. Thus
+A lamp of power $\quantity{100}{W}$ shines for $\quantity{10^4}{s}$ on a $\quantity{2}{g}$ object that absorbs all the light. Light of energy $\energy{E}$ carries momentum $\energy{E}/c$, so the object gains this momentum. Given $\mechanical{m}=\quantity{2\times10^{-3}}{kg}$, $\energy{P}=\quantity{100}{W}$, and $\mechanical{t}=\quantity{10^4}{s}$, the power is $\energy{P}=\energy{W}/\mechanical{t}=\energy{E}/\mechanical{t}$. Thus
 
 $$
 \begin{aligned}
@@ -221,7 +263,7 @@ $$
 \end{aligned}
 $$
 
-The initial speed is zero. This version of the example rounds the momentum before computing the final speed. The handwritten momentum unit is inverted. The ratio $\energy{E}/c$ has units $\unit{J\,s/m}$.
+The initial speed is zero. The momentum is rounded before the final speed is computed. The ratio $\energy{E}/c$ has units $\unit{J\,s/m}=\unit{kg\,m/s}$.
 
 ##### Quantization of light
 
@@ -248,21 +290,54 @@ $$
 P(x)=\lvert\Psi(x)\rvert^2=\frac3{\mechanical{L}}\left(1-\frac{2x}{\mechanical{L}}+\frac{x^2}{\mechanical{L}^2}\right).
 $$
 
-The handwritten second line labels this expression $\Psi(x)$. It is the squared wave function from the previous example.
-
 ![[Kyle Kabasares - Modern Physics - Linear example probability density.png|**Fig. 14** The density starts at $3/\mechanical{L}$ and falls to zero at the right endpoint.]]
 
 ![[Kyle Kabasares - Modern Physics - Simulated position detections.png|**Fig. 15** The dot picture illustrates how experimental detections would cluster near $x=0$ and become sparse toward $x=\mechanical{L}$.]]
 
-The probability for an interval is $\int P(x)\,dx$. For a strip of width $\quantity{0.01}{nm}$ near $x_1=\quantity{0.05}{nm}$, approximate it by $P(x_1)\Delta x$. The handwritten answer is $0.0269=2.69\%$. The displayed inputs give about $0.0271$, depending on rounding or the point used within the strip. For the larger interval from $\quantity{0.50}{nm}$ to $\quantity{0.95}{nm}$, use
+The probability for an interval is $\int P(x)\,dx$. For a narrow strip, the density is almost constant, so the integral is approximately $P(x_1)\Delta x$. For a strip of width $\Delta x=\quantity{0.01}{nm}$ at $x_1=\quantity{0.05}{nm}$, with $\mechanical{L}=\quantity{1.0}{nm}$,
 
 $$
-\int_{\quantity{0.50}{nm}}^{\quantity{0.95}{nm}}P(x)\,dx.
+P(x_1)\,\Delta x=3(1-0.05)^2(0.01)\simeq0.027 .
 $$
+
+For a wide interval, the density changes, so integrate exactly. With $u=x/\mechanical{L}$, the density is $3(1-u)^2$ per unit $u$. For the interval from $\quantity{0.50}{nm}$ to $\quantity{0.95}{nm}$,
+
+$$
+\int_{0.50}^{0.95}3(1-u)^2\,du=\Bigl[-(1-u)^3\Bigr]_{0.50}^{0.95}=(0.50)^3-(0.05)^3\simeq0.125 .
+$$
+
+The wide interval covers 45 % of the length but holds only about 12.5 % of the probability. The narrow strip near $x=0$ covers 1 % of the length and holds about 2.7 %. The detections cluster near $x=0$, as Fig. 15 shows.
+
+```graph
+bounds: [-0.12, 3.45, 1.12, -0.42]
+height: 380
+width: 640
+axis: false
+drag: false
+showNavigation: false
+keepAspectRatio: false
+elements: [
+  {type: polygon, def: [[0.5, 0], [0.5, 0.75], [0.55, 0.6075], [0.6, 0.48], [0.65, 0.3675], [0.7, 0.27], [0.75, 0.1875], [0.8, 0.12], [0.85, 0.0675], [0.9, 0.03], [0.95, 0.0075], [0.95, 0]], att: {fillColor: '#1f4e8c', fillOpacity: 0.3, borders: {strokeWidth: 0}, vertices: {visible: false}, fixed: true}},
+  {type: polygon, def: [[0.045, 0], [0.045, 2.7368], [0.055, 2.6796], [0.055, 0]], att: {fillColor: '#b22222', fillOpacity: 0.7, borders: {strokeWidth: 0}, vertices: {visible: false}, fixed: true}},
+  {type: line, def: [[0, 0], [1.07, 0]], att: {straightFirst: false, straightLast: false, lastArrow: true, fixed: true, strokeColor: '#555555', strokeWidth: 1.2}},
+  {type: line, def: [[0, 0], [0, 3.35]], att: {straightFirst: false, straightLast: false, lastArrow: true, fixed: true, strokeColor: '#555555', strokeWidth: 1.2}},
+  {type: functiongraph, def: [f:3*(1-x)**2, 0, 1], att: {strokeColor: '#222222', strokeWidth: 2.5, fixed: true}},
+  {type: text, def: [0, -0.15, '0'], att: {fixed: true, fontSize: 14, anchorX: 'middle', anchorY: 'middle'}},
+  {type: text, def: [0.5, -0.15, '0.5'], att: {fixed: true, fontSize: 14, anchorX: 'middle', anchorY: 'middle'}},
+  {type: text, def: [0.95, -0.15, '0.95'], att: {fixed: true, fontSize: 14, anchorX: 'middle', anchorY: 'middle'}},
+  {type: text, def: [1.07, -0.32, 'x (nm)'], att: {fixed: true, fontSize: 15, anchorX: 'right', anchorY: 'middle'}},
+  {type: text, def: [-0.02, 3.0, '3'], att: {fixed: true, fontSize: 14, anchorX: 'right', anchorY: 'middle'}},
+  {type: text, def: [0.03, 3.3, 'P(x) (nm⁻¹)'], att: {fixed: true, fontSize: 15, anchorX: 'left', anchorY: 'middle'}},
+  {type: text, def: [0.08, 1.2, 'P = 0.027'], att: {fixed: true, fontSize: 15, anchorX: 'left', anchorY: 'middle', strokeColor: '#b22222'}},
+  {type: text, def: [0.62, 0.95, 'P ≈ 0.125'], att: {fixed: true, fontSize: 15, anchorX: 'left', anchorY: 'middle', strokeColor: '#1f4e8c'}}
+]
+```
+
+**Fig. 14a** Probability density $P(x)=(3/\mechanical{L})(1-x/\mechanical{L})^2$ for $\mechanical{L}=\quantity{1.0}{nm}$. The red strip at $x=\quantity{0.05}{nm}$ has width $\quantity{0.01}{nm}$ and probability $0.027$. The blue region from $\quantity{0.50}{nm}$ to $\quantity{0.95}{nm}$ is 45 times wider but has only about $0.125$.
 
 ##### Measurement and uncertainty
 
-Measurement disturbs a system. In the classical picture described here, the disturbance can in principle be reduced arbitrarily. It is deterministic and can be corrected for. The notes describe Heisenberg's contribution as identifying fundamental limits set by the quantum of action. In the measurement picture on this page, the disturbance has a lower limit and a statistical character that prevents predicting and correcting it event by event.
+Measurement disturbs a system. In the classical picture described here, the disturbance can in principle be reduced arbitrarily. It is deterministic and can be corrected for. Heisenberg identified fundamental limits set by the quantum of action. In quantum mechanics, the disturbance has a lower limit and a statistical character that prevents predicting and correcting it event by event.
 
 A two-wave superposition separates into an envelope and a carrier.
 
@@ -288,7 +363,7 @@ $$
 \signal{k}=\frac{2\pi}{\signal{\lambda}}=\frac{2\pi\mechanical{p}}h=\frac{\mechanical{p}}{\hbar},
 $$
 
-the Gaussian gives $\Delta\mechanical{p}\,\Delta x=\hbar/2$. The notes state the general position–momentum bound and the energy–time uncertainty relation as
+the Gaussian gives $\Delta\mechanical{p}\,\Delta x=\hbar/2$. The general position–momentum bound and the energy–time uncertainty relation are
 
 $$
 \Delta\mechanical{p}_x\,\Delta x\ge\frac{\hbar}{2},
@@ -298,7 +373,7 @@ $$
 
 ##### Uncertainty and causality
 
-Laplace wrote in 1812 of an all-seeing intelligence. The notes quote Heisenberg in 1927, “Through quantum mechanics, the invalidity of the law of causation is definitively established.”
+Laplace wrote in 1812 of an all-seeing intelligence. Heisenberg wrote in 1927, “Through quantum mechanics, the invalidity of the law of causation is definitively established.”
 
 ##### Rutherford scattering
 
@@ -321,7 +396,7 @@ The substitution uses $\electric{e}=\quantity{1.6\times10^{-19}}{C}$, $\epsilon_
 
 **Homework 3.3. Rutherford scattering**
 
-Use a gold foil of thickness $\quantity{2.0\times10^{-6}}{m}$ and incident alpha particles of kinetic energy $\quantity{7.0}{MeV}=\quantity{1.12\times10^{-12}}{J}$. The handwritten conversion includes an extra factor of $10^6$ next to MeV. The conversion result corresponds to $\quantity{7.0\times10^6}{eV}$.
+Use a gold foil of thickness $\quantity{2.0\times10^{-6}}{m}$ and incident alpha particles of kinetic energy $\quantity{7.0}{MeV}=\quantity{1.12\times10^{-12}}{J}$. Here $\quantity{7.0}{MeV}=\quantity{7.0\times10^6}{eV}$.
 
 As before, gold has number density $n=\mechanical{\rho}N_{\mathrm A}N_{\mathrm m}/M_{\mathrm g}=\quantity{5.90\times10^{28}}{m^{-3}}$, using $\quantity{19.3}{g/cm^3}$ and $\quantity{197}{g/mol}$. The fraction scattered through at least $90^\circ$ uses $\cot^2(45^\circ)=1$.
 
@@ -345,7 +420,11 @@ The assumption of quantized angular momentum leads to quantized orbital speed, r
 
 ##### Tipler 3.12. Wien's law
 
-Use $\signal{\lambda}_{\max}\thermal{T}=\quantity{2.898\times10^{-3}}{m\,K}$. At $\thermal{T}=\quantity{3}{K}$, $\signal{\lambda}_{\max}\simeq\quantity{9.66\times10^{-4}}{m}$. The recorded results for parts (b) and (c) are $\quantity{9.66\times10^{-6}}{m}$ and $\quantity{9.66\times10^{-8}}{m}$.
+Use $\signal{\lambda}_{\max}\thermal{T}=\quantity{2.898\times10^{-3}}{m\,K}$. Each factor of 100 in temperature divides the peak wavelength by 100.
+
+- (a) At $\thermal{T}=\quantity{3}{K}$ (the cosmic background), $\signal{\lambda}_{\max}\simeq\quantity{9.66\times10^{-4}}{m}$, in the microwave range.
+- (b) At $\thermal{T}=\quantity{300}{K}$ (room temperature), $\signal{\lambda}_{\max}\simeq\quantity{9.66\times10^{-6}}{m}$, in the infrared.
+- (c) At $\thermal{T}=\quantity{3\times10^4}{K}$, $\signal{\lambda}_{\max}\simeq\quantity{9.66\times10^{-8}}{m}$, in the ultraviolet.
 
 ##### Tipler 3.41. Compton wavelengths
 
@@ -452,3 +531,7 @@ Kyle Kabasares, *Modern Physics (Physics 10, UC Merced 2014)*.
 | $f$ | $1$ | Scattered fraction | Fraction of alpha particles scattered through at least the given angle. |
 | $\ell$ | $\unit{m}$ | Foil thickness | Thickness of the gold foil. |
 | $\mechanical{t}$ | $\unit{s}$ | Time | Duration of the light exposure in the momentum-transfer problem. |
+| $\signal{k}$, $\signal{k}_{\mathrm{avg}}$, $\Delta\signal{k}$ | $\unit{m^{-1}}$ | Wave number | Wave number of a component wave, their mean, and their difference. |
+| $\signal{\omega}$, $\signal{\omega}_{\mathrm{avg}}$, $\Delta\signal{\omega}$ | $\unit{s^{-1}}$ | Angular frequency | Angular frequency of a component wave, their mean, and their difference. |
+| $P(x)$ | $\unit{m^{-1}}$ | Probability density | Probability per unit length of finding the particle at $x$. |
+| $\mechanical{L}$ | $\unit{m}$ | Length | Length of the region where the linear example wave function is nonzero. |

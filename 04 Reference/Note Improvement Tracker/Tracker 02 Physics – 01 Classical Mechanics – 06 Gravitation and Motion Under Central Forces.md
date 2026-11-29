@@ -15,7 +15,7 @@ The review found 1 possible errors or notation conflicts. 1 of them are verified
 
 ## Tracking table
 
-Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
+Legend: **Status** is Rewritten when the suggestions were applied to the note. **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
 
 | ID | Note | Status | Priority | Graph | Manim | Suggestions |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -24,12 +24,12 @@ Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and *
 | N0917 | [[06.02 Law of Gravitation\|06.02 Law of Gravitation]] | Analyzed | medium | yes | no | [[#N0917\|View]] |
 | N0918 | [[06.03 Gravitational Field and Gravitational Potential\|06.03 Gravitational Field and Gravitational Potential]] | Analyzed | medium | yes | no | [[#N0918\|View]] |
 | N0919 | [[06.04 Central Forces and Conservation of Angular Momentum\|06.04 Central Forces and Conservation of Angular Momentum]] | Analyzed | medium | no | yes | [[#N0919\|View]] |
-| N0920 | [[06.05 Two-Body Problem\|06.05 Two-Body Problem]] | Analyzed | high | yes | yes | [[#N0920\|View]] |
-| N0921 | [[06.06 Keplerian Orbits\|06.06 Keplerian Orbits]] | Analyzed | high | yes | yes | [[#N0921\|View]] |
+| N0920 | [[06.05 Two-Body Problem\|06.05 Two-Body Problem]] | Rewritten | high | yes | yes | [[#N0920\|View]] |
+| N0921 | [[06.06 Keplerian Orbits\|06.06 Keplerian Orbits]] | Rewritten | high | yes | yes | [[#N0921\|View]] |
 | N0922 | [[06.07 Worked Examples of Orbits\|06.07 Worked Examples of Orbits]] | Analyzed | low | no | yes | [[#N0922\|View]] |
 | N0923 | [[06.08 Kepler's Three Laws\|06.08 Kepler's Three Laws]] | Analyzed | medium | yes | yes | [[#N0923\|View]] |
 | N0924 | [[06.09 Escape Velocity and Binding Energy\|06.09 Escape Velocity and Binding Energy]] | Analyzed | medium | yes | no | [[#N0924\|View]] |
-| N0925 | [[06.10 Virial Theorem\|06.10 Virial Theorem]] | Analyzed | high | yes | no | [[#N0925\|View]] |
+| N0925 | [[06.10 Virial Theorem\|06.10 Virial Theorem]] | Rewritten | high | yes | no | [[#N0925\|View]] |
 | N0926 | [[06.11 Orbital Maneuvers and Hohmann Transfer\|06.11 Orbital Maneuvers and Hohmann Transfer]] | Analyzed | medium | yes | yes | [[#N0926\|View]] |
 | N0927 | [[06.12 Coulomb Scattering\|06.12 Coulomb Scattering]] | Analyzed | medium | yes | yes | [[#N0927\|View]] |
 | N0928 | [[06.13 Tidal Forces\|06.13 Tidal Forces]] | Analyzed | medium | yes | no | [[#N0928\|View]] |
@@ -106,6 +106,10 @@ The key results are correct, but the note asserts the separation into CM and rel
 - [Graph] For $\energy{U}=-1/\mechanical{r}$ and $\mechanical{L}^2/\mechanical{\mu}=1$, plot the three curves $\energy{U}$, the barrier $1/(2\mechanical{r}^2)$ and their sum $\energy{U}_{\mathrm{eff}}$ for $\mechanical{r}\in[0.2,6]$ and values in $[-1.5,1.5]$, with horizontal lines at $\energy{E}=-0.3$ and $\energy{E}=+0.2$ marking the turning points.
 - [Manim] Animate two unequal masses (e.g. 3:1) orbiting their common CM on similar ellipses, then fade to the equivalent relative orbit of one body of mass $\mechanical{\mu}$ about a fixed centre, showing that the relative vector traces the same shape scaled by $\mechanical{M}/\mechanical{m}_2$.
 
+**Rewrite applied:** assumptions; explicit derivation (add and subtract the Newton equations with F21=-F12) and the inverse map r1=R+(m2/M)r, r2=R-(m1/M)r; limiting case m2>>m1 (mu -> m1, Sun-Earth 3e-6); energy form E=1/2 mu rdot^2+U_eff derived here, turning points from E=U_eff, allowed region; centrifugal-barrier interpretation; hydrogen reduced-mass size (0.05 %); TLDR and table updated  
+**Skipped:** none  
+**New graphs:** 1 (Fig. 6.1, U=-1/r, barrier 1/(2r^2) and U_eff with E=-0.3 (turning points 0.61, 2.72) and E=+0.2 (0.46); checked in the JSXGraph harness) · **New animations:** 1 (Fig. 6.2, 3:1 masses on similar ellipses about the CM with Kepler timing, then the equivalent relative orbit of mass mu scaled by M/m2=4; ran to completion in the manim-web 0.3.24 harness, about 16 s)
+
 ### N0921
 
 Note: [[06.06 Keplerian Orbits|06.06 Keplerian Orbits]]  
@@ -119,6 +123,10 @@ The note is mathematically correct and complete, but it skips the Binet substitu
 - [Graph] Plot $\mechanical{r}(\mechanical{\phi})=\mechanical{p}/(1+e\cos\mechanical{\phi})$ as Cartesian curves with $\mechanical{p}=1$ for $e=0,0.5,1,1.5$ (focus at the origin, window $x\in[-4,2]$, $y\in[-3,3]$), each labelled by $e$ and the sign of $\energy{E}$.
 - [Manim] Animate a continuous sweep of $e$ from 0 to 1.5 at fixed $\mechanical{p}$, morphing a circle into an ellipse, parabola and hyperbola, with a side panel showing the energy level rising through the $\energy{U}_{\mathrm{eff}}$ curve.
 - [Example] Add a numerical check of the mass correction: for the Earth–Moon system, $\mechanical{G}(\mechanical{M}+\mechanical{m})$ versus $\mechanical{G}\mechanical{M}$ differs by about 1.2%, which shows when the approximation in the boxed law matters.
+
+**Rewrite applied:** link to 06.05; effective-potential reading of the orbit types (circle at the minimum, two turning points for U_eff(r0)<E<0, one for E>=0); written-out Binet step (rdot, rddot, substitution, division); derivation of e from the periapsis energy, E=(alpha/2p)(e^2-1), with the circular check; section headings; Earth-Moon mass-correction example (m/M=0.012, G(M+m) 1.2 % larger, T 27.45 d vs 27.28 d vs measured 27.32 d); table updated (u, C, r_p, rddot)  
+**Skipped:** none  
+**New graphs:** 1 (Fig. 6.3, conics p=1 for e=0, 0.5, 1, 1.5 with focus at the origin, labelled with the sign of E; checked in the JSXGraph harness) · **New animations:** 1 (Fig. 6.4, e swept 0 -> 1.5 morphing circle -> ellipse -> parabola -> hyperbola with the energy level rising through U_eff and stage labels; ran to completion in the manim-web 0.3.24 harness, about 17 s; Text.become and VGroup.become did not update in the harness, so the block uses a fixed pool of Line segments and stage texts)
 
 ### N0922
 
@@ -170,6 +178,10 @@ The statements are correct, but the note gives the theorem without derivation or
 - [Graph] Plot $\energy{K}(t)$, $\energy{U}(t)$ and $\energy{E}$ over one period of an $e=0.5$ Kepler orbit in normalized units, with horizontal lines at $\langle\energy{K}\rangle$ and $\langle\energy{U}\rangle$ showing $\langle\energy{U}\rangle=-2\langle\energy{K}\rangle$.
 - [Example] Add a worked estimate: the circular-orbit check linked to \[\[06.09 Escape Velocity and Binding Energy\]\], or an order-of-magnitude galaxy-cluster mass $\mechanical{M}\sim\langle\mechanical{v}^2\rangle\mechanical{R}/\mechanical{G}$ with its caveats.
 - [Structure] Rename the callout "Analytical Mechanics" to something that matches its content (e.g. "Applications"), since it lists applications rather than an analytical-mechanics viewpoint.
+
+**Rewrite applied:** assumptions section (bounded motion, long-time average, power-law potential) and why averages are needed (2K=-U only where r=a on an ellipse); derivation with G_v=p.r; numerical check on an e=0.5 Kepler orbit (<K>=0.5, <U>=-1, verified numerically); worked estimates: circular orbit via 06.09 and an order-of-magnitude galaxy-cluster mass M ~ <v^2>R/G (~1.4e45 kg for illustrative values) with caveats; callout renamed "Applications"; table updated  
+**Skipped:** none  
+**New graphs:** 1 (Fig. 6.5, K(t), U(t), E over one period of an e=0.5 orbit with <K> and <U> lines; checked in the JSXGraph harness) · **New animations:** 0
 
 ### N0926
 

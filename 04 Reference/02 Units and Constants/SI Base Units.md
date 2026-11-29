@@ -1,3 +1,12 @@
+---
+title: "SI base units"
+---
+
+> [!TLDR]
+> Since 2019, the seven SI base units are defined by fixing the exact numerical values of seven defining constants. Each unit follows from one constant, and some also use units that were defined before.
+
+Each definition in the table reads the same way: the constant has a fixed value in SI units, so the unit is the quantity that makes this value come out exactly. For example, $c = 299\,792\,458\,\mathrm{m/s}$ is exact, so $1\,\mathrm{m}$ is the distance that light travels in $1/299\,792\,458\,\mathrm{s}$. The definitions build on each other: the metre uses the second, the kilogram uses the second and the metre, the ampere uses the second, and the kelvin and the candela use the kilogram, the metre, and the second (through $\mathrm{J}$ and $\mathrm{W}$). The mole uses no other unit.
+
 | SI-Unit | Dimension                 | Derivation                                                                                         |
 | ------- | ------------------------- | -------------------------------------------------------------------------------------------------- |
 | s       | Time                      | $1\,\mathrm{s} = \frac{9\,192\,631\,770}{\Delta\nu_{\mathrm{Cs}}}$                                 |

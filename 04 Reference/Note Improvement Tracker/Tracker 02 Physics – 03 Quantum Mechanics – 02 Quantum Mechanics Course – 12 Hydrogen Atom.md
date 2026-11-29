@@ -22,7 +22,7 @@ The review found 8 possible errors or notation conflicts. 8 of them are verified
 
 ## Tracking table
 
-Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
+Legend: **Status** is Rewritten when the suggestions were applied to the note. **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
 
 | ID | Note | Status | Priority | Graph | Manim | Suggestions |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -35,7 +35,7 @@ Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and *
 | N2123 | [[12.06 Spectrum and Emission\|12.06 Spectrum and Emission]] | Analyzed | low | no | no | [[#N2123\|View]] |
 | N2124 | [[12.07 Fine-Structure and Zeeman Corrections\|12.07 Fine-Structure and Zeeman Corrections]] | Analyzed | medium | yes | no | [[#N2124\|View]] |
 | N2125 | [[12.08 Hydrogen Atom Exercises\|12.08 Hydrogen Atom Exercises]] | Analyzed | low | no | no | [[#N2125\|View]] |
-| N2126 | [[Atomic spectra and wave mechanics review problems\|Atomic spectra and wave mechanics review problems]] | Analyzed | high | yes | no | [[#N2126\|View]] |
+| N2126 | [[Atomic spectra and wave mechanics review problems\|Atomic spectra and wave mechanics review problems]] | Rewritten | high | yes | no | [[#N2126\|View]] |
 | N2127 | [[Hydrogen, spin, and the structure of the periodic table\|Hydrogen, spin, and the structure of the periodic table]] | Analyzed | medium | no | no | [[#N2127\|View]] |
 | N2128 | [[Three-dimensional wells and hydrogen wavefunctions\|Three-dimensional wells and hydrogen wavefunctions]] | Analyzed | medium | yes | no | [[#N2128\|View]] |
 
@@ -154,6 +154,10 @@ A loosely ordered lecture-notebook transcription with useful worked problems, bu
 - [Correctness] Physical quantities table: the rows for decay constant $\lambda$, activity $R$, and mean lifetime $\tau$ are never used, $\lambda$ clashes with the de Broglie wavelength row, and $R$ is used in the note as the radial function; remove them and add the symbols the note uses ($k$, $\kappa$, $\eta$, $\vec L$, $L_z$, $m_\ell$, $j$, $m_j$, $\psi$).
 - [Structure] Remove the "handwritten"/"crossed-out" commentary (11.4(a) item 2, LS coupling review, 6-4(c), 6-6(a)) and group the content into wave-function sketching, hydrogen and angular momentum, Stern–Gerlach, and LS terms; also define $\alpha$ before writing $\eta=1/\alpha$ in the penetration-depth section, and state the sphere radius used in 10.6(a) (the quoted speed implies $r\approx5\times10^{-16}\,\mathrm m$).
 - [Graph] For "Angle of orbital angular momentum", plot the vector model for $\ell=2$: vectors of length $\sqrt6$ with $L_z/\hbar=-2,\ldots,2$ in the $(L_\perp,L_z)$ plane, with the angle $\theta_{\min}=35.3^\circ$ marked.
+
+**Rewrite applied:** grouped content into wave-function sketching, one-dimensional calculations, hydrogen and angular momentum, Stern–Gerlach, and atomic terms/selection rules; removed handwritten/crossed-out commentary (11.4(a) item 2, LS review, 6-4(c), 6-6(a), 6-23 sketch remark, carbon remark) and the "Dr. Physics A" label; defined the decay constant alpha before eta=1/alpha; stated the sphere radius in 10.6(a) (r=1.0e-15 m, which reproduces v=2.51e11 m/s≈837c; the review's 5e-16 m does not match the quoted speed); completed 6-6(a) (lambda=0.251 nm, <p>=0, |p|=2.64e-24 kg m/s, E=23.8 eV); fixed the LS J list (J=0..4); explained the carbon Pauli exclusions with a 15-state count; added the classical-limit remark and first-excited-state identification in 8.3; re-checked all numbers (E1=37.6 eV, 0.038 eV, 2.55 eV, 0.795 nm, 26.6°, 35.3°); replaced the copied table with one matching the note's quantities; renumbered image captions 42-57 in the new order.  
+**Skipped:** none  
+**New graphs:** 1 (Fig. 55: l=2 vector model, vectors of length sqrt6 with L_z/hbar=-2..2 and theta_min=35.3° marked) · **New animations:** 0
 
 ### N2127
 

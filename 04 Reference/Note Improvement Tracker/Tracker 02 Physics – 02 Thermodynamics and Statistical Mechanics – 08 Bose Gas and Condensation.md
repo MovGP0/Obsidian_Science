@@ -18,7 +18,7 @@ The review found 4 possible errors or notation conflicts. 4 of them are verified
 
 ## Tracking table
 
-Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
+Legend: **Status** is Rewritten when the suggestions were applied to the note. **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
 
 | ID | Note | Status | Priority | Graph | Manim | Suggestions |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -62,7 +62,7 @@ Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and *
 | N1492 | [[08.04 Accuracy of the Debye T³ Law\|99 Exercises/08.04 Accuracy of the Debye T³ Law]] | Analyzed | low | yes | no | [[#N1492\|View]] |
 | N1493 | [[08.05 Photon Gas in a One-Litre Cavity\|99 Exercises/08.05 Photon Gas in a One-Litre Cavity]] | Analyzed | low | no | no | [[#N1493\|View]] |
 | N1494 | [[08.06 Condensation in Two Dimensions\|99 Exercises/08.06 Condensation in Two Dimensions]] | Analyzed | low | yes | no | [[#N1494\|View]] |
-| N1495 | [[Bose condensation, photon gases, and phonons\|Bose condensation, photon gases, and phonons]] | Analyzed | high | yes | no | [[#N1495\|View]] |
+| N1495 | [[Bose condensation, photon gases, and phonons\|Bose condensation, photon gases, and phonons]] | Rewritten | high | yes | no | [[#N1495\|View]] |
 
 ## Suggestions
 
@@ -474,3 +474,7 @@ Transcribed lecture notes whose derivations are correct, but with a badly wrong 
 - [Simplify] The opening line about an ultrarelativistic Fermi gas, the sentence "The grand canonical factor associated with particle number is $e^{+\beta\mu N}$", and the finite-volume $|\mu|$ estimate at $T_c$ appear without derivation or connection; either derive them in one or two lines or remove them.
 - [Structure] The title promises phonons but the note contains only the heading "Photons and phonons" and no phonon material; either rename the note or add a short Debye section linking to \[\[08.05.02 Debye Model\]\] and the Einstein comparison.
 - [Graph] Replace or complement the scanned Fig. 12 with a native plot of $N_0/N=1-(T/T_c)^{3/2}$ and $N_{\mathrm{ex}}/N=(T/T_c)^{3/2}$ for $0\le T/T_c\le1.3$, and the chemical-potential sketch with $\beta\mu(T/T_c)$ computed from $g_{3/2}(z)=\zeta(3/2)(T_c/T)^{3/2}$ for $1\le T/T_c\le3$, showing the quadratic departure from zero.
+
+**Rewrite applied:** connected the opening ultrarelativistic line to the Fermi note and to the photon gas; removed the unmotivated "grand canonical factor" sentence; replaced the unexplained finite-volume |μ| formula with a level-spacing scaling argument (|μ| ~ ħ²/(2mV^(2/3))) and derived the quadratic departure of βμ above T_c from g_{3/2}(z); explained why μ ≤ 0 and why condensation starts (n λ³ = g ζ(3/2)); corrected the history in prose (London 1938, lambda point 2.17 K, Stefan 1879 and Boltzmann 1884) with the source clarification callout kept; added a short phonon/Debye section (μ = 0, three polarizations, Debye cutoff ω_D³ = 6π² n c_s³, T³ law with 12π⁴/5, Dulong–Petit limit, Einstein comparison) linked to \[\[08.05.02 Debye Model\]\] and \[\[08.05.05 Comparison with the Einstein Model\]\]; added links to \[\[08.02.01 ...\]\] and \[\[08.03.03 Specific Heat\]\]; C_V(T_c) ≈ 1.93 Nk_B; removed page/margin/notebook remarks; c now \signal{c}; updated TLDR and quantity table  
+**Skipped:** renaming the note (phonon content added instead, so the title now matches)  
+**New graphs:** 2 (Fig. 12a, N0/N and N_ex/N for 0 ≤ T/T_c ≤ 1.3; Fig. 13a, βμ from g_{3/2}(z) = ζ(3/2)(T_c/T)^{3/2} for 1 ≤ T/T_c ≤ 3 with the quadratic approximation; scanned Figs. 12 and 13 kept) · **New animations:** 0

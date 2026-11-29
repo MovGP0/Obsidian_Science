@@ -23,4 +23,4 @@ The continuous logistic equation $x'=r x(1-x)$ with $r>0$ gives monotone approac
 
 ## Sources
 
-Source material from Kyle Kabasares’s UC Merced notes. [[Markov models and population dynamics#Markov chains|Math 150]], [[Linearization, phase portraits, and nonlinear maps#Difference equations and the Fibonacci sequence|Math 150]].
+Source material from Kyle Kabasares’s UC Merced notes. [[Markov models and population dynamics#Markov chains|Math 150]], [[Linearization, phase portraits, and nonlinear maps#Difference equations|Math 150]].

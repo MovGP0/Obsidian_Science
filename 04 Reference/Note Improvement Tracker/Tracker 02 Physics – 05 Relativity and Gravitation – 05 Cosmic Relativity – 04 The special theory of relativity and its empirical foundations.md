@@ -22,7 +22,7 @@ The review found 8 possible errors or notation conflicts. 8 of them are verified
 
 ## Tracking table
 
-Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
+Legend: **Status** is Rewritten when the suggestions were applied to the note. **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
 
 | ID | Note | Status | Priority | Graph | Manim | Suggestions |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -31,7 +31,7 @@ Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and *
 | N3528 | [[04.01 Einstein's Motivations for a Theory of Relativity\|04.01 Einstein's Motivations for a Theory of Relativity]] | Analyzed | low | no | no | [[#N3528\|View]] |
 | N3529 | [[04.02 The Lorentz Transformations\|04.02 The Lorentz Transformations]] | Analyzed | medium | yes | yes | [[#N3529\|View]] |
 | N3530 | [[04.03 The Physical Results of the Special Theory of Relativity\|04.03 The Physical Results of the Special Theory of Relativity]] | Analyzed | medium | yes | no | [[#N3530\|View]] |
-| N3531 | [[04.03.01 The Doppler Effect in the STR\|04.03.01 The Doppler Effect in the STR]] | Analyzed | high | yes | yes | [[#N3531\|View]] |
+| N3531 | [[04.03.01 The Doppler Effect in the STR\|04.03.01 The Doppler Effect in the STR]] | Rewritten | high | yes | yes | [[#N3531\|View]] |
 | N3532 | [[04.03.02 The Unipolar Phenomena and the STR\|04.03.02 The Unipolar Phenomena and the STR]] | Analyzed | medium | no | no | [[#N3532\|View]] |
 | N3533 | [[04.03.03 Einstein's STR and Thermodynamics\|04.03.03 Einstein's STR and Thermodynamics]] | Analyzed | medium | yes | no | [[#N3533\|View]] |
 | N3534 | [[04.03.04 The Empirical Status of the Light Hypothesis\|04.03.04 The Empirical Status of the Light Hypothesis]] | Analyzed | medium | yes | no | [[#N3534\|View]] |
@@ -106,6 +106,10 @@ The note argues that Einstein's Doppler formula is contradicted by experiment, b
 - [Simplify] Unify the angle symbol: θ in Eqs. (4.17) and (4.19), φ in the text. Say in which frame each angle is measured.
 - [Graph] Plot $\signal{\nu}'/\signal{\nu}$ against the observer-frame angle (0–180°) from Eq. (4.17), and against the source-frame angle from Eq. (4.19), for β = 0.3. The two curves cross 1 at different angles, which shows why "transverse" is frame-dependent.
 - [Manim] Animate a source moving past a detector. Show the photon emitted at 90° in the source frame arriving tilted in the lab, and mark the received frequency in both descriptions.
+
+**Rewrite applied:** TLDR updated; angle symbols unified: theta_S (source rest frame) in Eqs. (4.17), (4.18), (4.21) and theta_O (observer rest frame) in Eqs. (4.19), (4.20), (4.22), with definitions; new subsection "One ray, two angles" with the aberration formula, proof that Eqs. (4.17) and (4.19) give the same frequency for the same ray, the two transverse cases, and a beta = 0.3 example (72.5 degrees, +4.8 % / -4.6 %, nu' = nu at 81.2 / 98.8 degrees); new callout "Standard view of the source's claims"; angle callout rewritten; table rows for theta_S, theta_O/theta', beta, gamma  
+**Skipped:** none  
+**New graphs:** 1 (Fig. 4.3a, nu'/nu vs ray angle for beta = 0.3 from Eq. 4.17 with the source-frame angle and Eq. 4.19 with the observer-frame angle; crossings of 1 at 81.2 and 98.8 degrees, gamma and 1/gamma marked at 90 degrees) · **New animations:** 1 (Fig. 4.3b, source moving at 0.6c past a lab detector; photon emitted at 90 degrees in the source frame arrives tilted with gamma nu; photon arriving at 90 degrees in the lab has nu/gamma)
 
 ### N3532
 

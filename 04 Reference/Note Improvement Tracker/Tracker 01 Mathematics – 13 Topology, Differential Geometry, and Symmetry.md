@@ -72,7 +72,7 @@ The review found 58 possible errors or notation conflicts. 58 of them are verifi
 
 ## Tracking table
 
-Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
+Legend: **Status** is Rewritten when the suggestions were applied to the note. **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
 
 | ID | Note | Status | Priority | Graph | Manim | Suggestions |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -81,7 +81,7 @@ Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and *
 | N0617 | [[27.03 Identifications\|01 Elementary Topology/27.03 Identifications]] | Analyzed | low | yes | yes | [[#N0617\|View]] |
 | N0618 | [[27.04 Loops and homotopies\|01 Elementary Topology/27.04 Loops and homotopies]] | Analyzed | low | no | yes | [[#N0618\|View]] |
 | N0619 | [[27.05 Winding numbers\|01 Elementary Topology/27.05 Winding numbers]] | Analyzed | medium | yes | yes | [[#N0619\|View]] |
-| N0620 | [[Box counting and random-walk distributions\|01 Elementary Topology/Box counting and random-walk distributions]] | Analyzed | high | yes | yes | [[#N0620\|View]] |
+| N0620 | [[Box counting and random-walk distributions\|01 Elementary Topology/Box counting and random-walk distributions]] | Rewritten | high | yes | yes | [[#N0620\|View]] |
 | N0621 | [[18.01 Dual spaces\|02 Tensor Algebra and Manifolds/18.01 Dual spaces]] | Analyzed | low | no | no | [[#N0621\|View]] |
 | N0622 | [[18.02 Tensor products\|02 Tensor Algebra and Manifolds/18.02 Tensor products]] | Analyzed | low | no | no | [[#N0622\|View]] |
 | N0623 | [[18.03 Tensor type\|02 Tensor Algebra and Manifolds/18.03 Tensor type]] | Analyzed | low | no | no | [[#N0623\|View]] |
@@ -212,24 +212,24 @@ Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and *
 | N0748 | [[24.08 Contractions\|04 Differential Forms and Moving Frames/24.08 Contractions]] | Analyzed | low | no | no | [[#N0748\|View]] |
 | N0749 | [[24.09 Frame changes\|04 Differential Forms and Moving Frames/24.09 Frame changes]] | Analyzed | low | no | yes | [[#N0749\|View]] |
 | N0750 | [[Differential forms - Overview\|04 Differential Forms and Moving Frames/Differential forms - Overview]] | Analyzed | low | no | no | [[#N0750\|View]] |
-| N0751 | [[Exterior Product\|04 Differential Forms and Moving Frames/Exterior Product]] | Analyzed | high | yes | no | [[#N0751\|View]] |
+| N0751 | [[Exterior Product\|04 Differential Forms and Moving Frames/Exterior Product]] | Rewritten | high | yes | no | [[#N0751\|View]] |
 | N0752 | [[Frames and Cartan equations - Overview\|04 Differential Forms and Moving Frames/Frames and Cartan equations - Overview]] | Analyzed | low | no | no | [[#N0752\|View]] |
 | N0753 | [[Algebra of Rotation\|05 Lie Groups, Quaternions, and Spinors/03 Spinors/01 Rotation/Algebra of Rotation]] | Analyzed | medium | no | no | [[#N0753\|View]] |
-| N0754 | [[Homotopology classes in the Axis-Angle Space\|05 Lie Groups, Quaternions, and Spinors/03 Spinors/01 Rotation/Homotopology classes in the Axis-Angle Space]] | Analyzed | high | yes | yes | [[#N0754\|View]] |
-| N0755 | [[Homotopology\|05 Lie Groups, Quaternions, and Spinors/03 Spinors/01 Rotation/Homotopology]] | Analyzed | high | yes | no | [[#N0755\|View]] |
-| N0756 | [[Rotation using Axis-Angle Vector\|05 Lie Groups, Quaternions, and Spinors/03 Spinors/01 Rotation/Rotation using Axis-Angle Vector]] | Analyzed | high | yes | yes | [[#N0756\|View]] |
+| N0754 | [[Homotopology classes in the Axis-Angle Space\|05 Lie Groups, Quaternions, and Spinors/03 Spinors/01 Rotation/Homotopology classes in the Axis-Angle Space]] | Rewritten | high | yes | yes | [[#N0754\|View]] |
+| N0755 | [[Homotopology\|05 Lie Groups, Quaternions, and Spinors/03 Spinors/01 Rotation/Homotopology]] | Rewritten | high | yes | no | [[#N0755\|View]] |
+| N0756 | [[Rotation using Axis-Angle Vector\|05 Lie Groups, Quaternions, and Spinors/03 Spinors/01 Rotation/Rotation using Axis-Angle Vector]] | Rewritten | high | yes | yes | [[#N0756\|View]] |
 | N0757 | [[Rotation using Complex Numbers\|05 Lie Groups, Quaternions, and Spinors/03 Spinors/01 Rotation/Rotation using Complex Numbers]] | Analyzed | medium | yes | no | [[#N0757\|View]] |
-| N0758 | [[Rotation using Matrices\|05 Lie Groups, Quaternions, and Spinors/03 Spinors/01 Rotation/Rotation using Matrices]] | Analyzed | high | no | yes | [[#N0758\|View]] |
-| N0759 | [[Rotation using Quaternions\|05 Lie Groups, Quaternions, and Spinors/03 Spinors/01 Rotation/Rotation using Quaternions]] | Analyzed | high | no | yes | [[#N0759\|View]] |
-| N0760 | [[Jones Vectors\|05 Lie Groups, Quaternions, and Spinors/03 Spinors/02 Examples from Physics/01 Polarization/Jones Vectors]] | Analyzed | high | no | yes | [[#N0760\|View]] |
-| N0761 | [[Pointcaré Sphere\|05 Lie Groups, Quaternions, and Spinors/03 Spinors/02 Examples from Physics/01 Polarization/Pointcaré Sphere]] | Analyzed | high | yes | yes | [[#N0761\|View]] |
-| N0762 | [[Waveplates\|05 Lie Groups, Quaternions, and Spinors/03 Spinors/02 Examples from Physics/01 Polarization/Waveplates]] | Analyzed | high | yes | yes | [[#N0762\|View]] |
-| N0763 | [[Dirac Equation\|05 Lie Groups, Quaternions, and Spinors/03 Spinors/02 Examples from Physics/Dirac Equation]] | Analyzed | high | no | no | [[#N0763\|View]] |
+| N0758 | [[Rotation using Matrices\|05 Lie Groups, Quaternions, and Spinors/03 Spinors/01 Rotation/Rotation using Matrices]] | Rewritten | high | no | yes | [[#N0758\|View]] |
+| N0759 | [[Rotation using Quaternions\|05 Lie Groups, Quaternions, and Spinors/03 Spinors/01 Rotation/Rotation using Quaternions]] | Rewritten | high | no | yes | [[#N0759\|View]] |
+| N0760 | [[Jones Vectors\|05 Lie Groups, Quaternions, and Spinors/03 Spinors/02 Examples from Physics/01 Polarization/Jones Vectors]] | Rewritten | high | no | yes | [[#N0760\|View]] |
+| N0761 | [[Pointcaré Sphere\|05 Lie Groups, Quaternions, and Spinors/03 Spinors/02 Examples from Physics/01 Polarization/Pointcaré Sphere]] | Rewritten | high | yes | yes | [[#N0761\|View]] |
+| N0762 | [[Waveplates\|05 Lie Groups, Quaternions, and Spinors/03 Spinors/02 Examples from Physics/01 Polarization/Waveplates]] | Rewritten | high | yes | yes | [[#N0762\|View]] |
+| N0763 | [[Dirac Equation\|05 Lie Groups, Quaternions, and Spinors/03 Spinors/02 Examples from Physics/Dirac Equation]] | Rewritten | high | no | no | [[#N0763\|View]] |
 | N0764 | [[Pauli Exclusion Principle\|05 Lie Groups, Quaternions, and Spinors/03 Spinors/02 Examples from Physics/Pauli Exclusion Principle]] | Analyzed | medium | no | no | [[#N0764\|View]] |
-| N0765 | [[Spin-Statistics-Theorem\|05 Lie Groups, Quaternions, and Spinors/03 Spinors/02 Examples from Physics/Spin-Statistics-Theorem]] | Analyzed | high | no | no | [[#N0765\|View]] |
-| N0766 | [[Spinors in Physics\|05 Lie Groups, Quaternions, and Spinors/03 Spinors/02 Examples from Physics/Spinors in Physics]] | Analyzed | high | no | no | [[#N0766\|View]] |
-| N0767 | [[Stern-Gerlach-Experiment\|05 Lie Groups, Quaternions, and Spinors/03 Spinors/02 Examples from Physics/Stern-Gerlach-Experiment]] | Analyzed | high | yes | yes | [[#N0767\|View]] |
-| N0768 | [[Vector Representation of Spinors in Physics\|05 Lie Groups, Quaternions, and Spinors/03 Spinors/02 Examples from Physics/Vector Representation of Spinors in Physics]] | Analyzed | high | no | no | [[#N0768\|View]] |
+| N0765 | [[Spin-Statistics-Theorem\|05 Lie Groups, Quaternions, and Spinors/03 Spinors/02 Examples from Physics/Spin-Statistics-Theorem]] | Rewritten | high | no | no | [[#N0765\|View]] |
+| N0766 | [[Spinors in Physics\|05 Lie Groups, Quaternions, and Spinors/03 Spinors/02 Examples from Physics/Spinors in Physics]] | Rewritten | high | no | no | [[#N0766\|View]] |
+| N0767 | [[Stern-Gerlach-Experiment\|05 Lie Groups, Quaternions, and Spinors/03 Spinors/02 Examples from Physics/Stern-Gerlach-Experiment]] | Rewritten | high | yes | yes | [[#N0767\|View]] |
+| N0768 | [[Vector Representation of Spinors in Physics\|05 Lie Groups, Quaternions, and Spinors/03 Spinors/02 Examples from Physics/Vector Representation of Spinors in Physics]] | Rewritten | high | no | no | [[#N0768\|View]] |
 | N0769 | [[Rotation\|05 Lie Groups, Quaternions, and Spinors/03 Spinors/Rotation]] | Analyzed | low | no | no | [[#N0769\|View]] |
 | N0770 | [[Spinors\|05 Lie Groups, Quaternions, and Spinors/03 Spinors/Spinors]] | Analyzed | medium | no | yes | [[#N0770\|View]] |
 | N0771 | [[25.04 Matrix groups\|05 Lie Groups, Quaternions, and Spinors/25.04 Matrix groups]] | Analyzed | low | yes | yes | [[#N0771\|View]] |
@@ -243,7 +243,7 @@ Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and *
 | N0779 | [[Octonions\|05 Lie Groups, Quaternions, and Spinors/Octonions]] | Analyzed | low | no | no | [[#N0779\|View]] |
 | N0780 | [[Quaternion algebra\|05 Lie Groups, Quaternions, and Spinors/Quaternion algebra]] | Analyzed | low | no | no | [[#N0780\|View]] |
 | N0781 | [[Quaternion interpolation and applications\|05 Lie Groups, Quaternions, and Spinors/Quaternion interpolation and applications]] | Analyzed | medium | yes | yes | [[#N0781\|View]] |
-| N0782 | [[Quaternions\|05 Lie Groups, Quaternions, and Spinors/Quaternions]] | Analyzed | high | no | no | [[#N0782\|View]] |
+| N0782 | [[Quaternions\|05 Lie Groups, Quaternions, and Spinors/Quaternions]] | Rewritten | high | no | no | [[#N0782\|View]] |
 | N0783 | [[Rotation conventions and quaternions\|05 Lie Groups, Quaternions, and Spinors/Rotation conventions and quaternions]] | Analyzed | low | no | yes | [[#N0783\|View]] |
 | N0784 | [[Sedenions\|05 Lie Groups, Quaternions, and Spinors/Sedenions]] | Analyzed | low | no | no | [[#N0784\|View]] |
 | N0785 | [[Trigintaduonions\|05 Lie Groups, Quaternions, and Spinors/Trigintaduonions]] | Analyzed | low | no | no | [[#N0785\|View]] |
@@ -263,12 +263,12 @@ Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and *
 | N0799 | [[27.10 Local and global potentials\|06 Bundles, Holonomy, and Gauge Connections/27.10 Local and global potentials]] | Analyzed | low | yes | no | [[#N0799\|View]] |
 | N0800 | [[Elementary topology and bundles - Overview\|06 Bundles, Holonomy, and Gauge Connections/Elementary topology and bundles - Overview]] | Analyzed | low | no | no | [[#N0800\|View]] |
 | N0801 | [[Gauge connections - Overview\|06 Bundles, Holonomy, and Gauge Connections/Gauge connections - Overview]] | Analyzed | low | no | no | [[#N0801\|View]] |
-| N0802 | [[Category Theory\|07 Category Theory/Category Theory]] | Analyzed | high | no | no | [[#N0802\|View]] |
+| N0802 | [[Category Theory\|07 Category Theory/Category Theory]] | Rewritten | high | no | no | [[#N0802\|View]] |
 | N0803 | [[Category of Categories\|07 Category Theory/Category of Categories]] | Analyzed | medium | no | no | [[#N0803\|View]] |
-| N0804 | [[Category\|07 Category Theory/Category]] | Analyzed | high | yes | no | [[#N0804\|View]] |
-| N0805 | [[Equivalence\|07 Category Theory/Equivalence]] | Analyzed | high | no | no | [[#N0805\|View]] |
-| N0806 | [[Functor\|07 Category Theory/Functor]] | Analyzed | high | no | no | [[#N0806\|View]] |
-| N0807 | [[Isomorphism\|07 Category Theory/Isomorphism]] | Analyzed | high | no | no | [[#N0807\|View]] |
+| N0804 | [[Category\|07 Category Theory/Category]] | Rewritten | high | yes | no | [[#N0804\|View]] |
+| N0805 | [[Equivalence\|07 Category Theory/Equivalence]] | Rewritten | high | no | no | [[#N0805\|View]] |
+| N0806 | [[Functor\|07 Category Theory/Functor]] | Rewritten | high | no | no | [[#N0806\|View]] |
+| N0807 | [[Isomorphism\|07 Category Theory/Isomorphism]] | Rewritten | high | no | no | [[#N0807\|View]] |
 
 ## Suggestions
 
@@ -341,6 +341,10 @@ A transcription of lecture pages on box counting, random walks, and maximum like
 - [Graph] Plot $\log N$ against $\log(1/L)$ for the Sierpiński table ($m=0,\ldots,6$) with the fitted line of slope $\log3/\log2\approx1.585$, plus reference lines of slope $1$ and $2$.
 - [Graph] Plot the standard normal density $p(x)$ and its CDF on $x\in[-4,4]$ with the shaded area $P(X\le x)$ at $x=1$, and on a second graph the Cauchy density $1/(\pi(1+x^2))$ against the normal density to show the heavy tails behind the infinite $E[X^2]$.
 - [Manim] Animate the convolution update starting from $C(x,0)=\delta(x)$: bars at $\pm\Delta x$ after one step, $\tfrac14,\tfrac12,\tfrac14$ after two, and the binomial histogram approaching a Gaussian after many steps, to connect the delta calculation with the heat-equation limit.
+
+**Rewrite applied:** overview list and link to \[\[Model error, random walks, and continuum limits\]\] at the top; "Box counting" subsection with the idea (curve/area/volume scaling) and why the log slope gives d; walker algorithm as numbered steps; interpretation of d≈1.58; plain explanation of why the two-point step is a sum of deltas and why the update is a convolution; limiting case Δx²/Δt=D fixed gives C_t=½D C_xx; binomial pattern after n steps; divergence reasons for the x^-2 mean and the Cauchy second moment; all handwriting remarks (uniform step, ditto marks, unlabelled 1.65, σ² in denominator, integral limits, δ(0) shorthand, blank traffic update) moved to one collapsed "Transcription remarks" callout; physical-quantities table corrected (Δx is step length and grid spacing, D description, added C, d, ℓ, X/Y, μ/σ in inches).  
+**Skipped:** [Structure] move to a modeling/probability folder not done (brief forbids renames/moves); proposed move: "01 Elementary Topology/" -> "09 Differential Equations and Dynamical Systems/04 Partial Differential Equations/" next to "Model error, random walks, and continuum limits" (filename unchanged), and add a backlink from that note (not in this batch). New figures use letter suffixes (28a, 30a, 36a, 36b) because the Fig. numbers continue across the Kabasares series notes (next note starts at Fig. 40).  
+**New graphs:** 3 (Fig. 28a Sierpiński log N vs log(1/L) with slopes 1, 1.585, 2; Fig. 30a normal density, shaded area, and CDF; Fig. 36b normal vs Cauchy densities with x²p(x) integrands) · **New animations:** 1 (Fig. 36a convolution from δ(x) to binomial bars approaching a Gaussian)
 
 ### N0621
 
@@ -1724,6 +1728,10 @@ A short legacy stub with incorrect index formulas, no TLDR, and an unquoted titl
 - [Structure] Add a quoted frontmatter title, a TLDR, and write the example with explicit basis bivectors $e_y\wedge e_z$ etc. instead of "$yz$"; link \[\[23.02 Wedge products\]\] and consider merging, since the alias "wedge product" duplicates that note.
 - [Graph] Add a 2D graph of two vectors $a,b$ with the shaded oriented parallelogram whose signed area is $a_xb_y-a_yb_x$, with an arrow showing the circulation sense.
 
+**Rewrite applied:** quoted title "Exterior product a∧b"; TLDR; definition of a bivector in plain words; antisymmetry properties; component formula with explicit sums (j<k form and ½ double-sum form) and explanation of the ½; 3D example with explicit basis bivectors e_y∧e_z, e_z∧e_x, e_x∧e_y; Hodge-dual mapping and ε_ijk with explicit sum; why the cross product exists only in 3D; numerical check; signed-area interpretation in 2D; links to \[\[23.02 Wedge products\]\] and \[\[Cross product\]\], normalization consistent with 23.02.  
+**Skipped:** merge with 23.02 Wedge products not done (structural decision for the owner; this note now links to it and matches its convention).  
+**New graphs:** 1 (Fig. 1 oriented parallelogram of a=(3,1), b=(1,2), signed area 5, circulation arrow) · **New animations:** 0
+
 ### N0752
 
 Note: [[Frames and Cartan equations - Overview|Frames and Cartan equations - Overview]]  
@@ -1758,6 +1766,10 @@ Captures the right idea (two loop classes in $SO(3)$) but the description of the
 - [Graph] Add a 2D graph of a disk of radius $\pi$ (a slice of the ball) showing a loop with one antipodal jump and a loop with two jumps, and the two-jump loop being deformed so its jump points meet and cancel.
 - [Manim] Animate the two antipodal jump points of a class-two loop sliding along the boundary until they coincide and the loop contracts to a point, while a class-one loop cannot do so; this is the core argument and is inherently a continuous deformation.
 
+**Rewrite applied:** frontmatter title "Homotopy classes in the axis–angle space" and TLDR; precise construction of the axis–angle ball (center = identity, θ≤π, antipodal identification, RP³); removed winding-number language (only jump parity is invariant, π1 = Z2); argument why two jumps cancel and one jump cannot be removed; classes relabelled: Class I = even/trivial/contractible, Class II = odd; worked example 360° (one jump, Class II) vs 720° (two jumps, Class I, belt trick); spinor sign and SU(2) path from I to −I; broken \[\[Vector|Vectors\]\] link replaced by \[\[Vectors - Overview|Vectors\]\]; links to axis-angle, matrices, quaternions notes.  
+**Skipped:** none  
+**New graphs:** 1 (Fig. 1 disk slice of radius π with a one-jump loop and a two-jump loop with the deformation arrows) · **New animations:** 1 (Fig. 2 jump points of the two-jump loop slide together, cancel, loop contracts; one-jump loop rotated, ends stay antipodal)
+
 ### N0755
 
 Note: [[Homotopology|Homotopology]]  
@@ -1770,6 +1782,10 @@ Informal definition note that contains a wrong statement about homotopy and gene
 - [Structure] Fix "cluing" (gluing), rename the note to "Homotopy", and add a quoted title and TLDR.
 - [Simplify] Replace "can shrink down to a point whenever they want" and the "CD-shape" explanation with: a cylinder surface deformation-retracts to a circle, so a loop around it cannot be contracted.
 - [Graph] Add a 2D graph of an annulus $1\le r\le2$ with three loops of winding numbers 0, 1, 2 around the hole, matching the table.
+
+**Rewrite applied:** frontmatter title "Homotopy" and TLDR (alias kept); "cluing" -> "gluing" and the condition "without leaving the space"; free vs based homotopy clarified and film reading of H; simple-connectedness redefined (connected, every loop contractible) with examples; "shrink whenever they want" and CD-shape replaced by the deformation retraction of the cylinder surface onto a circle; winding number restricted to π1=Z spaces, signed (counterclockwise positive), SO(3) parity cross-link; table rewritten for an annulus. Heading "Homotopic classes" kept so the existing anchor link still works.  
+**Skipped:** none  
+**New graphs:** 1 (Fig. 1 three annuli 1≤r≤2 with loops of winding number 0, 1, 2) · **New animations:** 0
 
 ### N0756
 
@@ -1784,6 +1800,10 @@ Short informal note with a misleading claim about representing 3D rotations, inc
 - [Example] Add the explicit relation to the rotation matrix via \[\[Rotation using Matrices\]\] (Rodrigues) and a numeric case, e.g. $\vec Θ=(\pi/2)\hat z$ maps $\hat x\to\hat y$.
 - [Graph] Add a 3D graph of a unit axis $\hat e$, a vector $v$, and its rotated image $Rv$ with the cone traced by the rotation.
 - [Manim] Animate $90°$ about $\hat x$ then $90°$ about $\hat y$ versus the reverse order applied to a box, to show non-commutativity and why axis-angle vectors cannot simply be added.
+
+**Rewrite applied:** frontmatter title and TLDR; precise Euler theorem (fixed axis); corrected the uniqueness claim (−θ about −ê, 2π periodicity, identity and half-turn exceptions); consistent angle symbol θ throughout; right-hand rule stated; Rodrigues vector formula with explanation and matrix form linked to \[\[Rotation using Matrices\]\]; worked example θ⃗=(π/2)ẑ with K, K², R and R x̂ = ŷ; section on non-additivity; angular velocity with semantic macro, linear velocity ω×r; physical-quantities table added.  
+**Skipped:** none  
+**New graphs:** 1 (Fig. 1 3D axis ê, vector v, rotated Rv, swept cone and arc) · **New animations:** 1 (Fig. 2 box turned 90° about x then y vs y then x, final R_yR_x ≠ R_xR_y)
 
 ### N0757
 
@@ -1810,6 +1830,10 @@ Long, loosely organized note with several group-theory and computational errors 
 - [Correctness] Product rule: if $R_{AB}$ maps column components from frame A to frame B, then $R_{AC}=R_{BC}R_{AB}$, not $R_{AB}R_{BC}$; either reverse the order or define $R_{AB}$ as the orientation of B relative to A (Modern Robotics convention). Also the set definitions "$O(n)={R∈ℝ^{n×n}∣R^TR=I}$" lose their braces when rendered; use escaped braces.
 - [Manim] Animate a 3D box rotated by $R=I+\sinθ\,K+(1-\cosθ)K^2$ as $θ$ goes from $0$ to $4\pi$ about a tilted axis, with the corresponding $SU(2)$ matrix shown reaching $-I$ at $2\pi$ and $I$ only at $4\pi$.
 
+**Rewrite applied:** title and TLDR; column interpretation of R_θ; broken \[\[Determinant\]\] links -> \[\[Determinant of a Matrix|determinant\]\]; K is the cross-product matrix of the unit axis (was called the axis-angle vector); shear factor condition corrected to k≠0 with reason; explicit SU(2) form U=cos(θ/2)I − i sin(θ/2) ê·σ with U(v·σ)U†=(Rv)·σ (checked numerically) and the 2π/4π behavior; SU(2) note reworded (path of rotations, not orientation); quaternion efficiency claim made concrete; closure written correctly with proof; associativity and length preservation justified; typos fixed; order of factors in the product rule explained.  
+**Skipped:** none  
+**New graphs:** 0 · **New animations:** 1 (Fig. 1 box turning about a tilted axis for θ 0..4π with cosθ=(trR−1)/2 and cos(θ/2)=½trU, R=I but U=−I at 2π)
+
 ### N0759
 
 Note: [[Rotation using Quaternions|Rotation using Quaternions]]  
@@ -1822,6 +1846,10 @@ A stub that gives the $SU(2)$–quaternion correspondence but never shows how a 
 - [Simplify] State that the displayed correspondence $q\mapsto U$ is a group isomorphism from unit quaternions to $SU(2)$, and that $q$ and $-q$ give the same rotation.
 - [Manim] Animate an object rotating about a fixed axis while $q(θ)$ travels a great circle on a stereographically projected $S^3$, reaching $-1$ at $θ=2\pi$ and $+1$ at $4\pi$.
 - [Structure] Add frontmatter with a quoted title and a TLDR.
+
+**Rewrite applied:** frontmatter title and TLDR; \[\[Quaternion\]\] -> \[\[Quaternions|quaternion\]\]; corrected the q->U matrix (the old matrix \[\[a+bi, −c+di],[c+di, a−bi\]\] is an anti-homomorphism, verified numerically) to U = aI − i(bσx+cσy+dσz), consistent with the SU(2) convention of Rotation using Matrices; stated it is a group isomorphism and how to check on i, j, k; rotation formula v'=q v q* with half-angle explanation; worked example 90° about z mapping i to j; double cover (q and −q, −1 at 2π, +1 at 4π).  
+**Skipped:** [Manim] stereographic projection of S³ simplified: the animation shows the great circle of q(θ) in the (1,k) plane instead, which carries the same −1/+1 content with robust 2D primitives.  
+**New graphs:** 0 · **New animations:** 1 (Fig. 1 object turning about z while q(θ) moves at half speed on a great circle, q=−1 at 2π, +1 at 4π)
 
 ### N0760
 
@@ -1837,6 +1865,10 @@ Valuable step-by-step build-up of Jones vectors, but it contains several physics
 - [Correctness] Symbol inconsistency: amplitudes appear as $A_x$, $Aʸ$ (Unicode superscript) and $A^x,A^y$, components as bold $\mathbf E^x$ and plain $E^x$; also fix the typos "$eit$", "$\mathbf{_x}$", "_x-direction", "non-traverse", and replace "density in time/space" by frequency $ω/2\pi$ and inverse wavelength $k/2\pi$.
 - [Manim] Animate the real field vector $(\cos t,\cos(t+φ_y))$ tracing a line, ellipse, and circle as $φ_y$ goes from $0$ to $\pi/2$ to $\pi$, together with the propagating helix along $z$; the "check" callout already computes these snapshots.
 
+**Rewrite applied:** added frontmatter title, TLDR, and physical-quantities table; semantic macros on all physical quantities; fixed typos and the broken e^{i(π)/(2)} notation; antidiagonal state now uses A_y = 1, φ_y = π instead of a negative amplitude; added intuition (only amplitude ratio and phase difference matter, why a quarter-cycle offset gives a circle); rewrote the handedness explanation (clockwise as seen by the receiver, left thumb rule = helicity) and the Conventions section (time convention and naming convention are two independent sign choices; optics texts name it from the receiver view); clarified the SU(2) remark (180° in space = 360° on the Poincaré sphere) and the Jones-matrix list; manim animation of the field vector and its path as φ_y goes 0 -> π/2 -> π  
+**Skipped:** the propagating helix along z in the animation (a projected 3D helix would clutter the 2D scene and push the run time past 20 s; the field-vector path carries the main idea)  
+**New graphs:** 0 · **New animations:** 1 (Fig. 1)
+
 ### N0761
 
 Note: [[Pointcaré Sphere|Pointcaré Sphere]]  
@@ -1850,6 +1882,10 @@ Good idea to connect Jones matrices to rotations of a sphere, but the name is mi
 - [Intuition] Explain the angle doubling (a physical rotation of linear polarization by $θ$ moves the point by $2θ$ on the sphere), and say in the final callout that $U(2)$ acts on the sphere through $SO(3)$ after dropping the global phase, rather than invoking $O(3)$ with reflections.
 - [Graph] Supplement the static SVG with a 3D graph of the unit sphere showing the six labeled points and the three great circles traced by $Q$, $Q'$, $Q''$.
 - [Manim] Animate a Jones vector under a waveplate with continuously increasing retardance while its Stokes point moves along a great circle.
+
+**Rewrite applied:** frontmatter title corrected to "Poincaré Sphere", TLDR, physical-quantities table; new sections on why the state space is a sphere and on the Stokes parameters S0..S3, with a table of the six states and the proof S1²+S2²+S3² = S0²; angle doubling and the half-angle parametrization (Bloch-sphere link); derivation and check of Q'' (H->A->V->D) and Stokes-based checks of the rotation axes of Q, Q', Q''; existing SVG kept and now has a caption (Fig. 1); final callout rewritten: U(2) acts through SU(2) -> SO(3) after the global phase is dropped (two-to-one, proper rotations only, no reflections), with J J† written in Pauli matrices; fixed broken √{2} LaTeX  
+**Skipped:** none  
+**New graphs:** 1 (Fig. 2, graph3d unit sphere with six labeled states and the three great circles of Q, Q', Q'') · **New animations:** 1 (Fig. 3, field ellipse and Stokes point on the great circle while the retardance grows 0 -> 2π)
 
 ### N0762
 
@@ -1865,6 +1901,10 @@ Concrete matrix calculations that mostly check out, but with a wrong angle conve
 - [Graph] Add a 2D graph of the real field ellipse $(\cos t,\cos(t+φ))$ for $φ=0,\pi/4,\pi/2,3\pi/4,\pi$ to illustrate "Elliptical Polarization".
 - [Manim] Animate the polarization ellipse as light passes through a birefringent plate with retardance growing from $0$ to $2\pi$, showing $D\to L\to A\to R\to D$.
 
+**Rewrite applied:** frontmatter title, TLDR, physical-quantities table; fast/slow axes and the retardance formula φ = 2πΔn d/λ0; sign-convention callout (diag(1,i) makes y the fast axis in the e^{i(ωt−kz)} convention); stated the rotation convention: G^{-1}QG = R(−45°)QR(45°) is the plate turned by −45° (checked with the eigenvectors Q'A = A, Q'D = iD), and R(θ)QR(−θ) for a plate turned by +θ (gives H -> R); physical reason for H -> L; limiting cases θ = 0, 45°, 90° for the arbitrary-angle formula; fixed typos ("ant", "G^T" vs G^{-1})  
+**Skipped:** none  
+**New graphs:** 1 (Fig. 1, real field paths for φ = 0, π/4, π/2, 3π/4, π with direction arrows) · **New animations:** 1 (Fig. 2, plate with growing retardance 0 -> 2π, output ellipse and state marker D -> L -> A -> R -> D)
+
 ### N0763
 
 Note: [[Dirac Equation|Dirac Equation]]  
@@ -1877,6 +1917,10 @@ A fragmentary note with a wrong momentum-operator sign, a wrong electron/positro
 - [Correctness] "Klein-Gordon let's derive the Lorentz Invariance without Spinors, so electrons are not neccessarily Fermions" is confused: Klein–Gordon is the spin-0 equation; Dirac's first-order equation needs $\{\gamma^μ,\gamma^ν\}=2\eta^{μν}$ and four-component spinors, which is why it describes spin-1/2 particles.
 - [Simplify] Add the derivation sketch $p^μp_μ-m^2c^2=(\gamma^μp_μ+mc)(\gamma^νp_ν-mc)$, which forces the Clifford relation, and complete or remove the dangling line "First order in Space-Time".
 - [Structure] Add frontmatter with a quoted title, a TLDR, and a symbol table ($\gamma^μ$, $\psi$, $m$, $c$, $\hbar$).
+
+**Rewrite applied:** frontmatter title, TLDR, physical-quantities table; derivation sketch in five steps (mass shell, operators with sign check of p_j = −p^j, Klein–Gordon equation, factorization (γp+mc)(γp−mc) that forces the Clifford relation, why 4x4 matrices, final equation); replaced the dangling "First order in Space-Time" with an explanation; renamed ψ_e/ψ_p to φ/χ and stated precisely when upper/lower components relate to electron/positron (rest frame, order v/c for slow electrons, no split for fast ones); the Spin-Statistics embed now embeds only its Statement section plus a link (the full embed would duplicate that note's TLDR and quantity table)  
+**Skipped:** none  
+**New graphs:** 0 · **New animations:** 0
 
 ### N0764
 
@@ -1898,6 +1942,10 @@ A one-sentence stub that states Fermi–Dirac antisymmetry rather than the spin-
 - [Correctness] The sentence describes the exchange property of fermions, not the theorem; the theorem states that in relativistic quantum field theory integer-spin particles obey Bose statistics (symmetric) and half-integer-spin particles obey Fermi statistics (antisymmetric), and the sign applies to exchange of identical particles only.
 - [Structure] Add frontmatter, a TLDR, the exchange rule $\psi(\ldots,x_j,\ldots,x_i,\ldots)=\pm\psi(\ldots,x_i,\ldots,x_j,\ldots)$, and a link to the $2\pi$ sign of spinors in \[\[Spinors\]\].
 
+**Rewrite applied:** frontmatter title "Spin–Statistics Theorem", TLDR, physical-quantities table; the theorem itself (integer spin -> bosons, half-integer -> fermions; assumptions and Pauli 1940); the exchange rule ψ(..,x_j,..,x_i,..) = ±ψ(..,x_i,..,x_j,..); Pauli exclusion as a consequence; link to the 2π sign of spinors in \[\[Spinors\]\], marked as an intuitive picture, not a proof  
+**Skipped:** none  
+**New graphs:** 0 · **New animations:** 0
+
 ### N0766
 
 Note: [[Spinors in Physics|Spinors in Physics]]  
@@ -1909,6 +1957,10 @@ A Standard Model classification list with an incomplete fermion list and an impr
 - [Correctness] "spin, is $\frac{n}{2}\hbar$, where $n$ is an integer" includes integer spins; $n$ must be odd. Also the spin quantum number $s$ gives magnitude $\sqrt{s(s+1)}\hbar$ while $s\hbar$ is the maximal projection; say which is meant in both sections.
 - [Simplify] Replace the nested "Bosons (Forces)/Fermions (Matter)" list by a small table (particle, spin, representation: scalar, vector, Weyl/Dirac spinor), noting that the Higgs is not a force carrier in the same sense as gauge bosons.
 - [Structure] Add a quoted title and TLDR; "Representation by an bispinor field" applies to Dirac fermions, so mention Weyl/Majorana descriptions for neutrinos.
+
+**Rewrite applied:** frontmatter title, TLDR, physical-quantities table; replaced the nested list with a table (particles, spin, type, field: Dirac spinor, Weyl/Majorana for neutrinos, vector, scalar); notes that the Higgs is not a gauge boson/force carrier in the same sense, that Dirac = two Weyl spinors, and that the graviton is not in the Standard Model; "bispinor field" now restricted to Dirac fermions with Weyl/Majorana for neutrinos; added 2π sign and link to Pauli Exclusion Principle  
+**Skipped:** none  
+**New graphs:** 0 · **New animations:** 0
 
 ### N0767
 
@@ -1923,6 +1975,10 @@ A few bullet points that never describe the experiment and misname the orthogona
 - [Graph] Add a 2D graph mapping physical spin directions at angle $θ$ to state vectors $(\cos(θ/2),\sin(θ/2))$, showing $\uparrow$ and $\downarrow$ at $90°$ in state space.
 - [Manim] Animate a beam splitting into two spots in an inhomogeneous magnet, then a second magnet rotated by $90°$ splitting each selected beam again.
 
+**Rewrite applied:** frontmatter title "Stern–Gerlach Experiment", TLDR, physical-quantities table; description of the experiment (inhomogeneous field, F_z = μ_z ∂B_z/∂z, classical continuum prediction vs. two spots, silver 5s electron, μ_z ≈ ∓μ_B); separated the Born rule from the orthogonality conclusion; half-angle state |θ> = cos(θ/2)|↑> + sin(θ/2)|↓> with |↑_x> = (|↑>+|↓>)/√2 and the 360° sign change; sequential z-x-z example with probabilities 1/2 and the return of |↓> (1/8 of the atoms per final spot), plus a prediction check without the middle magnet  
+**Skipped:** none  
+**New graphs:** 1 (Fig. 1, physical spin direction θ vs. state vector (cos θ/2, sin θ/2), ↑ and ↓ 90° apart in state space) · **New animations:** 1 (Fig. 2, z -> x -> z magnet sequence as a block diagram with end-view screens showing vertical and horizontal spot pairs and the return of spin-down)
+
 ### N0768
 
 Note: [[Vector Representation of Spinors in Physics|Vector Representation of Spinors in Physics]]  
@@ -1933,6 +1989,10 @@ A three-line note whose only equation and table both contain errors.
 - [Correctness] "$\bra{\phi} = \alpha \ket{\uparrow} + \beta \ket{\uparrow}$" should be the ket $\ket{\phi}=\alpha\ket{\uparrow}+\beta\ket{\downarrow}$ (bra on the left side and a repeated $\ket{\uparrow}$).
 - [Correctness] The table calls $\alpha,\beta$ probabilities; they are complex probability amplitudes, the probabilities are $|\alpha|^2$ and $|\beta|^2$, with $|\alpha|^2+|\beta|^2=1$.
 - [Example] Add a worked case, e.g. $\ket{\uparrow_x}=\tfrac1{\sqrt2}(1,1)^T$ giving $50\%$ up and $50\%$ down along $z$, and the bra $\bra\phi=(\alpha^*,\beta^*)$ for computing $\braket{\phi|\phi}$.
+
+**Rewrite applied:** added quoted title and TLDR; explained the basis (orthonormal up/down along z) and the basis vectors; added bra as conjugate-transpose row vector with the explicit <phi|phi> computation and Born-rule link; worked example |up_x> = (1,1)/sqrt2 giving 50 % / 50 % along z, plus |down_x> to show the relative sign; note on global versus relative phase; converted the variable table to the standard Physical quantities table (unit 1)  
+**Skipped:** none  
+**New graphs:** 0 · **New animations:** 0
 
 ### N0769
 
@@ -2093,6 +2153,10 @@ An early sketch with errors, no TLDR or prose, and content that conflicts with t
 - [Correctness] "They can be used to replace i, j, k in Quaternions" is wrong as stated: $\sigma_a^2=+I$, not $-I$. The correct substitution is $i\mapsto-i\sigma_1$, $j\mapsto-i\sigma_2$, $k\mapsto-i\sigma_3$, which satisfies $i^2=j^2=k^2=ijk=-1$.
 - [Correctness] "Properties of i, j, k" mixes cross products of basis vectors ($i\times i=0$) with quaternion products ($i^2=-1$) for the same letters; as quaternions $ii=-1$, $ij=k$, $ik=-j$. Use quaternion products throughout, or label the cross-product lines as the vector part of $uv$.
 - [Structure] Quote the title, add a TLDR, and turn this note into a short hub linking \[\[Quaternion algebra\]\], \[\[Rotation conventions and quaternions\]\], \[\[Quaternion interpolation and applications\]\] and \[\[Dual quaternions and rigid transformations\]\] instead of duplicating the multiplication table.
+
+**Rewrite applied:** quoted title, added TLDR; turned the note into a short hub: definition q=a+bi+cj+dk, Hamilton's rule with two short derivations, one compact line of the cyclic products instead of the 12 separate equations, memory aid, links to Quaternion algebra, Rotation conventions and quaternions, Quaternion interpolation and applications, Dual quaternions and rigid transformations; kept the Pauli-matrix section (compacted matrices, added the check (-i sigma1)(-i sigma2) = -i sigma3 and a link to Spinors)  
+**Skipped:** none  
+**New graphs:** 0 · **New animations:** 0
 
 ### N0783
 
@@ -2314,6 +2378,10 @@ A three-line stub without frontmatter or TLDR that describes category theory onl
 - [Simplify] Replace "used to transform a mathematical problem expressed in one way into another representation" with a precise description: category theory studies objects through the structure-preserving maps between them, and functors transport problems between areas.
 - [Example] Give one concrete translation: the fundamental-group functor $\pi_1$ turns "is there a retraction $D^2\to S^1$?" into "is there a factorization $\mathbb Z\to0\to\mathbb Z$ of the identity?", which is clearly impossible.
 
+**Rewrite applied:** added quoted title and TLDR; replaced the vague opening with a precise description (objects studied through structure-preserving maps, functors transport problems); listed the four example areas with their maps; worked example: pi_1 turns the no-retraction question D^2 -> S^1 into the impossible factorization Z -> 0 -> Z of the identity (link to 27.04 Loops and homotopies); hub list of Category, Functor, Isomorphism, Equivalence, Category of Categories; converted CRLF to LF  
+**Skipped:** none  
+**New graphs:** 0 · **New animations:** 0
+
 ### N0803
 
 Note: [[Category of Categories|Category of Categories]]  
@@ -2336,6 +2404,10 @@ An informal draft without frontmatter or TLDR that contains several definitional
 - [Graph] Add a small commutative diagram (triangle $A\to B\to C$ with $g\circ f$) as an image instead of only external links.
 - [Structure] Add a quoted title and TLDR, and fix the spelling ("A identity", "it's", "than").
 
+**Rewrite applied:** added quoted title and TLDR; first example (Set) before the parts; domain/codomain; replaced "might be one-way" with a precise statement and poset example; defined "commutes"; composition only when codomain = domain, "first f, then g", transitivity in a poset; identity per object, reflexivity in a poset; associativity quantified over composable morphisms; fixed spelling ("A identity", "than"); links to Functor and Category Theory; kept the external links  
+**Skipped:** none  
+**New graphs:** 1 (Fig. 1, commutative triangle A -> B -> C with g∘f, native graph block instead of an image; render-checked) · **New animations:** 0
+
 ### N0805
 
 Note: [[Equivalence|Equivalence]]  
@@ -2347,6 +2419,10 @@ A short draft without frontmatter whose definitions are garbled.
 - [Correctness] The natural-transformation paragraph omits the defining condition: $\nu:F\Rightarrow G$ is a family $\nu_X:F(X)\to G(X)$ with $G(f)\circ\nu_X=\nu_Y\circ F(f)$ for every $f:X\to Y$; it is a natural isomorphism when every $\nu_X$ is invertible, which is what $\nu^{-1}$ should express.
 - [Example] Add the standard example: finite-dimensional real vector spaces are equivalent to the category with objects $n\in\mathbb N$ and $m\times n$ matrices as morphisms, although the two categories are not isomorphic.
 - [Structure] Add a quoted title and TLDR.
+
+**Rewrite applied:** added quoted title and TLDR; motivation why isomorphism of categories is too strict; explained the naturality square; added the fully-faithful plus essentially-surjective test; standard example FinVect_R ≃ Mat_R (objects n, m×n matrices) with proof sketch and the argument why the categories are not isomorphic; added See also link to Category Theory  
+**Skipped:** none  
+**New graphs:** 0 · **New animations:** 0
 
 ### N0806
 
@@ -2360,6 +2436,10 @@ A brief draft without frontmatter whose opening sentence is wrong.
 - [Simplify] In "Free Group Functor", replace "by adding the required properties" with the construction (reduced words in $S\cup S^{-1}$ under concatenation) and mention that it is left adjoint to the forgetful functor $U$.
 - [Structure] Add a quoted title and TLDR, write $\mathbf{Grp}$ and $\mathbf{Set}$ consistently, and replace "Ie." with "For example".
 
+**Rewrite applied:** added quoted title and TLDR; precise functor rules (F(f): F(X) -> F(Y), F(id_X) = id_F(X), composition); commutative diagrams are preserved; forgetful functor U: Grp -> Set described exactly, "Ie." replaced by "For example"; free group as reduced words in S ∪ S^-1 under concatenation plus reduction, action on maps, examples F(∅), F({a}) ≅ Z, F({a,b}) noncommutative; left adjointness Hom(F(S),G) ≅ Hom(S,U(G)) with interpretation; bold Grp/Set used consistently; See also links  
+**Skipped:** none  
+**New graphs:** 0 · **New animations:** 0
+
 ### N0807
 
 Note: [[Isomorphism|Isomorphism]]  
@@ -2369,3 +2449,7 @@ A two-sentence draft without frontmatter whose definition is garbled.
 
 - [Correctness] The text calls the equations "$f\circ f^{-1}=I_B$ and $f^{-1}\circ f=I_A$" the isomorphisms; correctly, $f:A\to B$ is an isomorphism if some $g:B\to A$ satisfies $g\circ f=\mathrm{id}_A$ and $f\circ g=\mathrm{id}_B$, and then $g=f^{-1}$ is unique.
 - [Correctness] "isomorphisms between two sets" should be "between two objects" of a category; in $\mathbf{Set}$ isomorphisms are bijections, in $\mathbf{Grp}$ group isomorphisms, in $\mathbf{Top}$ homeomorphisms. Add these examples, a quoted title, and a TLDR.
+
+**Rewrite applied:** (no suggestions listed; definition already correct) added a one-line proof that the inverse is unique; note with the counterexample [0,2π) -> S^1 (continuous bijection that is not an isomorphism in Top); See also links  
+**Skipped:** none  
+**New graphs:** 0 · **New animations:** 0

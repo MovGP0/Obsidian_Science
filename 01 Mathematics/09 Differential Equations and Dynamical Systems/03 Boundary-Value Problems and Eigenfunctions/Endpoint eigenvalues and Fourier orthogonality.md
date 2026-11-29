@@ -3,50 +3,48 @@ title: "Endpoint eigenvalues and Fourier orthogonality"
 ---
 
 > [!TLDR]
-> Derive allowed eigenvalues from endpoint conditions and use orthogonality to project a function onto modes.
+> Conditions at two endpoints allow nonzero solutions of $y''+\lambda y=0$ only for special eigenvalues, such as $\lambda_n=(n\pi/L)^2$. The eigenfunctions are orthogonal, so the coefficients of a Fourier series follow from one integral each.
 
-## Worked lecture material
+An initial-value problem for a linear second-order equation always has exactly one solution. A boundary-value problem does not: it can have none, one, or infinitely many. This note uses that fact. For $y''+\lambda y=0$ with zero endpoint values, nonzero solutions exist only for special values of $\lambda$, the eigenvalues. Their eigenfunctions are orthogonal, like perpendicular vectors, and this makes them a convenient basis for expanding other functions in Fourier series.
 
-##### Review of initial-value and boundary-value problems
+## Initial-value and boundary-value problems
 
-For a second-order equation, initial conditions can specify $y(a)$ and $y'(a)$. Boundary conditions can specify $y(a)$ and $y(b)$ at different points, or combine values and derivatives at the two endpoints. The general schematic at the top uses one prime, but the conditions and examples are for second-order equations.
+For a second-order equation, initial conditions specify $y(a)$ and $y'(a)$ at one point. Boundary conditions specify conditions at two different points, for example $y(a)$ and $y(b)$, or a combination of values and derivatives at the two endpoints.
 
-For $y''+25y=\cos t$, compare the initial conditions $y(0)=1$, $y'(0)=5$ with the mixed boundary conditions $y(\pi/2)=1$, $y'(0)=5$. The characteristic equation $\lambda^2+25=0$ has roots $\pm5i$, giving
+**Example.** For $y''+25y=\cos t$, compare the initial conditions $y(0)=1$, $y'(0)=5$ with the mixed boundary conditions $y(\pi/2)=1$, $y'(0)=5$.
+
+The characteristic equation $\lambda^2+25=0$ has roots $\pm5i$, giving
 
 $$
 y_h=C_1\cos(5t)+C_2\sin(5t).
 $$
 
-A trial particular solution is $A\cos t+B\sin t$, with separate coefficients for the two terms. The imposed conditions give equations for $C_1$ and $C_2$.
-
-##### Review of systems
-
-The equations $x'=3x+y$ and $y'=7x-3y$ give
+For a particular solution, try $A\cos t+B\sin t$. Substitution gives $24A\cos t+24B\sin t=\cos t$, so $A=1/24$, $B=0$, and
 
 $$
-\mathbf{x}'=A\mathbf{x},\qquad
-A=\begin{bmatrix}3&1\\7&-3\end{bmatrix},\qquad
-\mathbf{x}(0)=\begin{bmatrix}x(0)\\y(0)\end{bmatrix}
-=\begin{bmatrix}3\\2\end{bmatrix}.
+y=C_1\cos(5t)+C_2\sin(5t)+\frac{\cos t}{24},\qquad
+y'=-5C_1\sin(5t)+5C_2\cos(5t)-\frac{\sin t}{24}.
 $$
 
-##### Chapter 11 and Section 11.4
+- **Initial conditions.** $y(0)=C_1+1/24=1$ gives $C_1=23/24$, and $y'(0)=5C_2=5$ gives $C_2=1$. The solution is unique.
+- **Boundary conditions.** At $t=\pi/2$, $\cos(5\pi/2)=0$, $\sin(5\pi/2)=1$, and $\cos(\pi/2)=0$, so $y(\pi/2)=C_2=1$. The condition $y'(0)=5C_2=5$ gives $C_2=1$ again. Both conditions fix only $C_2$, and $C_1$ stays arbitrary: there are infinitely many solutions.
 
-The Sturm–Liouville topic begins with eigenvalue and eigenfunction boundary-value problems. Compare these four equations, each with $y(0)=y(\pi/2)=0$:
+The two boundary conditions are not independent here, because the term $\cos(5t)$ and its derivative both vanish at the two chosen points. This degenerate situation is exactly what the eigenvalue problems below look for.
 
-1. $y''+9y=0$.
-2. $y''+4y=0$.
-3. $y''-y=0$.
-4. $y''=0$.
+## Eigenvalue problems
 
-Of the four problems with $y(0)=y(\pi/2)=0$, only the second has nontrivial solutions.
+### Four test equations
 
-1. For $y''+9y=0$, the endpoint conditions force both coefficients to vanish.
-2. For $y''+4y=0$, the solutions are $y(x)=C_2\sin(2x)$ with $C_2$ arbitrary.
-3. For $y''-y=0$, $y(0)=0$ gives $C_1+C_2=0$ for the coefficients of $e^x$ and $e^{-x}$. The condition at $\pi/2$ then forces both coefficients to vanish.
-4. For $y''=0$, the general solution $C_1x+C_2$ must vanish at both endpoints, so both constants are zero.
+Compare these four equations, each with $y(0)=y(\pi/2)=0$:
 
-##### Two-point eigenvalue problem
+1. $y''+9y=0$. The general solution is $C_1\cos(3x)+C_2\sin(3x)$. The condition at $0$ gives $C_1=0$, and $\sin(3\pi/2)=-1\ne0$ gives $C_2=0$.
+2. $y''+4y=0$. The condition at $0$ gives $C_1=0$, and $\sin(\pi)=0$ leaves $C_2$ free. The solutions are $y(x)=C_2\sin(2x)$ with $C_2$ arbitrary.
+3. $y''-y=0$. For $y=C_1e^x+C_2e^{-x}$, $y(0)=0$ gives $C_1+C_2=0$. The condition at $\pi/2$ then gives $C_1(e^{\pi/2}-e^{-\pi/2})=0$, so both coefficients vanish.
+4. $y''=0$. The general solution $C_1x+C_2$ must vanish at both endpoints, so both constants are zero.
+
+Only the second problem has nontrivial solutions. The sine $\sin(2x)$ "fits" the interval: it is zero at both ends.
+
+### Definition
 
 Consider
 
@@ -57,34 +55,41 @@ y(0)=y(L)=0.
 \end{cases} \tag{*}
 $$
 
-The zero function always solves this problem. The **eigenvalues** are the values of $\lambda$ for which a nonzero solution exists. A corresponding nonzero solution $y_\lambda$ is an **eigenfunction**. In the four examples above, $\lambda=4$ is the only eigenvalue among the values tested for $L=\pi/2$. One eigenfunction is $\sin(2x)$.
+The zero function always solves this problem. The **eigenvalues** are the values of $\lambda$ for which a nonzero solution exists. A corresponding nonzero solution $y_\lambda$ is an **eigenfunction**. Among the four values tested above for $L=\pi/2$, $\lambda=4$ is the only eigenvalue, with eigenfunction $\sin(2x)$.
 
-The matrix analogy is $A\mathbf{x}=\lambda\mathbf{x}$ with $\mathbf{x}\ne\mathbf{0}$ and $\det(A-\lambda I)=0$. For the differential equation, define $Dy=d^2y/dx^2$. Then $Dy+\lambda y=0$ becomes $Dy=-\lambda y$, with the endpoint conditions included in the domain of $D$.
+### Matrix analogy
 
-##### Eigenvalues for two zero endpoints
+For an $n\times n$ matrix $A$, the eigenvalue problem is $A\mathbf{x}=\lambda\mathbf{x}$ with $\mathbf{x}\ne\mathbf{0}$, and the eigenvalues solve $\det(A-\lambda I)=0$. For example, the system $x'=3x+y$, $y'=7x-3y$ with $\mathbf x(0)=(3,2)^{\mathsf T}$ has
 
-Find the real values of $\lambda$ for which $y''+\lambda y=0$, $y(0)=y(L)=0$, with $L>0$, has a nonzero solution.
+$$
+A=\begin{bmatrix}3&1\\7&-3\end{bmatrix},\qquad
+\det(A-\lambda I)=(3-\lambda)(-3-\lambda)-7=\lambda^2-16.
+$$
 
-##### Case 1. $\lambda=0$
+The eigenvalues are $\pm4$, with eigenvectors $(1,1)^{\mathsf T}$ for $\lambda=4$ and $(1,-7)^{\mathsf T}$ for $\lambda=-4$. Writing $(3,2)^{\mathsf T}=\frac{23}{8}(1,1)^{\mathsf T}+\frac18(1,-7)^{\mathsf T}$ gives
 
-The solution of $y''=0$ has the form $y=C_1x+C_2$. The condition at zero gives $C_2=0$, and the condition at $L$ gives $C_1L=0$. Thus $y=0$.
+$$
+\mathbf x(t)=\frac{23}{8}\begin{bmatrix}1\\1\end{bmatrix}e^{4t}+\frac18\begin{bmatrix}1\\-7\end{bmatrix}e^{-4t}.
+$$
 
-##### Case 2. $\lambda<0$
+For the differential equation, define the operator $Dy=d^2y/dx^2$ and include the endpoint conditions in its domain. Then $y''+\lambda y=0$ becomes $Dy=-\lambda y$. The eigenvalues are selected by the requirement that a nonzero solution satisfies the endpoint conditions. This plays the role of $\det(A-\lambda I)=0$.
 
-Write $\lambda=-\alpha^2$ with $\alpha>0$. For instance, $-4=-2^2$ and $-8=-(2\sqrt2)^2$. The characteristic roots of $y''-\alpha^2y=0$ are $\pm\alpha$, so $y=C_1e^{\alpha x}+C_2e^{-\alpha x}$. The boundary conditions give
+### Zero values at both endpoints
+
+Find the real values of $\lambda$ for which $y''+\lambda y=0$, $y(0)=y(L)=0$, with $L>0$, has a nonzero solution. The form of the general solution depends on the sign of $\lambda$, so there are three cases.
+
+**Case 1: $\lambda=0$.** The solution of $y''=0$ has the form $y=C_1x+C_2$. The condition at zero gives $C_2=0$, and the condition at $L$ gives $C_1L=0$. Thus $y=0$, and $0$ is not an eigenvalue.
+
+**Case 2: $\lambda<0$.** Write $\lambda=-\alpha^2$ with $\alpha>0$; for instance, $-8=-(2\sqrt2)^2$. The characteristic roots of $y''-\alpha^2y=0$ are $\pm\alpha$, so $y=C_1e^{\alpha x}+C_2e^{-\alpha x}$. The boundary conditions give
 
 $$
 C_1+C_2=0,\qquad
 C_1e^{\alpha L}+C_2e^{-\alpha L}=0.
 $$
 
-Because $e^{\alpha L}\ne e^{-\alpha L}$, both coefficients vanish.
+Substituting $C_2=-C_1$ gives $C_1(e^{\alpha L}-e^{-\alpha L})=0$. Because $e^{\alpha L}\ne e^{-\alpha L}$, both coefficients vanish. Exponentials cannot return to zero after they leave it.
 
-##### Case 3. $\lambda>0$
-
-Write $\lambda=\alpha^2$ with $\alpha>0$. For instance, $20=(2\sqrt5)^2$.
-
-For $\lambda=\alpha^2>0$, the characteristic roots are $\pm i\alpha$ and
+**Case 3: $\lambda>0$.** Write $\lambda=\alpha^2$ with $\alpha>0$. The characteristic roots are $\pm i\alpha$ and
 
 $$
 y(x)=C_1\cos(\alpha x)+C_2\sin(\alpha x).
@@ -97,81 +102,88 @@ $$
 y_n(x)=C_2\sin\left(\frac{n\pi x}{L}\right),\qquad n=1,2,\ldots,\quad C_2\ne0.
 $$
 
-The handwritten eigenvalue list includes $0$ and appears to use $\pm$ signs. The zero and negative cases on the preceding page give only the zero solution, so the list here uses the positive values from the sine condition.
+The $n$th eigenfunction fits exactly $n$ half-waves into the interval. This is the same mathematics as a vibrating string fixed at both ends, or a quantum particle in a box.
 
-![[Kyle Kabasares - Intermediate Ordinary Differential Equations - Zero endpoint eigenfunction.png|**Fig. 1** The first sine mode vanishes at both ends, as in the particle-in-a-box example noted in the margin.]]
+```graph
+bounds: [-0.1, 1.35, 1.12, -1.35]
+height: 300
+width: 560
+drag: false
+showNavigation: false
+keepAspectRatio: false
+defaultAxes:
+  x:
+    withLabel: false
+  y:
+    withLabel: false
+elements: [
+  {type: functiongraph, def: [f:sin(1*PI*x), 0, 1], att: {strokeColor: '#2455e6', strokeWidth: 3.5, fixed: true}},
+  {type: functiongraph, def: [f:sin(2*PI*x), 0, 1], att: {strokeColor: '#2a9d8f', strokeWidth: 2, fixed: true}},
+  {type: functiongraph, def: [f:sin(3*PI*x), 0, 1], att: {strokeColor: '#e9a03b', strokeWidth: 2, fixed: true}},
+  {type: text, def: [0.5, 1.12, 'n = 1'], att: {fixed: true, fontSize: 15, anchorX: 'middle', anchorY: 'bottom', strokeColor: '#2455e6'}},
+  {type: text, def: [0.75, -1.12, 'n = 2'], att: {fixed: true, fontSize: 15, anchorX: 'middle', anchorY: 'top', strokeColor: '#2a9d8f'}},
+  {type: text, def: [0.5, -1.12, 'n = 3'], att: {fixed: true, fontSize: 15, anchorX: 'middle', anchorY: 'top', strokeColor: '#e9a03b'}},
+  {type: text, def: [1.0, -0.08, 'L'], att: {fixed: true, fontSize: 16, anchorX: 'middle', anchorY: 'top'}},
+  {type: text, def: [1.1, -0.08, 'x'], att: {fixed: true, fontSize: 16, anchorX: 'middle', anchorY: 'top'}},
+  {type: point, def: [0, 0], att: {size: 3, fixed: true, withLabel: false, fillColor: '#222222', strokeColor: '#222222'}},
+  {type: point, def: [1, 0], att: {size: 3, fixed: true, withLabel: false, fillColor: '#222222', strokeColor: '#222222'}}
+]
+```
 
-For $L=\pi/2$, the eigenvalues are $(2n)^2$. Thus $\lambda=9$ gives only the zero solution, and $\lambda=4$ gives a multiple of $\sin(2x)$. For $y''+2016y=0$ with $y(0)=y(\pi)=0$, a nonzero solution would require $2016=n^2$ for some positive integer $n$. There is no such integer.
+**Fig. 1** The first three eigenfunctions $\sin(n\pi x/L)$ of $y''+\lambda y=0$, $y(0)=y(L)=0$, drawn for $L=1$. Each one vanishes at both ends; mode $n$ has $n-1$ zeros inside the interval.
 
-##### Eigenvalues of a differential operator
+For $L=\pi/2$, the eigenvalues are $(2n)^2$. Thus $\lambda=9$ gives only the zero solution, and $\lambda=4$ gives a multiple of $\sin(2x)$, as found above. For $y''+2016y=0$ with $y(0)=y(\pi)=0$, a nonzero solution would require $2016=n^2$ for some positive integer $n$. Since $44^2=1936$ and $45^2=2025$, there is no such integer.
 
-For an $n\times n$ matrix $A$, solve $\det(A-\lambda I)=0$ to find its eigenvalues. The boundary-value analogue uses the operator $Dy=y''$ with endpoint conditions on its domain. Then the equation reads $Dy=-\lambda y$, and the values of $\lambda$ are selected by requiring a nonzero solution satisfying the endpoint conditions.
+### Zero derivative at both endpoints
 
-##### Zero derivative at both endpoints
+Find the eigenvalues and eigenfunctions of $y''+\lambda y=0$ with $y'(0)=y'(L)=0$.
 
-Find eigenvalues and eigenfunctions of $y''+\lambda y=0$ with $y'(0)=y'(L)=0$. In the $\lambda=0$ case, the eigenfunctions are nonzero constants $y_\lambda(x)=C_2$. For $\lambda<0$, the boundary conditions force the zero solution. The handwritten case list ends there before turning to orthogonality.
+**Case 1: $\lambda=0$.** The general solution $y=C_1x+C_2$ has $y'=C_1$, so the conditions give $C_1=0$. The nonzero constants $y_0(x)=C_2$ are eigenfunctions. Thus $\lambda_0=0$ is an eigenvalue.
 
-The margin defines the Kronecker delta:
+**Case 2: $\lambda=-\alpha^2<0$.** For $y=C_1e^{\alpha x}+C_2e^{-\alpha x}$, $y'(0)=\alpha(C_1-C_2)=0$ gives $C_2=C_1$, and $y'(L)=\alpha C_1(e^{\alpha L}-e^{-\alpha L})=0$ gives $C_1=0$. Only the zero solution remains.
 
-$$
-\delta_{mn}=\begin{cases}
-1,&m=n,\\
-0,&m\ne n.
-\end{cases}
-$$
-
-##### Orthogonal functions
-
-For the earlier problem with $y(0)=y(L)=0$, let $L=\pi$. The eigenfunctions $\sin(n\pi x/L)$ become $\sin(nx)$ for $n=1,2,\ldots$. In particular, verify
-
-$$
-\langle\sin x,\sin(2x)\rangle
-=\int_0^\pi\sin x\sin(2x)\,dx=0.
-$$
-
-Two real-valued functions $f_1$ and $f_2$ are **orthogonal** on $[a,b]$ if
-
-$$
-\langle f_1,f_2\rangle=\int_a^b f_1(x)f_2(x)\,dx=0.
-$$
-
-For example, $f_1(x)=x$ and $f_2(x)=1$ on $[0,1]$ have inner product $\int_0^1 x\,dx=1/2$, so their inner product is nonzero.
-
-##### Eigenfunctions and vibrations
-
-Eigenvalues determine the natural frequencies of vibration, and eigenfunctions determine the shapes of the corresponding modes. The notes illustrate the amplitude of a forced vibration with
+**Case 3: $\lambda=\alpha^2>0$.** For $y=C_1\cos(\alpha x)+C_2\sin(\alpha x)$, $y'(0)=\alpha C_2=0$ gives $C_2=0$. Then $y'(L)=-\alpha C_1\sin(\alpha L)=0$ requires $\sin(\alpha L)=0$, so $\alpha=n\pi/L$:
 
 $$
-\mechanical{m}\ddot{\mechanical{x}}+
-\mechanical{c}\dot{\mechanical{x}}+
-\mechanical{k}\mechanical{x}
-=\mechanical{F}\cos(\signal{\omega}\signal{t}).
+\lambda_n=\left(\frac{n\pi}{L}\right)^2,\qquad
+y_n(x)=\cos\left(\frac{n\pi x}{L}\right),\qquad n=0,1,2,\ldots
 $$
 
-The sketch of the response writes $\mechanical{x}(\signal{t})=\signal{A}\cos(\signal{\omega}\signal{t})$ and highlights a large amplitude. In general, a damped steady response also has a phase shift relative to the driving force.
+The eigenvalues are the same as for zero values, but the eigenfunctions are cosines, and $n=0$ (the constant) is now included.
 
-##### Inner products and norms
+## Orthogonality
 
-For real functions on $[a,b]$, set $\langle f_1,f_2\rangle=\int_a^b f_1(x)f_2(x)\,dx$. Orthogonality means this inner product equals zero.
+### Inner product and norm
 
-For $y''+\lambda y=0$ with $y(0)=y(\pi)=0$, the eigenfunctions are $y_n(x)=\sin(nx)$. They provide an expansion of the form $y(x)=\sum_{n=1}^\infty c_n\sin(nx)$ for functions admitting such a sine series. For distinct positive integers $m,n$,
+For real functions on $[a,b]$, define the inner product
 
 $$
-\int_0^\pi\sin(mx)\sin(nx)\,dx=0.
+\langle f_1,f_2\rangle=\int_a^b f_1(x)f_2(x)\,dx.
 $$
 
-The distinction between $m$ and $n$ is implicit in the handwritten orthogonality calculation.
+Two real-valued functions $f_1$ and $f_2$ are **orthogonal** on $[a,b]$ if $\langle f_1,f_2\rangle=0$. This is the analogue of the dot product $\mathbf u\cdot\mathbf v=\sum u_iv_i$: the sum over components becomes an integral over $x$.
 
-Spaces of continuous functions are infinite dimensional, and the integral inner product can also be used on a space of square-integrable functions. The corresponding norm is
+For example, $f_1(x)=x$ and $f_2(x)=1$ on $[0,1]$ have inner product $\int_0^1 x\,dx=1/2$, so they are not orthogonal.
+
+For the eigenfunctions of the problem with $y(0)=y(L)=0$, let $L=\pi$. The eigenfunctions $\sin(n\pi x/L)$ become $\sin(nx)$ for $n=1,2,\ldots$. With $\sin a\sin b=\frac12[\cos(a-b)-\cos(a+b)]$, for distinct positive integers $m\ne n$,
+
+$$
+\int_0^\pi\sin(mx)\sin(nx)\,dx
+=\frac12\int_0^\pi\bigl[\cos((m-n)x)-\cos((m+n)x)\bigr]\,dx=0,
+$$
+
+because each cosine with a nonzero integer frequency integrates to zero over $[0,\pi]$. In particular, $\langle\sin x,\sin(2x)\rangle=\int_0^\pi\sin x\sin(2x)\,dx=0$.
+
+Spaces of continuous functions are infinite dimensional, and the integral inner product can also be used on the space of square-integrable functions. The corresponding norm is
 
 $$
 \|f\|=\sqrt{\langle f,f\rangle}
 =\sqrt{\int_a^b f(x)^2\,dx}.
 $$
 
-Compare it with the Euclidean norm of $\mathbf{u}=(1,2)$, which is $\|\mathbf{u}\|=\sqrt{1^2+2^2}$.
+Compare it with the Euclidean norm of $\mathbf{u}=(1,2)$, which is $\|\mathbf{u}\|=\sqrt{1^2+2^2}=\sqrt5$.
 
-##### Norm of a sine mode
+### Norms of sine and cosine modes
 
 For $f(x)=\sin(nx)$ on $[0,\pi]$, with $n$ a positive integer,
 
@@ -182,10 +194,6 @@ $$
 =\sqrt{\frac{\pi}{2}}.
 $$
 
-The handwritten integral is shown for $n=1$. The same endpoint calculation applies for each positive integer $n$.
-
-##### Norm of a cosine mode
-
 Let $y_n(x)=\cos(n\pi x/L)$ on $[-L,L]$. For $n\ge1$, put $\alpha=2n\pi/L$. The double-angle identity gives
 
 $$
@@ -194,13 +202,13 @@ $$
 &=\int_{-L}^L\cos^2\left(\frac{n\pi x}{L}\right)\,dx\\
 &=\frac12\int_{-L}^L(1+\cos(\alpha x))\,dx\\
 &=L+\frac{\sin(L\alpha)-\sin(-L\alpha)}{2\alpha}
-=L.
+=L,
 \end{aligned}
 $$
 
-Thus $\|y_n\|=\sqrt{L}$. The factor $1/2$ multiplies both terms in the double-angle identity. The sine contribution vanishes at the endpoints. If the constant mode $n=0$ is included, its norm is $\sqrt{2L}$.
+because $\sin(L\alpha)=\sin(2n\pi)=0$. Thus $\|y_n\|=\sqrt{L}$. The sine modes $\sin(n\pi x/L)$ on $[-L,L]$ have the same norm. The constant mode $n=0$ has norm $\sqrt{2L}$.
 
-##### Orthogonal sets of functions
+### Orthogonal sets
 
 A set of real-valued functions $\{\phi_0,\phi_1,\ldots\}$ is **orthogonal** on $[a,b]$ if
 
@@ -209,7 +217,18 @@ $$
 \qquad\text{for all }m\ne n.
 $$
 
-Example 4 asks to show that the constant, cosine, and sine modes
+With the Kronecker delta
+
+$$
+\delta_{mn}=\begin{cases}
+1,&m=n,\\
+0,&m\ne n,
+\end{cases}
+$$
+
+this reads $\langle\phi_m,\phi_n\rangle=\|\phi_n\|^2\delta_{mn}$.
+
+**Example 4.** The constant, cosine, and sine modes
 
 $$
 1,\qquad \cos\left(\frac{n\pi x}{L}\right),\qquad
@@ -228,31 +247,40 @@ $$
 \end{aligned}
 $$
 
-##### Fourier series, part I
+The first two follow because $C_n$ and $S_m$ integrate to zero over whole periods. The third follows because $S_mC_n$ is odd. The last two follow from the product-to-sum identities, as for $\sin(mx)\sin(nx)$ above.
 
-A Fourier series expands a function in constant, sine, and cosine modes. On an interval of length $2\pi$, the modes in the two sums are $\sin(nx)$ and $\cos(nx)$. The introductory shorthand omits $n$ from the arguments. The basic period identity is $\sin(x+2\pi)=\sin x$.
+### Coefficients of an orthogonal expansion
 
-##### Boundary conditions and trigonometric expansions
-
-For $y''+\lambda y=0$ on $[0,L]$, homogeneous conditions on the values, $y(0)=y(L)=0$, give sine modes $\sin(n\pi x/L)$ for $n\ge1$. Their associated expansion has the form
+Let $\{\phi_0,\phi_1,\phi_2,\ldots\}$ be nonzero orthogonal functions on $[a,b]$. If $f=\sum_{m=0}^\infty c_m\phi_m$ with convergence in the inner-product norm, take the inner product with $\phi_n$:
 
 $$
-\sum_{n=1}^\infty b_n\sin\left(\frac{n\pi x}{L}\right).
+\langle f,\phi_n\rangle
+=\sum_{m=0}^\infty c_m\langle\phi_m,\phi_n\rangle
+=c_n\|\phi_n\|^2.
 $$
 
-Homogeneous conditions on both derivatives, $y'(0)=y'(L)=0$, give cosine modes $\cos(n\pi x/L)$ for $n\ge1$, with a constant mode at $\lambda=0$. The positive modes give the sum
+Orthogonality removes every term except $m=n$. Thus
 
 $$
-\sum_{n=1}^\infty a_n\cos\left(\frac{n\pi x}{L}\right).
+c_n=\frac{\langle f,\phi_n\rangle}{\|\phi_n\|^2}
+=\frac{\int_a^b f(x)\phi_n(x)\,dx}{\|\phi_n\|^2}.
 $$
 
-The handwritten examples appear to use $\lambda x$ in the sine equation and $y(L)=0$ in the cosine boundary condition. The sine modes require $\lambda y$, and the cosine modes and the earlier zero-derivative example give $y'(L)=0$. [[#Zero derivative at both endpoints|the section on Zero derivative at both endpoints]] identifies the constant mode.
+This is the same as finding the components of a vector in an orthogonal basis: project onto each basis vector and divide by its squared length. No linear system has to be solved.
 
-With periodic conditions on $[-L,L]$, $y(-L)=y(L)$ and $y'(-L)=y'(L)$, the modes include $1$, $\cos(n\pi x/L)$, and $\sin(n\pi x/L)$. The notes call the series a general solution. A fixed $\lambda$ selects its own eigenspace, while the full series combines modes from different eigenvalues.
+## Fourier series
 
-##### Fourier series and periodicity
+### Which boundary conditions give which series
 
-The formal expansion of a function $f$ on $[-L,L]$ is
+For $y''+\lambda y=0$ on $[0,L]$:
+
+- Zero values, $y(0)=y(L)=0$, give the sine modes $\sin(n\pi x/L)$ for $n\ge1$ and the expansion $\sum_{n=1}^\infty b_n\sin(n\pi x/L)$.
+- Zero derivatives, $y'(0)=y'(L)=0$, give the cosine modes $\cos(n\pi x/L)$ for $n\ge1$ and the constant mode at $\lambda=0$, with the expansion $a_0/2+\sum_{n=1}^\infty a_n\cos(n\pi x/L)$.
+- Periodic conditions on $[-L,L]$, $y(-L)=y(L)$ and $y'(-L)=y'(L)$, give all of $1$, $\cos(n\pi x/L)$, and $\sin(n\pi x/L)$. For each $\lambda_n=(n\pi/L)^2$ with $n\ge1$, the eigenspace has dimension two (one cosine and one sine).
+
+### Expansion and periodicity
+
+The Fourier series of a function $f$ on $[-L,L]$ is
 
 $$
 f(x)\sim\frac{a_0}{2}
@@ -263,68 +291,47 @@ a_n\cos\left(\frac{n\pi x}{L}\right)
 \right].
 $$
 
-Here $a_0/2$ is the constant term. The next question is how to compute $a_n$ and $b_n$ from $f$.
+Here $a_0/2$ is the constant term. The symbol $\sim$ means "has the Fourier series"; when the series equals $f$ is the question of convergence below.
 
-A function is **periodic** with period $T>0$ if $f(x+T)=f(x)$ for all $x$. For example, $\sin(x+2\pi)=\sin x$ and $\cos(x+2\pi)=\cos x$.
-
-The trigonometric modes are orthogonal and linearly independent. Since $\sin(x+2\pi)=\sin x$,
+A function is **periodic** with period $T>0$ if $f(x+T)=f(x)$ for all $x$. For example, $\sin(x+2\pi)=\sin x$ and $\cos(x+2\pi)=\cos x$. Hence
 
 $$
 \sin\left(\frac{n\pi}{L}x\right)
 =\sin\left(\frac{n\pi}{L}\left(x+\frac{2L}{n}\right)\right).
 $$
 
-The fundamental period of the $n$th sine mode is $2L/n$. The next step is to determine $a_0$, $a_n$, and $b_n$.
+The fundamental period of the $n$th mode is $2L/n$, so every mode, and therefore the whole series, has period $2L$. Outside $[-L,L]$ the series repeats $f$: it represents the **periodic extension** of $f$.
 
-##### Mapping a general interval to a symmetric one
-
-A function defined on $[a,b]$ can be expressed in a coordinate $t$ on $[-L,L]$ using
+A function given on another interval $[a,b]$ can be expressed in a coordinate $t$ on $[-L,L]$ with
 
 $$
-t=-L+\frac{x-a}{b-a}\,2L.
+t=-L+\frac{x-a}{b-a}\,2L,
 $$
 
-This sends $x=a$ to $t=-L$ and $x=b$ to $t=L$.
+which sends $x=a$ to $t=-L$ and $x=b$ to $t=L$.
 
-##### Coefficients of an orthogonal expansion
+### Fourier coefficients
 
-Let $\{\phi_0,\phi_1,\phi_2,\ldots\}$ be nonzero orthogonal functions on $[a,b]$. If $f=\sum_{m=0}^\infty c_m\phi_m$ with convergence in the inner-product norm, then
-
-$$
-\langle f,\phi_n\rangle
-=\sum_{m=0}^\infty c_m\langle\phi_m,\phi_n\rangle
-=c_n\|\phi_n\|^2.
-$$
-
-Only the $m=n$ term contributes. Thus
-
-$$
-c_n=\frac{\langle f,\phi_n\rangle}{\|\phi_n\|^2}
-=\frac{\int_a^b f(x)\phi_n(x)\,dx}{\|\phi_n\|^2}.
-$$
-
-##### Fourier coefficients on $[-L,L]$
-
-The constant mode has squared norm $2L$, and each sine and cosine mode with $n\ge1$ has squared norm $L$. Applying the orthogonal coefficient formula gives
+"Fourier's trick" is the coefficient formula above: multiply by one mode and integrate, and orthogonality removes the other modes. The constant mode has squared norm $2L$, and each sine and cosine mode with $n\ge1$ has squared norm $L$. Hence
 
 $$
 \begin{aligned}
-a_n&=\frac{1}{L}\int_{-L}^L f(x)\cos\left(\frac{n\pi x}{L}\right)\,dx,\quad n\ge1,\\
-b_n&=\frac{1}{L}\int_{-L}^L f(x)\sin\left(\frac{n\pi x}{L}\right)\,dx,\quad n\ge1,\\
-\frac{a_0}{2}&=\frac{\langle f,1\rangle}{\|1\|^2}
-=\frac{1}{2L}\int_{-L}^L f(x)\,dx.
+a_0&=\frac1L\int_{-L}^L f(x)\,dx,\\
+a_n&=\frac1L\int_{-L}^L f(x)\cos\left(\frac{n\pi x}{L}\right)\,dx,\quad n\ge1,\\
+b_n&=\frac1L\int_{-L}^L f(x)\sin\left(\frac{n\pi x}{L}\right)\,dx,\quad n\ge1.
 \end{aligned}
 $$
 
-In particular, $a_0=L^{-1}\int_{-L}^L f(x)\,dx$. The sine integrand on the incomplete handwritten line follows from the same projection formula.
+The constant term is $a_0/2=\langle f,1\rangle/\|1\|^2=\frac{1}{2L}\int_{-L}^Lf(x)\,dx$, the mean value of $f$. Writing it as $a_0/2$ lets one formula cover $a_0$ and $a_n$.
 
-##### Fourier series of $f(x)=x$ on $[-1,1]$
+### Example: $f(x)=x$ on $[-1,1]$
 
-Here $L=1$. Since $x$ and $x\cos(n\pi x)$ are odd, $a_0=a_n=0$. The sine coefficient is
+Here $L=1$. Since $x$ and $x\cos(n\pi x)$ are odd, $a_0=a_n=0$. Integration by parts gives the sine coefficient:
 
 $$
 b_n=\int_{-1}^1 x\sin(n\pi x)\,dx
-=-\frac{2(-1)^n}{n\pi}.
+=2\left[-\frac{x\cos(n\pi x)}{n\pi}+\frac{\sin(n\pi x)}{(n\pi)^2}\right]_0^1
+=-\frac{2(-1)^n}{n\pi}=\frac{2(-1)^{n+1}}{n\pi}.
 $$
 
 The resulting series is
@@ -333,39 +340,51 @@ $$
 x=\sum_{n=1}^\infty\frac{2(-1)^{n+1}}{n\pi}\sin(n\pi x),\qquad -1<x<1.
 $$
 
-At the endpoints the periodic extension jumps from $1$ to $-1$, and the sine series takes the midpoint value $0$.
-
-##### Fourier series, Sections 11.2–11.3
-
-For $f$ defined on $[-L,L]$, write the Fourier series as
-
-$$
-\frac{a_0}{2}+\sum_{n=1}^\infty
-\left[
-a_n\cos\left(\frac{n\pi x}{L}\right)
-+b_n\sin\left(\frac{n\pi x}{L}\right)
-\right].
-$$
-
-“Fourier's trick” is to multiply by the relevant mode and integrate. Orthogonality removes the other modes. This yields
-
-$$
-\begin{aligned}
-a_0&=\frac1L\int_{-L}^L f(x)\,dx,\\
-a_n&=\frac1L\int_{-L}^L f(x)\cos\left(\frac{n\pi x}{L}\right)\,dx,\\
-b_n&=\frac1L\int_{-L}^L f(x)\sin\left(\frac{n\pi x}{L}\right)\,dx.
-\end{aligned}
-$$
-
-For $f(x)=x$ on $[-1,1]$, $a_0=a_n=0$ and $b_n=2(-1)^{n+1}/(n\pi)$. The first two terms of the approximation are
+The first two terms give the approximation
 
 $$
 x\approx\frac{2}{\pi}\sin(\pi x)-\frac{1}{\pi}\sin(2\pi x).
 $$
 
-The handwritten denominators still show $n\pi$ beside the substituted modes. Evaluating them at $n=1,2$ gives the denominators above.
+```graph
+bounds: [-3.4, 1.65, 3.4, -1.65]
+height: 380
+width: 700
+drag: false
+showNavigation: false
+keepAspectRatio: false
+defaultAxes:
+  x:
+    withLabel: false
+  y:
+    withLabel: false
+elements: [
+  {type: line, def: [[-3, -1], [-1, 1]], att: {straightFirst: false, straightLast: false, strokeColor: '#222222', strokeWidth: 2.5, fixed: true}},
+  {type: line, def: [[-1, -1], [1, 1]], att: {straightFirst: false, straightLast: false, strokeColor: '#222222', strokeWidth: 2.5, fixed: true}},
+  {type: line, def: [[1, -1], [3, 1]], att: {straightFirst: false, straightLast: false, strokeColor: '#222222', strokeWidth: 2.5, fixed: true}},
+  {type: functiongraph, def: [f:0.636620*sin(1*PI*x)-0.318310*sin(2*PI*x), -3, 3], att: {strokeColor: '#2a9d8f', strokeWidth: 2, fixed: true}},
+  {type: functiongraph, def: [f:0.636620*sin(1*PI*x)-0.318310*sin(2*PI*x)+0.212207*sin(3*PI*x)-0.159155*sin(4*PI*x)+0.127324*sin(5*PI*x)-0.106103*sin(6*PI*x)+0.090946*sin(7*PI*x)-0.079577*sin(8*PI*x)+0.070736*sin(9*PI*x)-0.063662*sin(10*PI*x), -3, 3], att: {strokeColor: '#d1495b', strokeWidth: 2, fixed: true}},
+  {type: point, def: [-3, 0], att: {size: 3.5, fixed: true, withLabel: false, fillColor: '#2455e6', strokeColor: '#2455e6'}},
+  {type: point, def: [-1, 0], att: {size: 3.5, fixed: true, withLabel: false, fillColor: '#2455e6', strokeColor: '#2455e6'}},
+  {type: point, def: [1, 0], att: {size: 3.5, fixed: true, withLabel: false, fillColor: '#2455e6', strokeColor: '#2455e6'}},
+  {type: point, def: [3, 0], att: {size: 3.5, fixed: true, withLabel: false, fillColor: '#2455e6', strokeColor: '#2455e6'}},
+  {type: point, def: [-3, -1], att: {size: 3, fixed: true, withLabel: false, fillColor: '#ffffff', strokeColor: '#222222'}},
+  {type: point, def: [-1, 1], att: {size: 3, fixed: true, withLabel: false, fillColor: '#ffffff', strokeColor: '#222222'}},
+  {type: point, def: [1, -1], att: {size: 3, fixed: true, withLabel: false, fillColor: '#ffffff', strokeColor: '#222222'}},
+  {type: point, def: [3, 1], att: {size: 3, fixed: true, withLabel: false, fillColor: '#ffffff', strokeColor: '#222222'}},
+  {type: text, def: [-3.3, 1.5, 'f(x) = x, periodic extension'], att: {fixed: true, fontSize: 15, anchorX: 'left', anchorY: 'middle', strokeColor: '#222222'}},
+  {type: text, def: [-3.3, 1.3, 'N = 2'], att: {fixed: true, fontSize: 15, anchorX: 'left', anchorY: 'middle', strokeColor: '#2a9d8f'}},
+  {type: text, def: [-2.6, 1.3, 'N = 10'], att: {fixed: true, fontSize: 15, anchorX: 'left', anchorY: 'middle', strokeColor: '#d1495b'}},
+  {type: text, def: [-1.6, 1.3, 'value 0 at the jumps'], att: {fixed: true, fontSize: 15, anchorX: 'left', anchorY: 'middle', strokeColor: '#2455e6'}},
+  {type: text, def: [3.3, -0.12, 'x'], att: {fixed: true, fontSize: 17, anchorX: 'middle', anchorY: 'top'}}
+]
+```
 
-##### Pointwise convergence
+**Fig. 2** The periodic extension of $f(x)=x$ from $(-1,1)$ (black sawtooth) and the Fourier partial sums with $N=2$ and $N=10$ terms. Inside $(-1,1)$ the partial sums approach $x$ as $N$ grows. At the jumps $x=\pm1,\pm3$ every partial sum equals $0$, the midpoint of the jump.
+
+At the endpoints the periodic extension jumps from $1$ to $-1$. Every term $\sin(n\pi x)$ vanishes at $x=\pm1$, so the series takes the midpoint value $0$ there and not the value $f(1)=1$.
+
+### Pointwise convergence
 
 The series converges at a point $x$ if the following limit exists as a finite number:
 
@@ -381,19 +400,8 @@ a_n\cos\left(\frac{n\pi x}{L}\right)
 \right].
 $$
 
+For a piecewise smooth $f$, the standard convergence theorem says that the limit is $f(x)$ wherever the periodic extension is continuous, and the average $\frac12\bigl[f(x^+)+f(x^-)\bigr]$ of the one-sided limits at a jump. The example $f(x)=x$ shows both cases. Further examples are in [[Fourier convergence and Sturm–Liouville examples]].
+
 ## Source
 
 Kyle Kabasares, *Intermediate Ordinary Differential Equations (Math 125, UC Merced 2016)*.
-
-## Physical quantities
-
-| Symbol | Unit | Quantity | Description |
-| --- | --- | --- | --- |
-| $\mechanical{m}$ | $\unit{kg}$ | Mass | Mass of the vibrating body. |
-| $\mechanical{x}$ | $\unit{m}$ | Displacement | Position relative to equilibrium in the forced oscillator. |
-| $\mechanical{c}$ | $\unit{N\,s\,m^{-1}}$ | Viscous damping coefficient | Proportionality between velocity and damping force. |
-| $\mechanical{k}$ | $\unit{N\,m^{-1}}$ | Spring constant | Proportionality between displacement and restoring force. |
-| $\mechanical{F}$ | $\unit{N}$ | Driving-force amplitude | Magnitude of the sinusoidal force coefficient. |
-| $\signal{\omega}$ | $\unit{rad\,s^{-1}}$ | Driving angular frequency | Rate of change of the driving phase. |
-| $\signal{t}$ | $\unit{s}$ | Time | Independent variable in the vibration model. |
-| $\signal{A}$ | $\unit{m}$ | Response amplitude | Displacement coefficient of the sinusoidal response. |

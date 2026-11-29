@@ -23,14 +23,14 @@ The review found 9 possible errors or notation conflicts. 9 of them are verified
 
 ## Tracking table
 
-Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
+Legend: **Status** is Rewritten when the suggestions were applied to the note. **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
 
 | ID | Note | Status | Priority | Graph | Manim | Suggestions |
 | --- | --- | --- | --- | --- | --- | --- |
-| N3252 | [[Nuclear and quantum statistics review calculations\|Nuclear and quantum statistics review calculations]] | Analyzed | high | yes | no | [[#N3252\|View]] |
+| N3252 | [[Nuclear and quantum statistics review calculations\|Nuclear and quantum statistics review calculations]] | Rewritten | high | yes | no | [[#N3252\|View]] |
 | N3253 | [[Nuclear binding and radioactive decay\|Nuclear binding and radioactive decay]] | Analyzed | low | yes | no | [[#N3253\|View]] |
 | N3254 | [[Nuclear mass, decay channels, and dating problems\|Nuclear mass, decay channels, and dating problems]] | Analyzed | medium | yes | no | [[#N3254\|View]] |
-| N3255 | [[Standard Model\|Standard Model]] | Analyzed | high | yes | yes | [[#N3255\|View]] |
+| N3255 | [[Standard Model\|Standard Model]] | Rewritten | high | yes | yes | [[#N3255\|View]] |
 
 ## Suggestions
 
@@ -46,6 +46,10 @@ A grab bag of correct worked numbers (angular-momentum angles, Be-8, carbon-nucl
 - [Example] Finish the open calculations: the hydrogen population ratio is $4e^{-404}\approx10^{-175}$ at 293 K, Homework 13.1 gives $\langle K\rangle=\mechanical{m}/\lambda=2k_BT$ (flux-weighted, larger than $\tfrac32k_BT$), and $\Pr(a_0\le r\le2a_0)\approx0.049$ for the 2p state.
 - [Structure] Split into topic sections (nuclear basics, angular momentum, statistics, wells, hydrogen) or move items to their topical notes; the title "Nuclear and quantum statistics" hides the angular-momentum and finite-well material, and Be-8 duplicates the other two nuclear notes.
 - [Graph] Plot $f_{\mathrm{BE}}$, $f_{\mathrm{MB}}$, $f_{\mathrm{FD}}$ versus $(E-\mu)/k_BT$ from $-3$ to 5 (with $B=1$) as a native graph to replace or accompany Fig. 70, and $P(r)=r^4e^{-r/a_0}/(24a_0^5)$ on $0\le r\le12a_0$ with the shaded interval $[a_0,2a_0]$.
+
+**Rewrite applied:** restructured into topic sections (Nuclear physics basics, Orbital angular momentum, Statistical physics, Potential wells and normalization, Hydrogen radial probability, Nuclear decay and binding), keeping the linked headings "Nuclear physics review" and "Maxwell–Boltzmann population example"; renumbered the existing images in reading order (old 69→68, 70→69, 68→70; 71 and 72 unchanged); finished the open calculations (4e^-404 ≈ 1.4×10⁻¹⁷⁵ with interpretation, ⟨K⟩ = m/κ = 2k_BT versus 3/2 k_BT, Pr(a₀ ≤ r ≤ 2a₀) = (65/e − 168/e²)/24 ≈ 0.049 with normalization check); added short physical explanations (angular-momentum cone, n ≥ 3 because ℓ ≤ n−1, B = e^(-μ/kT), β⁺ 2m_e term, F_C/F_G ≈ 1.2×10³⁶, range-mass argument, Dulong–Petit); removed letter reuse: speed-distribution coefficient λ → κ, Einstein frequency f → ν; added links to the two other nuclear notes for Be-8; updated the frontmatter title and TLDR to cover all topics; rebuilt/extended the physical-quantities table (μ, v, ν, κ, a, L, λ, ψ, r, ħ, c)  
+**Skipped:** moving items into their topical notes (needs edits outside this batch); kept Be-8 here and linked the duplicates instead; rename: Nuclear and quantum statistics review calculations -> Review calculations - nuclei, angular momentum, statistics, and wells (title already changed; filename kept because other notes link to it)  
+**New graphs:** 2 (Fig. 69a f_BE, f_MB, f_FD versus (E−μ)/kT on [−3, 5], accompanies the Fig. 69 scan; Fig. 71a 2p radial density on 0 ≤ r ≤ 12a₀ with shaded [a₀, 2a₀] area 0.049; both checked in the JSXGraph harness) · **New animations:** 0
 
 ### N3253
 
@@ -86,3 +90,7 @@ A useful overview of the SM Lagrangian, but it lacks frontmatter and TLDR, conta
 - [Structure] Add quoted frontmatter title, TLDR, semantic macros, a units column, and move the symbol table to a "Physical quantities" section at the end per the Obsidian skill; add the mixing relations $A_\mu=\sin\theta_WW^3_\mu+\cos\theta_WB_\mu$, $e=g\sin\theta_W$.
 - [Graph] 3D surface of $V(\phi)=\mu^2\lvert\phi\rvert^2+\lambda\lvert\phi\rvert^4$ over $(\mathrm{Re}\,\phi,\mathrm{Im}\,\phi)\in[-1.5,1.5]^2$ with $\mu^2=-1$, $\lambda=0.5$ (Mexican hat).
 - [Manim] Animate $\mu^2$ going from $+1$ to $-1$ so the bowl morphs into the hat and a ball rolls to the circle of minima at $\lvert\phi\rvert=v/\sqrt2$.
+
+**Rewrite applied:** added quoted frontmatter title and TLDR; moved the symbol table to a final "Physical quantities" section with units (natural units) and removed the broken pmatrix column vectors from the table; added an introduction (gauge principle, links to 3.5 and 11.9), equation tags (1)-(18), semantic macros (energy for L, μ², v, V; mechanical for masses; magnetic A_μ; electric e, Q); fixed Unicode ψ/γ/μ inside LaTeX; stated which D_μ terms act on which multiplets and an example of the B coupling; added Higgs-potential cases, unitary gauge, m_H = √(2λ)v (λ ≈ 0.13) and the 4 = 3 + 1 Goldstone count; added an electroweak mixing section (W^±, Z = cosθ W³ − sinθ B, A = sinθ W³ + cosθ B, tanθ_W = g'/g, Q = T₃ + Y, e = g sinθ_W = g' cosθ_W); explained φ̃ and why direct fermion masses are forbidden; added m_W = m_Z cosθ_W and a numerical check (80 and 91 GeV). Existing formulas were checked: no sign or factor errors remained in D_μ, v, m_W, m_Z, m_f  
+**Skipped:** the 3D surface is drawn over the disk |φ| ≤ 1.5 instead of the square [−1.5, 1.5]², because the square corners rise to V ≈ 5.6 and flatten the hat (stated in the caption)  
+**New graphs:** 1 (Fig. 1, graph3d Mexican hat μ² = −1, λ = 0.5 with the red circle of minima; checked in the JSXGraph harness) · **New animations:** 1 (Fig. 2, cross section morphs from bowl to hat as μ² goes +1 → −1, ball rolls to |φ| = v/√2 = 1; ran to completion in the manim-web 0.3.24 harness, about 14 s)

@@ -22,7 +22,7 @@ The review found 8 possible errors or notation conflicts. 8 of them are verified
 
 ## Tracking table
 
-Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
+Legend: **Status** is Rewritten when the suggestions were applied to the note. **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
 
 | ID | Note | Status | Priority | Graph | Manim | Suggestions |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -36,8 +36,8 @@ Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and *
 | N2009 | [[01.07 Stern–Gerlach Experiment\|01.07 Stern–Gerlach Experiment]] | Analyzed | medium | no | yes | [[#N2009\|View]] |
 | N2010 | [[01.08 Order-of-Magnitude Estimates with ℏ\|01.08 Order-of-Magnitude Estimates with ℏ]] | Analyzed | medium | yes | no | [[#N2010\|View]] |
 | N2011 | [[01.09 The Crisis of Classical Physics Exercises\|01.09 The Crisis of Classical Physics Exercises]] | Analyzed | low | no | no | [[#N2011\|View]] |
-| N2012 | [[Matter waves, diffraction, and early quantum problems\|Matter waves, diffraction, and early quantum problems]] | Analyzed | high | yes | yes | [[#N2012\|View]] |
-| N2013 | [[Quantization, light, and early atomic models\|Quantization, light, and early atomic models]] | Analyzed | high | yes | no | [[#N2013\|View]] |
+| N2012 | [[Matter waves, diffraction, and early quantum problems\|Matter waves, diffraction, and early quantum problems]] | Rewritten | high | yes | yes | [[#N2012\|View]] |
+| N2013 | [[Quantization, light, and early atomic models\|Quantization, light, and early atomic models]] | Rewritten | high | yes | no | [[#N2013\|View]] |
 
 ## Suggestions
 
@@ -169,6 +169,10 @@ Faithful transcription with correct worked numbers, but cluttered with handwriti
 - [Manim] Animate the two-wave sum $2A\cos(\tfrac{\Delta k}{2}x-\tfrac{\Delta\omega}{2}t)\cos(k_{\mathrm{avg}}x-\omega_{\mathrm{avg}}t)$ with a carrier crest marker moving at $v_{\mathrm{ph}}$ and an envelope marker at $v_{\mathrm{gr}}$.
 - [Structure] Remove the transcription commentary (handwritten dates, crib sheet, midterm list, "handwritten unit appears..."). Rename "Blackbody radiation problems" (it is a radiation-momentum problem). State the temperatures for Tipler 3.12 parts (b) and (c).
 
+**Rewrite applied:** finished the interval probability (0.125 for 0.50–0.95 nm compared with 0.027 for the strip near x = 0) with interpretation; removed transcription commentary (date, crib sheet, midterm list, handwritten unit and line remarks, "the notes" phrasing); renamed "Blackbody radiation problems" to "Radiation momentum: light absorbed by a mass" and stated the problem; stated temperatures for Tipler 3.12 (3 K, 300 K, 3×10⁴ K) with spectral ranges; added phase and group velocity explanation; updated TLDR and quantity table (k, ω, P(x), L)  
+**Skipped:** none  
+**New graphs:** 1 (Fig. 14a, P(x) with the shaded strip and wide interval) · **New animations:** 1 (Fig. 6a, dispersive two-wave sum with a carrier-phase marker at v_ph and an envelope-peak marker at v_gr)
+
 ### N2013
 
 Note: [[Quantization, light, and early atomic models|Quantization, light, and early atomic models]]  
@@ -182,3 +186,7 @@ Broad lecture transcription with mostly correct derivations, but it has a wrong 
 - [Correctness] "Rutherford scattering example 2" never states the angle. The boxed $N/N_i=3.2\times10^{-7}\,\mathrm{mm^{-2}}$ corresponds to $\theta=45^\circ$. With the $90^\circ$ of example 1, the inputs give $2.7\times10^{-8}\,\mathrm{mm^{-2}}$. State $\theta=45^\circ$.
 - [Structure] Remove the off-topic marginalia (Predator, Spinal Tap, Ohm's law slope, lab report filename, Igor/MATLAB policy, "date reads 2018") and place the Rutherford substitution directly after example 1 instead of after the Balmer section.
 - [Graph] Plot the Rutherford cumulative fraction $f(\theta)=f(90^\circ)\cot^2(\theta/2)$ and $N(\theta)\propto1/\sin^4(\theta/2)$ on a log scale for $\theta=10^\circ$–$180^\circ$ (7.7 MeV alphas on 1 µm gold), showing the strong forward peaking.
+
+**Rewrite applied:** removed off-topic marginalia (Predator, Spinal Tap, Ohm's-law slope, lab report filename, Igor/MATLAB policy, 2018 date, Big Bang, handwriting remarks) and "the notes" phrasing; moved the Rutherford example 1 substitution directly after example 1 and stated the result (f ≈ 4.0×10⁻⁵); added a sentence on the angular dependence; updated TLDR and quantity table (f, N(θ), n, t, K)  
+**Skipped:** none  
+**New graphs:** 1 (Fig. 4a, log-scale f(θ) = f(90°)cot²(θ/2) and N(θ)/N(90°) for 7.7 MeV alphas on 1 µm gold, 10°–180°) · **New animations:** 0

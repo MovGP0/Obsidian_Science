@@ -20,7 +20,7 @@ The review found 6 possible errors or notation conflicts. 6 of them are verified
 
 ## Tracking table
 
-Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
+Legend: **Status** is Rewritten when the suggestions were applied to the note. **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
 
 | ID | Note | Status | Priority | Graph | Manim | Suggestions |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -60,7 +60,7 @@ Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and *
 | N1625 | [[11.02 Mean-Field Magnetization near the Critical Temperature\|99 Exercises/11.02 Mean-Field Magnetization near the Critical Temperature]] | Analyzed | low | yes | no | [[#N1625\|View]] |
 | N1626 | [[11.03 Critical Temperature of the Triangular Lattice\|99 Exercises/11.03 Critical Temperature of the Triangular Lattice]] | Analyzed | low | no | no | [[#N1626\|View]] |
 | N1627 | [[11.04 Mean-Field Susceptibility above and below the Critical Temperature\|99 Exercises/11.04 Mean-Field Susceptibility above and below the Critical Temperature]] | Analyzed | low | yes | no | [[#N1627\|View]] |
-| N1628 | [[Ising mean field and transfer-matrix calculations\|Ising mean field and transfer-matrix calculations]] | Analyzed | high | yes | no | [[#N1628\|View]] |
+| N1628 | [[Ising mean field and transfer-matrix calculations\|Ising mean field and transfer-matrix calculations]] | Rewritten | high | yes | no | [[#N1628\|View]] |
 
 ## Suggestions
 
@@ -460,3 +460,7 @@ Transcribed lecture notes with an off-topic ensembles opening, a factor-of-two m
 - [Structure] The "Ising model" subsection is actually about microcanonical vs canonical entropy of the ideal gas (Sackur–Tetrode, verified correct) and is unrelated to the title; move it to an ensembles note or retitle the subsection.
 - [Simplify] Remove meta-commentary about the handwritten source ("The handwritten radical differs...", the "Ising 1920" label, "The notebook labels the logarithm...") or collect it in one source remark; it distracts from the physics.
 - [Graph] Complement Fig. 17/18 with native plots: numerical mean-field $\bar\sigma(\thermal{T}/\thermal{T}_{\mathrm c})$ and $\thermal{C}_V/(N\thermal{k}_{\mathrm B})$ on $[0,1.5]$ showing the $3/2$ jump, and the 1D chain $\bar\sigma(\energy{h})$ for $\thermal{\beta}\energy{J}=0.5,1,2$ showing no spontaneous magnetization.
+
+**Rewrite applied:** retitled the off-topic opening subsection "Lecture opening: ensembles and ideal-gas entropy" with a note callout linking \[\[03.06 Sackur–Tetrode Formula\]\] (content kept, not moved, because only batch notes may be edited); collected handwritten-source meta-commentary (Jq/2 convention, "Ising 1920", radical discrepancy, Onsager label) in one "Source remarks" callout; displayed the self-consistency equation with graphical-solution intuition and the tanh expansion; short derivation of the 3/2 jump and alpha=0 remark; Curie-Weiss form above T_c; transfer-matrix motivation; energy-entropy domain-wall argument for no order in 1D; Onsager value k_B T_c ~ 2.269 J compared with mean-field 4J; new TLDR; alpha row in quantity table  
+**Skipped:** none  
+**New graphs:** 2 (Fig. 17a mean-field sigma-bar and C_V/(N k_B) on [0,1.5] with the 3/2 jump; Fig. 19a chain sigma-bar(beta h) for beta J = 0.5, 1, 2) · **New animations:** 0

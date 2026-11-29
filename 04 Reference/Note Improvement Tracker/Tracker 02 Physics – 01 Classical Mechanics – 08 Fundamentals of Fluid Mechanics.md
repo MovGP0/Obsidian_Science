@@ -16,7 +16,7 @@ The review found 2 possible errors or notation conflicts. 2 of them are verified
 
 ## Tracking table
 
-Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
+Legend: **Status** is Rewritten when the suggestions were applied to the note. **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
 
 | ID | Note | Status | Priority | Graph | Manim | Suggestions |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -28,14 +28,14 @@ Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and *
 | N0954 | [[08.05 Continuity Equation\|08.05 Continuity Equation]] | Analyzed | low | no | yes | [[#N0954\|View]] |
 | N0955 | [[08.06 Bernoulli's Equation\|08.06 Bernoulli's Equation]] | Analyzed | medium | yes | yes | [[#N0955\|View]] |
 | N0956 | [[08.07 Viscosity and Laminar Flow\|08.07 Viscosity and Laminar Flow]] | Analyzed | medium | yes | no | [[#N0956\|View]] |
-| N0957 | [[08.08 Euler Equation for Fluid Flow\|08.08 Euler Equation for Fluid Flow]] | Analyzed | high | no | no | [[#N0957\|View]] |
+| N0957 | [[08.08 Euler Equation for Fluid Flow\|08.08 Euler Equation for Fluid Flow]] | Rewritten | high | no | no | [[#N0957\|View]] |
 | N0958 | [[08.09 Navier–Stokes Equation\|08.09 Navier–Stokes Equation]] | Analyzed | medium | yes | no | [[#N0958\|View]] |
 | N0959 | [[08.10 Worked Examples in Fluid Mechanics\|08.10 Worked Examples in Fluid Mechanics]] | Analyzed | medium | yes | no | [[#N0959\|View]] |
 | N0960 | [[08.11 Waves in Fluids\|08.11 Waves in Fluids]] | Analyzed | medium | yes | yes | [[#N0960\|View]] |
 | N0961 | [[08.12 Surface Tension and Capillarity\|08.12 Surface Tension and Capillarity]] | Analyzed | medium | yes | no | [[#N0961\|View]] |
-| N0962 | [[08.13 Flotation and Stability\|08.13 Flotation and Stability]] | Analyzed | high | no | yes | [[#N0962\|View]] |
+| N0962 | [[08.13 Flotation and Stability\|08.13 Flotation and Stability]] | Rewritten | high | no | yes | [[#N0962\|View]] |
 | N0963 | [[08.14 Fluid Mechanics Exercises\|08.14 Fluid Mechanics Exercises]] | Analyzed | low | no | no | [[#N0963\|View]] |
-| N0964 | [[Buoyancy, continuity, and Bernoulli problems\|Buoyancy, continuity, and Bernoulli problems]] | Analyzed | high | yes | yes | [[#N0964\|View]] |
+| N0964 | [[Buoyancy, continuity, and Bernoulli problems\|Buoyancy, continuity, and Bernoulli problems]] | Rewritten | high | yes | yes | [[#N0964\|View]] |
 
 ## Suggestions
 
@@ -144,6 +144,10 @@ The note is correct but very compressed: it only names the material derivative, 
 - [Example] Show the steady-flow route to Bernoulli: use $(\mechanical{\vec v}\cdot\nabla)\mechanical{\vec v}=\nabla(\tfrac12\mechanical{v}^2)-\mechanical{\vec v}\times(\nabla\times\mechanical{\vec v})$, take the component along $\mechanical{\vec v}$, and recover \[\[08.06 Bernoulli's Equation\]\].
 - [Structure] Write the generalized Bernoulli equation explicitly, $\mechanical{\rho}\,\partial_t\mechanical{\Phi}+\mechanical{p}+\tfrac12\mechanical{\rho}\mechanical{v}^2+\mechanical{\rho}\mechanical{g}\mechanical{z}=f(t)$, instead of only naming it, and derive the continuity equation from a control volume in one line.
 
+**Rewrite applied:** material derivative with steady-nozzle picture and a numerical example; pressure-force density derived from a small cube; continuity derived from a control volume; steady-flow route to Bernoulli via the vector identity and projection along v (link to 08.06); generalized Bernoulli equation written explicitly; limits (viscosity, link to 08.09); TLDR and table updated  
+**Skipped:** none  
+**New graphs:** 0 · **New animations:** 0
+
 ### N0958
 
 Note: [[08.09 Navier–Stokes Equation|08.09 Navier–Stokes Equation]]  
@@ -206,6 +210,10 @@ The note is qualitatively correct but very thin: it gives no formula for the met
 - [Structure] Use the common notation $B$ and $\overline{GM}$ (positive when $M$ is above $G$), and avoid $M$ for the metacenter where $\mechanical{M}$ denotes mass, or add a warning.
 - [Manim] Animate a floating box tilting by a small angle: the submerged wedge shifts, the centre of buoyancy moves sideways, the buoyancy line meets the centreline at $M$, and the weight–buoyancy couple turns the box back.
 
+**Rewrite applied:** notation changed to B, G, M with GM positive when M above G, plus warning callout that M is a point, not a mass; intuition section (submerged vs floating body); derivation of BM = I_wl/V, GM = BM − BG, righting moment ρ_f g V GM sinφ; worked rectangular-block example (BM = b²/12h, stability limit b/H > √(6s(1−s)), square timber case); roll period remark; TLDR and table updated  
+**Skipped:** none  
+**New graphs:** 0 · **New animations:** 1 (Fig. 1, floating box tilting, submerged region and B move, M constructed, couple turns it back)
+
 ### N0963
 
 Note: [[08.14 Fluid Mechanics Exercises|08.14 Fluid Mechanics Exercises]]  
@@ -229,3 +237,7 @@ The arithmetic checks out, but the note is a loose lecture transcription: it mix
 - [Graph] Add a 2D plot for the narrowing pipe at fixed flow rate $R$: $v(A)=R/A$ and $P(A)=P_1+\tfrac12\rho R^2(1/A_1^2-1/A^2)$ against $A$. Alternatively, plot the Torricelli speed $v_1=\sqrt{2g(y_2-y_1)}$ against water depth from 0 to 2 m.
 - [Manim] Animate fluid parcels (dots) moving through a pipe that narrows and then widens. The parcels should speed up in the narrow section while a pressure bar above each section drops, showing $A_1v_1=A_2v_2$ and the Bernoulli pressure drop together.
 - [Structure] The physical-quantities table lists $\mechanical{\rho}$ twice and omits $P$, $v$, $A$, $V_f$, $R$ and $f$. Merge the duplicate row and add the missing symbols.
+
+**Rewrite applied:** fixed heading ") — Archimedes' principle"; fluid statics moved to the top; gravitation and Doppler moved to an end section with links to 06.02 Law of Gravitation and Acoustic Doppler shift and wave optics practice; source-referencing sentences removed (balloon title remark kept in Source); balloon example finished with formula and numerical case; displacement inequality added; Bernoulli energy-per-volume interpretation and wing caveat; narrowing-pipe v(A), P(A) formulas with numbers; numerical values for rising pipe and Torricelli; macros applied; quantities table merged/extended; figures 209–212 renumbered for the new graph and animation  
+**Skipped:** none  
+**New graphs:** 1 (Fig. 209, v(A) and P₁ − P against A for water at R = 0.01 m³/s) · **New animations:** 1 (Fig. 210, parcels through a narrowing pipe with piezometer columns)

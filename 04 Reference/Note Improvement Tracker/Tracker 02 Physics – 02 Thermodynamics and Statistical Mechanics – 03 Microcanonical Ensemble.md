@@ -20,7 +20,7 @@ The review found 6 possible errors or notation conflicts. 6 of them are verified
 
 ## Tracking table
 
-Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
+Legend: **Status** is Rewritten when the suggestions were applied to the note. **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
 
 | ID | Note | Status | Priority | Graph | Manim | Suggestions |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -67,7 +67,7 @@ Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and *
 | N1290 | [[03.04 Spin Energy and Heat Capacity\|99 Exercises/03.04 Spin Energy and Heat Capacity]] | Analyzed | low | yes | no | [[#N1290\|View]] |
 | N1291 | [[03.05 Negative Temperature\|99 Exercises/03.05 Negative Temperature]] | Analyzed | low | yes | no | [[#N1291\|View]] |
 | N1292 | [[03.06 Electron Thermal Wavelength\|99 Exercises/03.06 Electron Thermal Wavelength]] | Analyzed | low | yes | no | [[#N1292\|View]] |
-| N1293 | [[Phase-space counting, ideal gases, and Liouville’s theorem\|Phase-space counting, ideal gases, and Liouville’s theorem]] | Analyzed | high | no | yes | [[#N1293\|View]] |
+| N1293 | [[Phase-space counting, ideal gases, and Liouville’s theorem\|Phase-space counting, ideal gases, and Liouville’s theorem]] | Rewritten | high | no | yes | [[#N1293\|View]] |
 
 ## Suggestions
 
@@ -523,3 +523,7 @@ The derivations I checked are correct (virial $PV=\tfrac23E_{\mathrm{kin}}$, bal
 - [Correctness] Historical and reference details: the Boltzmann transport equation and H-theorem date from 1872, not 1876, and Pauli's spin–statistics proof is from 1940. The reading-list name read as "Carder" is almost certainly Kardar (*Statistical Physics of Particles*), the usual companion to Pathria.
 - [Structure] The Liouville section stops mid-derivation. Finish it by showing $\nabla_\Gamma\cdot\vec v_\Gamma=\sum_i(\partial^2H/\partial q_i\partial p_i-\partial^2H/\partial p_i\partial q_i)=0$, so $dP/dt=\partial_tP+\{P,H\}=0$. Also split this 36 KB note into topical notes (history and thermodynamics review, ideal-gas counting, fluctuations, ergodicity and Liouville), each linked to its chapter counterpart, for example \[\[03.06.01 Complete Derivation\]\] and \[\[03.09.02 Fluctuations in the Microcanonical Ensemble\]\].
 - [Manim] Animate Liouville's theorem: a small rectangular patch of pendulum initial conditions flows in $(q,p)$ under Hamilton's equations, stretching and shearing while a numerical readout shows its area staying constant. Contrast it with a damped pendulum, whose patch shrinks.
+
+**Rewrite applied:** finished the Liouville section (product-rule expansion, div v_Γ = Σ(∂²H/∂q∂p − ∂²H/∂p∂q) = 0, dP/dt = ∂P/∂t + {P,H} = 0, three consequences incl. stationarity of P = f(H), damped case div v = −γ) with links to \[\[02.03.02 Statement and Proof\]\] and \[\[02.03.03 Geometric Interpretation - Incompressibility\]\]; added an outline of the note with links to its chapter counterparts (\[\[03.04 ...\]\], \[\[03.06.01 Complete Derivation\]\], \[\[03.09.02 Fluctuations in the Microcanonical Ensemble\]\], \[\[02.04 Ergodic Hypothesis\]\], \[\[02.03 Liouville's Theorem\]\], \[\[03.05 Gibbs Paradox\]\], \[\[03.02.02 ...\]\]); removed all transcription commentary ("Carder", handwritten/margin/notebook remarks) and stated correct results instead (μ derivation shown step by step, Maxwell velocity form, Ω vs ∂Σ/∂E units, oscillator quantum vs classical count, blackbody mode density 8πν²/c³ replacing the unclear margin formula); fixed the history (H-theorem 1872, Pauli 1940); removed the enthalpy/Hamiltonian H clash; c now \signal{c}; added intuition (sharp energy-split peak, collisions in the ideal gas, n λ³ criterion, billiard conservation argument, 10^-11 fluctuations); fixed the quantity table (Hamiltonian only, removed radiation energy density, added E_kin, δE, R, λ, v_Γ, γ, A, p_1x, energies of subsystems)  
+**Skipped:** splitting the 36 KB note into topical notes (would create new notes outside the batch and change link targets; replaced by an in-note outline with links to the chapter counterparts)  
+**New graphs:** 0 · **New animations:** 1 (Fig. 6, pendulum patch in (q,p) under Hamiltonian flow vs damping γ = 0.2, with live area readouts: 0.56 constant vs 0.56 e^(−γt); final t = 12)

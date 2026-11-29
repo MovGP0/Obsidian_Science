@@ -3,7 +3,16 @@ title: "Thermonuclear rates and hydrogen-burning chains"
 ---
 
 > [!TLDR]
-> Connect reaction cross sections and thermal distributions with stellar burning rates and the proton–proton and CNO chains.
+> A thermonuclear rate is a thermal average of the reaction cross section. The Coulomb barrier and the Maxwell–Boltzmann tail together give a narrow Gamow peak (about $\quantity{30}{keV}$ for $^{12}$C + p at $\thermal{T}_6=20$) and a steep temperature dependence. Hydrogen burns to helium through the proton–proton chains and the CNO cycle.
+
+## Overview
+
+A star gets its luminosity from contraction or from nuclear reactions. This note follows the lecture in that order:
+
+1. The energy balance of a stellar shell and the gravitational energy term $\energy{\epsilon}_{\mathrm{grav}}$.
+2. The cross section of a nuclear reaction, first near a resonance, then far from it.
+3. The thermal average $\langle\sigma\mechanical{v}\rangle$ and the Gamow peak, which explain why hydrogen burning is so sensitive to temperature.
+4. The proton–proton chains and the CNO cycle, which convert four protons into one helium-4 nucleus.
 
 ## Worked lecture material
 
@@ -135,9 +144,9 @@ The notes give the following nuclear scales.
 
 $$
 \begin{aligned}
-\mechanical{R}&\simeq1.4\times10^{-15}\,\unit{m},\\
+\mechanical{R}_{\mathrm{nuc}}&\simeq1.4\times10^{-15}\,\unit{m},\\
 \mechanical{\rho}_{\mathrm{nuc}}&\simeq1.5\times10^{14}\,\unit{g\,cm^{-3}},\\
-\mechanical{M}_n&\sim\mechanical{M}_p\sim940\,\unit{MeV\,c^{-2}}.
+\mechanical{m}_n&\sim\mechanical{m}_p\sim940\,\unit{MeV\,c^{-2}}.
 \end{aligned}
 $$
 
@@ -165,8 +174,6 @@ $$
 r_{\alpha\beta}=n_\alpha n_X\langle\sigma\mechanical{v}\rangle_{\alpha\beta}
 \qquad (\unit{cm^{-3}\,s^{-1}}).
 $$
-
-The handwritten aside beside the unit reads “DON'T NEED UNITS??”
 
 $$
 \langle\sigma\mechanical{v}\rangle_{\alpha\beta}
@@ -243,11 +250,13 @@ $$
  {(\energy{E}-\energy{E}_r)^2+(\energy{\Gamma}/2)^2}.
 $$
 
-The handwritten $(2\ell+1)$ sits above the baseline beside $g$. The product follows the expression on [[#Nuclear reaction rates|the section on Nuclear reaction rates]]. The next line reads “Texas accent lol.”
+The handwritten $(2\ell+1)$ sits above the baseline beside $g$. The product follows the expression on [[#Nuclear reaction rates|the section on Nuclear reaction rates]].
 
 ##### Nonresonant stellar energy sources
 
 Far from resonance, $f(\energy{E})$ is constant or varies slowly. The example is $p+p$.
+
+Two nuclei must come within about $10^{-13}\,\unit{cm}$ to fuse, but both are positive. At a stellar core temperature of about $10^7\,\unit{K}$, the mean thermal energy $\thermal{k}\thermal{T}\approx\quantity{1}{keV}$ is about a thousand times smaller than the Coulomb barrier, which is near $\quantity{1}{MeV}$. Classically, no reaction can occur. Quantum tunneling lets a small fraction of the pairs pass through the barrier.
 
 The barrier penetration probability is proportional to $\mathrm{e}^{-2\pi\eta}$. In the source's electrostatic unit convention,
 
@@ -284,7 +293,7 @@ r_{\alpha\beta}&=n_\alpha n_X\langle\sigma\mechanical{v}\rangle_{\alpha\beta},\\
 \end{aligned}
 $$
 
-The exponential factor in the nonresonant formula is labeled “Gamow penetrability.” The next line is written
+The exponential factor in the nonresonant formula is labeled “Gamow penetrability.” Substitute the nonresonant cross section into the thermal average. The factor $\energy{E}$ in the integrand cancels the $1/\energy{E}$ in $\sigma_{\alpha\beta}$, and $2\pi\eta$ becomes $b/\energy{E}^{1/2}$. The next line is written
 
 $$
 \langle\sigma\mechanical{v}\rangle_{\alpha\beta}
@@ -299,7 +308,76 @@ $$
 
 Here $S$ is taken as constant and is in $\unit{MeV\,barn}$, the energies are in $\unit{MeV}$, and $\mu$ is the reduced mass in atomic mass units. These conventions give the prefactor from $(8/(\pi\mechanical{m}))^{1/2}$. The handwritten line has $\mu$ in place of $\mu^{1/2}$ and does not show the factor $S$. The example is carbon-12 proton capture to nitrogen-13. The sketch shows a larger integrand peak for $\thermal{T}_6=22$ and a smaller peak for $\thermal{T}_6=20$, with a reference line near the larger peak. The subscript is read as $6$ from the stellar temperature scale. The notes give $\energy{E}\simeq30\,\unit{keV}$ and $\langle\sigma\mechanical{v}\rangle\sim\thermal{T}^{17}$.
 
-The margin asks why nuclear physics is “dying” if funding is adequate, answers “It's sociological!”, and adds “Californium” and “Communism.”
+##### The Gamow peak
+
+The integrand is a product of two factors that pull in opposite directions:
+
+- The Maxwell–Boltzmann factor $\mathrm{e}^{-\energy{E}/(\thermal{k}\thermal{T})}$ says that few pairs have a high energy. It decreases rapidly as $\energy{E}$ increases.
+- The penetration factor $\mathrm{e}^{-b/\energy{E}^{1/2}}$ says that a slow pair almost never tunnels through the barrier. It increases rapidly as $\energy{E}$ increases.
+
+The product is large only in a narrow window, the Gamow peak. Most reactions occur at energies in this window, far above $\thermal{k}\thermal{T}$ but far below the barrier height. The coefficient is
+
+$$
+b=2\pi\eta\,\energy{E}^{1/2}
+=0.989\,Z_\alpha Z_X\,\mu^{1/2}\,\unit{MeV^{1/2}}
+=31.28\,Z_\alpha Z_X\,\mu^{1/2}\,\unit{keV^{1/2}}.
+$$
+
+Set the derivative of the exponent $\energy{E}/(\thermal{k}\thermal{T})+b\,\energy{E}^{-1/2}$ to zero. The peak energy and the $1/\mathrm{e}$ width of the peak are
+
+$$
+\energy{E}_0=\left(\frac{b\,\thermal{k}\thermal{T}}{2}\right)^{2/3},
+\qquad
+\Delta\energy{E}_0=\frac{4}{\sqrt3}\left(\energy{E}_0\,\thermal{k}\thermal{T}\right)^{1/2}.
+$$
+
+Near $\energy{E}_0$, the rate coefficient behaves as a power of the temperature,
+
+$$
+\langle\sigma\mechanical{v}\rangle\propto\thermal{T}^{\nu},
+\qquad
+\nu=\frac{\tau_{\mathrm{G}}-2}{3},
+\qquad
+\tau_{\mathrm{G}}=\frac{3\energy{E}_0}{\thermal{k}\thermal{T}}.
+$$
+
+**Worked example.** For $^{12}$C + p, $Z_\alpha Z_X=6$ and $\mu=12/13\approx0.923$, so $b\approx\quantity{180.3}{keV^{1/2}}$. At $\thermal{T}_6=20$, $\thermal{k}\thermal{T}=\quantity{1.72}{keV}$. Then:
+
+- $\energy{E}_0=(180.3\times1.72/2)^{2/3}\,\unit{keV}\approx\quantity{28.9}{keV}$, about $17\,\thermal{k}\thermal{T}$;
+- $\Delta\energy{E}_0\approx\quantity{16}{keV}$;
+- $\tau_{\mathrm{G}}\approx50.3$ and $\nu\approx16$.
+
+At $\thermal{T}_6=22$, the peak moves to $\energy{E}_0\approx\quantity{30.8}{keV}$. The area under the integrand becomes about $5.2$ times larger. With the prefactor $\thermal{T}^{-3/2}$, $\langle\sigma\mechanical{v}\rangle$ increases by a factor of about $4.5$ for a $10\,\%$ increase in temperature. This agrees with $1.1^{16}\approx4.6$. The handwritten exponent $17$ has the same order of magnitude. The exact exponent depends on the temperature at which the power law is evaluated.
+
+```graph
+bounds: [-12, 1.22, 106, -0.2]
+height: 440
+width: 700
+drag: false
+showNavigation: false
+keepAspectRatio: false
+defaultAxes:
+  x:
+    withLabel: false
+  y:
+    withLabel: false
+elements: [
+  {type: functiongraph, def: [f:exp(-x/1.89581), 0, 100], att: {strokeColor: '#d97706', strokeWidth: 2, dash: 2, fixed: true}},
+  {type: functiongraph, def: [f:exp(-180.3171/sqrt(x)+18.03171), 0.5, 100], att: {strokeColor: '#2563eb', strokeWidth: 2, dash: 2, fixed: true}},
+  {type: functiongraph, def: [f:exp(-x/1.72347-180.3171/sqrt(x)+48.73721), 0.5, 100], att: {strokeColor: '#7c3aed', strokeWidth: 3, fixed: true}},
+  {type: functiongraph, def: [f:exp(-x/1.89581-180.3171/sqrt(x)+48.73721), 0.5, 100], att: {strokeColor: '#b91c1c', strokeWidth: 3, fixed: true}},
+  {type: line, def: [[30.8, 0], [30.8, 1.0]], att: {straightFirst: false, straightLast: false, strokeColor: '#6b7280', strokeWidth: 1, dash: 2, fixed: true}},
+  {type: text, def: [5, 0.62, 'exp(−E/kT)'], att: {fixed: true, fontSize: 15, color: '#d97706', anchorX: 'left', anchorY: 'middle', useMathJax: false}},
+  {type: text, def: [97, 0.62, 'exp(−b/√E)'], att: {fixed: true, fontSize: 15, color: '#2563eb', anchorX: 'right', anchorY: 'middle', useMathJax: false}},
+  {type: text, def: [37, 0.9, 'product, T₆ = 22'], att: {fixed: true, fontSize: 15, color: '#b91c1c', anchorX: 'left', anchorY: 'middle', useMathJax: false}},
+  {type: text, def: [47, 0.22, 'product, T₆ = 20'], att: {fixed: true, fontSize: 15, color: '#7c3aed', anchorX: 'left', anchorY: 'middle', useMathJax: false}},
+  {type: text, def: [30.8, 1.08, 'E₀ ≈ 31 keV'], att: {fixed: true, fontSize: 14, color: '#374151', anchorX: 'middle', anchorY: 'middle', useMathJax: false}},
+  {type: text, def: [50, -0.13, 'E (keV)'], att: {fixed: true, fontSize: 16, anchorX: 'middle', anchorY: 'middle', useMathJax: false}},
+  {type: text, def: [-10, 0.55, 'relative value'], att: {fixed: true, fontSize: 15, anchorX: 'middle', anchorY: 'middle', rotate: 90, useMathJax: false}}
+]
+```
+
+**Fig. 19a** Gamow peak for $^{12}$C + p. The dashed curves are the Maxwell–Boltzmann factor at $\thermal{T}_6=22$ (scaled to 1 at $\energy{E}=0$) and the penetration factor (scaled to 1 at $\quantity{100}{keV}$). The solid curves are their product at $\thermal{T}_6=22$ and $\thermal{T}_6=20$, both scaled to the peak at $\thermal{T}_6=22$. A $10\,\%$ change in temperature changes the area by a factor of about 5.
 
 The resonant cross section follows the energy dependence
 
@@ -316,8 +394,6 @@ The upper plot gives $\sigma_{\alpha\beta}$ against laboratory proton energy $\e
 The lower plot gives $N_A\langle\sigma\mechanical{v}\rangle$ against a temperature variable read as $\thermal{T}_9$. The temperature marks are $10^{-2}$ and $10^1$. The rate marks are $10^{-8}$ and $10^4$. The curve flattens briefly and then rises into the region marked “resonance.”
 
 ![[Kyle Kabasares - Stellar Astrophysics - temperature dependence of the reaction rate.png|**Fig. 20** Temperature dependence of the molar reaction rate, with a resonance contribution marked]]
-
-The notes announce two numerical homework problems and add “emails everyday!”
 
 $$
 \alpha+X\longrightarrow Y^*\longrightarrow Y+\beta.
@@ -345,7 +421,7 @@ $$
 
 The last reaction is marked “important at high $\mechanical{P}$.”
 
-The top of the page reads “Fuller + '82 + '83” and mentions a story about Kev's PhD advisor and a film degree. The next lines mention Livermore and Los Alamos, quote “Its mission is not science,” and say “DM is not lethal.” A crossed-out line about NASA funding “ZERO-POINT ENERGY” points to *Scientific American*. “Inertial Thrust/EM Drive” and “Quack Science” appear below it.
+The notes cite Fuller, Fowler, and Newman (1982, 1983) for tabulated stellar weak-interaction rates.
 
 ##### Proton–proton chains
 
@@ -372,8 +448,6 @@ $$
 
 The second helium superscript on the last handwritten line is faint. Conservation of mass number gives $4$.
 
-The line between the branches reads “GF in Chicago Story.”
-
 ##### Pp III
 
 $$
@@ -386,13 +460,11 @@ $$
 
 The last handwritten line abbreviates the parent as “8 B.” The product on the preceding line indicates beryllium-8.
 
-The opening asides read “Monster salary,” “Everyone I know is gone now,” and “Yuri Shi man.”
-
 The isotope chart plots proton number $Z$ against mass number $A=1,\ldots,8$. Rows are labeled H, He, Li, Be, and B. The paths for pp I, pp II, and pp III are blue, red, and green.
 
 ![[Kyle Kabasares - Stellar Astrophysics - proton-proton chain isotope paths.png|**Fig. 21** Isotope paths of the three proton–proton branches]]
 
-The effective pp energy in the notes is $\energy{Q}_{\mathrm{eff,pp}}\simeq13\,\unit{MeV}$.
+The effective pp energy in the notes is $\energy{Q}_{\mathrm{eff,pp}}\simeq13\,\unit{MeV}$. This value is per $p+p$ reaction. Every branch converts four protons into one helium-4 nucleus and releases $\quantity{26.7}{MeV}$ in total. In pp I, two $p+p$ reactions occur for each helium-4 nucleus. The neutrinos carry away about $\quantity{0.5}{MeV}$, so the star keeps about $\quantity{26.2}{MeV}$ per helium-4 nucleus, or about $\quantity{13}{MeV}$ per $p+p$ reaction.
 
 ##### CNO cycles
 
@@ -449,9 +521,9 @@ Kyle Kabasares, *Stellar Astrophysics (Physics 241B, UC Irvine 2019)*.
 | $\hbar$ | $\unit{erg\,s}$ | Reduced Planck constant | The quantum of action in the width–lifetime relation. |
 | $c$ | $\unit{cm\,s^{-1}}$ | Speed of light | The factor that converts mass to energy. |
 | $\energy{B}_e$ | $\unit{MeV}$ | Nuclear binding energy | The energy that corresponds to the mass defect of the nucleus. |
-| $\mechanical{R}$ | $\unit{m}$ | Nuclear radius scale | The length scale given with the nuclear density. |
+| $\mechanical{R}_{\mathrm{nuc}}$ | $\unit{m}$ | Nuclear radius scale | The length scale given with the nuclear density. |
 | $\mechanical{\rho}_{\mathrm{nuc}}$ | $\unit{g\,cm^{-3}}$ | Nuclear mass density | The mass per unit volume of nuclear matter. |
-| $\mechanical{M}_n$, $\mechanical{M}_p$ | $\unit{MeV\,c^{-2}}$ | Neutron and proton mass | The nucleon masses in the nuclear-scale estimate. |
+| $\mechanical{m}_n$, $\mechanical{m}_p$ | $\unit{MeV\,c^{-2}}$ | Neutron and proton mass | The nucleon masses in the nuclear-scale estimate. |
 | $\sigma_{\alpha\beta}$ | $\unit{cm^2}$ | Reaction cross section | The effective area for the specified reaction. |
 | $\mechanical{v}$ | $\unit{cm\,s^{-1}}$ | Relative speed | The speed in the incident flux and the rate. |
 | $n_\alpha$, $n_X$ | $\unit{cm^{-3}}$ | Projectile and target number densities | The numbers of incident and target particles per unit volume. |
@@ -484,4 +556,8 @@ Kyle Kabasares, *Stellar Astrophysics (Physics 241B, UC Irvine 2019)*.
 | $n_n$ | $\unit{cm^{-3}}$ | Neutron number density | The number of free neutrons per unit volume. |
 | $n_A$, $n_{A-1}$ | $\unit{cm^{-3}}$ | Nuclear number densities | The number densities at adjacent mass numbers in the neutron-capture chain. |
 | $A$, $Z$ | $1$ | Mass number and proton number | The nucleon count and the proton count of a nucleus. |
-| $\energy{Q}_{\mathrm{eff,pp}}$ | $\unit{MeV}$ | Effective pp energy | The energy scale given after the proton–proton branch chart. |
+| $\energy{Q}_{\mathrm{eff,pp}}$ | $\unit{MeV}$ | Effective pp energy | The energy that the star keeps per $p+p$ reaction, half of the energy kept per helium-4 nucleus. |
+| $\energy{E}_0$ | $\unit{keV}$ | Gamow peak energy | The collision energy at which the thermal reaction integrand is largest. |
+| $\Delta\energy{E}_0$ | $\unit{keV}$ | Gamow peak width | The $1/\mathrm{e}$ full width of the Gamow peak. |
+| $\tau_{\mathrm{G}}$ | $1$ | Gamow parameter | Three times the Gamow peak energy divided by $\thermal{k}\thermal{T}$. |
+| $\nu$ | $1$ | Temperature exponent | The local power of the temperature in the reaction rate coefficient. |

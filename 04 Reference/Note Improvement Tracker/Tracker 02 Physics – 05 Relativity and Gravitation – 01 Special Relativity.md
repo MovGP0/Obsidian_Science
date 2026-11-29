@@ -37,7 +37,7 @@ The review found 23 possible errors or notation conflicts. 23 of them are verifi
 
 ## Tracking table
 
-Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
+Legend: **Status** is Rewritten when the suggestions were applied to the note. **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
 
 | ID | Note | Status | Priority | Graph | Manim | Suggestions |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -48,9 +48,9 @@ Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and *
 | N3260 | [[Proper time and spacetime interval review problems\|Proper time and spacetime interval review problems]] | Analyzed | medium | yes | no | [[#N3260\|View]] |
 | N3261 | [[Relativistic collisions, decays, and threshold exercises\|Relativistic collisions, decays, and threshold exercises]] | Analyzed | medium | no | no | [[#N3261\|View]] |
 | N3262 | [[Relativistic energy, Compton scattering, and Doppler calculations\|Relativistic energy, Compton scattering, and Doppler calculations]] | Analyzed | medium | yes | no | [[#N3262\|View]] |
-| N3263 | [[Relativistic formulation of Agular Momentum\|Relativistic formulation of Agular Momentum]] | Analyzed | high | no | no | [[#N3263\|View]] |
-| N3264 | [[Spacetime Coordinates\|Spacetime Coordinates]] | Analyzed | high | no | no | [[#N3264\|View]] |
-| N3265 | [[Spacetime Interval\|Spacetime Interval]] | Analyzed | high | yes | no | [[#N3265\|View]] |
+| N3263 | [[Relativistic formulation of Agular Momentum\|Relativistic formulation of Agular Momentum]] | Rewritten | high | no | no | [[#N3263\|View]] |
+| N3264 | [[Spacetime Coordinates\|Spacetime Coordinates]] | Rewritten | high | no | no | [[#N3264\|View]] |
+| N3265 | [[Spacetime Interval\|Spacetime Interval]] | Rewritten | high | yes | no | [[#N3265\|View]] |
 
 ## Suggestions
 
@@ -158,6 +158,10 @@ An informal draft with a dimensional error, an undefined conservation law, no va
 - [Example] Extend the offset-particle example ($\mathbf r=(0,b,0)$, $\mathbf p=(p,0,0)$) by computing $K^i$. It gives $K^y=bE/c$ at $t=0$, and its conservation means the center of energy moves uniformly. That gives a concrete meaning to the boost components.
 - [Simplify] Drop or make concrete the vague "force acts in a direction…" example and the "conversion" section, for instance with a two-particle collision that redistributes orbital angular momentum and conserves the total $M^{\mu\nu}$.
 
+**Rewrite applied:** title corrected to "Relativistic formulation of angular momentum"; TLDR, semantic macros, physical-quantities table; motivation intro; counted 6 components and L/K analogy with B/E; K rewritten as center-of-energy quantity; offset-particle example extended with K^y = bE/c and proof that K is conserved (uniform center-of-energy motion); conservation-law divergence derived step by step; vague force example and "conversion" section replaced by a concrete two-particle contact collision that redistributes r x p and conserves the total M^{mu nu}, plus a remark on field momentum  
+**Skipped:** filename rename ("Agular" -> "angular") and tracker-link update, because the batch rule allows editing only the batch notes and a rename changes paths and links outside the batch; do it in a separate pass  
+**New graphs:** 0 · **New animations:** 0
+
 ### N3264
 
 Note: [[Spacetime Coordinates|Spacetime Coordinates]]  
@@ -169,6 +173,10 @@ A fragmentary stub with wrong formulas and an outdated imaginary-time framing; i
 - [Correctness] "$ds^2=\eta_xdx^2+\eta_tdt^2$ with $\eta_t=-1$" drops $c^2$, which makes it dimensionally inconsistent. Write $ds^2=\eta_{\mu\nu}dx^\mu dx^\nu$ with $x^0=ct$ and $\eta=\mathrm{diag}(-1,1,1,1)$.
 - [Correctness] $ds=\sqrt{dx^2+dy^2+dz^2-c^2dt^2}$ is imaginary for timelike separations. Define $ds^2$ as the invariant, and $d\tau=\sqrt{-ds^2}/c$ for timelike pairs.
 - [Structure] Mark the $ict$ (imaginary time) remark as a historical convention no longer used. Add frontmatter, a TLDR, macros and a physical-quantities table. Consider merging this stub into \[\[Spacetime Interval\]\] or into "Lorentz transformations and spacetime diagram problems".
+
+**Rewrite applied:** frontmatter, TLDR, macros, physical-quantities table; explanations of the factor c and the minus sign; worked proper-time example (v = 0.6c gives 0.8 s); metric notation section; the ict remark moved into a callout marked as a historical convention no longer used  
+**Skipped:** merge into \[\[Spacetime Interval\]\] or the Lorentz problems note (would delete a batch note and change links; content now cross-links instead)  
+**New graphs:** 0 · **New animations:** 0
 
 ### N3265
 
@@ -183,3 +191,7 @@ The note mixes the FLRW metric, Galilean transformations and nonstandard "gravit
 - [Correctness] With $A_g=-v/c$ and $\nabla\times v=2\Omega$, $\nabla\times A_g=-2\Omega/c$, not $-2\Omega$. The claim $\Phi_U'=\gamma\Phi_U$ is unsourced and nonstandard; cite the source (it appears to be a Machian framework) or remove it.
 - [Structure] Separate the special-relativity content (the Minkowski interval $ds^2=-c^2dt^2+dx^2+dy^2+dz^2$ and the timelike/spacelike/null classification, which is correct) from the FLRW material, which belongs under cosmology. Add frontmatter, a TLDR, macros and a table, and fix "It's sign".
 - [Graph] For the interpretation section, draw a light-cone diagram ($ct$ vs $x$ from −2 to 2) with example event pairs marked timelike, null and spacelike, and the hyperbolae $-c^2t^2+x^2=\pm1$.
+
+**Rewrite applied:** frontmatter, TLDR, macros, table; Minkowski interval and timelike/spacelike/null classification moved first with signature remark, worked example, proper time and proper distance, invariance of causal order; "It's" fixed; FLRW material separated into its own scoped section; Galilean derivation corrected (substitute dx = dx' + v dt', result in primed coordinates, g'_01 = +v/c, with a sign-convention note for the source's -v/c); fixed d\mathbf x'^2 notation; added clock and light-speed checks (c - v, -(c + v)); Machian claims kept in a labelled section  
+**Skipped:** moving the FLRW/Machian material to the cosmology folder (outside batch scope); kept here in a separate, flagged section  
+**New graphs:** 1 (Fig. 1, light cone with timelike/null/spacelike events and s^2 = +-1 hyperbolae) · **New animations:** 0

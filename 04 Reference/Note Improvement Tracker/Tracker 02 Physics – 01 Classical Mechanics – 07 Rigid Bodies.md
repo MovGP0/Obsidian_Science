@@ -15,7 +15,7 @@ The review found 1 possible errors or notation conflicts. 1 of them are verified
 
 ## Tracking table
 
-Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
+Legend: **Status** is Rewritten when the suggestions were applied to the note. **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
 
 | ID | Note | Status | Priority | Graph | Manim | Suggestions |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -25,17 +25,17 @@ Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and *
 | N0935 | [[07.03 Center of Mass and Moment of Inertia\|07.03 Center of Mass and Moment of Inertia]] | Analyzed | medium | no | no | [[#N0935\|View]] |
 | N0936 | [[07.04 Parallel-Axis Theorem (Huygens–Steiner Theorem)\|07.04 Parallel-Axis Theorem (Huygens–Steiner Theorem)]] | Analyzed | low | yes | no | [[#N0936\|View]] |
 | N0937 | [[07.05 Rotation About a Fixed Axis\|07.05 Rotation About a Fixed Axis]] | Analyzed | medium | yes | yes | [[#N0937\|View]] |
-| N0938 | [[07.06 Inertia Tensor and Principal Axes\|07.06 Inertia Tensor and Principal Axes]] | Analyzed | high | yes | yes | [[#N0938\|View]] |
+| N0938 | [[07.06 Inertia Tensor and Principal Axes\|07.06 Inertia Tensor and Principal Axes]] | Rewritten | high | yes | yes | [[#N0938\|View]] |
 | N0939 | [[07.07 Worked Examples of Rotational Motion\|07.07 Worked Examples of Rotational Motion]] | Analyzed | medium | no | yes | [[#N0939\|View]] |
-| N0940 | [[07.08 Euler's Equations\|07.08 Euler's Equations]] | Analyzed | high | yes | yes | [[#N0940\|View]] |
+| N0940 | [[07.08 Euler's Equations\|07.08 Euler's Equations]] | Rewritten | high | yes | yes | [[#N0940\|View]] |
 | N0941 | [[07.09 Calculation of Moments of Inertia by Integration\|07.09 Calculation of Moments of Inertia by Integration]] | Analyzed | medium | no | no | [[#N0941\|View]] |
-| N0942 | [[07.10 Symmetric Top and Precession\|07.10 Symmetric Top and Precession]] | Analyzed | high | no | yes | [[#N0942\|View]] |
+| N0942 | [[07.10 Symmetric Top and Precession\|07.10 Symmetric Top and Precession]] | Rewritten | high | no | yes | [[#N0942\|View]] |
 | N0943 | [[07.11 Rolling Without Slipping\|07.11 Rolling Without Slipping]] | Analyzed | medium | yes | yes | [[#N0943\|View]] |
 | N0944 | [[07.12 Angular Momentum of a Rigid Body\|07.12 Angular Momentum of a Rigid Body]] | Analyzed | medium | no | no | [[#N0944\|View]] |
 | N0945 | [[07.13 Moments of Inertia of Common Solids\|07.13 Moments of Inertia of Common Solids]] | Analyzed | low | yes | no | [[#N0945\|View]] |
 | N0946 | [[07.14 Examples of Inertia Tensors\|07.14 Examples of Inertia Tensors]] | Analyzed | medium | yes | yes | [[#N0946\|View]] |
 | N0947 | [[07.15 Rigid-Body Exercises\|07.15 Rigid-Body Exercises]] | Analyzed | low | no | no | [[#N0947\|View]] |
-| N0948 | [[Rigid-body rotation, torque, and equilibrium problems\|Rigid-body rotation, torque, and equilibrium problems]] | Analyzed | high | no | no | [[#N0948\|View]] |
+| N0948 | [[Rigid-body rotation, torque, and equilibrium problems\|Rigid-body rotation, torque, and equilibrium problems]] | Rewritten | high | no | no | [[#N0948\|View]] |
 
 ## Suggestions
 
@@ -120,6 +120,10 @@ The note is correct but dense: the tensor appears without the vector-identity st
 - [Graph] graph3d of the inertia ellipsoid $\mechanical{I}_1x^2+\mechanical{I}_2y^2+\mechanical{I}_3z^2=1$ for $\mechanical{I}_1:\mechanical{I}_2:\mechanical{I}_3=1:2:3$ with the principal axes drawn.
 - [Manim] Animate the tilted dumbbell rotating about a fixed vertical axis, with $\mechanical{\vec\omega}$ fixed and $\mechanical{\vec L}$ (perpendicular to the dumbbell) sweeping a cone, to show why a torque is needed.
 
+**Rewrite applied:** motivation paragraph; step-by-step BAC–CAB derivation and component read-off of I_ij; products of inertia explained; principal axes as eigenvectors; new section on when L ∥ ω (only along principal axes, unbalanced wheels need bearing torque, link to 07.14); inertia ellipsoid with L normal to the surface; worked tilted-dumbbell example (tensor, diagonalization table, L for ω along z, bearing torque 2ma²ω², energy check); TLDR and quantities table updated  
+**Skipped:** none  
+**New graphs:** 1 (Fig. 1, graph3d inertia ellipsoid for I = 1:2:3 with principal axes, ω and L) · **New animations:** 1 (Fig. 2, tilted dumbbell turning about a fixed axis, L sweeping a cone, torque vector)
+
 ### N0939
 
 Note: [[07.07 Worked Examples of Rotational Motion|07.07 Worked Examples of Rotational Motion]]  
@@ -145,6 +149,10 @@ The equations are correct, but the note does not derive them from $d\mechanical{
 - [Graph] Plot numerically integrated $\mechanical{\omega}_1,\mechanical{\omega}_2,\mechanical{\omega}_3$ against $t$ for $\mechanical{I}=(1,2,3)$, starting near the intermediate axis at $\mechanical{\vec\omega}=(0.01,1,0.01)$, to show the periodic sign flips of $\mechanical{\omega}_2$.
 - [Manim] Animate the tennis-racket (Dzhanibekov) effect: a box spinning about its intermediate axis flips by $180^\circ$ periodically, while spins about the largest and smallest axes stay steady.
 
+**Rewrite applied:** derivation from (dL/dt)_space = (dL/dt)_body + ω × L with one component shown; remark on nonlinear terms and symmetric case; terminology fixed (free precession = symmetric case, link to exercise 15; three distinct moments = periodic tumbling); linear stability argument with ω̈₁ coefficient, growth-rate estimate, link to exercise 9; Dzhanibekov/tennis-racket remark; TLDR and table updated  
+**Skipped:** none  
+**New graphs:** 1 (Fig. 1, numerically integrated ω₁, ω₂, ω₃ for I = (1,2,3), ω₀ = (0.01, 1, 0.01), t = 0–40) · **New animations:** 1 (Fig. 2, three boxes spinning about axes 1, 2, 3 from a full RK4 integration; only the intermediate axis flips)
+
 ### N0941
 
 Note: [[07.09 Calculation of Moments of Inertia by Integration|07.09 Calculation of Moments of Inertia by Integration]]  
@@ -168,6 +176,10 @@ The result and example are correct, but the derivation hides the $\sin\mechanica
 - [Intuition] Explain the gyroscopic approximation: $\mechanical{\vec L}\approx\mechanical{I}_3\mechanical{\omega}_s\hat e_3$ because spin dominates, and the torque changes the direction of $\mechanical{\vec L}$ but not its magnitude; mention nutation when the approximation is relaxed.
 - [Example] Add a sanity check to the example: $\signal{\Omega}=2\pi/\signal{T}_p\approx\quantity{0.49}{rad\,s^{-1}}\ll\mechanical{\omega}_s=\quantity{1000}{rad\,s^{-1}}$, which confirms the fast-top condition.
 - [Manim] Animate a tilted spinning top whose axis precesses about the vertical, with the horizontal torque vector and $d\mechanical{\vec L}$ drawn tangent to the circle traced by the tip of $\mechanical{\vec L}$.
+
+**Rewrite applied:** intuition paragraph (spinning vs non-spinning top); derivation rewritten in steps: gyroscopic approximation L ≈ I₃ω_s ê₃, L⊥ = I₃ω_s sinθ defined, |τ| = Mgd sinθ, dL ⟂ L changes direction only, explicit sinθ cancellation; precession direction; limits section with nutation; fast-top sanity check in the example (Ω ≈ 0.49 rad/s ≪ 1000 rad/s); table updated (precession angle merged with Euler angle φ)  
+**Skipped:** none  
+**New graphs:** 0 · **New animations:** 1 (Fig. 1, precessing tilted top with weight, L, torque/dL tangent to the circle of the L tip, spin marker)
 
 ### N0943
 
@@ -238,3 +250,7 @@ The calculations are correct, but the transcription has broken headings, duplica
 - [Example] Complete the unfinished items: "Moment of inertia of a disk" stops before $\int_0^R r^2\sigma\,2\pi r\,dr=\tfrac12MR^2$; the potter's wheel needs $I_b=mR^2$ and $\omega_f=\omega_iM/(M+2m)$; the "Practice problem" and the incline–pulley problem (Tipping item 2) give no final acceleration.
 - [Structure] Group the long note into topic sections (moment of inertia, rolling and energy, torque and dynamics, statics, angular momentum) and link each to the corresponding 07.xx theory note.
 - [Simplify] Remove the editorial remarks about the handwritten source ("The handwritten expansion reverses the factors", "The boxed force equation in the notes drops the minus sign") or collect them in one source callout.
+
+**Rewrite applied:** regrouped into five topic sections (moment of inertia, rolling and energy, torque and dynamics, static equilibrium, angular momentum), each linked to its theory note; fixed the three ") — " headings; merged the two potter's-wheel sections and the two clay-and-rod sections; moved the disk derivation into the moment-of-inertia section and completed it (½MR²); completed potter's wheel (I_b = mR², ω_f = Mω_i/(M+2m), numerical case), practice problem (final speed with friction and massive pulley), incline–pulley problem (final acceleration), quarter-length rod (7ML²/48); added numbers/sanity remarks (ball speed 3.7 m/s, biceps, ladder); semantic macros applied throughout; source editorial remarks collected in one note callout; figures renumbered in reading order (same range 150–184); quantities table rebuilt  
+**Skipped:** inbound link update in 08.02 — no inbound heading link to this note exists (the 08.02 link targets the Buoyancy note, see below)  
+**New graphs:** 0 · **New animations:** 0

@@ -16,7 +16,7 @@ The review found 2 possible errors or notation conflicts. 2 of them are verified
 
 ## Tracking table
 
-Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
+Legend: **Status** is Rewritten when the suggestions were applied to the note. **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
 
 | ID | Note | Status | Priority | Graph | Manim | Suggestions |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -62,7 +62,7 @@ Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and *
 | N2511 | [[05.13 Further Properties of the Photon\|05.13 Further Properties of the Photon]] | Analyzed | low | no | no | [[#N2511\|View]] |
 | N2512 | [[05.13.01 Photon Statistics\|05.13.01 Photon Statistics]] | Analyzed | low | no | no | [[#N2512\|View]] |
 | N2513 | [[05.13.02 Helicity and Circular Polarization\|05.13.02 Helicity and Circular Polarization]] | Analyzed | low | no | yes | [[#N2513\|View]] |
-| N2514 | [[05.13.03 Vacuum Energy (Cosmological Constant)\|05.13.03 Vacuum Energy (Cosmological Constant)]] | Analyzed | high | no | no | [[#N2514\|View]] |
+| N2514 | [[05.13.03 Vacuum Energy (Cosmological Constant)\|05.13.03 Vacuum Energy (Cosmological Constant)]] | Rewritten | high | no | no | [[#N2514\|View]] |
 | N2515 | [[05.14 Exercises\|05.14 Exercises/05.14 Exercises]] | Analyzed | low | no | no | [[#N2515\|View]] |
 | N2516 | [[05.14.01 Bianchi identity and homogeneous Maxwell equations\|05.14 Exercises/05.14.01 Bianchi identity and homogeneous Maxwell equations]] | Analyzed | low | no | no | [[#N2516\|View]] |
 | N2517 | [[05.14.02 Electromagnetic energy–momentum tensor\|05.14 Exercises/05.14.02 Electromagnetic energy–momentum tensor]] | Analyzed | low | no | no | [[#N2517\|View]] |
@@ -479,6 +479,10 @@ The note presents a source argument and then refutes it in two callouts, so the 
 - [Structure] Lead with the correct statement (two physical modes, $\rho_0=2\cdot\frac12\int\frac{d^3k}{(2\pi)^3}\omega_k\sim\Lambda^4/(8\pi^2)$, removed by normal ordering) and reduce the source's signed $3+1$ count to one short historical callout.
 - [Simplify] Rename $\energy{E}_0$ to an energy-density symbol (e.g. $\rho_0$) since the integral has units $\mathrm{MeV}^4$; the callout explaining the unit mismatch then becomes unnecessary.
 - [Example] Give the cutoff estimate $\rho_0=\Lambda^4/(8\pi^2)$ and compare with the observed dark-energy density $\sim(2.3\,\mathrm{meV})^4$ to show the size of the problem.
+
+**Rewrite applied:** now starts with the correct statement (two physical modes, ρ₀ = 2·½∫ω d³k/(2π)³); renamed E₀ to the energy density ρ₀ and dropped the unit-mismatch callout; cutoff estimate ρ₀ = Λ⁴/(8π²) with a table comparing TeV and Planck cutoffs with the observed (2.3 meV)⁴ (about 10^57 and 10^121); separate section on normal ordering versus gravity; reduced the source's signed 3+1 count and its correction to one short historical callout (kept the 05.14.10 link and the Tong reference); updated TLDR and table  
+**Skipped:** none  
+**New graphs:** 0 · **New animations:** 0
 
 ### N2515
 

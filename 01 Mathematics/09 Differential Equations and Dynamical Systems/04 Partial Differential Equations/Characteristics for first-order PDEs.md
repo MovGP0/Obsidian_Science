@@ -75,7 +75,7 @@ For $H(p)=p^2$ and data $u(x,0)=kx$, $p=k$ is constant. The formula $u=kx-k^2t$ 
 
 For $u_t+c u_x=0$ with $c>0$ on $0<x<1$, prescribe $u(x,0)=g(x)$ and the inflow value $u(0,t)=h(t)$. Trace a straight line with slope $dx/dt=c$ backward from $(x,t)$. If $x-ct\geq0$, the line hits $t=0$ and $u(x,t)=g(x-ct)$. Otherwise it hits $x=0$ at time $t-x/c$ and $u(x,t)=h(t-x/c)$. For a continuous solution these expressions must agree at $x=ct$, which gives $g(0)=h(0)$. The outflow at $x=1$ follows from the same formula, since a backward characteristic from that boundary enters the domain.
 
-Source material from Kyle Kabasares’s UC Merced notes. [[Model error, random walks, and continuum limits#Discrete walker rule|Math 150]].
+Source material from Kyle Kabasares’s UC Merced notes. [[Model error, random walks, and continuum limits#Deterministic walkers and advection|Math 150]].
 
 ## Practice
 

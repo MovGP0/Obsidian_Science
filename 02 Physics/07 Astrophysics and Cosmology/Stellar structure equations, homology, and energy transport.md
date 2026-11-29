@@ -3,53 +3,32 @@ title: "Stellar structure equations, homology, and energy transport"
 ---
 
 > [!TLDR]
-> Compare constant-density and homologous stellar models and use energy generation and transport to understand stellar interiors.
+> Simple stellar models give the time, temperature and pressure scales of a star. Homology then shows how radius, density, temperature and luminosity scale with mass when energy generation and radiative transport are power laws.
 
 ## Worked lecture material
 
 ##### Dynamical times
 
-$$
-\energy{W}=\frac{\energy{\Omega}}2\approx
--\frac{\mechanical{G}\mechanical{M}^2}{\mechanical{R}},
-\qquad
-\energy{W}=\frac{3\thermal{\gamma}-4}{3(\thermal{\gamma}-1)}\energy{\Omega}.
-$$
-
-The notes write $\thermal{\gamma}=4/3$ above the following steps.
+How fast does a star react when its pressure support changes? Remove the pressure for a moment. Then a gas element at the surface falls inward with the gravitational acceleration $\mechanical{G}\mechanical{M}/\mechanical{R}^2$. It moves a distance of order $\mechanical{R}$ in a time $\tau_{\mathrm{dyn}}$ that satisfies
 
 $$
-\frac12\frac{\mathrm{d}^2\mechanical{I}}{\mathrm{d}t^2}
-=3(\thermal{\gamma}-1)\energy{U}+\energy{\Omega}
-=\energy{W}
-=\frac{\energy{\Omega}}{2}.
+\mechanical{R}\sim\frac{\mechanical{G}\mechanical{M}}{\mechanical{R}^2}\,\tau_{\mathrm{dyn}}^2
+\quad\Longrightarrow\quad
+\tau_{\mathrm{dyn}}\sim\left(\frac{\mechanical{R}^3}{\mechanical{G}\mechanical{M}}\right)^{1/2}
+=\left(\frac{3}{4\pi\mechanical{G}\langle\mechanical{\rho}\rangle}\right)^{1/2}
+\sim\left(\mechanical{G}\langle\mechanical{\rho}\rangle\right)^{-1/2}.
 $$
+
+The time depends only on the mean density $\langle\mechanical{\rho}\rangle$. The exact free-fall time of a uniform, pressureless sphere is $t_{\mathrm{ff}}=\left(3\pi/(32\mechanical{G}\langle\mechanical{\rho}\rangle)\right)^{1/2}$.
+
+Example: the Sun has $\langle\mechanical{\rho}_\odot\rangle=\quantity{1.41}{g\,cm^{-3}}$. Then $(\mechanical{G}\langle\mechanical{\rho}_\odot\rangle)^{-1/2}\approx\quantity{3300}{s}\approx\quantity{0.9}{h}$ and $t_{\mathrm{ff}}\approx\quantity{1800}{s}\approx\quantity{0.5}{h}$. Thus the solar dynamical time is about $\quantity{0.5}{h}$ to $\quantity{1}{h}$.
+
+The same scale follows from the virial theorem, $\tfrac12\,\mathrm{d}^2\mechanical{I}/\mathrm{d}t^2=2\energy{K}+\energy{\Omega}$, with the scalar moment of inertia $\mechanical{I}\sim\mechanical{M}\mechanical{R}^2$ and $\lvert\energy{\Omega}\rvert\sim\mechanical{G}\mechanical{M}^2/\mechanical{R}$. If the support is removed ($\energy{K}\to0$), then $\mechanical{M}\mechanical{R}^2/\tau_{\mathrm{dyn}}^2\sim\mechanical{G}\mechanical{M}^2/\mechanical{R}$, which gives the same result. [[Stellar hydrostatic equilibrium and the virial theorem]] treats the virial theorem.
+
+The dynamical time is much shorter than the Kelvin–Helmholtz time $t_{\mathrm{KH}}\approx\quantity{2\times10^7}{yr}$ and the nuclear time. Therefore a main-sequence star is always very close to hydrostatic equilibrium.
 
 > [!note]
-> These lines combine two cases. The first equality to $\energy{W}$ applies when $\thermal{\gamma}=4/3$. The relation $\energy{W}=\energy{\Omega}/2$ follows from the equilibrium formula for $\thermal{\gamma}=5/3$. The following time-scale estimate uses the magnitude of the energy scale.
-
-$$
-\frac{\mathrm{d}^2\mechanical{I}}{\mathrm{d}t^2}
-\sim -\frac{\mechanical{G}\mechanical{M}^2}{\mechanical{R}},
-\qquad
-\mechanical{I}\sim\mechanical{M}\mechanical{R}^2.
-$$
-
-$$
-\frac{\mechanical{I}}{\tau_{\mathrm{dyn}}^2}
-\sim\frac{\mechanical{M}\mechanical{R}^2}{\tau_{\mathrm{dyn}}^2}
-\sim\frac{\mechanical{G}\mechanical{M}^2}{\mechanical{R}},
-$$
-
-which gives
-
-$$
-\tau_{\mathrm{dyn}}
-\approx \left(\frac{\mechanical{R}^3}{\mechanical{G}\mechanical{M}}\right)^{1/2}
-\approx \left(\frac{1}{\mechanical{G}\langle\mechanical{\rho}\rangle}\right)^{1/2}.
-$$
-
-The solar dynamical time scale is approximately $\quantity{1}{h}$, much shorter than $t_{\mathrm{KH}}\approx 2\times10^7\,\unit{yr}$.
+> The handwritten page writes $\energy{W}=\energy{\Omega}/2\approx-\mechanical{G}\mechanical{M}^2/\mechanical{R}$ together with $\energy{W}=\frac{3\thermal{\gamma}-4}{3(\thermal{\gamma}-1)}\energy{\Omega}$ and the label $\thermal{\gamma}=4/3$. These lines mix the cases $\thermal{\gamma}=4/3$ (total energy $\energy{W}=0$) and $\thermal{\gamma}=5/3$ (total energy $\energy{W}=\energy{\Omega}/2$). Only the order of magnitude $\lvert\energy{\Omega}\rvert\sim\mechanical{G}\mechanical{M}^2/\mechanical{R}$ enters the estimate above.
 
 ##### Temperature estimates
 
@@ -119,7 +98,9 @@ $$
  \left(\frac{\mathrm{d}\mechanical{P}}{\mathrm{d}\mechanical{\rho}}\right)_{\mathrm{ad}}.
 $$
 
-The notes give $\signal{v}_s\propto\sqrt{\thermal{T}}$, $\mechanical{P}\propto\thermal{T}^4$, and $\mechanical{\rho}\propto\thermal{T}^3$.
+The notes give $\signal{v}_s\propto\sqrt{\thermal{T}}$, $\mechanical{P}\propto\thermal{T}^4$, and $\mechanical{\rho}\propto\thermal{T}^3$. These relations apply along an adiabat of a radiation-dominated gas ($\thermal{\Gamma}_1=4/3$). Then $\signal{v}_s^2\propto\mechanical{P}/\mechanical{\rho}\propto\thermal{T}$.
+
+The idea of the next step: the virial theorem relates the mean of $\mechanical{P}/\mechanical{\rho}$, and thus of $\signal{v}_s^2$, to the gravitational energy. Thus the sound-crossing time is also of the order of the dynamical time.
 
 Apply the equilibrium virial relation and replace the integrand with a representative value.
 
@@ -204,6 +185,31 @@ $$
 \left[1-\left(\frac{\mechanical{r}}{\mechanical{R}}\right)^2\right].
 $$
 
+With the ideal-gas law at constant density and constant $\mu$, the temperature is proportional to the pressure. Thus $\thermal{T}/\thermal{T}_c=1-(\mechanical{r}/\mechanical{R})^2$ has the same shape. Fig. 2 compares the three profiles. Half of the mass is outside $\mechanical{r}/\mechanical{R}=0.79$, but the pressure there is already less than $40\,\%$ of $\mechanical{P}_c$.
+
+```graph
+bounds: [-0.16, 1.16, 1.12, -0.17]
+height: 400
+width: 620
+drag: false
+showNavigation: false
+keepAspectRatio: false
+defaultAxes:
+  x:
+    withLabel: false
+  y:
+    withLabel: false
+elements: [
+  {type: functiongraph, def: [f:x**3, 0, 1], att: {strokeColor: '#4b5563', strokeWidth: 3}},
+  {type: functiongraph, def: [f:1-x**2, 0, 1], att: {strokeColor: '#b45309', strokeWidth: 3}},
+  {type: text, def: [0.62, 0.17, 'M_r / M = x³'], att: {fixed: true, fontSize: 15, anchorX: 'left', anchorY: 'middle', strokeColor: '#4b5563'}},
+  {type: text, def: [0.06, 1.06, 'P / P_c = T / T_c = 1 − x²'], att: {fixed: true, fontSize: 15, anchorX: 'left', anchorY: 'middle', strokeColor: '#b45309'}},
+  {type: text, def: [0.5, -0.11, 'x = r / R'], att: {fixed: true, fontSize: 16, anchorX: 'middle', anchorY: 'middle'}}
+]
+```
+
+**Fig. 2** Constant-density star: enclosed mass $\mechanical{M}_r/\mechanical{M}=x^3$, pressure $\mechanical{P}/\mechanical{P}_c=1-x^2$ and temperature $\thermal{T}/\thermal{T}_c=1-x^2$ against the fractional radius $x=\mechanical{r}/\mechanical{R}$.
+
 The ideal-gas law is $\mechanical{P}=n\thermal{k}\thermal{T}$. To obtain the number density from the mass density, determine the mean molar mass $\mu$.
 
 - $Z_i$ is the nuclear charge number of species $i$. For helium-4, $Z=2$.
@@ -255,8 +261,6 @@ n=n_I+n_e
 =\mechanical{\rho}N_A\left[\frac1{\mu_I}+\frac1{\mu_e}\right].
 $$
 
-The aim is to cover Chapter 1 and part of Chapter 2.
-
 ##### Molecular weights
 
 $$
@@ -291,7 +295,7 @@ For stellar composition, $X+Y+Z=1$. Here $X$ is hydrogen, $Y$ is helium, and $Z$
 
 The primordial helium fraction $Y_p$ after the Big Bang is approximately $24\%$. The sketch shows data with error bars near $Y_p$ at low metallicity. The points rise above $Y_p$ as metallicity increases.
 
-![[Kyle Kabasares - Stellar Astrophysics - helium fraction and metallicity.png|**Fig. 2** Helium mass fraction versus metallicity, with the primordial fraction shown as a horizontal line]]
+![[Kyle Kabasares - Stellar Astrophysics - helium fraction and metallicity.png|**Fig. 3** Helium mass fraction versus metallicity, with the primordial fraction shown as a horizontal line]]
 
 In the stellar interior, $y_i=1$. For $Z\ll1$,
 
@@ -428,7 +432,7 @@ $$
 $$
 
 - Thomson scattering has $n=s=0$.
-- The entry labeled “atomic matter” has $n=1$ and $s=3.5$.
+- The entry labeled “atomic matter” has $n=1$ and $s=3.5$. This is Kramers' law for bound–free and free–free absorption.
 
 ##### Homologous stars
 
@@ -513,6 +517,13 @@ $$
 > [!note]
 > The squared area factor and the absence of $\mechanical{\rho}$ in the denominator follow from changing the derivative in the radiative luminosity of [[#Energy transport|the section on Energy transport]] to $\mathrm{d}/\mathrm{d}\mechanical{M}_r$. The handwriting shows $\mathrm{d}/\mathrm{d}\mechanical{r}$.
 
+Each row of the matrix below is one stellar-structure equation, written as a relation between logarithmic changes:
+
+1. Mass conservation, $\mechanical{\rho}\propto\mechanical{M}\mechanical{R}^{-3}$, gives $3\alpha_R+\alpha_\rho=1$.
+2. Hydrostatic equilibrium, $\mechanical{P}\propto\mechanical{M}^2\mechanical{R}^{-4}$, with the equation of state gives $4\alpha_R+\chi_\rho\alpha_\rho+\chi_T\alpha_T=2$.
+3. Energy generation, $\energy{L}\propto\energy{\epsilon}\mechanical{M}\propto\mechanical{\rho}^\lambda\thermal{T}^\nu\mechanical{M}$, gives $\lambda\alpha_\rho-\alpha_L+\nu\alpha_T=-1$.
+4. Radiative diffusion, $\energy{L}\propto\mechanical{R}^4\thermal{T}^4/(\kappa\mechanical{M})$ with $\kappa\propto\mechanical{\rho}^n\thermal{T}^{-s}$, gives $4\alpha_R-n\alpha_\rho-\alpha_L+(4+s)\alpha_T=1$.
+
 The notes write the scaling exponents and their example values as follows.
 
 | Scaling | Logarithmic form | Example exponent |
@@ -561,11 +572,47 @@ $$
 \end{aligned}
 $$
 
+The example exponents in the table come from a specific set of inputs. An ideal gas has $\chi_\rho=\chi_T=1$. With $\lambda=1$, Thomson opacity ($n=s=0$) and CNO burning ($\nu=15$), the solution is
+
+$$
+(\alpha_R,\alpha_\rho,\alpha_L,\alpha_T)=\left(\tfrac79,\,-\tfrac43,\,3,\,\tfrac29\right)\approx(0.78,\,-1.33,\,3.0,\,0.22).
+$$
+
+This model describes the upper main sequence. For pure electron scattering, $\alpha_L=3$ does not depend on $\nu$: radiative transport sets the luminosity, and the burning rate only sets the radius and temperature. Kramers opacity ($n=1$, $s=3.5$) with pp burning ($\nu=4$) gives $\alpha_L=71/13\approx5.5$ and $\alpha_R=1/13\approx0.08$. This describes the lower main sequence and agrees approximately with the low-mass value $\alpha_L=5.0$ below. On average, real stars have $\alpha_L\approx3.5$, between these two limits.
+
 Assuming convection leads to a different set of equations.
 
 The photographed textbook figure, labeled Fig. 1.3 in the source, plots $\log(\energy{L}/\energy{L}_\odot)$ and $\log(\mechanical{R}/\mechanical{R}_\odot)$ against $\log(\mechanical{M}/\mechanical{M}_\odot)$. The annotations give $\alpha_L=3.5$ for the luminosity relation and $\alpha_R=0.78$ for the radius relation.
 
-![[Kyle Kabasares - Stellar Astrophysics - main-sequence mass luminosity and radius.png|**Fig. 3** Luminosity and radius versus mass for main-sequence stars, in solar units]]
+![[Kyle Kabasares - Stellar Astrophysics - main-sequence mass luminosity and radius.png|**Fig. 4** Luminosity and radius versus mass for main-sequence stars, in solar units]]
+
+Fig. 5 shows the homology relations as straight lines on logarithmic axes. The slope of each line is its exponent.
+
+```graph
+bounds: [-1.35, 10.6, 1.95, -7.2]
+height: 440
+width: 620
+drag: false
+showNavigation: false
+keepAspectRatio: false
+defaultAxes:
+  x:
+    withLabel: false
+  y:
+    withLabel: false
+elements: [
+  {type: functiongraph, def: [f:5.5*x, -1, 1.699], att: {strokeColor: '#6a3d9a', strokeWidth: 3}},
+  {type: functiongraph, def: [f:3*x, -1, 1.699], att: {strokeColor: '#b45309', strokeWidth: 3}},
+  {type: functiongraph, def: [f:0.78*x, -1, 1.699], att: {strokeColor: '#4b5563', strokeWidth: 3}},
+  {type: text, def: [1.05, 8.6, 'L ∝ M^{5.5} (Kramers, pp)'], att: {fixed: true, fontSize: 14, anchorX: 'right', anchorY: 'middle', strokeColor: '#6a3d9a'}},
+  {type: text, def: [1.72, 2.3, 'L ∝ M³ (Thomson)'], att: {fixed: true, fontSize: 14, anchorX: 'right', anchorY: 'middle', strokeColor: '#b45309'}},
+  {type: text, def: [1.72, 0.5, 'R ∝ M^{0.78}'], att: {fixed: true, fontSize: 14, anchorX: 'right', anchorY: 'middle', strokeColor: '#4b5563'}},
+  {type: text, def: [0.3, -6.4, 'log₁₀(M / M☉)'], att: {fixed: true, fontSize: 15, anchorX: 'middle', anchorY: 'middle'}},
+  {type: text, def: [-1.3, 10.1, 'log₁₀(L / L☉), log₁₀(R / R☉)'], att: {fixed: true, fontSize: 15, anchorX: 'left', anchorY: 'middle'}}
+]
+```
+
+**Fig. 5** Homology scaling laws normalized to the Sun, for masses from $0.1$ to $50\,\mechanical{M}_\odot$. The lines show $\energy{L}\propto\mechanical{M}^{3}$ (Thomson opacity), $\energy{L}\propto\mechanical{M}^{5.5}$ (Kramers opacity with pp burning) and $\mechanical{R}\propto\mechanical{M}^{0.78}$ (Thomson opacity with CNO burning).
 
 For low-mass stars, the two values written in the notes are $\alpha'_L=3.9$ and $\alpha_L=5.0$.
 
@@ -575,7 +622,7 @@ Reading for this lecture is Chapter 2 in Hansen and Chapter 1 in Raffelt.
 
 The horizontal axis shows color or $\log\thermal{T}_{\mathrm{eff}}$, with higher temperatures on the left. The vertical axis is logarithmic. The left annotation gives $\energy{L}/\mechanical{M}$ for a theorist's version of the diagram. The red dashed curve marks the main sequence, and the green lines mark radii of $10^{-2}\mechanical{R}_\odot$, $\mechanical{R}_\odot$, and $100\mechanical{R}_\odot$. The points label Sirius B, Vega, Sirius A, Alpha Centauri A, the Sun, Alpha Centauri B, and Betelgeuse.
 
-![[Kyle Kabasares - Stellar Astrophysics - Hertzsprung-Russell diagram.png|**Fig. 4** Hertzsprung–Russell diagram with the main sequence, constant-radius lines, and labeled stars]]
+![[Kyle Kabasares - Stellar Astrophysics - Hertzsprung-Russell diagram.png|**Fig. 6** Hertzsprung–Russell diagram with the main sequence, constant-radius lines, and labeled stars]]
 
 $$
 \energy{L}=4\pi\mechanical{R}^2\thermal{\sigma}\thermal{T}_{\mathrm{eff}}^4,
@@ -606,7 +653,112 @@ $$
 
 The density superscript resembles $4$ in the handwriting. The parameter list and [[#Homologous stars|the section on Homologous stars]] indicate $n$.
 
-##### Axions and neutrino magnetic moments
+##### Effect of an additional energy loss
+
+New particles, such as axions or neutrinos with a magnetic moment, could carry energy out of a star. How large can such a loss be? A homology argument gives the answer. Axions couple to two photons, so a hot stellar plasma can produce them.
+
+The net energy production per unit mass is
+
+$$
+\energy{\epsilon}=\energy{\epsilon}_{\mathrm{nuc}}+\energy{\epsilon}_{\mathrm{grav}}
+-\energy{\epsilon}_\nu-\energy{\epsilon}_X.
+$$
+
+Here $\energy{\epsilon}_\nu$ is the standard neutrino loss and $\energy{\epsilon}_X$ is the additional loss. The page parameterizes the net production as
+
+$$
+\energy{\epsilon}=(1-\delta_X)\energy{\epsilon}_{\mathrm{nuc}},
+\qquad
+\delta_X<1.
+$$
+
+Assume that the star keeps the shape of its profiles but changes its size by a factor $y$ (a homologous change). The total mass stays the same. Each mass shell moves to the radius $\mechanical{r}'=y\mechanical{r}$ and keeps its enclosed mass:
+
+$$
+\mechanical{R}'=y\mechanical{R},\qquad
+\mechanical{r}'=y\mechanical{r},\qquad
+\mechanical{M}'_r(\mechanical{r}')=\mechanical{M}_r(\mechanical{r}),\qquad
+\mechanical{\rho}'(\mechanical{r}')=y^{-3}\mechanical{\rho}(\mechanical{r}).
+$$
+
+The pressure scales as $\mechanical{P}'(\mechanical{r}')=y^{-4}\mechanical{P}(\mechanical{r})$. The pressure is proportional to $\mechanical{\rho}\thermal{T}/\mu$, so at fixed $\mu$,
+
+$$
+\thermal{T}'(\mechanical{r}')=y^{-1}\thermal{T}(\mechanical{r}),
+\qquad
+\frac{\mathrm{d}\thermal{T}'(\mechanical{r}')}{\mathrm{d}\mechanical{r}'}
+=y^{-2}\frac{\mathrm{d}\thermal{T}(\mechanical{r})}{\mathrm{d}\mechanical{r}}.
+$$
+
+> [!note]
+> The handwritten notes write $\mechanical{M}'_r=\mechanical{M}_r y^3$. This conflicts with the density and pressure scalings, which require a fixed enclosed mass at corresponding shells.
+
+The radiative transport line is written
+
+$$
+\energy{L}_r=-\frac{4\pi\mechanical{r}^2}{3\kappa\mechanical{\rho}}\,
+4a\thermal{T}^3\frac{\mathrm{d}\thermal{T}}{\mathrm{d}\mechanical{r}}.
+$$
+
+The factor $c$ appears in the radiative transport equation on [[#Homologous stars|the section on Homologous stars]]. With Kramers opacity, $\kappa\propto\mechanical{\rho}\thermal{T}^{-3.5}$, the factors scale as $\mechanical{r}^2\to y^2$, $\thermal{T}^3\to y^{-3}$, $\mathrm{d}\thermal{T}/\mathrm{d}\mechanical{r}\to y^{-2}$ and $\kappa\mechanical{\rho}\to y^{-2.5}$. The rescaled radiative luminosity is therefore
+
+$$
+\energy{L}'(\mechanical{r}')=y^{-1/2}\energy{L}(\mechanical{r}).
+$$
+
+This result assumes Kramers opacity. Another opacity law gives another exponent.
+
+For the nuclear energy source,
+
+$$
+\frac{\mathrm{d}\energy{L}}{\mathrm{d}\mechanical{r}}
+=4\pi\energy{\epsilon}\mechanical{\rho}\mechanical{r}^2,
+\qquad
+\energy{\epsilon}=(1-\delta_X)\energy{\epsilon}_{\mathrm{nuc}}.
+$$
+
+With $\lambda=1$, the integrand $\energy{\epsilon}\mechanical{\rho}\mechanical{r}^2\,\mathrm{d}\mechanical{r}$ scales as $\mechanical{\rho}^2\thermal{T}^\nu\mechanical{r}^3\to y^{-6}y^{-\nu}y^{3}$. This gives the second luminosity scaling.
+
+$$
+\energy{L}'(\mechanical{r}')=y^{-(3+\nu)}(1-\delta_X)\energy{L}(\mechanical{r}).
+$$
+
+Equating the two luminosity expressions gives
+
+$$
+y=(1-\delta_X)^{2/(2\nu+5)}.
+$$
+
+The first-order fractional changes are
+
+$$
+\frac{\delta\mechanical{R}}{\mechanical{R}}=-\frac{2\delta_X}{2\nu+5},
+\qquad
+\frac{\mathrm{d}\energy{L}}{\energy{L}}=\frac{\delta_X}{2\nu+5}.
+$$
+
+The fractional changes in temperature and nuclear time scale are
+
+$$
+\frac{\delta\thermal{T}}{\thermal{T}}=\frac{2\delta_X}{2\nu+5},
+\qquad
+\frac{\lvert\delta\tau\rvert}{\tau}\approx\delta_X.
+$$
+
+Interpretation: the star contracts and heats up a little, so that nuclear burning replaces the lost energy. Because $\nu$ is large, a small rise in temperature is sufficient, and the surface luminosity hardly changes. But the star now burns its fuel faster by the fraction $\delta_X$, so its lifetime becomes shorter by about this fraction.
+
+Example: for the Sun ($\nu\approx4$) and $\delta_X=0.1$, the radius decreases by $2(0.1)/13\approx1.5\,\%$ and the central temperature increases by about $1.5\,\%$.
+
+The notes put a boxed “1987” next to the time-scale relation and give $\delta_X\lesssim1/2$. A solar model with an additional loss must start with less helium to reproduce the present Sun. The initial solar helium abundance in standard models is $Y_{\mathrm{initial}}=0.274$. The primordial helium abundance is $Y_p\approx0.245$. The initial abundance cannot be less than the primordial one, and this limits $\delta_X$.
+
+> [!note]
+> The handwritten notes give $Y_p=0.23$ and $Y_p\geq Y_{\mathrm{initial}}$. The value $0.23$ is outdated: Big Bang nucleosynthesis and Planck data give $Y_p\approx0.245$. Both values give $Y_p<Y_{\mathrm{initial}}$.
+
+##### Aside: particle-physics and cosmology material
+
+The same lecture pages also contain the following material. It does not belong to stellar structure and is kept here only as a record. [[Cosmological horizons, photon multipoles, and density spectra]] treats the matter power spectrum.
+
+###### Sterile neutrino decay
 
 The interaction sketch shows a neutrino line from $\nu_2$ to $\nu_1$, a loop labeled $\ell^{-/+}$ and $\mathrm{W}^{+/-}$, and a photon $\gamma$ attached to the loop.
 
@@ -634,11 +786,11 @@ The sketch below the integral shows a smooth bump on a fluctuating curve. Vertic
 
 The power spectrum sketch plots $P(\signal{k})$ against wavenumber $\signal{k}$. The blue curve is labeled “CMB predicts this.” Near the point marked $\quantity{8}{Mpc}$, the red curve branches from the falling spectrum. The notes associate this scale with the start of nonlinear behavior.
 
-![[Kyle Kabasares - Stellar Astrophysics - matter power spectrum sketch.png|**Fig. 5** Matter power spectrum sketch with the CMB prediction and the scale marked 8 Mpc]]
+![[Kyle Kabasares - Stellar Astrophysics - matter power spectrum sketch.png|**Fig. 7** Matter power spectrum sketch with the CMB prediction and the scale marked 8 Mpc]]
 
 The notes describe $P(\signal{k})$ as the two-point correlation in wavenumber space.
 
-##### Warm dark matter streaming
+###### Warm dark matter streaming
 
 $$
 \signal{\lambda}_{\mathrm{fs}}
@@ -646,84 +798,6 @@ $$
 $$
 
 The notes call this the mean free-streaming scale. The subscript on $\signal{\lambda}$ is read as $\mathrm{fs}$ from that label.
-
-The notes also mention the two-photon interaction of axions. The net energy production term is
-
-$$
-\energy{\epsilon}=\energy{\epsilon}_{\mathrm{nuc}}+\energy{\epsilon}_{\mathrm{grav}}
--\energy{\epsilon}_\nu-\energy{\epsilon}_X.
-$$
-
-The page parameterizes the net production as
-
-$$
-\energy{\epsilon}=(1-\delta_X)\energy{\epsilon}_{\mathrm{nuc}},
-\qquad
-\delta_X<1.
-$$
-
-For the rescaled model, the notes write
-
-$$
-\mechanical{R}'=y\mechanical{R},\qquad
-\mechanical{r}'=y\mechanical{r},\qquad
-\mechanical{M}'_r=\mechanical{M}_r y^3,\qquad
-\mechanical{\rho}'(\mechanical{r})=y^{-3}\mechanical{\rho}(\mechanical{r}).
-$$
-
-The pressure scales as $\mechanical{P}'(\mechanical{r}')=y^{-4}\mechanical{P}(\mechanical{r})$. The pressure is proportional to $\mechanical{\rho}\thermal{T}/\mu$, so at fixed $\mu$,
-
-$$
-\thermal{T}'(\mechanical{r}')=y^{-1}\thermal{T}(\mechanical{r}),
-\qquad
-\frac{\mathrm{d}\thermal{T}'(\mechanical{r}')}{\mathrm{d}\mechanical{r}'}
-=y^{-2}\frac{\mathrm{d}\thermal{T}(\mechanical{r})}{\mathrm{d}\mechanical{r}}.
-$$
-
-> [!note]
-> The pressure and density scalings here correspond to fixed enclosed mass. The preceding page writes an additional factor of $y^3$ in the enclosed mass, which conflicts with those scalings.
-
-The radiative transport line is written
-
-$$
-\energy{L}_r=-\frac{4\pi\mechanical{r}^2}{3\kappa\mechanical{\rho}}\,
-4a\thermal{T}^3\frac{\mathrm{d}\thermal{T}}{\mathrm{d}\mechanical{r}}.
-$$
-
-The factor $c$ appears in the radiative transport equation on [[#Homologous stars|the section on Homologous stars]]. The rescaled radiative luminosity in these notes is
-
-$$
-\energy{L}'(\mechanical{r}')=y^{-1/2}\energy{L}(\mechanical{r}).
-$$
-
-For the nuclear energy source,
-
-$$
-\frac{\mathrm{d}\energy{L}}{\mathrm{d}\mechanical{r}}
-=4\pi\energy{\epsilon}\mechanical{\rho}\mechanical{r}^2,
-\qquad
-\energy{\epsilon}=(1-\delta_X)\energy{\epsilon}_{\mathrm{nuc}}.
-$$
-
-This gives the second luminosity scaling.
-
-$$
-\energy{L}'(\mechanical{r}')=y^{-(3+\nu)}(1-\delta_X)\energy{L}(\mechanical{r}).
-$$
-
-Equating the two luminosity expressions gives
-
-$$
-y=(1-\delta_X)^{2/(2\nu+5)}.
-$$
-
-The first-order fractional changes are
-
-$$
-\frac{\delta\mechanical{R}}{\mechanical{R}}=-\frac{2\delta_X}{2\nu+5},
-\qquad
-\frac{\mathrm{d}\energy{L}}{\energy{L}}=\frac{\delta_X}{2\nu+5}.
-$$
 
 ## Source
 
@@ -744,6 +818,8 @@ Kyle Kabasares, *Stellar Astrophysics (Physics 241B, UC Irvine 2019)*.
 | $t$ | $\unit{s}$ | Time | The independent variable in the virial and streaming calculations. |
 | $\tau_{\mathrm{dyn}}$ | $\unit{s}$ | Dynamical time scale | The characteristic time for a dynamical response to gravity. |
 | $t_{\mathrm{KH}}$ | $\unit{yr}$ | Kelvin–Helmholtz time scale | The time over which contraction can supply the luminosity. |
+| $t_{\mathrm{ff}}$ | $\unit{s}$ | Free-fall time | The collapse time of a uniform, pressureless sphere. |
+| $\energy{K}$ | $\unit{erg}$ | Kinetic energy | The kinetic energy of internal motions in the virial theorem. |
 | $\langle\mechanical{\rho}\rangle$ | $\unit{g\,cm^{-3}}$ | Mean mass density | The mass of the star divided by its volume. |
 | $\langle\mechanical{\rho}_\odot\rangle$ | $\unit{g\,cm^{-3}}$ | Mean solar density | The mean density of the Sun used to scale the sound crossing period. |
 | $\energy{E}$ | $\unit{erg\,cm^{-3}}$ | Thermal energy density | The gas energy per unit volume in the temperature estimate. |
@@ -823,3 +899,5 @@ Kyle Kabasares, *Stellar Astrophysics (Physics 241B, UC Irvine 2019)*.
 | $\energy{\epsilon}_X$ | $\unit{erg\,g^{-1}\,s^{-1}}$ | Additional specific energy loss rate | The extra loss term in the net energy equation. |
 | $\delta_X$ | 1 | Fractional energy loss | The fraction of the nuclear production rate removed by the parameterized loss. |
 | $y$ | 1 | Radius scale factor | The ratio of the rescaled radius to the original radius. |
+| $\tau$ | $\unit{yr}$ | Nuclear time scale | The main-sequence lifetime that the additional loss shortens. |
+| $Y_{\mathrm{initial}}$ | 1 | Initial solar helium mass fraction | The helium mass fraction at the start of a solar model. |

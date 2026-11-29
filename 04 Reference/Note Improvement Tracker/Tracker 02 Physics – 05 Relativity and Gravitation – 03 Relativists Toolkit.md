@@ -69,7 +69,7 @@ The review found 55 possible errors or notation conflicts. 55 of them are verifi
 
 ## Tracking table
 
-Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
+Legend: **Status** is Rewritten when the suggestions were applied to the note. **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
 
 | ID | Note | Status | Priority | Graph | Manim | Suggestions |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -200,7 +200,7 @@ Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and *
 | N3395 | [[4.2.4 Foliation of the boundary\|04 Lagrangian and Hamiltonian formulations of general relativity/4.2.4 Foliation of the boundary]] | Analyzed | low | no | no | [[#N3395\|View]] |
 | N3396 | [[4.2.5 Gravitational action\|04 Lagrangian and Hamiltonian formulations of general relativity/4.2.5 Gravitational action]] | Analyzed | medium | no | no | [[#N3396\|View]] |
 | N3397 | [[4.2.6 Gravitational Hamiltonian\|04 Lagrangian and Hamiltonian formulations of general relativity/4.2.6 Gravitational Hamiltonian]] | Analyzed | medium | no | no | [[#N3397\|View]] |
-| N3398 | [[4.2.7 Variation of the Hamiltonian\|04 Lagrangian and Hamiltonian formulations of general relativity/4.2.7 Variation of the Hamiltonian]] | Analyzed | high | no | no | [[#N3398\|View]] |
+| N3398 | [[4.2.7 Variation of the Hamiltonian\|04 Lagrangian and Hamiltonian formulations of general relativity/4.2.7 Variation of the Hamiltonian]] | Rewritten | high | no | no | [[#N3398\|View]] |
 | N3399 | [[4.2.8 Hamilton's equations\|04 Lagrangian and Hamiltonian formulations of general relativity/4.2.8 Hamilton's equations]] | Analyzed | medium | no | no | [[#N3399\|View]] |
 | N3400 | [[4.2.9 Value of the Hamiltonian for solutions\|04 Lagrangian and Hamiltonian formulations of general relativity/4.2.9 Value of the Hamiltonian for solutions]] | Analyzed | low | no | no | [[#N3400\|View]] |
 | N3401 | [[4.3 Mass and angular momentum\|04 Lagrangian and Hamiltonian formulations of general relativity/4.3 Mass and angular momentum]] | Analyzed | low | no | no | [[#N3401\|View]] |
@@ -1580,6 +1580,10 @@ The long variation is essentially correct (key steps re-derived), but it is very
 - [Structure] Add a short roadmap at the top (vary $N,N^a$ → constraints; vary $p^{ab}$ → $\mathcal H_{ab}$; vary $h_{ab}$ → $\mathcal P^{ab}$; boundary terms cancel because $\delta h_{ab}=\delta N=\delta N^a=0$ on $S_t$) and fold the long $\delta_h$ algebra into collapsible callouts, keeping (4.64) and (4.69)–(4.73) visible.
 - [Intuition] State after Eq. (4.70) that $\mathcal H_{ab}=2NK_{ab}+2N_{(a|b)}$ by Eq. (4.62), so the Hamilton equation $\dot h_{ab}=\mathcal H_{ab}$ reproduces Eq. (4.57); this shows at once that the Hamiltonian is consistent with the Lagrangian definition of $K_{ab}$.
 - [Structure] The file starts with a UTF-8 BOM; save as UTF-8 without BOM.
+
+**Rewrite applied:** closing definition changed to C_a = \hat C_a/(16 pi); 3D curvature written as {}^3R^{ab}, {}^3G^{ab} (text and table); roadmap callout at the top; momentum and metric variation algebra folded into collapsed callouts with (4.64), (4.69)-(4.73) visible; consistency-check callout after (4.70) showing H_ab = 2N K_ab + 2N_(a|b) reproduces (4.57); TLDR updated  
+**Skipped:** BOM removal (file already had no BOM); h^{ab} vs sigma^{ab} boundary projector (already uses sigma^{ab})  
+**New graphs:** 0 · **New animations:** 0
 
 ### N3399
 

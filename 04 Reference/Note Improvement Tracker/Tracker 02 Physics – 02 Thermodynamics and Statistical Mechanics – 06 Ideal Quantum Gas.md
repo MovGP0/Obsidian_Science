@@ -16,7 +16,7 @@ The review found 2 possible errors or notation conflicts. 2 of them are verified
 
 ## Tracking table
 
-Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
+Legend: **Status** is Rewritten when the suggestions were applied to the note. **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
 
 | ID | Note | Status | Priority | Graph | Manim | Suggestions |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -67,7 +67,7 @@ Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and *
 | N1413 | [[06.05 Planck Blackbody Spectrum\|99 Exercises/06.05 Planck Blackbody Spectrum]] | Analyzed | low | yes | no | [[#N1413\|View]] |
 | N1414 | [[06.06 Ordering of Occupation Distributions\|99 Exercises/06.06 Ordering of Occupation Distributions]] | Analyzed | low | no | no | [[#N1414\|View]] |
 | N1415 | [[06.07 Ultrarelativistic Density of States\|99 Exercises/06.07 Ultrarelativistic Density of States]] | Analyzed | low | no | no | [[#N1415\|View]] |
-| N1416 | [[Internal molecular modes and the ideal quantum gas\|Internal molecular modes and the ideal quantum gas]] | Analyzed | high | yes | no | [[#N1416\|View]] |
+| N1416 | [[Internal molecular modes and the ideal quantum gas\|Internal molecular modes and the ideal quantum gas]] | Rewritten | high | yes | no | [[#N1416\|View]] |
 
 ## Suggestions
 
@@ -544,3 +544,7 @@ The derivations are correct (the rotational limits, the small-fugacity virial co
 - [Simplify] The "Internal modes of diatomic molecules" section repeats the rotational partition function and limits from "Diatomic molecule". Merge the two, and say clearly that the heat-capacity sketch marked "vibr." with $T_0\approx85\,\mathrm K$ refers to the rotational scale of H₂ ($\theta_{\mathrm{rot}}\approx85\,\mathrm K$, while $\theta_{\mathrm{vib}}\approx6300\,\mathrm K$). Also note that Dulong–Petit is a solid-state law and is only an analogy here.
 - [Graph] Add a native plot of $C/(Nk_B)$ against $T/\theta$ for the rotor (exact sum, showing the overshoot near $T\approx0.8\,\theta_{\mathrm{rot}}$) and for the oscillator, $(x/2)^2/\sinh^2(x/2)$ with $x=\theta_{\mathrm{vib}}/T$. This would complement the hand-drawn Figs. 10–11 quantitatively.
 - [Links] Link the relativistic exercise prompts to \[\[06.07 Ultrarelativistic Density of States\]\] and the $PV=\tfrac23E$ result to \[\[06.01 Pressure and Energy of a Quantum Gas\]\]. Also use ${\signal{c}}$ for the speed of light as the chapter does, instead of ${\mechanical{c}}$.
+
+**Rewrite applied:** collected the transcription remarks (Pathria page, dropped superscript, incomplete prefactor, reversed exponent, z vs x, n vs n^(2/3)) in one source-notes callout; merged "Internal modes of diatomic molecules" into "Diatomic molecule" with θ_rot and θ_vib defined, stated that the "vibr."-marked sketch with T0 ≈ 85 K is the rotational scale of H₂ (θ_rot ≈ 85 K, θ_vib ≈ 6300 K), noted the ortho/para caveat for H₂ and that Dulong–Petit is a solid-state law used only as an analogy; added the vibrational heat capacity formula and the rotor overshoot (1.10 at 0.81 θ_rot); linked the relativistic exercises to \[\[06.07 Ultrarelativistic Density of States\]\] and PV = 2/3 E to \[\[06.01 Pressure and Energy of a Quantum Gas\]\] and explained why PV = 2/3 E holds for any statistics; explained the sign of the quantum pressure correction; c now \signal{c}; updated TLDR and quantity table (Hamiltonian row fixed; θ, C_rot, C_vib, Z factors, E_lv, A_point, ρ_m, φ_i, X added)  
+**Skipped:** none  
+**New graphs:** 1 (Fig. 10a, C/(Nk_B) for the rotor from the exact sum against T/θ_rot and for the oscillator (x/2)²/sinh²(x/2) against T/θ_vib; hand-drawn Figs. 10–11 kept) · **New animations:** 0

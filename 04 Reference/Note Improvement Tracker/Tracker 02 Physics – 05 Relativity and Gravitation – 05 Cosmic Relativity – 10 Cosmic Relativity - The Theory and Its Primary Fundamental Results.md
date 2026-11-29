@@ -52,7 +52,7 @@ The review found 38 possible errors or notation conflicts. 38 of them are verifi
 
 ## Tracking table
 
-Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
+Legend: **Status** is Rewritten when the suggestions were applied to the note. **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
 
 | ID | Note | Status | Priority | Graph | Manim | Suggestions |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -62,7 +62,7 @@ Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and *
 | N3627 | [[10.02 A Hypothetical Scenario in Electrodynamics\|10.02 A Hypothetical Scenario in Electrodynamics]] | Analyzed | medium | no | no | [[#N3627\|View]] |
 | N3628 | [[10.03 A Theory of Relativity and Dynamics Without Postulates\|10.03 A Theory of Relativity and Dynamics Without Postulates]] | Analyzed | low | no | no | [[#N3628\|View]] |
 | N3629 | [[10.04 Physics in the Gravitationally Charged Universe\|10.04 Physics in the Gravitationally Charged Universe]] | Analyzed | medium | no | no | [[#N3629\|View]] |
-| N3630 | [[10.05 The Gravitational Foundation of Cosmic Relativity\|10.05 The Gravitational Foundation of Cosmic Relativity]] | Analyzed | high | no | no | [[#N3630\|View]] |
+| N3630 | [[10.05 The Gravitational Foundation of Cosmic Relativity\|10.05 The Gravitational Foundation of Cosmic Relativity]] | Rewritten | high | no | no | [[#N3630\|View]] |
 | N3631 | [[10.06 The Primary Results in Cosmic Relativity\|10.06 The Primary Results in Cosmic Relativity]] | Analyzed | low | no | no | [[#N3631\|View]] |
 | N3632 | [[10.06.01 The Modification of Duration and Distance\|10.06.01 The Modification of Duration and Distance]] | Analyzed | medium | no | no | [[#N3632\|View]] |
 | N3633 | [[10.06.02 Interpretation in Terms of the Gravitational Potentials\|10.06.02 Interpretation in Terms of the Gravitational Potentials]] | Analyzed | medium | yes | no | [[#N3633\|View]] |
@@ -70,11 +70,11 @@ Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and *
 | N3635 | [[10.06.04 Cosmic Relativity and the Principle of Relativity\|10.06.04 Cosmic Relativity and the Principle of Relativity]] | Analyzed | low | no | no | [[#N3635\|View]] |
 | N3636 | [[10.06.05 The Propagation of Light\|10.06.05 The Propagation of Light]] | Analyzed | medium | no | yes | [[#N3636\|View]] |
 | N3637 | [[10.07 Cosmic Relativity and Dynamics\|10.07 Cosmic Relativity and Dynamics]] | Analyzed | low | no | no | [[#N3637\|View]] |
-| N3638 | [[10.07.01 Laws of Dynamics - Newton's Law of Motion\|10.07.01 Laws of Dynamics - Newton's Law of Motion]] | Analyzed | high | yes | no | [[#N3638\|View]] |
+| N3638 | [[10.07.01 Laws of Dynamics - Newton's Law of Motion\|10.07.01 Laws of Dynamics - Newton's Law of Motion]] | Rewritten | high | yes | no | [[#N3638\|View]] |
 | N3639 | [[10.08 Cosmic Relativity and the Origin of Inertia\|10.08 Cosmic Relativity and the Origin of Inertia]] | Analyzed | low | no | no | [[#N3639\|View]] |
 | N3640 | [[10.08.01 Cosmic Relativity and the Inertial Forces\|10.08.01 Cosmic Relativity and the Inertial Forces]] | Analyzed | low | no | no | [[#N3640\|View]] |
 | N3641 | [[10.08.02 The Centrifugal Force\|10.08.02 The Centrifugal Force]] | Analyzed | medium | no | yes | [[#N3641\|View]] |
-| N3642 | [[10.08.03 The Coriolis Force\|10.08.03 The Coriolis Force]] | Analyzed | high | no | yes | [[#N3642\|View]] |
+| N3642 | [[10.08.03 The Coriolis Force\|10.08.03 The Coriolis Force]] | Rewritten | high | no | yes | [[#N3642\|View]] |
 | N3643 | [[10.09 The Twist in Tropical Cyclones\|10.09 The Twist in Tropical Cyclones]] | Analyzed | medium | yes | yes | [[#N3643\|View]] |
 | N3644 | [[10.10 Cosmic Relativity and the Principles of Equivalence\|10.10 Cosmic Relativity and the Principles of Equivalence]] | Analyzed | low | no | no | [[#N3644\|View]] |
 | N3645 | [[10.10.01 Newton's Law and the WEP\|10.10.01 Newton's Law and the WEP]] | Analyzed | low | no | no | [[#N3645\|View]] |
@@ -90,7 +90,7 @@ Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and *
 | N3655 | [[10.13 Cosmic Relativity and the Electrodynamics of Moving Media\|10.13 Cosmic Relativity and the Electrodynamics of Moving Media]] | Analyzed | low | no | no | [[#N3655\|View]] |
 | N3656 | [[10.13.01 The Doppler Shift\|10.13.01 The Doppler Shift]] | Analyzed | low | yes | no | [[#N3656\|View]] |
 | N3657 | [[10.13.02 The Optical Aberration and the Fresnel Drag\|10.13.02 The Optical Aberration and the Fresnel Drag]] | Analyzed | medium | no | no | [[#N3657\|View]] |
-| N3658 | [[10.14 The Unipolar Induction\|10.14 The Unipolar Induction]] | Analyzed | high | no | yes | [[#N3658\|View]] |
+| N3658 | [[10.14 The Unipolar Induction\|10.14 The Unipolar Induction]] | Rewritten | high | no | yes | [[#N3658\|View]] |
 | N3659 | [[10.15 Cosmic Relativity and the Spin Angular Momentum\|10.15 Cosmic Relativity and the Spin Angular Momentum]] | Analyzed | low | no | no | [[#N3659\|View]] |
 | N3660 | [[10.16 Summary\|10.16 Summary]] | Analyzed | low | no | no | [[#N3660\|View]] |
 
@@ -169,6 +169,10 @@ The key metric derivation is short and easy to follow, but it transforms in the 
 - [Correctness] Symbol clash: $\mechanical{\phi}$ is the azimuthal coordinate in (10.1) and $\mechanical{\phi}_u$ the cosmic potential, while $\mechanical{\Phi}_u$ is also the cosmic potential later in the note; use $\mechanical{\Phi}_u$ throughout for the potential.
 - [Correctness] "potential scales as $\mechanical{\rho}\mechanical{R}_u^2\propto\mechanical{c}^2(1/t^2)t^2$" drops $\mechanical{G}$; write $\mechanical{\Phi}_u\sim\mechanical{G}\mechanical{\rho}\mechanical{R}_u^2$ with $\mechanical{\rho}\propto1/(\mechanical{G}t^2)$ and $\mechanical{R}_u\propto\mechanical{c}t$, giving $\mechanical{\Phi}_u\propto\mechanical{c}^2$.
 - [Simplify] In (10.6) combine $-\mechanical{v}\,d\mechanical{x}\,dt-\mechanical{v}\,dt\,d\mechanical{x}$ into $-2\mechanical{v}\,d\mechanical{x}\,dt$ and state how the off-diagonal component is read off ($2\mechanical{g}_{0x}\mechanical{c}\,dt\,d\mechanical{x}$), so the reader can verify $\mechanical{g}_{0x}=\mp\mechanical{v}/\mechanical{c}$.
+
+**Rewrite applied:** (10.6) now ends with the combined cross term -2v dx dt; added how the off-diagonal component is read off (2 g_0x c dt dx with x^0 = ct, so g_0x = -v/c, and g_00 from the dt^2 term), with a note that the opposite transformation direction gives g_0x = ∓v/c  
+**Skipped:** none  
+**New graphs:** 0 · **New animations:** 0
 
 ### N3631
 
@@ -255,6 +259,10 @@ Central derivation of the chapter, but (10.16)–(10.18) contain sign errors and
 - [Graph] Plot longitudinal and transverse effective masses $\mechanical{\gamma}^3\mechanical{m}$ and $\mechanical{\gamma}\mechanical{m}$ versus $\mechanical{v}/\mechanical{c}\in[0,0.95]$ to make the direction-dependent inertial response concrete.
 - [Correctness] "$\mechanical{g}_{0i}=-\mechanical{v}_i/\mechanical{c}=\mechanical{A}_i$" conflicts with (10.11) $\mechanical{A}_i=-\mechanical{\gamma}\mechanical{v}_i\mechanical{\Phi}_u/\mechanical{c}$ used earlier in the same note ($\mechanical{A}'_i$); state the normalisation $\mechanical{\Phi}_u/\mechanical{c}^2=1$, $\mechanical{\gamma}\approx1$ under which they agree, or use distinct symbols.
 
+**Rewrite applied:** added the explicit longitudinal step gamma m a + gamma^3 m v^2 a/c^2 = gamma^3 m a[(1 - v^2/c^2) + v^2/c^2] = gamma^3 m a via gamma = gamma^3(1 - v^2/c^2); shortened the note box to one line on |Phi_u|; added a paragraph on longitudinal and transverse mass with numbers at 0.5c and 0.9c, and a graph  
+**Skipped:** "drop the unexplained sign flip at the end of (10.18)": already removed in the earlier correctness pass  
+**New graphs:** 1 (Fig. 10.2a, gamma^3 m and gamma m against v/c from 0 to 0.95, with the rest-mass line; checked in the JSXGraph harness) · **New animations:** 0
+
 ### N3639
 
 Note: [[10.08 Cosmic Relativity and the Origin of Inertia|10.08 Cosmic Relativity and the Origin of Inertia]]  
@@ -295,6 +303,10 @@ Engaging current–current narrative, but the Coriolis force is given with the w
 - [Correctness] In (10.22), $\mechanical{\mathbf A}_g=-\mechanical{\gamma}\mechanical{\Phi}_u\mechanical{\mathbf v}/\mechanical{c}$ gives $\nabla\times\mechanical{\mathbf A}_g=-(\mechanical{\gamma}\mechanical{\Phi}_u/\mechanical{c})\nabla\times\mechanical{\mathbf v}$, but the next step writes $\mechanical{\gamma}\mechanical{\Phi}_u/\mechanical{c}^2$; fix the power of $\mechanical{c}$ (and the coupling's units) and show $\nabla\times(\mechanical{\boldsymbol\Omega}\times\mechanical{\mathbf r})=2\mechanical{\boldsymbol\Omega}$ explicitly.
 - [Intuition] Add a one-line check that the corrected sign deflects motion to the right of the velocity for counterclockwise rotation (northern hemisphere), matching 10.09.
 - [Manim] Animate a puck moving straight in the inertial frame while the turntable rotates beneath it, then switch to the rotating view showing the curved path, with the Coriolis arrow $2\mechanical{m}\mechanical{\mathbf u}\times\mechanical{\boldsymbol\Omega}$ attached.
+
+**Rewrite applied:** added a sign check (Omega = Omega z, u = u x gives the force along -y, to the right of the motion, so deflection to the right in the northern hemisphere, linked to 10.09); added a turntable animation with a lead-in paragraph  
+**Skipped:** none  
+**New graphs:** 0 · **New animations:** 1 (Fig. 10.4d, side-by-side inertial and rotating views of a puck sliding from the centre of a counterclockwise turntable, traced paths, and the Coriolis direction 2m u×Ω as a red arrow perpendicular to the relative velocity; about 12 s; checked in the manim-web 0.3.24 harness: Arrow.become did not follow the puck, so the arrow is a Line plus Polygon that each use become; MathTex labels replaced by Text after a MathJax async failure. Not checked in Obsidian itself)
 
 ### N3643
 
@@ -465,6 +477,10 @@ Rich historical material with well-chosen quotations, but very long, with many d
 - [Intuition] Add the standard account for comparison: the rotating-disc EMF is $\tfrac12\magnetic{B}\signal{\omega}R^2$ from $\int(\mechanical{\mathbf v}\times\magnetic{\mathbf B})\cdot d\mechanical{\mathbf l}$ along the moving conductor in the lab frame, and rotating an axisymmetric magnet does not change its field; this lets the reader judge the author's alternative.
 - [Example] Give a number for Faraday's disc: $\magnetic{B}=0.1\,\unit{T}$, $R=0.1\,\unit{m}$, $3000\,\unit{rpm}$ gives about $0.16\,\unit{V}$.
 - [Manim] Animate the three Faraday configurations (disc rotates, magnet rotates, both rotate) with the galvanometer reading, highlighting that only conductor rotation matters.
+
+**Rewrite applied:** put the material under three subheadings ("History and experiments", "Standard account for comparison", "The author's two-mechanism model") with a short intro and a three-item summary of the experimental facts; added the standard lab-frame account (EMF = ∫(v×B)·dl = ½BωR², axisymmetric magnet field does not change when the magnet turns) and how it explains all three facts; added the Faraday-disc example (0.1 T, 0.1 m, 3000 rpm gives about 0.16 V); added the expansion of (v ± v_i)^2/(2c^2) that shows how subtracting the common term gives ±v v_i/c^2; updated the TLDR and the physical-quantities table (EMF, rotation rate, radius description)  
+**Skipped:** none  
+**New graphs:** 0 · **New animations:** 1 (Fig. 10.7a, the three Faraday configurations seen from above (disc turns, magnet turns, both turn) with galvanometer needles that deflect only when the disc turns; about 9 s; checked in the manim-web harness; the EMF label uses Text because MathTex with \mathcal failed with a MathJax async error. Numbered 10.7a because Fig. 10.7 is in 10.10.02 and Fig. 10.8 follows in this note. Not checked in Obsidian itself)
 
 ### N3659
 

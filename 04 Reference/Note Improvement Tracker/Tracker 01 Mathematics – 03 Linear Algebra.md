@@ -41,7 +41,7 @@ The review found 27 possible errors or notation conflicts. 27 of them are verifi
 
 ## Tracking table
 
-Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
+Legend: **Status** is Rewritten when the suggestions were applied to the note. **Priority** shows how much a note gains from a rewrite. **Graph** and **Manim** show whether a plot or an animation is recommended.
 
 | ID | Note | Status | Priority | Graph | Manim | Suggestions |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -54,16 +54,16 @@ Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and *
 | N0147 | [[05.07 Linear combinations\|01 Vectors and Bases/05.07 Linear combinations]] | Analyzed | low | yes | no | [[#N0147\|View]] |
 | N0148 | [[05.08 Lines and planes\|01 Vectors and Bases/05.08 Lines and planes]] | Analyzed | low | yes | no | [[#N0148\|View]] |
 | N0149 | [[10.01 Vector spaces\|01 Vectors and Bases/10.01 Vector spaces]] | Analyzed | low | no | no | [[#N0149\|View]] |
-| N0150 | [[Basis change\|01 Vectors and Bases/Basis change]] | Analyzed | high | no | no | [[#N0150\|View]] |
-| N0151 | [[Cross product\|01 Vectors and Bases/Cross product]] | Analyzed | high | yes | no | [[#N0151\|View]] |
+| N0150 | [[Basis change\|01 Vectors and Bases/Basis change]] | Rewritten | high | no | no | [[#N0150\|View]] |
+| N0151 | [[Cross product\|01 Vectors and Bases/Cross product]] | Rewritten | high | yes | no | [[#N0151\|View]] |
 | N0152 | [[Hadamard product\|01 Vectors and Bases/Hadamard product]] | Analyzed | low | no | no | [[#N0152\|View]] |
 | N0153 | [[Length of Vector\|01 Vectors and Bases/Length of Vector]] | Analyzed | low | no | no | [[#N0153\|View]] |
 | N0154 | [[Linear maps functionals and complexification\|01 Vectors and Bases/Linear maps functionals and complexification]] | Analyzed | low | no | yes | [[#N0154\|View]] |
-| N0155 | [[Scalar Product\|01 Vectors and Bases/Scalar Product]] | Analyzed | high | no | no | [[#N0155\|View]] |
+| N0155 | [[Scalar Product\|01 Vectors and Bases/Scalar Product]] | Rewritten | high | no | no | [[#N0155\|View]] |
 | N0156 | [[Unit Vector\|01 Vectors and Bases/Unit Vector]] | Analyzed | low | no | no | [[#N0156\|View]] |
 | N0157 | [[Vector Addition\|01 Vectors and Bases/Vector Addition]] | Analyzed | low | no | no | [[#N0157\|View]] |
 | N0158 | [[Vector calculations and geometric products\|01 Vectors and Bases/Vector calculations and geometric products]] | Analyzed | low | yes | no | [[#N0158\|View]] |
-| N0159 | [[Vector product\|01 Vectors and Bases/Vector product]] | Analyzed | high | no | yes | [[#N0159\|View]] |
+| N0159 | [[Vector product\|01 Vectors and Bases/Vector product]] | Rewritten | high | no | yes | [[#N0159\|View]] |
 | N0160 | [[Vectors - Overview\|01 Vectors and Bases/Vectors - Overview]] | Analyzed | low | no | no | [[#N0160\|View]] |
 | N0161 | [[10.02 Linear maps\|02 Matrices, Linear Maps, and Systems/10.02 Linear maps]] | Analyzed | low | no | yes | [[#N0161\|View]] |
 | N0162 | [[10.03 Matrices\|02 Matrices, Linear Maps, and Systems/10.03 Matrices]] | Analyzed | low | no | yes | [[#N0162\|View]] |
@@ -80,7 +80,7 @@ Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and *
 | N0173 | [[Linear systems and pivot exchange\|02 Matrices, Linear Maps, and Systems/Linear systems and pivot exchange]] | Analyzed | low | yes | no | [[#N0173\|View]] |
 | N0174 | [[Matrices and linear maps\|02 Matrices, Linear Maps, and Systems/Matrices and linear maps]] | Analyzed | low | no | yes | [[#N0174\|View]] |
 | N0175 | [[Row reduction and the four fundamental subspaces\|02 Matrices, Linear Maps, and Systems/Row reduction and the four fundamental subspaces]] | Analyzed | medium | yes | yes | [[#N0175\|View]] |
-| N0176 | [[Scaling Matrices\|02 Matrices, Linear Maps, and Systems/Scaling Matrices]] | Analyzed | high | yes | no | [[#N0176\|View]] |
+| N0176 | [[Scaling Matrices\|02 Matrices, Linear Maps, and Systems/Scaling Matrices]] | Rewritten | high | yes | no | [[#N0176\|View]] |
 | N0177 | [[Skewing Matrices\|02 Matrices, Linear Maps, and Systems/Skewing Matrices]] | Analyzed | medium | yes | yes | [[#N0177\|View]] |
 | N0178 | [[Subspaces, eigenvectors, and orthogonal projections\|02 Matrices, Linear Maps, and Systems/Subspaces, eigenvectors, and orthogonal projections]] | Analyzed | medium | yes | no | [[#N0178\|View]] |
 | N0179 | [[Symmetrization and Antisymmetrization\|02 Matrices, Linear Maps, and Systems/Symmetrization and Antisymmetrization]] | Analyzed | medium | no | no | [[#N0179\|View]] |
@@ -88,7 +88,7 @@ Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and *
 | N0181 | [[10.06 Determinants and trace\|03 Determinants and Eigenvalues/10.06 Determinants and trace]] | Analyzed | low | no | yes | [[#N0181\|View]] |
 | N0182 | [[10.07 Eigenvalues and eigenvectors\|03 Determinants and Eigenvalues/10.07 Eigenvalues and eigenvectors]] | Analyzed | low | no | yes | [[#N0182\|View]] |
 | N0183 | [[10.08 Diagonalization\|03 Determinants and Eigenvalues/10.08 Diagonalization]] | Analyzed | low | no | yes | [[#N0183\|View]] |
-| N0184 | [[Determinant of a Matrix\|03 Determinants and Eigenvalues/Determinant of a Matrix]] | Analyzed | high | no | no | [[#N0184\|View]] |
+| N0184 | [[Determinant of a Matrix\|03 Determinants and Eigenvalues/Determinant of a Matrix]] | Rewritten | high | no | no | [[#N0184\|View]] |
 | N0185 | [[Determinants and oriented area\|03 Determinants and Eigenvalues/Determinants and oriented area]] | Analyzed | low | no | yes | [[#N0185\|View]] |
 | N0186 | [[Eigenvalues and principal axes\|03 Determinants and Eigenvalues/Eigenvalues and principal axes]] | Analyzed | low | yes | yes | [[#N0186\|View]] |
 | N0187 | [[Eigenvectors and Eigenvalues\|03 Determinants and Eigenvalues/Eigenvectors and Eigenvalues]] | Analyzed | medium | no | no | [[#N0187\|View]] |
@@ -104,7 +104,7 @@ Legend: **Priority** shows how much a note gains from a rewrite. **Graph** and *
 | N0197 | [[Bilinear and quadratic forms - Overview\|04 Inner Products, Quadratic Forms, and Factorizations/Bilinear and quadratic forms - Overview]] | Analyzed | low | no | no | [[#N0197\|View]] |
 | N0198 | [[Cauchy-Schwarz inequality\|04 Inner Products, Quadratic Forms, and Factorizations/Cauchy-Schwarz inequality]] | Analyzed | low | yes | no | [[#N0198\|View]] |
 | N0199 | [[From row reduction to least squares\|04 Inner Products, Quadratic Forms, and Factorizations/From row reduction to least squares]] | Analyzed | low | yes | no | [[#N0199\|View]] |
-| N0200 | [[Hermitian Conjungate\|04 Inner Products, Quadratic Forms, and Factorizations/Hermitian Conjungate]] | Analyzed | high | no | no | [[#N0200\|View]] |
+| N0200 | [[Hermitian Conjungate\|04 Inner Products, Quadratic Forms, and Factorizations/Hermitian Conjungate]] | Rewritten | high | no | no | [[#N0200\|View]] |
 | N0201 | [[Least squares and numerical stability\|04 Inner Products, Quadratic Forms, and Factorizations/Least squares and numerical stability]] | Analyzed | low | yes | no | [[#N0201\|View]] |
 | N0202 | [[Singular value decomposition\|04 Inner Products, Quadratic Forms, and Factorizations/Singular value decomposition]] | Analyzed | low | no | yes | [[#N0202\|View]] |
 | N0203 | [[Vector and matrix norms\|04 Inner Products, Quadratic Forms, and Factorizations/Vector and matrix norms]] | Analyzed | low | yes | no | [[#N0203\|View]] |
@@ -227,6 +227,10 @@ A terse formula stub without frontmatter title, TLDR, or explanation, with a typ
 - [Example] Add a 2D example (for example $e'_1=2e_1$, $e'_2=e_1+e_2$) showing basis vectors transforming with $B$, components with $B^{-1}$, and $v^je_j$ unchanged.
 - [Links] Link \[\[05.03 Components and bases\]\], \[\[11.06 Basis changes\]\] and \[\[18.01 Dual spaces\]\].
 
+**Rewrite applied:** frontmatter title and TLDR; removed leading blank line; index-convention section (lower e_j = basis vectors, upper e^j = dual covectors, v^j/alpha_j); defined B (e'_j = B^i_j e_i, columns = new basis in old basis); regrouped the unchanged equations under "covariant: basis vectors and covector components" and "contravariant: dual basis and vector components"; short derivation of why the rules are opposite and why alpha(v) is invariant; 2D worked example e'_1=2e_1, e'_2=e_1+e_2 (B, B^-1, v=(3,2)->(1/2,2), alpha=(1,1)->(2,2), alpha(v)=5 in both, dual basis check); links to 05.03, 11.06, 18.01  
+**Skipped:** none  
+**New graphs:** 0 · **New animations:** 0
+
 ### N0151
 
 Note: [[Cross product|Cross product]]  
@@ -239,6 +243,10 @@ Short formula note with a wrong index formula and a misleading one-line definiti
 - [Simplify] The skew matrix $[a]$ uses $a_1,a_2,a_3$ while the component form uses $a_x,a_y,a_z$; use one convention, and state magnitude $|a||b|\sin\theta$, orthogonality to both inputs, anticommutativity, and the right-hand rule.
 - [Graph] 3D plot of $\mathbf a=(2,0,0)$, $\mathbf b=(1,2,0)$ and $\mathbf a\times\mathbf b=(0,0,4)$ with the shaded parallelogram of area 4.
 - [Structure] Add a TLDR and quote the Unicode title; link \[\[Vector calculations and geometric products\]\] for the full treatment.
+
+**Rewrite applied:** quoted title and TLDR; geometric properties (magnitude |a||b|sin(theta) = parallelogram area, orthogonality, right-hand rule, anticommutativity, parallel case, pseudovector under point reflection); explicit formal determinant; one x,y,z convention in the skew matrix [a]_x (was a_1,a_2,a_3); defined Levi-Civita symbol; worked example a=(2,0,0), b=(1,2,0) -> (0,0,4); link to Vector calculations and geometric products; kept Exterior Product note  
+**Skipped:** none  
+**New graphs:** 1 (Fig. 1, graph3d: a, b, hatched parallelogram of area 4, a×b; checked in the JSXGraph harness, bounds3d made cubic because the plugin scales each 3D axis to the box) · **New animations:** 0
 
 ### N0152
 
@@ -279,6 +287,10 @@ Formula stub whose index formula describes the Hadamard product, not the scalar 
 - [Correctness] $c_i = a_i\,b_i$ defines a vector (the component-wise product), not the scalar product; the dot product is $c=a_ib_i=\sum_i a_ib_i$ with no free index, and writing $c=a\,b$ without a dot clashes with the geometric product $ab$ in \[\[Vector product\]\].
 - [Correctness] The angle formula is restricted to "$\forall a,b\in\mathbb{R}^2$" although it holds in any $\mathbb R^n$ with an orthonormal basis; generalize it and require $a,b\neq0$ for the $\cos\gamma$ formula.
 - [Links] Add a TLDR and link \[\[05.05 Dot products\]\] for the derivation and projections.
+
+**Rewrite applied:** quoted title (a·b), TLDR, intro with link to 05.05 Dot products; stated that the component formula needs an orthonormal basis and differs from the Hadamard product; sign of a·b vs angle type; a·a=|a|^2; worked example with projection length  
+**Skipped:** none  
+**New graphs:** 0 · **New animations:** 0
 
 ### N0156
 
@@ -322,6 +334,10 @@ Informal geometric-algebra note with several sign/notation errors and a title th
 - [Correctness] The overbrace labels the bivector part "cross product"; it is the wedge product $a\wedge b$, whose components equal those of $a\times b$ only through the Hodge dual ($a\wedge b=I\,(a\times b)$ with $I=e_xe_ye_z$).
 - [Structure] Rename to "Geometric product ab" (the vault's \[\[Cross product\]\] and \[\[Vector calculations and geometric products\]\] use "vector product" for $\times$), add a quoted title and TLDR, and fix "orthorgonal", "Qaternion", "an quaternion".
 - [Manim] Animate multiplying a 2D vector by the rotor $\cos\theta+\sin\theta\,e_xe_y$ to show the bivector acting like $i$ and rotating the vector, which explains the "2D product returns a complex number" claim.
+
+**Rewrite applied:** title changed to "Geometric product ab" (alias "Geometric product"), TLDR, note that "vector product" usually means the cross product with links to Cross product and Vector calculations and geometric products; explained scalar and bivector parts and the rule aa=|a|^2; fixed "orthorgonal", "an quaternion", "Qaternion", "2d", bivector subscript; quaternion mapping reordered to (1, xy, zx, yz) to match i=e_xe_y, j=e_ze_x, k=e_ye_z; checked i^2=-1 and ij=k; new section on why the 2D product is a complex number ((e_xe_y)^2=-1, rotor cos+sin e_xe_y rotates v counterclockwise by right multiplication); explained VGA  
+**Skipped:** file rename to "Geometric product ab" (a file-system rename does not update incoming links and the review/tracker tooling uses the path; title and alias changed instead)  
+**New graphs:** 0 · **New animations:** 1 (Fig. 1, rotor rotating v=(2,1) through 90 and 180 degrees with labels v e_xe_y and v(e_xe_y)^2=-v; ran to completion in the manim-web 0.3.24 harness, about 15 s)
 
 ### N0160
 
@@ -517,6 +533,10 @@ Unstructured note with a wrong definition of a scaling matrix and homogeneous ma
 - [Graph] Plot the unit square and its image under $\operatorname{diag}(2,0.5)$ and $\operatorname{diag}(-1,1)$ on $[-2,2.5]^2$ to show non-uniform scaling and reflection.
 - [Structure] Add frontmatter with a quoted title and a TLDR, fix "it's" to "its", and link \[\[Skewing Matrices\]\].
 
+**Rewrite applied:** frontmatter title and TLDR; meaning of s_i>1, 0<s_i<1, s_i<0 (reflection), s_i=0; negative determinant = odd number of negative factors, diag(-1,-1) is a 180 degree rotation; 2D worked example; explained why homogeneous coordinates are used; replaced the relativity claim with a general n-dimensional statement; related-transformations section linking Skewing Matrices  
+**Skipped:** "it's" to "its" (no such text left in the note)  
+**New graphs:** 1 (Fig. 1, unit square and its images under diag(2, 0.5) and diag(-1, 1); bounds narrowed to [-1.6, 2.6] x [-0.5, 1.6] because the lower half of [-2, 2.5]^2 would be empty; checked in the JSXGraph harness) · **New animations:** 0
+
 ### N0177
 
 Note: [[Skewing Matrices|Skewing Matrices]]  
@@ -614,6 +634,10 @@ Short note with several wrong formulas and misleading geometric claims; it shoul
 - [Correctness] "Volume of a Vector Space" puts a formal row $(\mathbf i,\mathbf j,\mathbf k,\ldots)$ into the matrix; the volume spanned by $n$ vectors in $\mathbb R^n$ is $|\det[a\;b\;c\;\cdots]|$ of the $n\times n$ matrix of their components, and "a positive determinant indicates that vectors form a volume" should say "nonzero".
 - [Correctness] "Orientation of a Vector Space" uses the determinant of an $n\times(n+1)$ matrix, which is undefined; orientation is the sign of the $n\times n$ determinant of the basis relative to a reference basis.
 - [Structure] Add frontmatter with a quoted title and TLDR, remove the leading blank line, and link \[\[10.06 Determinants and trace\]\] and \[\[Determinants and oriented area\]\], which treat the topic correctly.
+
+**Rewrite applied:** frontmatter title and TLDR; removed leading blank line; links to 10.06 Determinants and trace and Determinants and oriented area; clearer first paragraph (signed area/volume factor); bullet formatting of the first callout and sign remark; fixed orthogonal-matrix callout (orthogonal matrices always have det ±1, det -1 is O(n)\SO(n), det not ±1 means not orthogonal); geometric meaning and worked example for 2x2; Sarrus explanation; M_ij defined as submatrix and minor, expansion along any row/column, Gaussian elimination hint; renamed "Volume of a Vector Space" to "Volume spanned by vectors" and rewrote the garbled bullets (nonzero det <=> linearly independent)  
+**Skipped:** none  
+**New graphs:** 0 · **New animations:** 0
 
 ### N0185
 
@@ -784,6 +808,10 @@ Short note with a wrong identity, a misnamed concept, a misspelled title, and no
 - [Correctness] "we can't simply get the inverse of the vector using the transpose method" describes the wrong concept; the issue is the squared norm, since $J^TJ$ can be zero or complex for nonzero $J$ (for example $J=(1,i)$).
 - [Structure] Fix the spelling "Conjungate" to "Conjugate" in the file name, title, and text (incoming links update automatically), add frontmatter with a quoted title and TLDR, and rewrite the garbled final note "When the rotation vector is normalized, that the rotation does not change...".
 - [Links] Link \[\[10.09 Real and complex matrices\]\] and \[\[11.09 Complex inner products\]\] for the general adjoint and inner product.
+
+**Rewrite applied:** frontmatter title "Hermitian conjugate" with aliases (Hermitian Conjugate, Conjugate transpose), TLDR; fixed spelling "Conjungate" in all text; motivation (z*z=|z|^2); explicit sum form of J†J; properties section ((AB)†=B†A†, (cA)†=c*A†, Hermitian, unitary); row vectors in examples as bmatrix, cos^2/sin^2 in LaTeX, J_2 transpose counterexample; rewrote the garbled final note as norm preservation under unitary (rotation) matrices; links to 10.09 and 11.09  
+**Skipped:** file rename to "Hermitian Conjugate" (a file-system rename does not update incoming links, such as the tracker, and the review tooling uses the path; title and alias changed instead)  
+**New graphs:** 0 · **New animations:** 0
 
 ### N0201
 
